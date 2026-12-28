@@ -241,6 +241,7 @@ export type userWhereInput = {
   create_at?: Prisma.DateTimeFilter<"user"> | Date | string
   update_at?: Prisma.DateTimeFilter<"user"> | Date | string
   sessions?: Prisma.SessionListRelationFilter
+  password_reset_tokens?: Prisma.Password_reset_tokenListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
 }
 
@@ -254,6 +255,7 @@ export type userOrderByWithRelationInput = {
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
   sessions?: Prisma.sessionOrderByRelationAggregateInput
+  password_reset_tokens?: Prisma.password_reset_tokenOrderByRelationAggregateInput
   saves?: Prisma.short_drama_saveOrderByRelationAggregateInput
 }
 
@@ -270,6 +272,7 @@ export type userWhereUniqueInput = Prisma.AtLeast<{
   create_at?: Prisma.DateTimeFilter<"user"> | Date | string
   update_at?: Prisma.DateTimeFilter<"user"> | Date | string
   sessions?: Prisma.SessionListRelationFilter
+  password_reset_tokens?: Prisma.Password_reset_tokenListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
 }, "id" | "uuid" | "email">
 
@@ -312,6 +315,7 @@ export type userCreateInput = {
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
+  password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
 }
 
@@ -325,6 +329,7 @@ export type userUncheckedCreateInput = {
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
 }
 
@@ -337,6 +342,7 @@ export type userUpdateInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
+  password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
 }
 
@@ -350,6 +356,7 @@ export type userUncheckedUpdateInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
 }
 
@@ -465,6 +472,20 @@ export type userUpdateOneRequiredWithoutSessionsNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.userUpdateToOneWithWhereWithoutSessionsInput, Prisma.userUpdateWithoutSessionsInput>, Prisma.userUncheckedUpdateWithoutSessionsInput>
 }
 
+export type userCreateNestedOneWithoutPassword_reset_tokensInput = {
+  create?: Prisma.XOR<Prisma.userCreateWithoutPassword_reset_tokensInput, Prisma.userUncheckedCreateWithoutPassword_reset_tokensInput>
+  connectOrCreate?: Prisma.userCreateOrConnectWithoutPassword_reset_tokensInput
+  connect?: Prisma.userWhereUniqueInput
+}
+
+export type userUpdateOneRequiredWithoutPassword_reset_tokensNestedInput = {
+  create?: Prisma.XOR<Prisma.userCreateWithoutPassword_reset_tokensInput, Prisma.userUncheckedCreateWithoutPassword_reset_tokensInput>
+  connectOrCreate?: Prisma.userCreateOrConnectWithoutPassword_reset_tokensInput
+  upsert?: Prisma.userUpsertWithoutPassword_reset_tokensInput
+  connect?: Prisma.userWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.userUpdateToOneWithWhereWithoutPassword_reset_tokensInput, Prisma.userUpdateWithoutPassword_reset_tokensInput>, Prisma.userUncheckedUpdateWithoutPassword_reset_tokensInput>
+}
+
 export type userCreateNestedOneWithoutSavesInput = {
   create?: Prisma.XOR<Prisma.userCreateWithoutSavesInput, Prisma.userUncheckedCreateWithoutSavesInput>
   connectOrCreate?: Prisma.userCreateOrConnectWithoutSavesInput
@@ -487,6 +508,7 @@ export type userCreateWithoutSessionsInput = {
   level?: $Enums.UserLevel
   create_at?: Date | string
   update_at?: Date | string
+  password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
 }
 
@@ -499,6 +521,7 @@ export type userUncheckedCreateWithoutSessionsInput = {
   level?: $Enums.UserLevel
   create_at?: Date | string
   update_at?: Date | string
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
 }
 
@@ -526,6 +549,7 @@ export type userUpdateWithoutSessionsInput = {
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
 }
 
@@ -538,6 +562,73 @@ export type userUncheckedUpdateWithoutSessionsInput = {
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
+  saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
+}
+
+export type userCreateWithoutPassword_reset_tokensInput = {
+  uuid?: string
+  full_name: string
+  email: string
+  password: string
+  level?: $Enums.UserLevel
+  create_at?: Date | string
+  update_at?: Date | string
+  sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
+  saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
+}
+
+export type userUncheckedCreateWithoutPassword_reset_tokensInput = {
+  id?: number
+  uuid?: string
+  full_name: string
+  email: string
+  password: string
+  level?: $Enums.UserLevel
+  create_at?: Date | string
+  update_at?: Date | string
+  sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
+  saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
+}
+
+export type userCreateOrConnectWithoutPassword_reset_tokensInput = {
+  where: Prisma.userWhereUniqueInput
+  create: Prisma.XOR<Prisma.userCreateWithoutPassword_reset_tokensInput, Prisma.userUncheckedCreateWithoutPassword_reset_tokensInput>
+}
+
+export type userUpsertWithoutPassword_reset_tokensInput = {
+  update: Prisma.XOR<Prisma.userUpdateWithoutPassword_reset_tokensInput, Prisma.userUncheckedUpdateWithoutPassword_reset_tokensInput>
+  create: Prisma.XOR<Prisma.userCreateWithoutPassword_reset_tokensInput, Prisma.userUncheckedCreateWithoutPassword_reset_tokensInput>
+  where?: Prisma.userWhereInput
+}
+
+export type userUpdateToOneWithWhereWithoutPassword_reset_tokensInput = {
+  where?: Prisma.userWhereInput
+  data: Prisma.XOR<Prisma.userUpdateWithoutPassword_reset_tokensInput, Prisma.userUncheckedUpdateWithoutPassword_reset_tokensInput>
+}
+
+export type userUpdateWithoutPassword_reset_tokensInput = {
+  uuid?: Prisma.StringFieldUpdateOperationsInput | string
+  full_name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  password?: Prisma.StringFieldUpdateOperationsInput | string
+  level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
+  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
+  saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
+}
+
+export type userUncheckedUpdateWithoutPassword_reset_tokensInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  uuid?: Prisma.StringFieldUpdateOperationsInput | string
+  full_name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  password?: Prisma.StringFieldUpdateOperationsInput | string
+  level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
+  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
 }
 
@@ -550,6 +641,7 @@ export type userCreateWithoutSavesInput = {
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
+  password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
 }
 
 export type userUncheckedCreateWithoutSavesInput = {
@@ -562,6 +654,7 @@ export type userUncheckedCreateWithoutSavesInput = {
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type userCreateOrConnectWithoutSavesInput = {
@@ -589,6 +682,7 @@ export type userUpdateWithoutSavesInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
+  password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
 }
 
 export type userUncheckedUpdateWithoutSavesInput = {
@@ -601,6 +695,7 @@ export type userUncheckedUpdateWithoutSavesInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
+  password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
 }
 
 
@@ -610,11 +705,13 @@ export type userUncheckedUpdateWithoutSavesInput = {
 
 export type UserCountOutputType = {
   sessions: number
+  password_reset_tokens: number
   saves: number
 }
 
 export type UserCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   sessions?: boolean | UserCountOutputTypeCountSessionsArgs
+  password_reset_tokens?: boolean | UserCountOutputTypeCountPassword_reset_tokensArgs
   saves?: boolean | UserCountOutputTypeCountSavesArgs
 }
 
@@ -638,6 +735,13 @@ export type UserCountOutputTypeCountSessionsArgs<ExtArgs extends runtime.Types.E
 /**
  * UserCountOutputType without action
  */
+export type UserCountOutputTypeCountPassword_reset_tokensArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.password_reset_tokenWhereInput
+}
+
+/**
+ * UserCountOutputType without action
+ */
 export type UserCountOutputTypeCountSavesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   where?: Prisma.short_drama_saveWhereInput
 }
@@ -653,6 +757,7 @@ export type userSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = r
   create_at?: boolean
   update_at?: boolean
   sessions?: boolean | Prisma.user$sessionsArgs<ExtArgs>
+  password_reset_tokens?: boolean | Prisma.user$password_reset_tokensArgs<ExtArgs>
   saves?: boolean | Prisma.user$savesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["user"]>
@@ -693,6 +798,7 @@ export type userSelectScalar = {
 export type userOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "uuid" | "full_name" | "email" | "password" | "level" | "create_at" | "update_at", ExtArgs["result"]["user"]>
 export type userInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   sessions?: boolean | Prisma.user$sessionsArgs<ExtArgs>
+  password_reset_tokens?: boolean | Prisma.user$password_reset_tokensArgs<ExtArgs>
   saves?: boolean | Prisma.user$savesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }
@@ -703,6 +809,7 @@ export type $userPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   name: "user"
   objects: {
     sessions: Prisma.$sessionPayload<ExtArgs>[]
+    password_reset_tokens: Prisma.$password_reset_tokenPayload<ExtArgs>[]
     saves: Prisma.$short_drama_savePayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
@@ -1109,6 +1216,7 @@ readonly fields: userFieldRefs;
 export interface Prisma__userClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   sessions<T extends Prisma.user$sessionsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$sessionsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$sessionPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  password_reset_tokens<T extends Prisma.user$password_reset_tokensArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$password_reset_tokensArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$password_reset_tokenPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   saves<T extends Prisma.user$savesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$savesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$short_drama_savePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
@@ -1561,6 +1669,30 @@ export type user$sessionsArgs<ExtArgs extends runtime.Types.Extensions.InternalA
   take?: number
   skip?: number
   distinct?: Prisma.SessionScalarFieldEnum | Prisma.SessionScalarFieldEnum[]
+}
+
+/**
+ * user.password_reset_tokens
+ */
+export type user$password_reset_tokensArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the password_reset_token
+   */
+  select?: Prisma.password_reset_tokenSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the password_reset_token
+   */
+  omit?: Prisma.password_reset_tokenOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.password_reset_tokenInclude<ExtArgs> | null
+  where?: Prisma.password_reset_tokenWhereInput
+  orderBy?: Prisma.password_reset_tokenOrderByWithRelationInput | Prisma.password_reset_tokenOrderByWithRelationInput[]
+  cursor?: Prisma.password_reset_tokenWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.Password_reset_tokenScalarFieldEnum | Prisma.Password_reset_tokenScalarFieldEnum[]
 }
 
 /**

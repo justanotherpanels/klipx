@@ -52,6 +52,11 @@ export type user = Prisma.userModel
  */
 export type session = Prisma.sessionModel
 /**
+ * Model password_reset_token
+ * 
+ */
+export type password_reset_token = Prisma.password_reset_tokenModel
+/**
  * Model short_drama_category
  * 
  */

@@ -1,0 +1,130 @@
+---
+import { createHash, randomBytes } from 'node:crypto';
+import AuthLayout from '../../layouts/AuthLayout.astro';
+import { prisma } from '../../lib/prisma';
+import { EMAIL_PATTERN, hashPassword, normalizeEmail } from '../../lib/auth';
+import { consumeRateLimit } from '../../lib/rate-limit';
+
+export const prerender = false;
+
+const token = Astro.url.searchParams.get('token') ?? '';
+const tokenHash = (value: string) => createHash('sha256').update(value).digest('hex');
+const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) => {
+  const entities: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return entities[char] ?? char;
+});
+const tokenMode = /^[A-Za-z0-9_-]{40,100}$/.test(token);
+let errorMsg = '';
+let notice = '';
+let email = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  let ip = 'unknown';
+  try { ip = Astro.clientAddress || 'unknown'; } catch { /* runtime may not expose client IP */ }
+
+  if (form.get('action') === 'complete-reset') {
+    const postedToken = String(form.get('token') ?? '');
+    const password = String(form.get('password') ?? '');
+    const confirmPassword = String(form.get('confirm_password') ?? '');
+    const tokenLimit = await consumeRateLimit('password-reset-complete-ip', ip, 12, 600);
+    if (!tokenLimit.allowed) {
+      errorMsg = 'Terlalu banyak percobaan. Coba lagi beberapa menit lagi.';
+    } else if (!/^[A-Za-z0-9_-]{40,100}$/.test(postedToken)) {
+      errorMsg = 'Tautan reset tidak valid atau sudah kedaluwarsa. Minta tautan baru.';
+    } else if (password.length < 8 || password.length > 128) {
+      errorMsg = 'Password harus terdiri dari 8 sampai 128 karakter.';
+    } else if (password !== confirmPassword) {
+      errorMsg = 'Konfirmasi password tidak cocok.';
+    } else {
+      try {
+        const reset = await prisma.password_reset_token.findUnique({ where: { token_hash: tokenHash(postedToken) } });
+        if (!reset || reset.expires_at.getTime() <= Date.now()) {
+          if (reset) await prisma.password_reset_token.delete({ where: { id: reset.id } });
+          errorMsg = 'Tautan reset tidak valid atau sudah kedaluwarsa. Minta tautan baru.';
+        } else {
+          const passwordHash = await hashPassword(password);
+          await prisma.$transaction([
+            prisma.user.update({ where: { uuid: reset.user_uuid }, data: { password: passwordHash } }),
+            prisma.password_reset_token.deleteMany({ where: { user_uuid: reset.user_uuid } }),
+            prisma.session.deleteMany({ where: { user_uuid: reset.user_uuid } }),
+          ]);
+          return Astro.redirect('/auth/login?reset=1', 303);
+        }
+      } catch (err) {
+        console.error('[auth/reset:complete]', err);
+        errorMsg = 'Terjadi kendala server. Silakan coba lagi.';
+      }
+    }
+  } else {
+    email = normalizeEmail(form.get('email'));
+    const emailLimit = await consumeRateLimit('password-reset-email', email || 'invalid', 3, 600);
+    const ipLimit = await consumeRateLimit('password-reset-request-ip', ip, 10, 600);
+    if (!email || !EMAIL_PATTERN.test(email) || email.length > 254) {
+      errorMsg = 'Masukkan alamat email yang valid.';
+    } else if (!emailLimit.allowed || !ipLimit.allowed) {
+      errorMsg = 'Terlalu banyak permintaan. Coba lagi beberapa menit lagi.';
+    } else {
+      try {
+        const user = await prisma.user.findUnique({ where: { email }, select: { uuid: true, email: true, full_name: true } });
+        if (user) {
+          const apiKey = process.env.RESEND_API_KEY;
+          const emailDomain = process.env.RESEND_EMAIL_DOMAIN;
+          if (!apiKey || !emailDomain) throw new Error('Resend environment variables are missing');
+
+          const rawToken = randomBytes(32).toString('base64url');
+          const expiresAt = new Date(Date.now() + 60 * 60 * 1000);
+          await prisma.password_reset_token.deleteMany({ where: { user_uuid: user.uuid } });
+          await prisma.password_reset_token.create({ data: { token_hash: tokenHash(rawToken), user_uuid: user.uuid, expires_at: expiresAt } });
+          const resetUrl = new URL(`/auth/reset?token=${encodeURIComponent(rawToken)}`, Astro.url.origin).toString();
+          const response = await fetch('https://api.resend.com/emails', {
+            method: 'POST',
+            headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              from: `KlipX <no-reply@${emailDomain}>`,
+              to: [user.email],
+              subject: 'Reset password KlipX',
+              html: `<div style="font-family:Arial,sans-serif;line-height:1.6;color:#18181b;max-width:560px;margin:auto"><h2>Reset password KlipX</h2><p>Halo ${escapeHtml(user.full_name)},</p><p>Kami menerima permintaan untuk mengatur ulang password akun Anda. Tautan ini berlaku selama 1 jam.</p><p><a href="${resetUrl}" style="display:inline-block;padding:12px 20px;background:#e50914;color:white;text-decoration:none;border-radius:8px">Buat password baru</a></p><p>Jika Anda tidak meminta reset password, abaikan email ini.</p></div>`,
+              text: `Halo ${user.full_name},\n\nBuka tautan berikut untuk membuat password KlipX baru (berlaku 1 jam):\n${resetUrl}\n\nJika Anda tidak meminta reset password, abaikan email ini.`,
+            }),
+          });
+          if (!response.ok) {
+            const detail = await response.text();
+            console.error('[auth/reset:resend]', response.status, detail);
+            throw new Error('Resend failed');
+          }
+        }
+        // Pesan sama untuk alamat terdaftar dan tidak terdaftar agar tidak membocorkan akun.
+        notice = 'Jika email tersebut terdaftar, tautan reset password akan segera dikirim.';
+      } catch (err) {
+        console.error('[auth/reset:request]', err);
+        errorMsg = 'Email reset tidak dapat dikirim saat ini. Silakan coba lagi nanti.';
+      }
+    }
+  }
+}
+
+if (token && !tokenMode) errorMsg = 'Tautan reset tidak valid atau sudah kedaluwarsa. Minta tautan baru.';
+const inputClass = 'w-full rounded-xl border border-white/10 bg-surface-900/80 px-4 py-3 text-sm text-white placeholder:text-zinc-600 outline-none transition focus:border-brand/70 focus:ring-2 focus:ring-brand/25';
+---
+
+<AuthLayout title={tokenMode ? 'Buat password baru' : 'Reset password'} subtitle={tokenMode ? 'Masukkan password baru untuk akun KlipX Anda.' : 'Masukkan email akun Anda. Kami akan mengirim tautan untuk membuat password baru.'}>
+  {errorMsg && <div role="alert" class="mb-4 rounded-xl border border-red-500/25 bg-red-500/10 px-3.5 py-3 text-sm text-red-200">{errorMsg}</div>}
+  {notice && <div role="status" class="mb-4 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-3.5 py-3 text-sm text-emerald-200">{notice}</div>}
+
+  {tokenMode ? (
+    <form method="POST" data-auth-form class="space-y-4">
+      <input type="hidden" name="action" value="complete-reset" />
+      <input type="hidden" name="token" value={token} />
+      <div><label for="reset-password" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-zinc-400">Password baru</label><input id="reset-password" name="password" type="password" required minlength="8" maxlength="128" autocomplete="new-password" class={inputClass} /></div>
+      <div><label for="reset-confirm" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-zinc-400">Konfirmasi password</label><input id="reset-confirm" name="confirm_password" type="password" required minlength="8" maxlength="128" autocomplete="new-password" class={inputClass} /></div>
+      <button type="submit" data-loading="Menyimpan..." class="inline-flex w-full items-center justify-center rounded-xl bg-brand px-4 py-3 text-sm font-semibold text-white transition hover:bg-brand-hover disabled:opacity-70">Simpan password baru</button>
+    </form>
+  ) : !notice ? (
+    <form method="POST" data-auth-form class="space-y-4">
+      <div><label for="reset-email" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-zinc-400">Email</label><input id="reset-email" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="name@email.com" value={email} class={inputClass} /></div>
+      <button type="submit" data-loading="Mengirim..." class="inline-flex w-full items-center justify-center rounded-xl bg-brand px-4 py-3 text-sm font-semibold text-white transition hover:bg-brand-hover disabled:opacity-70">Kirim tautan reset</button>
+    </form>
+  ) : null}
+  <Fragment slot="footer"><p class="mt-6 text-center text-sm text-zinc-400"><a href="/auth/login" class="font-semibold text-brand-light transition hover:text-white">Kembali ke login</a></p></Fragment>
+</AuthLayout>

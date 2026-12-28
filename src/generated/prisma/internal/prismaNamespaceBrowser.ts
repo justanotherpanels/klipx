@@ -53,6 +53,7 @@ export const AnyNull = runtime.AnyNull
 export const ModelName = {
   user: 'user',
   session: 'session',
+  password_reset_token: 'password_reset_token',
   short_drama_category: 'short_drama_category',
   short_drama: 'short_drama',
   short_drama_save: 'short_drama_save',
@@ -109,6 +110,17 @@ export const SessionScalarFieldEnum = {
 } as const
 
 export type SessionScalarFieldEnum = (typeof SessionScalarFieldEnum)[keyof typeof SessionScalarFieldEnum]
+
+
+export const Password_reset_tokenScalarFieldEnum = {
+  id: 'id',
+  token_hash: 'token_hash',
+  user_uuid: 'user_uuid',
+  expires_at: 'expires_at',
+  create_at: 'create_at'
+} as const
+
+export type Password_reset_tokenScalarFieldEnum = (typeof Password_reset_tokenScalarFieldEnum)[keyof typeof Password_reset_tokenScalarFieldEnum]
 
 
 export const Short_drama_categoryScalarFieldEnum = {

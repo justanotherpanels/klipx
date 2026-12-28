@@ -28,6 +28,7 @@ const DUMMY_HASH =
 const next = sanitizeNext(Astro.url.searchParams.get('next'));
 const justRegistered = Astro.url.searchParams.get('registered') === '1';
 const justLoggedOut = Astro.url.searchParams.get('loggedout') === '1';
+const justReset = Astro.url.searchParams.get('reset') === '1';
 
 let errorMsg = '';
 let email = '';
@@ -126,6 +127,12 @@ const inputClass =
         <path d="M21 12H9" />
       </svg>
       <span>{t('auth.login.loggedOut')}</span>
+    </div>
+  )}
+
+  {justReset && !errorMsg && (
+    <div role="status" class="mb-4 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-3.5 py-3 text-sm text-emerald-200">
+      Password berhasil diperbarui. Silakan login dengan password baru.
     </div>
   )}
 
@@ -233,6 +240,7 @@ const inputClass =
         />
         {t('auth.login.remember')}
       </label>
+      <a href="/auth/reset" class="text-xs font-medium text-brand-light transition hover:text-white">Lupa password?</a>
     </div>
 
     <button

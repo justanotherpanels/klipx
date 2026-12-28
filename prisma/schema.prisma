@@ -22,6 +22,7 @@ model user {
   create_at DateTime            @default(now())
   update_at DateTime            @updatedAt
   sessions  session[]
+  password_reset_tokens password_reset_token[]
   saves     short_drama_save[]
 }
 
@@ -31,6 +32,18 @@ model session {
   user_uuid  String
   user_agent String?
   ip_address String?
+  expires_at DateTime
+  create_at  DateTime @default(now())
+  user       user     @relation(fields: [user_uuid], references: [uuid], onDelete: Cascade)
+
+  @@index([user_uuid])
+  @@index([expires_at])
+}
+
+model password_reset_token {
+  id         Int      @id @default(autoincrement())
+  token_hash String   @unique
+  user_uuid  String
   expires_at DateTime
   create_at  DateTime @default(now())
   user       user     @relation(fields: [user_uuid], references: [uuid], onDelete: Cascade)
