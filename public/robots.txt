@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /auth
+Disallow: /api
+Disallow: /user
+
+Sitemap: https://xclips-liard.vercel.app/sitemap.xml

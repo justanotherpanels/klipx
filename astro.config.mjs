@@ -1,0 +1,46 @@
+import { defineConfig } from 'astro/config';
+import node from '@astrojs/node';
+import vercel from '@astrojs/vercel';
+import tailwindcss from '@tailwindcss/vite';
+
+// Vercel men-set environment variable VERCEL=1 saat build.
+// Di Vercel gunakan adapter Vercel (serverless + Build Output API),
+// secara lokal tetap pakai adapter Node standalone (untuk `astro preview`).
+const isVercel = Boolean(process.env.VERCEL);
+
+// https://astro.build/config
+export default defineConfig({
+  output: 'server',
+  adapter: isVercel ? vercel() : node({ mode: 'standalone' }),
+  site: 'https://xclips-liard.vercel.app',
+  // Proteksi CSRF ditangani sendiri di src/middleware.ts (cek Origin terhadap header Host),
+  // sehingga tetap bekerja di domain/reverse proxy apa pun tanpa perlu allowedDomains.
+  security: {
+    checkOrigin: true,
+    csp: {
+      directives: [
+        "default-src 'self'",
+        "img-src 'self' data: blob: https:",
+        "media-src 'self' blob: https:",
+        "connect-src 'self' https: wss:",
+        "frame-src 'self' https:",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+        'upgrade-insecure-requests',
+      ],
+      scriptDirective: {
+        resources: ["'self'", 'https://cdn.jsdelivr.net'],
+      },
+      styleDirective: {
+        resources: ["'self'"],
+      },
+    },
+  },
+  devToolbar: {
+    enabled: false,
+  },
+  vite: {
+    plugins: [tailwindcss()],
+  },
+});

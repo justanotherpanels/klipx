@@ -1,0 +1,114 @@
+---
+import Icon from './Icon.astro';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+---
+
+<div
+  id="search-overlay"
+  hidden
+  class="fixed inset-0 z-50 mx-auto flex w-full max-w-[440px] flex-col bg-surface-900/95 backdrop-blur-xl"
+  role="dialog"
+  aria-modal="true"
+  aria-label={t('search.dialogLabel')}
+>
+  <div class="flex items-center gap-2 border-b border-white/10 px-4 py-3">
+    <div class="relative flex-1">
+      <Icon name="search" size={16} class="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-zinc-400 rtl:left-auto rtl:right-3" />
+      <input
+        id="global-search-input"
+        type="search"
+        placeholder={t('search.placeholder')}
+        aria-label={t('search.placeholder')}
+        class="w-full rounded-xl border border-white/10 bg-white/5 py-2 pr-3 pl-9 text-sm text-white placeholder-zinc-400 focus:border-violet-500 focus:outline-none rtl:pl-3 rtl:pr-9"
+      />
+    </div>
+    <button
+      id="close-search-btn"
+      type="button"
+      class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs font-medium text-zinc-300 hover:text-white"
+    >
+      {t('common.close')}
+    </button>
+  </div>
+
+  <div id="global-search-results" class="flex-1 space-y-2 overflow-y-auto p-4">
+    <p class="py-10 text-center text-xs text-zinc-500">{t('search.hint')}</p>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    const overlay = document.getElementById('search-overlay');
+    const input = document.getElementById('global-search-input');
+    const resultsEl = document.getElementById('global-search-results');
+    const closeBtn = document.getElementById('close-search-btn');
+    if (!overlay || !input || !resultsEl) return;
+
+    const tt = (key, vars) => (window.__klipxT ? window.__klipxT(key, vars) : key);
+    const msg = (key, vars, cls) =>
+      `<p class="py-10 text-center text-xs ${cls}">${String(tt(key, vars)).replace(/</g, '&lt;')}</p>`;
+
+    function openSearch() {
+      overlay.removeAttribute('hidden');
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeSearch() {
+      overlay.setAttribute('hidden', '');
+    }
+
+    document.querySelectorAll('[data-open-search]').forEach((btn) => {
+      btn.addEventListener('click', openSearch);
+    });
+
+    closeBtn?.addEventListener('click', closeSearch);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !overlay.hasAttribute('hidden')) closeSearch();
+    });
+
+    let timer = null;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      const q = input.value.trim();
+      if (!q) {
+        resultsEl.innerHTML = msg('search.hint', undefined, 'text-zinc-500');
+        return;
+      }
+      resultsEl.innerHTML = msg('search.searching', undefined, 'text-zinc-400');
+      timer = setTimeout(async () => {
+        try {
+          const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+          const data = await res.json();
+          if (!data.results || data.results.length === 0) {
+            resultsEl.innerHTML = msg('search.empty', undefined, 'text-zinc-500');
+            return;
+          }
+          resultsEl.innerHTML = '';
+          data.results.forEach((item) => {
+            const a = document.createElement('a');
+            a.href = item.href;
+            a.className = 'flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-2.5 transition hover:border-violet-500/60';
+            a.innerHTML = `
+              ${item.cover
+                ? `<img src="${item.cover}" alt="" class="h-12 w-9 rounded object-cover bg-zinc-800 shrink-0" />`
+                : `<div class="flex h-12 w-9 shrink-0 items-center justify-center rounded bg-zinc-800 text-[10px] text-zinc-500">NO</div>`}
+              <div class="min-w-0 flex-1">
+                <p class="truncate text-xs font-semibold text-white"></p>
+                <p class="mt-0.5 text-[10px] font-medium text-violet-400"></p>
+              </div>
+            `;
+            a.querySelectorAll('p')[0].textContent = item.title;
+            a.querySelectorAll('p')[1].textContent = item.category;
+            resultsEl.appendChild(a);
+          });
+        } catch {
+          resultsEl.innerHTML = msg('search.error', undefined, 'text-red-400');
+        }
+      }, 250);
+    });
+  })();
+</script>

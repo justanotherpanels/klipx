@@ -1,0 +1,153 @@
+---
+import AdminLayout from '../../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+const id = Number(Astro.params.id);
+if (!id) return Astro.redirect('/admin/drama');
+
+let errorMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const title = String(form.get('title') ?? '').trim();
+  const uuid_short_drama_category = String(form.get('uuid_short_drama_category') ?? '').trim() || null;
+  const seo_title = String(form.get('seo_title') ?? '').trim() || title || null;
+  const desc = String(form.get('desc') ?? '').trim() || null;
+  const seo_desc = String(form.get('seo_desc') ?? '').trim() || desc || null;
+  const cover_url = String(form.get('cover_url') ?? '').trim() || null;
+  const total_view = Math.max(0, Number(form.get('total_view') ?? 0) || 0);
+
+  if (!title) {
+    errorMsg = t('admin.b.dramaTitleRequired');
+  } else {
+    try {
+      await prisma.short_drama.update({
+        where: { id },
+        data: { title, uuid_short_drama_category, seo_title, desc, seo_desc, cover_url, total_view },
+      });
+      return Astro.redirect('/admin/drama?msg=updated');
+    } catch (err: any) {
+      errorMsg = err?.message ?? t('admin.b.dbError');
+    }
+  }
+}
+
+const [item, categories] = await Promise.all([
+  prisma.short_drama.findUnique({ where: { id } }),
+  prisma.short_drama_category.findMany({ orderBy: { name: 'asc' }, select: { uuid: true, name: true } }),
+]);
+if (!item) return Astro.redirect('/admin/drama');
+---
+
+<AdminLayout
+  title={t('admin.b.editDrama')}
+  subtitle={t('admin.b.editDramaSubtitle', { id: item.id })}
+  activeMenu="drama"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+
+  <section class="w-full rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5 sm:p-6">
+    <form method="POST" class="space-y-4">
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.dramaCategoryLabel')}</label>
+        <select
+          name="uuid_short_drama_category"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        >
+          <option value="">{t('admin.b.selectCategory')}</option>
+          {categories.map((c) => (
+            <option value={c.uuid} selected={item.uuid_short_drama_category === c.uuid}>{c.name}</option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.titleLabel')}</label>
+        <input
+          type="text"
+          name="title"
+          required
+          value={item.title}
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        />
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.seoTitleLabel')}</label>
+        <input
+          type="text"
+          name="seo_title"
+          value={item.seo_title ?? ''}
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        />
+        <p class="mt-1 text-xs text-zinc-500">Use a concise, accurate English title. Leave blank to use the story title.</p>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.descriptionLabel')}</label>
+        <textarea
+          name="desc"
+          rows="3"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        >{item.desc ?? ''}</textarea>
+        <p class="mt-1 text-xs text-zinc-500">Write for viewers worldwide: explain the premise naturally and avoid keyword lists.</p>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.seoDescriptionLabel')}</label>
+        <textarea
+          name="seo_desc"
+          rows="2"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        >{item.seo_desc ?? ''}</textarea>
+        <p class="mt-1 text-xs text-zinc-500">Optional. Leave blank to use the story summary above.</p>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.coverUrlLabel')}</label>
+          <input
+            type="url"
+            name="cover_url"
+            value={item.cover_url ?? ''}
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+          />
+        </div>
+
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.totalViewLabel')}</label>
+          <input
+            type="number"
+            name="total_view"
+            min="0"
+            value={item.total_view}
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white tabular-nums transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+          />
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 pt-2">
+        <button
+          type="submit"
+          class="rounded-lg bg-violet-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-violet-500"
+        >
+          {t('admin.b.saveChanges')}
+        </button>
+        <a
+          href="/admin/drama"
+          class="rounded-lg border border-zinc-800 bg-zinc-950 px-4 py-2 text-sm font-medium text-zinc-300 transition hover:bg-zinc-800"
+        >
+          {t('common.cancel')}
+        </a>
+      </div>
+    </form>
+  </section>
+</AdminLayout>

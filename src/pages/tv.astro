@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import TvView from '../components/TvView.astro';
+import BottomNav from '../components/BottomNav.astro';
+import SearchOverlay from '../components/SearchOverlay.astro';
+import Toast from '../components/Toast.astro';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+---
+
+<Layout title={t('meta.tvTitle')}>
+  <div
+    id="app-shell"
+    class="app-shell relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col overflow-x-hidden bg-surface-900 shadow-2xl md:border-x md:border-white/[0.06]"
+  >
+    <Header />
+    <main id="main-content" class="flex-1 pt-14">
+      <TvView />
+    </main>
+    <BottomNav />
+    <SearchOverlay />
+    <Toast />
+  </div>
+</Layout>
+
+<script is:inline>
+  function showTvPanel() {
+    document.querySelector('[data-tab-panel="tv"]')?.removeAttribute('hidden');
+  }
+
+  showTvPanel();
+  document.addEventListener('astro:page-load', showTvPanel);
+</script>

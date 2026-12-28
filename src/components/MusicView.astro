@@ -1,0 +1,105 @@
+---
+import Icon from './Icon.astro';
+import { tracks, formatCompact } from '../data/catalog';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+
+const ageKey: Record<string, { key: string; count?: number }> = {
+  'senja-di-kota-tua': { key: 'music.age.days', count: 2 },
+  'lari-dari-kenangan': { key: 'music.age.days', count: 5 },
+  'malam-tanpa-bintang': { key: 'music.age.weeks', count: 1 },
+  'hujan-di-bulan-juni': { key: 'music.age.days', count: 3 },
+  pulang: { key: 'music.age.weeks', count: 2 },
+};
+const localizedAge = (id: string, fallback: string) => {
+  const item = ageKey[id];
+  return item ? t(item.key, item.count ? { count: item.count } : undefined) : fallback;
+};
+---
+
+<div
+  data-tab-panel="music"
+  hidden
+  class="px-4 py-3"
+  role="tabpanel"
+  aria-label={t('music.aria')}
+>
+  <div class="mb-3 flex items-end justify-between gap-3">
+    <div>
+      <h2 class="text-lg font-bold tracking-tight text-white">{t('music.trendingTitle')}</h2>
+      <p class="mt-0.5 text-[11px] text-zinc-500">{t('music.trendingDesc')}</p>
+    </div>
+    <span
+      class="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[10px] font-semibold leading-none text-emerald-300"
+    >
+      <Icon name="trending-up" size={12} />
+      {t('music.trendingBadge')}
+    </span>
+  </div>
+
+  <div class="mt-4 space-y-2.5" data-track-list>
+    {
+      tracks.map((track, index) => (
+        <button
+          type="button"
+          class="music-row pressable group flex w-full items-center gap-3 rounded-2xl border border-white/[0.07] bg-surface-800/70 p-2.5 text-left transition hover:border-white/15 hover:bg-surface-800 rtl:text-right"
+          data-track-id={track.id}
+          data-track-index={index}
+          aria-label={t('music.playAria', {
+            title: track.title,
+            artist: track.artist,
+            views: formatCompact(track.views),
+          })}
+          aria-pressed="false"
+        >
+          <span class="track-thumb relative block aspect-video w-[96px] shrink-0 overflow-hidden rounded-xl bg-zinc-900">
+            <img
+              src={track.image}
+              alt={track.alt}
+              width="480"
+              height="270"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover opacity-90 transition duration-500 group-hover:opacity-100"
+            />
+            <span class="absolute inset-0 bg-black/25" aria-hidden="true" />
+            <span
+              class="absolute inset-0 grid place-items-center"
+              aria-hidden="true"
+            >
+              <span class="grid h-7 w-7 place-items-center rounded-full border border-white/20 bg-black/55 text-white backdrop-blur-sm">
+                <Icon name="play" size={11} filled strokeWidth={1.5} class="icon-play ml-0.5 rtl-flip" />
+                <Icon name="pause" size={11} filled strokeWidth={1.5} class="icon-pause" />
+              </span>
+            </span>
+            <span class="absolute bottom-1 end-1 rounded bg-black/80 px-1 py-0.5 text-[9px] font-medium leading-none text-white">
+              {track.duration}
+            </span>
+          </span>
+
+          <span class="min-w-0 flex-1">
+            <span class="flex items-center gap-1.5">
+              <span class="truncate text-xs font-bold text-white">{track.title}</span>
+              <span class="eq shrink-0" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </span>
+            </span>
+            <span class="mt-1 block truncate text-[11px] text-zinc-300">{track.artist}</span>
+            <span class="mt-1 block truncate text-[10px] text-zinc-500">
+              {t('music.viewsMeta', { views: formatCompact(track.views), age: localizedAge(track.id, track.age) })}
+            </span>
+          </span>
+        </button>
+      ))
+    }
+  </div>
+
+  <p class="mt-4 rounded-2xl border border-white/[0.06] bg-surface-800/40 px-4 py-3 text-[11px] leading-relaxed text-zinc-500">
+    {t('music.tip')}
+  </p>
+</div>

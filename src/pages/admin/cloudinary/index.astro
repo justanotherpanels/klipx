@@ -1,0 +1,72 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+import { decryptSecret, encryptSecret } from '../../../lib/secrets';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+let errorMsg = '';
+let successMsg = Astro.url.searchParams.get('saved') === '1' ? 'Cloudinary configuration saved.' : '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const cloudName = String(form.get('cloud_name') ?? '').trim();
+  const apiKey = String(form.get('api_key') ?? '').trim();
+  const apiSecret = String(form.get('api_secret') ?? '').trim();
+
+  try {
+    const existing = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' } });
+    const secret = apiSecret || (existing ? decryptSecret(existing.api_secret) : '');
+    if (!cloudName || !apiKey || !secret) {
+      errorMsg = 'Cloud name, API key, and API secret are required.';
+    } else {
+      if (existing) {
+        await prisma.cloudinary_config.update({
+          where: { id: existing.id },
+          data: { cloud_name: cloudName, api_key: apiKey, api_secret: encryptSecret(secret) },
+        });
+      } else {
+        await prisma.cloudinary_config.create({
+          data: { cloud_name: cloudName, api_key: apiKey, api_secret: encryptSecret(secret) },
+        });
+      }
+      return Astro.redirect('/admin/cloudinary?saved=1');
+    }
+  } catch (err: any) {
+    errorMsg = err?.message ?? 'Could not save Cloudinary configuration.';
+  }
+}
+
+const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' } });
+---
+
+<AdminLayout title={t('admin.nav.cloudinary')} subtitle="Configure Cloudinary API credentials" activeMenu="cloudinary">
+  {errorMsg && <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">{errorMsg}</div>}
+  {successMsg && <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">{successMsg}</div>}
+
+  <section class="w-full min-w-0 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="border-b border-zinc-800/80 px-4 py-4 sm:px-6">
+      <h2 class="text-sm font-semibold text-white">Cloudinary API setup</h2>
+      <p class="mt-1 text-xs text-zinc-400">Credentials are stored in the database. Set APP_ENCRYPTION_KEY to encrypt the API secret. Leave the secret blank to keep the current value.</p>
+    </div>
+    <form method="POST" class="grid grid-cols-1 gap-5 p-4 sm:grid-cols-2 sm:gap-6 sm:p-6">
+      <div class="min-w-0">
+        <label for="cloud_name" class="mb-1.5 block text-xs font-medium text-zinc-300">Cloud name</label>
+        <input id="cloud_name" name="cloud_name" required autocomplete="off" value={config?.cloud_name ?? ''} placeholder="your-cloud-name" class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
+      </div>
+      <div class="min-w-0">
+        <label for="api_key" class="mb-1.5 block text-xs font-medium text-zinc-300">API key</label>
+        <input id="api_key" name="api_key" required autocomplete="off" value={config?.api_key ?? ''} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
+      </div>
+      <div class="min-w-0 sm:col-span-2">
+        <label for="api_secret" class="mb-1.5 block text-xs font-medium text-zinc-300">API secret</label>
+        <input id="api_secret" name="api_secret" type="password" autocomplete="new-password" placeholder={config ? 'Saved; leave blank to keep current secret' : 'Enter API secret'} class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
+        <p class="mt-1.5 text-xs text-zinc-500">{config ? 'A secret is configured. It is never displayed in this form.' : 'Required for the initial setup.'}</p>
+      </div>
+      <div class="sm:col-span-2">
+        <button type="submit" class="w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-violet-500 sm:w-auto">Save configuration</button>
+      </div>
+    </form>
+  </section>
+</AdminLayout>

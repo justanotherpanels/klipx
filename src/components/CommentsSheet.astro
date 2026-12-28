@@ -1,0 +1,82 @@
+---
+import Icon from './Icon.astro';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+---
+
+<div
+  id="comments-overlay"
+  class="overlay overlay-bottom"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="comments-title"
+>
+  <button
+    type="button"
+    class="overlay-backdrop"
+    data-close-overlay
+    tabindex="-1"
+    aria-label={t('comments.closeAria')}
+  ></button>
+
+  <section class="sheet-panel sheet-panel--comments" style="max-height: 82dvh;">
+    <div class="shrink-0 border-b border-white/[0.06] px-4 pb-3 pt-2.5">
+      <div class="mx-auto mb-3 h-1 w-10 rounded-full bg-white/15" aria-hidden="true"></div>
+      <div class="flex items-center justify-between gap-3">
+        <div class="min-w-0">
+          <h2 id="comments-title" class="text-sm font-bold tracking-tight text-white">
+            {t('comments.title')} <span id="comments-count" class="font-medium text-zinc-500">(842)</span>
+          </h2>
+          <p id="comments-subtitle" class="mt-0.5 truncate text-[10px] text-zinc-500">
+            {t('comments.subtitle', { creator: '@kuliner.malam' })}
+          </p>
+        </div>
+        <button
+          type="button"
+          data-close-overlay
+          class="pressable grid h-8 w-8 shrink-0 place-items-center rounded-full text-zinc-400 transition hover:bg-white/5 hover:text-white"
+          aria-label={t('comments.closeAria')}
+        >
+          <Icon name="x" size={16} />
+        </button>
+      </div>
+    </div>
+
+    <div id="comment-list" class="comment-list px-4 py-1.5" aria-live="polite"></div>
+
+    <form
+      id="comment-form"
+      class="shrink-0 border-t border-white/[0.06] bg-surface-800 px-3 pb-[calc(12px+env(safe-area-inset-bottom))] pt-3"
+      novalidate
+    >
+      <div class="flex items-center gap-2">
+        <span
+          class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand-light to-brand-hover text-[11px] font-bold text-white"
+          aria-hidden="true"
+        >
+          R
+        </span>
+        <label for="comment-input" class="sr-only">{t('comments.inputLabel')}</label>
+        <input
+          id="comment-input"
+          type="text"
+          maxlength="240"
+          autocomplete="off"
+          enterkeyhint="send"
+          placeholder={t('comments.placeholder')}
+          class="h-10 min-w-0 flex-1 rounded-full border border-white/10 bg-surface-900 px-3.5 text-base text-white outline-none transition placeholder:text-zinc-500 focus:border-brand/70 focus:ring-2 focus:ring-brand/20"
+        />
+        <button
+          type="submit"
+          class="pressable grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand text-white shadow-[0_10px_20px_-12px_rgba(229,9,20,0.95)] transition hover:bg-brand-hover"
+          aria-label={t('comments.sendAria')}
+        >
+          <Icon name="send" size={16} class="rtl-flip" />
+        </button>
+      </div>
+    </form>
+  </section>
+</div>

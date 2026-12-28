@@ -1,0 +1,167 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+import { formatNumber } from '../../../i18n/translate';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+let errorMsg = '';
+let successMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  if (String(form.get('action') ?? '') === 'delete') {
+    const id = Number(form.get('id'));
+    if (id) {
+      try {
+        await prisma.film.delete({ where: { id } });
+        return Astro.redirect('/admin/film?msg=deleted');
+      } catch (err: any) {
+        errorMsg = err?.message ?? t('admin.c.dbError');
+      }
+    }
+  }
+}
+
+const msgParam = Astro.url.searchParams.get('msg');
+if (msgParam === 'created') successMsg = t('admin.c.filmCreated');
+if (msgParam === 'updated') successMsg = t('admin.c.filmUpdated');
+if (msgParam === 'deleted') successMsg = t('admin.c.filmDeleted');
+
+const films = await prisma.film.findMany({
+  orderBy: { id: 'desc' },
+  include: {
+    genre: { select: { name: true } },
+    genres: { select: { name: true } },
+    country: { select: { name: true } },
+  },
+});
+---
+
+<AdminLayout
+  title={t('admin.nav.film')}
+  subtitle={t('admin.c.filmSubtitle')}
+  activeMenu="film"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <h2 class="text-sm font-semibold text-white">{t('admin.c.filmList')}</h2>
+        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
+          {t('admin.c.total', { count: films.length })}
+        </span>
+      </div>
+      <a
+        href="/admin/film/create"
+        class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
+      >
+        {t('admin.c.addFilm')}
+      </a>
+    </div>
+
+    {films.length === 0 ? (
+      <p class="px-5 py-12 text-center text-sm text-zinc-400">{t('admin.c.noFilms')}</p>
+    ) : (
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-zinc-800/80 bg-zinc-950/40 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <tr>
+              <th class="px-5 py-3">{t('admin.c.colFilm')}</th>
+              <th class="px-5 py-3">{t('admin.c.type')}</th>
+              <th class="px-5 py-3">{t('admin.nav.genre')}</th>
+              <th class="px-5 py-3">{t('admin.nav.country')}</th>
+              <th class="px-5 py-3">{t('admin.c.viewsHeader')}</th>
+              <th class="px-5 py-3 text-right">{t('admin.c.actions')}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/60">
+            {films.map((f) => (
+              <tr class="transition hover:bg-zinc-800/30">
+                <td class="px-5 py-3.5">
+                  <div class="flex items-center gap-3">
+                    {f.cover ? (
+                      <img src={f.cover} alt={f.name} class="h-11 w-8 rounded object-cover ring-1 ring-zinc-800" />
+                    ) : (
+                      <div class="flex h-11 w-8 items-center justify-center rounded bg-zinc-800 text-[10px] font-semibold text-zinc-500">
+                        {t('admin.c.noCoverShort')}
+                      </div>
+                    )}
+                    <div>
+                      <div class="font-medium text-zinc-100">{f.name}</div>
+                      <div class="font-mono text-[11px] text-zinc-500">{f.slug}</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-5 py-3.5">
+                  <span
+                    class:list={[
+                      'rounded-md px-2 py-0.5 text-xs font-medium',
+                      f.type === 'Series'
+                        ? 'bg-violet-500/10 text-violet-300'
+                        : 'bg-sky-500/10 text-sky-300',
+                    ]}
+                  >
+                    {f.type}
+                  </span>
+                </td>
+                <td class="px-5 py-3.5 text-zinc-300">
+                  {f.genres.length > 0 ? f.genres.map((g) => g.name).join(', ') : f.genre.name}
+                </td>
+                <td class="px-5 py-3.5 text-zinc-300">{f.country.name}</td>
+                <td class="px-5 py-3.5 text-zinc-300 tabular-nums">{formatNumber(f.view_count, locale)}</td>
+                <td class="px-5 py-3.5 text-right">
+                  <div class="inline-flex items-center gap-1.5">
+                    {f.type === 'Movie' ? (
+                      <a
+                        href={`/admin/film/movie?film=${f.id}`}
+                        class="rounded-md border border-sky-500/30 bg-sky-500/10 px-2.5 py-1 text-xs font-medium text-sky-300 transition hover:bg-sky-500/20"
+                      >
+                        {t('admin.c.stream')}
+                      </a>
+                    ) : (
+                      <a
+                        href={`/admin/film/series?film=${f.id}`}
+                        class="rounded-md border border-violet-500/30 bg-violet-500/10 px-2.5 py-1 text-xs font-medium text-violet-300 transition hover:bg-violet-500/20"
+                      >
+                        {t('common.episode')}
+                      </a>
+                    )}
+                    <a
+                      href={`/admin/film/edit/${f.id}`}
+                      class="rounded-md border border-zinc-800 bg-zinc-950 px-2.5 py-1 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+                    >
+                      {t('common.edit')}
+                    </a>
+                    <form method="POST" data-confirm={t('admin.c.confirmDeleteFilm')}>
+                      <input type="hidden" name="action" value="delete" />
+                      <input type="hidden" name="id" value={f.id} />
+                      <button
+                        type="submit"
+                        class="rounded-md border border-red-500/20 bg-red-500/10 px-2.5 py-1 text-xs font-medium text-red-400 transition hover:bg-red-500/20"
+                      >
+                        {t('common.delete')}
+                      </button>
+                    </form>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</AdminLayout>

@@ -1,0 +1,50 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from '../lib/icons';
+import type { TabId } from '../data/catalog';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+interface NavItem {
+  id: TabId;
+  label: string;
+  icon: IconName;
+}
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+const pathname = Astro.url.pathname;
+
+const navItems: Array<{ id: TabId; label: string; icon: IconName; href: string }> = [
+  { id: 'home', label: t('common.home'), icon: 'home', href: '/' },
+  { id: 'tv', label: t('common.tv'), icon: 'tv', href: '/tv' },
+  { id: 'short', label: t('common.short'), icon: 'zap', href: '/short' },
+  { id: 'movie', label: t('common.movie'), icon: 'film', href: '/movie' },
+  { id: 'music', label: t('common.music'), icon: 'music', href: '/music' },
+];
+---
+
+<nav
+  class="bottom-nav fixed bottom-0 left-1/2 z-50 flex w-full max-w-[440px] -translate-x-1/2 flex-col border-t border-white/[0.07] bg-surface-900/95 px-2 backdrop-blur-xl"
+  aria-label={t('nav.aria')}
+>
+  <div class="flex flex-1 items-center justify-around gap-0.5">
+    {
+      navItems.map((item) => {
+        const isActive =
+          item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+        return (
+          <a
+            href={item.href}
+            class:list={['nav-btn', { 'is-active': isActive }]}
+            aria-label={t('nav.openAria', { label: item.label })}
+            aria-current={isActive ? 'page' : undefined}
+          >
+            <Icon name={item.icon} size={20} strokeWidth={isActive ? 2.2 : 2} />
+            <span class="nav-label">{item.label}</span>
+          </a>
+        );
+      })
+    }
+  </div>
+</nav>

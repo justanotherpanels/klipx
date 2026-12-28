@@ -1,0 +1,133 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+function slugify(text: string): string {
+  return text.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+let errorMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const name = String(form.get('name') ?? '').trim();
+  const rawSlug = String(form.get('slug') ?? '').trim();
+  const slug = rawSlug ? slugify(rawSlug) : slugify(name);
+  const genreIds = form.getAll('genre_ids').map(Number).filter(Boolean);
+  const genre_id = genreIds[0] ?? 0;
+  const country_id = Number(form.get('country_id'));
+  const desc = String(form.get('desc') ?? '').trim() || null;
+  const cover = String(form.get('cover') ?? '').trim() || null;
+  const view_count = Math.max(0, Number(form.get('view_count') ?? 0) || 0);
+  const type = String(form.get('type') ?? 'Movie') === 'Series' ? 'Series' : 'Movie';
+
+  if (!name || !slug || !genreIds.length || !country_id) {
+    errorMsg = t('admin.c.filmRequired');
+  } else {
+    try {
+      await prisma.film.create({
+        data: {
+          name,
+          slug,
+          genre_id,
+          country_id,
+          desc,
+          cover,
+          view_count,
+          type,
+          genres: { connect: genreIds.map((id) => ({ id })) },
+        },
+      });
+      return Astro.redirect('/admin/film?msg=created');
+    } catch (err: any) {
+      errorMsg = err?.message ?? t('admin.c.dbError');
+    }
+  }
+}
+
+const [genres, countries] = await Promise.all([
+  prisma.genre.findMany({ orderBy: { name: 'asc' } }),
+  prisma.country.findMany({ orderBy: { name: 'asc' } }),
+]);
+---
+
+<AdminLayout title={t('admin.c.addFilmTitle')} subtitle={t('admin.c.filmCreateSubtitle')} activeMenu="film">
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+
+  <section class="w-full rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5 sm:p-6">
+    <form method="POST" class="space-y-4">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.filmName')}</label>
+          <input type="text" name="name" required placeholder={t('admin.c.filmNamePlaceholder')} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
+        </div>
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.slugOptional')}</label>
+          <input type="text" name="slug" placeholder={t('admin.c.slugAutoPlaceholder')} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 font-mono text-sm text-white focus:border-violet-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.genreMulti')}</label>
+        <div class="flex flex-wrap gap-2 rounded-lg border border-zinc-800 bg-zinc-950 p-3">
+          {genres.map((g) => (
+            <label class="inline-flex cursor-pointer items-center gap-2 rounded-md border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs text-zinc-200 transition hover:border-violet-500/50">
+              <input type="checkbox" name="genre_ids" value={g.id} class="accent-violet-600" />
+              <span>{g.name}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.nav.country')}</label>
+          <select name="country_id" required class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none">
+            <option value="">{t('admin.c.selectCountry')}</option>
+            {countries.map((c) => <option value={c.id}>{c.name}</option>)}
+          </select>
+        </div>
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.type')}</label>
+          <select name="type" class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none">
+            <option value="Movie">{t('media.movie')}</option>
+            <option value="Series">{t('media.series')}</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.description')}</label>
+        <textarea name="desc" rows="3" placeholder={t('admin.c.synopsisPlaceholder')} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"></textarea>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.coverUrl')}</label>
+          <input type="url" name="cover" placeholder={t('admin.c.coverUrlPlaceholder')} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
+        </div>
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.c.viewCount')}</label>
+          <input type="number" name="view_count" min="0" value="0" class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white tabular-nums focus:border-violet-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 pt-2">
+        <button type="submit" class="rounded-lg bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-500">
+          {t('admin.c.saveFilm')}
+        </button>
+        <a href="/admin/film" class="rounded-lg border border-zinc-800 bg-zinc-950 px-4 py-2 text-sm font-medium text-zinc-300 hover:bg-zinc-800">
+          {t('common.cancel')}
+        </a>
+      </div>
+    </form>
+  </section>
+</AdminLayout>

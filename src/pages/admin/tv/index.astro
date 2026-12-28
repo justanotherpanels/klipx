@@ -1,0 +1,135 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+let errorMsg = '';
+let successMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  if (String(form.get('action') ?? '') === 'delete') {
+    const id = Number(form.get('id'));
+    if (id) {
+      try {
+        await prisma.live_tv.delete({ where: { id } });
+        return Astro.redirect('/admin/tv?msg=deleted');
+      } catch (err: any) {
+        errorMsg = err?.message ?? t('admin.d.dbError');
+      }
+    }
+  }
+}
+
+const msgParam = Astro.url.searchParams.get('msg');
+if (msgParam === 'created') successMsg = t('admin.d.tv.created');
+if (msgParam === 'updated') successMsg = t('admin.d.tv.updated');
+if (msgParam === 'deleted') successMsg = t('admin.d.tv.deleted');
+
+const channels = await prisma.live_tv.findMany({
+  orderBy: { id: 'desc' },
+  include: {
+    category_tv: { select: { name: true } },
+    country: { select: { name: true } },
+  },
+});
+---
+
+<AdminLayout
+  title={t('common.liveTv')}
+  subtitle={t('admin.d.tv.subtitle')}
+  activeMenu="tv"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <h2 class="text-sm font-semibold text-white">{t('admin.d.tv.listTitle')}</h2>
+        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
+          {t('admin.d.total', { count: channels.length })}
+        </span>
+      </div>
+      <a
+        href="/admin/tv/create"
+        class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
+      >
+        {t('admin.d.addChannel')}
+      </a>
+    </div>
+
+    {channels.length === 0 ? (
+      <p class="px-5 py-12 text-center text-sm text-zinc-400">{t('admin.d.tv.empty')}</p>
+    ) : (
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-zinc-800/80 bg-zinc-950/40 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <tr>
+              <th class="px-5 py-3">{t('admin.d.channel')}</th>
+              <th class="px-5 py-3">{t('admin.nav.category')}</th>
+              <th class="px-5 py-3">{t('admin.nav.country')}</th>
+              <th class="px-5 py-3">{t('admin.d.streamUrl')}</th>
+              <th class="px-5 py-3 text-right">{t('admin.d.actions')}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/60">
+            {channels.map((ch) => (
+              <tr class="transition hover:bg-zinc-800/30">
+                <td class="px-5 py-3.5">
+                  <div class="flex items-center gap-3">
+                    {ch.cover ? (
+                      <img src={ch.cover} alt={ch.name} class="h-10 w-10 rounded object-cover ring-1 ring-zinc-800" />
+                    ) : (
+                      <div class="flex h-10 w-10 items-center justify-center rounded bg-zinc-800 text-[10px] font-semibold text-zinc-500">
+                        {t('admin.d.tvBadge')}
+                      </div>
+                    )}
+                    <div>
+                      <div class="font-medium text-zinc-100">{ch.name}</div>
+                      <div class="font-mono text-[11px] text-zinc-500">{ch.slug}</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-5 py-3.5 text-zinc-300">{ch.category_tv.name}</td>
+                <td class="px-5 py-3.5 text-zinc-300">{ch.country.name}</td>
+                <td class="max-w-xs truncate px-5 py-3.5 font-mono text-xs text-zinc-400">{ch.url_stream}</td>
+                <td class="px-5 py-3.5 text-right">
+                  <div class="inline-flex items-center gap-1.5">
+                    <a
+                      href={`/admin/tv/edit/${ch.id}`}
+                      class="rounded-md border border-zinc-800 bg-zinc-950 px-2.5 py-1 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+                    >
+                      {t('common.edit')}
+                    </a>
+                    <form method="POST" data-confirm={t('admin.d.tv.confirmDelete')}>
+                      <input type="hidden" name="action" value="delete" />
+                      <input type="hidden" name="id" value={ch.id} />
+                      <button
+                        type="submit"
+                        class="rounded-md border border-red-500/20 bg-red-500/10 px-2.5 py-1 text-xs font-medium text-red-400 transition hover:bg-red-500/20"
+                      >
+                        {t('common.delete')}
+                      </button>
+                    </form>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</AdminLayout>

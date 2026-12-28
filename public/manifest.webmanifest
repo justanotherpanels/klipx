@@ -1,0 +1,22 @@
+{
+  "name": "KlipX — Streaming Pendek, TV Live, Film & Musik",
+  "short_name": "KlipX",
+  "description": "Platform hiburan mobile-first: Short pilihan, TV live, film & series populer, dan video musik trending.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

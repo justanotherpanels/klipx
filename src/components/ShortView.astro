@@ -1,0 +1,195 @@
+---
+import { prisma } from '../lib/prisma';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+
+const activeTab = Astro.url.searchParams.get('tab') ?? 'new-post';
+const activeCat = Astro.url.searchParams.get('cat') ?? '';
+
+const tabs = [
+  { id: 'new-post', label: t('short.tab.new') },
+  { id: 'trending', label: t('short.tab.trending') },
+  { id: 'rekomendasi', label: t('short.tab.recommend') },
+  { id: 'hot', label: t('short.tab.hot') },
+] as const;
+
+const menuCategories = await prisma.short_drama_category.findMany({
+  where: { is_menu: 1 },
+  orderBy: { name: 'asc' },
+  select: { uuid: true, name: true },
+});
+
+const orderBy =
+  activeTab === 'trending' || activeTab === 'hot'
+    ? ({ total_view: 'desc' } as const)
+    : activeTab === 'rekomendasi'
+      ? ({ update_at: 'desc' } as const)
+      : ({ create_at: 'desc' } as const);
+
+const limit = 9;
+const items = await prisma.short_drama.findMany({
+  where: activeCat ? { uuid_short_drama_category: activeCat } : undefined,
+  orderBy,
+  take: limit + 1,
+  include: {
+    _count: { select: { episodes: true } },
+  },
+});
+
+const hasMore = items.length > limit;
+const dramas = hasMore ? items.slice(0, limit) : items;
+---
+
+<div
+  data-tab-panel="short"
+  hidden
+  class="px-4 py-4 pb-24"
+  role="tabpanel"
+  aria-label={t('short.aria')}
+>
+  <div class="no-scrollbar mb-4 flex items-center gap-2 overflow-x-auto">
+    {tabs.map((tab) => {
+      const isActive = !activeCat && activeTab === tab.id;
+      return (
+        <a
+          href={`/short?tab=${tab.id}`}
+          class:list={[
+            'whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold transition',
+            isActive
+              ? 'bg-violet-600 text-white shadow-sm'
+              : 'border border-white/10 bg-white/5 text-zinc-300 hover:bg-white/10 hover:text-white',
+          ]}
+        >
+          {tab.label}
+        </a>
+      );
+    })}
+    {menuCategories.map((cat) => {
+      const isActive = activeCat === cat.uuid;
+      return (
+        <a
+          href={`/short?cat=${cat.uuid}`}
+          class:list={[
+            'whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold transition',
+            isActive
+              ? 'bg-violet-600 text-white shadow-sm'
+              : 'border border-white/10 bg-white/5 text-zinc-300 hover:bg-white/10 hover:text-white',
+          ]}
+        >
+          {cat.name}
+        </a>
+      );
+    })}
+  </div>
+
+  {dramas.length === 0 ? (
+    <div class="rounded-2xl border border-white/10 bg-white/5 px-4 py-12 text-center">
+      <p class="text-sm font-medium text-zinc-300">{t('short.emptyTitle')}</p>
+      <p class="mt-1 text-xs text-zinc-500">{t('short.emptyDesc')}</p>
+    </div>
+  ) : (
+    <>
+      <div id="short-grid" class="grid grid-cols-3 gap-2.5">
+        {dramas.map((drama) => (
+          <a
+            href={`/short/play?drama=${drama.uuid}`}
+            class="group relative overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60"
+          >
+            <div class="relative aspect-[3/4] w-full overflow-hidden bg-zinc-800">
+              {drama.cover_url ? (
+                <img
+                  src={drama.cover_url}
+                  alt={drama.title}
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              ) : (
+                <div class="flex h-full w-full items-center justify-center text-[11px] font-medium text-zinc-500">
+                  {t('common.noPoster')}
+                </div>
+              )}
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent" />
+              <span class="absolute top-1.5 end-1.5 rounded bg-black/70 px-1.5 py-0.5 text-[9px] font-semibold text-white backdrop-blur-sm">
+                {t('short.episodesCount', { count: drama._count.episodes })}
+              </span>
+              <div class="absolute inset-x-0 bottom-0 p-2">
+                <h3 class="line-clamp-2 text-[11px] font-semibold leading-snug text-white">
+                  {drama.title}
+                </h3>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div
+        id="short-sentinel"
+        data-tab={activeTab}
+        data-page="1"
+        data-has-more={hasMore ? '1' : '0'}
+        class="py-6 text-center text-xs text-zinc-500"
+      >
+        {hasMore ? t('short.loadingMore') : ''}
+      </div>
+    </>
+  )}
+</div>
+
+<script is:inline>
+  (function () {
+    const grid = document.getElementById('short-grid');
+    const sentinel = document.getElementById('short-sentinel');
+    if (!grid || !sentinel) return;
+
+    const tt = (key, vars) => (window.__klipxT ? window.__klipxT(key, vars) : key);
+    let loading = false;
+    let page = Number(sentinel.dataset.page || '1');
+    let hasMore = sentinel.dataset.hasMore === '1';
+    const tab = sentinel.dataset.tab || 'new-post';
+
+    async function loadMore() {
+      if (loading || !hasMore) return;
+      loading = true;
+      page += 1;
+      try {
+        const res = await fetch(`/api/short-dramas?tab=${encodeURIComponent(tab)}&page=${page}&limit=9`);
+        if (!res.ok) throw new Error('Failed');
+        const data = await res.json();
+        data.dramas.forEach((d) => {
+          const a = document.createElement('a');
+          a.href = `/short/play?drama=${d.uuid}`;
+          a.className = 'group relative overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60';
+          a.innerHTML = `
+            <div class="relative aspect-[3/4] w-full overflow-hidden bg-zinc-800">
+              ${d.cover_url
+                ? `<img src="${d.cover_url}" alt="${String(d.title).replace(/"/g, '&quot;')}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />`
+                : `<div class="flex h-full w-full items-center justify-center text-[11px] font-medium text-zinc-500">${tt('common.noPoster')}</div>`}
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+              <span class="absolute top-1.5 end-1.5 rounded bg-black/70 px-1.5 py-0.5 text-[9px] font-semibold text-white backdrop-blur-sm">${tt('short.episodesCount', { count: d._count.episodes })}</span>
+              <div class="absolute inset-x-0 bottom-0 p-2">
+                <h3 class="line-clamp-2 text-[11px] font-semibold leading-snug text-white"></h3>
+              </div>
+            </div>`;
+          a.querySelector('h3').textContent = d.title;
+          grid.appendChild(a);
+        });
+        hasMore = Boolean(data.hasMore);
+        if (!hasMore) sentinel.textContent = '';
+      } catch {
+        sentinel.textContent = '';
+      } finally {
+        loading = false;
+      }
+    }
+
+    if (hasMore) {
+      const obs = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) loadMore();
+      }, { rootMargin: '200px' });
+      obs.observe(sentinel);
+    }
+  })();
+</script>

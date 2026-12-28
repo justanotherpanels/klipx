@@ -1,0 +1,217 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserLevel {
+  Member
+  Admin
+}
+
+model user {
+  id        Int       @id @default(autoincrement())
+  uuid      String    @unique @default(uuid())
+  full_name String
+  email     String    @unique
+  password  String
+  level     UserLevel @default(Member)
+  create_at DateTime            @default(now())
+  update_at DateTime            @updatedAt
+  sessions  session[]
+  saves     short_drama_save[]
+}
+
+model session {
+  id         Int      @id @default(autoincrement())
+  token_hash String   @unique
+  user_uuid  String
+  user_agent String?
+  ip_address String?
+  expires_at DateTime
+  create_at  DateTime @default(now())
+  user       user     @relation(fields: [user_uuid], references: [uuid], onDelete: Cascade)
+
+  @@index([user_uuid])
+  @@index([expires_at])
+}
+
+model short_drama_category {
+  id        Int           @id @default(autoincrement())
+  uuid      String        @unique @default(dbgenerated("gen_random_uuid()"))
+  name      String
+  slug      String        @unique
+  is_menu   Int           @default(0)
+  create_at DateTime      @default(now())
+  update_at DateTime      @updatedAt
+  dramas    short_drama[]
+}
+
+model short_drama {
+  id                         Int                   @id @default(autoincrement())
+  uuid                       String                @unique @default(uuid())
+  uuid_short_drama_category  String?
+  title                      String
+  seo_title                  String?
+  desc                       String?
+  seo_desc                   String?
+  cover_url                  String?
+  total_view                 Int                   @default(0)
+  create_at                  DateTime              @default(now())
+  update_at                  DateTime              @updatedAt
+  category                   short_drama_category? @relation(fields: [uuid_short_drama_category], references: [uuid], onDelete: SetNull)
+  episodes                   short_drama_episode[]
+  saves                      short_drama_save[]
+
+  @@index([uuid_short_drama_category])
+}
+
+model short_drama_save {
+  id               Int         @id @default(autoincrement())
+  user_uuid        String
+  uuid_short_drama String
+  create_at        DateTime    @default(now())
+  user             user        @relation(fields: [user_uuid], references: [uuid], onDelete: Cascade)
+  short_drama      short_drama @relation(fields: [uuid_short_drama], references: [uuid], onDelete: Cascade)
+
+  @@unique([user_uuid, uuid_short_drama])
+  @@index([uuid_short_drama])
+}
+
+enum EpisodeType {
+  mp4
+  m3u8
+}
+
+model short_drama_episode {
+  id               Int         @id @default(autoincrement())
+  uuid_short_drama String
+  episode          Int
+  slug             String      @unique
+  url              String
+  type             EpisodeType @default(mp4)
+  create_at        DateTime    @default(now())
+  update_at        DateTime    @updatedAt
+  short_drama      short_drama @relation(fields: [uuid_short_drama], references: [uuid], onDelete: Cascade)
+
+  @@index([uuid_short_drama])
+}
+
+enum FilmType {
+  Movie
+  Series
+}
+
+model genre {
+  id        Int      @id @default(autoincrement())
+  name      String
+  slug      String   @unique
+  create_at DateTime @default(now())
+  update_at DateTime @updatedAt
+  films     film[]
+  film_list film[]   @relation("FilmGenres")
+}
+
+model country {
+  id        Int       @id @default(autoincrement())
+  name      String
+  slug      String    @unique
+  create_at DateTime  @default(now())
+  update_at DateTime  @updatedAt
+  films     film[]
+  live_tvs  live_tv[]
+}
+
+model film {
+  id             Int             @id @default(autoincrement())
+  genre_id       Int
+  country_id     Int
+  name           String
+  slug           String          @unique
+  desc           String?
+  cover          String?
+  view_count     Int             @default(0)
+  type           FilmType        @default(Movie)
+  create_at      DateTime        @default(now())
+  update_at      DateTime        @updatedAt
+  genre          genre           @relation(fields: [genre_id], references: [id], onDelete: Cascade)
+  genres         genre[]         @relation("FilmGenres")
+  country        country         @relation(fields: [country_id], references: [id], onDelete: Cascade)
+  movie_streams  movie_stream[]
+  series_streams series_stream[]
+
+  @@index([genre_id])
+  @@index([country_id])
+}
+
+model movie_stream {
+  id         Int         @id @default(autoincrement())
+  film_id    Int
+  name       String
+  stream_url String
+  type       EpisodeType @default(mp4)
+  create_at  DateTime    @default(now())
+  update_at  DateTime    @updatedAt
+  film       film        @relation(fields: [film_id], references: [id], onDelete: Cascade)
+
+  @@index([film_id])
+}
+
+model series_stream {
+  id         Int         @id @default(autoincrement())
+  film_id    Int
+  name       String
+  episode    Int
+  stream_url String
+  type       EpisodeType @default(mp4)
+  create_at  DateTime    @default(now())
+  update_at  DateTime    @updatedAt
+  film       film        @relation(fields: [film_id], references: [id], onDelete: Cascade)
+
+  @@index([film_id])
+}
+
+model category_tv {
+  id        Int       @id @default(autoincrement())
+  name      String
+  slug      String    @unique
+  create_at DateTime  @default(now())
+  update_at DateTime  @updatedAt
+  live_tvs  live_tv[]
+}
+
+model live_tv {
+  id             Int         @id @default(autoincrement())
+  name           String
+  slug           String      @unique
+  id_category_tv Int
+  id_country     Int
+  cover          String?
+  url_stream     String
+  create_at      DateTime    @default(now())
+  update_at      DateTime    @updatedAt
+  category_tv    category_tv @relation(fields: [id_category_tv], references: [id], onDelete: Cascade)
+  country        country     @relation(fields: [id_country], references: [id], onDelete: Cascade)
+
+  @@index([id_category_tv])
+  @@index([id_country])
+}
+
+model cloudinary_config {
+  id          Int      @id @default(autoincrement())
+  cloud_name  String
+  api_key     String
+  api_secret  String
+  create_at   DateTime @default(now())
+  update_at   DateTime @updatedAt
+}
+
+model rate_limit_bucket {
+  key       String   @id
+  count     Int      @default(0)
+  reset_at  DateTime
+
+  @@index([reset_at])
+}

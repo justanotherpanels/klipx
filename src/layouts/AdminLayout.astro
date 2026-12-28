@@ -1,0 +1,361 @@
+---
+import '@fontsource-variable/inter';
+import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import { LOCALE_META, type Locale } from '../i18n/config';
+import { getClientPayload, useTranslator } from '../i18n/server';
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  activeMenu:
+    | 'dashboard'
+    | 'category-drama'
+    | 'drama'
+    | 'episode'
+    | 'film'
+    | 'film-genre'
+    | 'film-movie'
+    | 'film-series'
+    | 'tv'
+    | 'tv-category'
+    | 'country'
+    | 'cloudinary';
+}
+
+const { title, subtitle, activeMenu } = Astro.props;
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const meta = LOCALE_META[locale];
+const t = useTranslator(locale);
+const payload = getClientPayload(locale);
+const isFilmActive = activeMenu.startsWith('film');
+const isTvActive = activeMenu.startsWith('tv');
+
+const user = Astro.locals.user;
+const initials = (user?.full_name ?? 'A')
+  .split(/\s+/)
+  .filter(Boolean)
+  .slice(0, 2)
+  .map((part) => part[0]?.toUpperCase() ?? '')
+  .join('');
+
+const navItems = [
+  {
+    id: 'dashboard',
+    label: t('admin.nav.dashboard'),
+    href: '/admin',
+    icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6',
+  },
+  {
+    id: 'category-drama',
+    label: t('admin.nav.categoryDrama'),
+    href: '/admin/category-drama',
+    icon: 'M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z',
+  },
+  {
+    id: 'drama',
+    label: t('admin.nav.drama'),
+    href: '/admin/drama',
+    icon: 'M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z',
+  },
+  {
+    id: 'film',
+    label: t('admin.nav.film'),
+    href: '/admin/film',
+    icon: 'M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z',
+  },
+  {
+    id: 'tv',
+    label: t('admin.nav.liveTv'),
+    href: '/admin/tv',
+    icon: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z',
+  },
+  {
+    id: 'country',
+    label: t('admin.nav.country'),
+    href: '/admin/country',
+    icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+  },
+  {
+    id: 'cloudinary',
+    label: t('admin.nav.cloudinary'),
+    href: '/admin/cloudinary',
+    icon: 'M3 15a4 4 0 004 4h9a5 5 0 001-9.9A6 6 0 005.2 8.2 4 4 0 003 15z',
+  },
+] as const;
+---
+
+<!doctype html>
+<html lang={meta.htmlLang} dir={meta.dir} class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} — KlipX Studio</title>
+    <script is:inline define:vars={{ payload }}>
+      window.__KLIPX_I18N__ = payload;
+      window.__klipxT = function (key, vars) {
+        var template = (payload && payload.messages && payload.messages[key]) || key;
+        if (!vars) return template;
+        return template.replace(/\{(\w+)\}/g, function (match, name) {
+          return name in vars ? String(vars[name]) : match;
+        });
+      };
+    </script>
+  </head>
+  <body class="min-h-screen bg-[#09090b] font-sans text-zinc-100 antialiased selection:bg-violet-500/30 selection:text-violet-200">
+    <div class="flex min-h-screen flex-col lg:flex-row">
+      <aside class="w-full border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur-xl lg:w-64 lg:shrink-0 lg:border-b-0 lg:border-e lg:border-e-zinc-800/80">
+        <div class="flex h-16 items-center justify-between border-b border-zinc-800/80 px-5">
+          <a href="/admin" class="flex items-center gap-2.5">
+            <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-violet-500 to-indigo-600 text-xs font-black text-white shadow-lg shadow-violet-500/25">
+              KX
+            </div>
+            <div>
+              <span class="block text-sm font-semibold tracking-tight text-white">{t('admin.brand')}</span>
+              <span class="block text-[10px] font-medium uppercase tracking-wider text-zinc-500">{t('admin.console')}</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="p-3">
+          <p class="mb-2 hidden px-3 text-[11px] font-semibold uppercase tracking-wider text-zinc-500 lg:block">
+            {t('admin.contentManagement')}
+          </p>
+          <nav class="flex gap-1 overflow-x-auto lg:flex-col" aria-label={t('nav.aria')}>
+            {navItems.map((item) => {
+              if (item.id === 'film') {
+                return (
+                  <details open={isFilmActive} class="group/film">
+                    <summary
+                      class:list={[
+                        'flex cursor-pointer list-none items-center justify-between gap-3 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium transition-all',
+                        isFilmActive
+                          ? 'bg-zinc-800/90 text-white shadow-sm ring-1 ring-zinc-700/70'
+                          : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-100',
+                      ]}
+                    >
+                      <span class="flex items-center gap-3">
+                        <svg
+                          class:list={[
+                            'h-4 w-4 shrink-0 transition-colors',
+                            isFilmActive ? 'text-violet-400' : 'text-zinc-500',
+                          ]}
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                        >
+                          <path stroke-linecap="round" stroke-linejoin="round" d={item.icon} />
+                        </svg>
+                        <span>{item.label}</span>
+                      </span>
+                      <svg
+                        class="h-3.5 w-3.5 text-zinc-500 transition-transform group-open/film:rotate-180"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </summary>
+                    <div class="mt-1 ms-4 flex flex-col gap-0.5 border-s border-zinc-800 ps-3">
+                      <a
+                        href="/admin/film"
+                        class:list={[
+                          'rounded-md px-2.5 py-1.5 text-xs font-medium transition',
+                          activeMenu === 'film' ? 'bg-zinc-800/70 text-white' : 'text-zinc-400 hover:text-zinc-200',
+                        ]}
+                      >
+                        {t('admin.nav.allFilms')}
+                      </a>
+                      <a
+                        href="/admin/film/genre"
+                        class:list={[
+                          'rounded-md px-2.5 py-1.5 text-xs font-medium transition',
+                          activeMenu === 'film-genre' ? 'bg-zinc-800/70 text-white' : 'text-zinc-400 hover:text-zinc-200',
+                        ]}
+                      >
+                        {t('admin.nav.genre')}
+                      </a>
+                    </div>
+                  </details>
+                );
+              }
+              if (item.id === 'tv') {
+                return (
+                  <details open={isTvActive} class="group/tv">
+                    <summary
+                      class:list={[
+                        'flex cursor-pointer list-none items-center justify-between gap-3 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium transition-all',
+                        isTvActive
+                          ? 'bg-zinc-800/90 text-white shadow-sm ring-1 ring-zinc-700/70'
+                          : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-100',
+                      ]}
+                    >
+                      <span class="flex items-center gap-3">
+                        <svg
+                          class:list={[
+                            'h-4 w-4 shrink-0 transition-colors',
+                            isTvActive ? 'text-violet-400' : 'text-zinc-500',
+                          ]}
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                        >
+                          <path stroke-linecap="round" stroke-linejoin="round" d={item.icon} />
+                        </svg>
+                        <span>{item.label}</span>
+                      </span>
+                      <svg
+                        class="h-3.5 w-3.5 text-zinc-500 transition-transform group-open/tv:rotate-180"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </summary>
+                    <div class="mt-1 ms-4 flex flex-col gap-0.5 border-s border-zinc-800 ps-3">
+                      <a
+                        href="/admin/tv"
+                        class:list={[
+                          'rounded-md px-2.5 py-1.5 text-xs font-medium transition',
+                          activeMenu === 'tv' ? 'bg-zinc-800/70 text-white' : 'text-zinc-400 hover:text-zinc-200',
+                        ]}
+                      >
+                        {t('admin.nav.allTv')}
+                      </a>
+                      <a
+                        href="/admin/tv/category"
+                        class:list={[
+                          'rounded-md px-2.5 py-1.5 text-xs font-medium transition',
+                          activeMenu === 'tv-category' ? 'bg-zinc-800/70 text-white' : 'text-zinc-400 hover:text-zinc-200',
+                        ]}
+                      >
+                        {t('admin.nav.category')}
+                      </a>
+                    </div>
+                  </details>
+                );
+              }
+              const isActive = activeMenu === item.id;
+              return (
+                <a
+                  href={item.href}
+                  class:list={[
+                    'group flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium transition-all',
+                    isActive
+                      ? 'bg-zinc-800/90 text-white shadow-sm ring-1 ring-zinc-700/70'
+                      : 'text-zinc-400 hover:bg-zinc-900 hover:text-zinc-100',
+                  ]}
+                >
+                  <svg
+                    class:list={[
+                      'h-4 w-4 shrink-0 transition-colors',
+                      isActive ? 'text-violet-400' : 'text-zinc-500 group-hover:text-zinc-300',
+                    ]}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path stroke-linecap="round" stroke-linejoin="round" d={item.icon} />
+                  </svg>
+                  <span>{item.label}</span>
+                </a>
+              );
+            })}
+          </nav>
+        </div>
+      </aside>
+
+      <div class="flex flex-1 flex-col">
+        <header class="sticky top-0 z-10 flex h-16 items-center justify-between gap-3 border-b border-zinc-800/80 bg-[#09090b]/80 px-4 backdrop-blur-xl sm:px-6">
+          <div class="flex min-w-0 items-center gap-2 sm:gap-3">
+            <span class="text-xs font-medium text-zinc-500">{t('admin.breadcrumb')}</span>
+            <span class="text-zinc-700">/</span>
+            <span class="truncate text-sm font-medium text-zinc-200">{title}</span>
+          </div>
+          <div class="flex shrink-0 items-center gap-2">
+            <span class="hidden items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-400 xl:inline-flex">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+              {t('admin.connected')}
+            </span>
+
+            <LanguageSwitcher tone="admin" compact />
+
+            {user && (
+              <div
+                class="flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 py-1 pl-1 pr-1 sm:pr-2.5"
+                title={`${user.full_name} — ${user.email}`}
+              >
+                <span
+                  class="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-gradient-to-br from-violet-500 to-indigo-600 text-[11px] font-bold text-white"
+                  aria-hidden="true"
+                >
+                  {initials || 'A'}
+                </span>
+                <span class="hidden leading-tight sm:block">
+                  <span class="block max-w-[130px] truncate text-xs font-medium text-zinc-100">{user.full_name}</span>
+                  <span class="block text-[10px] font-semibold uppercase tracking-wider text-violet-400">{user.level}</span>
+                </span>
+              </div>
+            )}
+
+            <form method="POST" action="/auth/logout" class="m-0">
+              <button
+                type="submit"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-red-500/30 hover:bg-red-500/10 hover:text-red-300"
+                title={t('admin.logoutTitle')}
+              >
+                <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" />
+                </svg>
+                <span>{t('admin.logout')}</span>
+              </button>
+            </form>
+
+            <a
+              href="/"
+              aria-label={t('admin.viewSiteAria')}
+              title={t('admin.viewSiteAria')}
+              class="inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:bg-zinc-800 hover:text-white"
+            >
+              <span class="hidden sm:inline">{t('common.viewSite')}</span>
+              <svg class="h-3.5 w-3.5 rtl-flip" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </header>
+
+        <main class="flex-1 p-4 sm:p-6 lg:p-8">
+          <div class="w-full">
+            <div class="mb-6">
+              <h1 class="text-2xl font-semibold tracking-tight text-white">{title}</h1>
+              {subtitle && <p class="mt-1 text-sm text-zinc-400">{subtitle}</p>}
+            </div>
+            <slot />
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
+<script>
+  document.addEventListener('submit', (event) => {
+    const form = event.target;
+    if (form instanceof HTMLFormElement && form.dataset.confirm && !window.confirm(form.dataset.confirm)) {
+      event.preventDefault();
+    }
+  });
+</script>
+
+<style is:global>
+  @import "tailwindcss";
+  body {
+    font-family: 'Inter Variable', system-ui, -apple-system, sans-serif;
+  }
+</style>

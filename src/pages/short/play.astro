@@ -1,0 +1,797 @@
+---
+import { prisma } from '../../lib/prisma';
+import { LOCALE_META } from '../../i18n/config';
+import { getClientPayload, getLocale, useTranslator } from '../../i18n/server';
+import { formatNumber } from '../../i18n/translate';
+import AdModal from '../../components/AdModal.astro';
+
+const locale = getLocale(Astro);
+const meta = LOCALE_META[locale];
+const t = useTranslator(locale);
+const payload = getClientPayload(locale);
+
+const dramaUuid = Astro.url.searchParams.get('drama') ?? '';
+const user = Astro.locals.user;
+
+const drama = dramaUuid
+  ? await prisma.short_drama.findUnique({
+      where: { uuid: dramaUuid },
+      include: {
+        episodes: { orderBy: { episode: 'asc' } },
+        _count: { select: { saves: true } },
+      },
+    })
+  : await prisma.short_drama.findFirst({
+      where: { episodes: { some: {} } },
+      orderBy: { create_at: 'desc' },
+      include: {
+        episodes: { orderBy: { episode: 'asc' } },
+        _count: { select: { saves: true } },
+      },
+    });
+
+const episodes = drama?.episodes ?? [];
+const totalView = drama?.total_view ?? 0;
+const totalSaved = drama?._count.saves ?? 0;
+
+let isSaved = false;
+if (drama && user) {
+  const save = await prisma.short_drama_save.findUnique({
+    where: {
+      user_uuid_uuid_short_drama: { user_uuid: user.uuid, uuid_short_drama: drama.uuid },
+    },
+    select: { id: true },
+  });
+  isSaved = Boolean(save);
+}
+
+const formatCount = (value: number) => formatNumber(value, locale);
+const loginNext = Astro.url.pathname + Astro.url.search;
+const loginHref = `/auth/login?next=${encodeURIComponent(loginNext)}`;
+const registerHref = `/auth/register?next=${encodeURIComponent(loginNext)}`;
+const pageTitle = drama?.seo_title || (drama ? t('meta.shortDramaTitleWithName', { title: drama.title }) : t('meta.shortDramaTitle'));
+const pageDescription = drama?.seo_desc || drama?.desc || t('meta.description');
+const canonicalUrl = new URL(Astro.url.pathname + Astro.url.search, Astro.site ?? Astro.url.origin).toString();
+const pageStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: pageTitle,
+  description: pageDescription,
+  url: canonicalUrl,
+  inLanguage: meta.htmlLang,
+};
+---
+
+<!doctype html>
+<html lang={meta.htmlLang} dir={meta.dir} class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="KlipX" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    {drama?.cover_url && <meta property="og:image" content={drama.cover_url} />}
+    <meta name="twitter:card" content={drama?.cover_url ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    {drama?.cover_url && <meta name="twitter:image" content={drama.cover_url} />}
+    <script type="application/ld+json" set:html={JSON.stringify(pageStructuredData)} />
+    <script is:inline define:vars={{ payload }}>
+      window.__KLIPX_I18N__ = payload;
+      window.__klipxT = function (key, vars) {
+        var template = (payload && payload.messages && payload.messages[key]) || key;
+        if (!vars) return template;
+        return template.replace(/\{(\w+)\}/g, function (match, name) {
+          return name in vars ? String(vars[name]) : match;
+        });
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  </head>
+  <body class="bg-black text-white antialiased selection:bg-violet-500/30">
+    <div
+      id="player-root"
+      class="relative mx-auto h-dvh w-full max-w-[440px] overflow-hidden bg-zinc-950 shadow-2xl md:border-x md:border-white/10"
+      data-drama-uuid={drama?.uuid ?? ''}
+      data-logged-in={user ? 'true' : 'false'}
+      data-saved={isSaved ? 'true' : 'false'}
+      data-total-view={String(totalView)}
+      data-total-saved={String(totalSaved)}
+      data-login-url={loginHref}
+      data-register-url={registerHref}
+      data-number-locale={meta.numberLocale}
+    >
+      <header class="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-center justify-between gap-2 bg-gradient-to-b from-black/80 via-black/40 to-transparent px-4 pt-4 pb-8">
+        <a
+          href="/short"
+          class="pointer-events-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/50 text-white backdrop-blur-md transition hover:bg-black/70"
+          aria-label={t('shortPlay.backAria')}
+        >
+          <svg class="h-5 w-5 rtl-flip" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+        </a>
+
+        <div class="min-w-0 flex-1 text-center">
+          <p class="mx-auto max-w-[200px] truncate text-xs font-semibold text-white">
+            {drama?.title ?? t('media.shortDrama')}
+          </p>
+          {episodes.length > 0 && (
+            <p id="ep-indicator" class="text-[11px] font-medium text-zinc-300">
+              {t('shortPlay.episodeIndicator', { current: 1, total: episodes.length })}
+            </p>
+          )}
+        </div>
+
+        <div class="pointer-events-auto flex shrink-0 items-center gap-2">
+          {episodes.length > 0 && (
+            <button
+              type="button"
+              data-open-episodes
+              class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-black/50 text-white backdrop-blur-md transition hover:bg-black/70"
+              aria-label={t('shortPlay.openEpisodesAria')}
+              title={t('shortPlay.episodeListTitle')}
+            >
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+              </svg>
+            </button>
+          )}
+          <button
+            id="mute-btn"
+            type="button"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-black/50 text-white backdrop-blur-md transition hover:bg-black/70"
+            aria-label={t('shortPlay.toggleSound')}
+          >
+            <svg id="icon-unmuted" class="hidden h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+            </svg>
+            <svg id="icon-muted" class="h-4 w-4 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      {episodes.length === 0 ? (
+        <div class="flex h-full flex-col items-center justify-center px-6 text-center">
+          <p class="text-base font-semibold text-white">{t('shortPlay.noEpisodesTitle')}</p>
+          <p class="mt-1 text-xs text-zinc-400">{t('shortPlay.noEpisodesDesc')}</p>
+          <a
+            href="/admin/drama"
+            class="mt-4 rounded-lg bg-violet-600 px-4 py-2 text-xs font-medium text-white hover:bg-violet-500"
+          >
+            {t('shortPlay.openAdmin')}
+          </a>
+        </div>
+      ) : (
+        <div
+          id="short-feed"
+          class="no-scrollbar h-dvh w-full snap-y snap-mandatory overflow-y-scroll scroll-smooth"
+        >
+          {episodes.map((ep, idx) => (
+            <section
+              class="episode-slide relative h-dvh w-full shrink-0 snap-start snap-always bg-black"
+              data-index={idx}
+              data-episode={ep.episode}
+              data-type={ep.type}
+              data-url={ep.url}
+            >
+              <video
+                class="episode-video h-full w-full object-cover"
+                playsinline
+                muted
+                loop
+                preload={idx === 0 ? 'auto' : 'metadata'}
+                poster={drama?.cover_url ?? undefined}
+              ></video>
+
+              <div class="play-overlay pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-200">
+                <div class="flex h-14 w-14 items-center justify-center rounded-full bg-black/50 backdrop-blur-md">
+                  <svg class="h-7 w-7 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent px-4 pt-16 pb-5">
+                <div class="mb-2 flex flex-wrap items-center gap-1.5">
+                  <span class="rounded-md bg-violet-600 px-2 py-0.5 text-[11px] font-semibold text-white">
+                    {t('shortPlay.episodeBadge', { number: ep.episode })}
+                  </span>
+                  <span
+                    class="inline-flex items-center gap-1 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[11px] font-medium text-zinc-200 backdrop-blur-sm"
+                    title={t('shortPlay.totalView')}
+                    aria-label={t('shortPlay.totalViewAria', { count: formatCount(totalView) })}
+                  >
+                    <svg class="h-3.5 w-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2.06 12.35a1 1 0 0 1 0-.7C3.42 7.6 7.36 5 12 5c4.64 0 8.58 2.6 9.94 6.65a1 1 0 0 1 0 .7C20.58 16.4 16.64 19 12 19c-4.64 0-8.58-2.6-9.94-6.65Z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <span data-view-count>{formatCount(totalView)}</span>
+                    <span>{t('shortPlay.views')}</span>
+                  </span>
+                  <span
+                    class="inline-flex items-center gap-1 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[11px] font-medium text-zinc-200 backdrop-blur-sm"
+                    title={t('shortPlay.totalSaved')}
+                    aria-label={t('shortPlay.totalSavedAria', { count: formatCount(totalSaved) })}
+                  >
+                    <svg class="h-3.5 w-3.5 text-violet-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                    </svg>
+                    <span data-save-count>{formatCount(totalSaved)}</span>
+                    <span>{t('shortPlay.savedLabel')}</span>
+                  </span>
+                </div>
+                <h2 class="text-base font-bold text-white">{drama?.title}</h2>
+                {drama?.desc && (
+                  <p class="mt-1 line-clamp-2 text-xs text-zinc-300">{drama.desc}</p>
+                )}
+
+                <div class="pointer-events-auto mt-3 flex items-center gap-2">
+                  <button
+                    type="button"
+                    data-open-episodes
+                    class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-black/45 px-3 py-2 text-xs font-semibold text-white backdrop-blur-md transition hover:bg-white/10 active:scale-[0.98]"
+                    aria-label={t('shortPlay.openEpisodesCountAria', { count: episodes.length })}
+                  >
+                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+                    </svg>
+                    <span>{t('shortPlay.episodeList')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-save-btn
+                    aria-pressed={isSaved ? 'true' : 'false'}
+                    aria-label={isSaved ? t('shortPlay.removeSavedAria') : t('shortPlay.saveVideoAria')}
+                    class="save-btn inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-xs font-semibold text-white backdrop-blur-md transition hover:bg-white/15 active:scale-[0.98]"
+                  >
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                    </svg>
+                    <span data-save-label>{isSaved ? t('shortPlay.saved') : t('shortPlay.save')}</span>
+                  </button>
+                </div>
+
+                {idx < episodes.length - 1 && (
+                  <p class="mt-2.5 flex items-center gap-1 text-[11px] font-medium text-zinc-400">
+                    <svg class="h-3.5 w-3.5 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+                    </svg>
+                    {t('shortPlay.swipeUp', { number: episodes[idx + 1].episode })}
+                  </p>
+                )}
+                <div class="pointer-events-auto mt-3">
+                  <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="0"
+                    step="0.1"
+                    class="episode-progress h-1 w-full cursor-pointer appearance-none rounded-full bg-white/25 accent-violet-500"
+                    aria-label={t('play.videoProgress')}
+                  />
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+      )}
+
+      {episodes.length > 0 && (
+        <div
+          id="episode-sheet"
+          class="pointer-events-none invisible absolute inset-0 z-40 opacity-0"
+          aria-hidden="true"
+        >
+          <button
+            type="button"
+            data-close-episodes
+            class="absolute inset-0 h-full w-full cursor-default bg-black/70 backdrop-blur-sm"
+            aria-label={t('shortPlay.closeEpisodes')}
+            tabindex="-1"
+          ></button>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="episode-sheet-title"
+            data-sheet-panel
+            class="absolute inset-x-0 bottom-0 flex max-h-[72%] flex-col rounded-t-3xl border-t border-white/10 bg-zinc-900 shadow-2xl"
+          >
+            <div class="flex items-center justify-between gap-3 border-b border-white/10 px-5 pb-3 pt-4">
+              <div class="min-w-0">
+                <h2 id="episode-sheet-title" class="text-sm font-bold text-white">{t('shortPlay.episodeList')}</h2>
+                <p class="mt-0.5 truncate text-[11px] text-zinc-400">
+                  {drama?.title} · {t('play.episodesCount', { count: episodes.length })}
+                </p>
+              </div>
+              <button
+                type="button"
+                data-close-episodes
+                class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/5 text-zinc-300 transition hover:bg-white/10 hover:text-white"
+                aria-label={t('shortPlay.closeEpisodes')}
+              >
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div class="no-scrollbar min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-3">
+              <ol class="space-y-1.5">
+                {episodes.map((ep, idx) => (
+                  <li>
+                    <button
+                      type="button"
+                      data-goto-index={idx}
+                      class="episode-item flex w-full items-center gap-3 rounded-xl border border-transparent px-2.5 py-2.5 text-left text-white transition hover:bg-white/[0.06] rtl:text-right"
+                      aria-current={idx === 0 ? 'true' : 'false'}
+                      aria-label={t('shortPlay.playEpisodeAria', { number: ep.episode })}
+                    >
+                      <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-violet-500/15 text-xs font-bold text-violet-300 tabular-nums">
+                        {String(ep.episode).padStart(2, '0')}
+                      </span>
+                      <span class="min-w-0 flex-1">
+                        <span class="block truncate text-sm font-semibold text-zinc-100">{t('shortPlay.episodeBadge', { number: ep.episode })}</span>
+                        <span class="block truncate text-[11px] text-zinc-500">{ep.type.toUpperCase()} · {ep.slug}</span>
+                      </span>
+                      <span
+                        class:list={[
+                          'episode-playing shrink-0 items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-violet-300',
+                          idx === 0 ? 'inline-flex' : 'hidden',
+                        ]}
+                      >
+                        <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-violet-400"></span>
+                        {t('shortPlay.playing')}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <div
+        id="login-prompt"
+        class="pointer-events-none invisible absolute inset-0 z-50 flex items-end justify-center bg-black/70 p-4 opacity-0 backdrop-blur-sm sm:items-center"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="login-prompt-title"
+        aria-hidden="true"
+      >
+        <button
+          type="button"
+          data-close-login
+          class="absolute inset-0 h-full w-full cursor-default"
+          aria-label={t('shortPlay.closeDialog')}
+          tabindex="-1"
+        ></button>
+        <div
+          data-login-panel
+          class="relative z-10 w-full max-w-[400px] rounded-3xl border border-white/10 bg-zinc-900 p-5 shadow-2xl"
+        >
+          <div class="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-violet-500/15 text-violet-300">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <h2 id="login-prompt-title" class="mt-3 text-center text-base font-bold text-white">
+            {t('shortPlay.loginTitle')}
+          </h2>
+          <p class="mt-1.5 text-center text-xs leading-relaxed text-zinc-400">
+            {t('shortPlay.loginDesc')}
+          </p>
+          <div class="mt-4 grid grid-cols-2 gap-2">
+            <a
+              href={loginHref}
+              class="inline-flex items-center justify-center rounded-xl bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-violet-500"
+            >
+              {t('common.login')}
+            </a>
+            <a
+              href={registerHref}
+              class="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              {t('common.register')}
+            </a>
+          </div>
+          <button
+            type="button"
+            data-close-login
+            class="mt-2 w-full rounded-xl px-4 py-2 text-xs font-medium text-zinc-400 transition hover:bg-white/5 hover:text-zinc-200"
+          >
+            {t('shortPlay.notNow')}
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="player-toast"
+        role="status"
+        aria-live="polite"
+        class="pointer-events-none absolute left-1/2 top-16 z-50 max-w-[90%] rounded-full border border-white/10 bg-black/85 px-4 py-2 text-center text-xs font-medium text-white shadow-lg backdrop-blur-md"
+      ></div>
+    </div>
+
+    <script is:inline>
+      (function () {
+        const root = document.getElementById('player-root');
+        const slides = Array.from(document.querySelectorAll('.episode-slide'));
+        if (!slides.length) return;
+
+        const tt = function (key, vars) {
+          return window.__klipxT ? window.__klipxT(key, vars) : key;
+        };
+        const indicator = document.getElementById('ep-indicator');
+        const muteBtn = document.getElementById('mute-btn');
+        const iconUnmuted = document.getElementById('icon-unmuted');
+        const iconMuted = document.getElementById('icon-muted');
+        const toastEl = document.getElementById('player-toast');
+        const sheet = document.getElementById('episode-sheet');
+        const loginPrompt = document.getElementById('login-prompt');
+        let isMuted = true;
+        const hlsInstances = new Map();
+
+        let toastTimer = 0;
+        function showToast(message) {
+          if (!toastEl) return;
+          toastEl.textContent = message;
+          toastEl.classList.add('is-visible');
+          window.clearTimeout(toastTimer);
+          toastTimer = window.setTimeout(() => toastEl.classList.remove('is-visible'), 2400);
+        }
+
+        const dramaUuid = root?.dataset.dramaUuid ?? '';
+        const numberFormat = new Intl.NumberFormat(root?.dataset.numberLocale || 'en-US');
+        let loggedIn = root?.dataset.loggedIn === 'true';
+        let isSaved = root?.dataset.saved === 'true';
+        let totalSaved = Number(root?.dataset.totalSaved ?? '0') || 0;
+        let savePending = false;
+
+        function setCount(selector, value) {
+          document.querySelectorAll(selector).forEach((el) => {
+            el.textContent = numberFormat.format(value);
+          });
+        }
+
+        function setSavedUI(saved) {
+          isSaved = saved;
+          if (root) root.dataset.saved = saved ? 'true' : 'false';
+          document.querySelectorAll('[data-save-btn]').forEach((btn) => {
+            btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+            btn.setAttribute('aria-label', saved ? tt('shortPlay.removeSavedAria') : tt('shortPlay.saveVideoAria'));
+          });
+          document.querySelectorAll('[data-save-label]').forEach((el) => {
+            el.textContent = saved ? tt('shortPlay.saved') : tt('shortPlay.save');
+          });
+        }
+
+        function setSaveButtonsDisabled(disabled) {
+          document.querySelectorAll('[data-save-btn]').forEach((btn) => {
+            btn.disabled = disabled;
+          });
+        }
+
+        async function handleSaveClick() {
+          if (!dramaUuid || savePending) return;
+          if (!loggedIn) {
+            openLoginPrompt();
+            return;
+          }
+
+          const previous = isSaved;
+          const desired = !isSaved;
+          savePending = true;
+          setSaveButtonsDisabled(true);
+          setSavedUI(desired);
+
+          try {
+            const res = await fetch(`/api/short-dramas/${encodeURIComponent(dramaUuid)}/save`, {
+              method: 'POST',
+              credentials: 'same-origin',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ saved: desired }),
+            });
+
+            if (res.status === 401) {
+              loggedIn = false;
+              if (root) root.dataset.loggedIn = 'false';
+              setSavedUI(previous);
+              openLoginPrompt();
+              return;
+            }
+
+            const data = await res.json().catch(() => null);
+            if (!res.ok || !data || typeof data.saved !== 'boolean') {
+              setSavedUI(previous);
+              showToast((data && data.message) || tt('shortPlay.saveFail'));
+              return;
+            }
+
+            setSavedUI(data.saved);
+            totalSaved = Number(data.total_saved ?? totalSaved) || 0;
+            if (root) root.dataset.totalSaved = String(totalSaved);
+            setCount('[data-save-count]', totalSaved);
+            showToast(
+              data.saved ? tt('shortPlay.savedToast') : tt('shortPlay.removedToast'),
+            );
+          } catch {
+            setSavedUI(previous);
+            showToast(tt('shortPlay.connectionError'));
+          } finally {
+            savePending = false;
+            setSaveButtonsDisabled(false);
+          }
+        }
+
+        document.querySelectorAll('[data-save-btn]').forEach((btn) => {
+          btn.addEventListener('click', handleSaveClick);
+        });
+
+        let viewRecorded = false;
+        async function recordView() {
+          if (viewRecorded || !dramaUuid) return;
+          viewRecorded = true;
+          try {
+            const res = await fetch(`/api/short-dramas/${encodeURIComponent(dramaUuid)}/view`, {
+              method: 'POST',
+              credentials: 'same-origin',
+            });
+            if (!res.ok) return;
+            const data = await res.json().catch(() => null);
+            if (data && typeof data.total_view === 'number') {
+              if (root) root.dataset.totalView = String(data.total_view);
+              setCount('[data-view-count]', data.total_view);
+            }
+          } catch {
+            // Ignore view tracking failures so playback is not interrupted.
+          }
+        }
+
+        function openLoginPrompt() {
+          if (!loginPrompt) return;
+          loginPrompt.classList.add('is-open');
+          loginPrompt.setAttribute('aria-hidden', 'false');
+        }
+        function closeLoginPrompt() {
+          if (!loginPrompt) return;
+          loginPrompt.classList.remove('is-open');
+          loginPrompt.setAttribute('aria-hidden', 'true');
+        }
+        document.querySelectorAll('[data-close-login]').forEach((btn) => {
+          btn.addEventListener('click', closeLoginPrompt);
+        });
+
+        const episodeItems = Array.from(document.querySelectorAll('.episode-item'));
+
+        function setActiveEpisode(index) {
+          episodeItems.forEach((item, i) => {
+            const active = i === index;
+            item.setAttribute('aria-current', active ? 'true' : 'false');
+            const playing = item.querySelector('.episode-playing');
+            if (playing) {
+              playing.classList.toggle('hidden', !active);
+              playing.classList.toggle('inline-flex', active);
+            }
+          });
+        }
+
+        function openEpisodes() {
+          if (!sheet) return;
+          sheet.classList.add('is-open');
+          sheet.setAttribute('aria-hidden', 'false');
+        }
+        function closeEpisodes() {
+          if (!sheet) return;
+          sheet.classList.remove('is-open');
+          sheet.setAttribute('aria-hidden', 'true');
+        }
+
+        document.querySelectorAll('[data-open-episodes]').forEach((btn) => {
+          btn.addEventListener('click', openEpisodes);
+        });
+        document.querySelectorAll('[data-close-episodes]').forEach((btn) => {
+          btn.addEventListener('click', closeEpisodes);
+        });
+
+        episodeItems.forEach((item, index) => {
+          item.addEventListener('click', () => {
+            const slide = slides[index];
+            closeEpisodes();
+            if (slide) slide.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          if (loginPrompt?.classList.contains('is-open')) {
+            closeLoginPrompt();
+          } else if (sheet?.classList.contains('is-open')) {
+            closeEpisodes();
+          }
+        });
+
+        function attachSource(slide) {
+          const video = slide.querySelector('.episode-video');
+          if (!video || video.dataset.loaded === '1') return;
+
+          const url = slide.dataset.url;
+          const type = slide.dataset.type;
+          video.dataset.loaded = '1';
+
+          if (type === 'm3u8') {
+            if (window.Hls && window.Hls.isSupported()) {
+              const hls = new window.Hls({ enableWorker: true });
+              hls.loadSource(url);
+              hls.attachMedia(video);
+              hlsInstances.set(slide, hls);
+            } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+              video.src = url;
+            }
+          } else {
+            video.src = url;
+            video.load();
+          }
+        }
+
+        function syncMute() {
+          slides.forEach((s) => {
+            const v = s.querySelector('.episode-video');
+            if (v) v.muted = isMuted;
+          });
+          iconUnmuted?.classList.toggle('hidden', isMuted);
+          iconMuted?.classList.toggle('hidden', !isMuted);
+        }
+
+        muteBtn?.addEventListener('click', () => {
+          isMuted = !isMuted;
+          syncMute();
+        });
+
+        slides.forEach((slide) => {
+          const video = slide.querySelector('.episode-video');
+          const overlay = slide.querySelector('.play-overlay');
+          const progress = slide.querySelector('.episode-progress');
+
+          video?.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (video.paused) {
+              video.play().catch(() => {});
+              overlay?.classList.add('opacity-0');
+            } else {
+              video.pause();
+              overlay?.classList.remove('opacity-0');
+            }
+          });
+
+          video?.addEventListener('timeupdate', () => {
+            if (progress && video.duration) {
+              progress.value = String((video.currentTime / video.duration) * 100);
+            }
+          });
+
+          progress?.addEventListener('input', () => {
+            if (video && video.duration) {
+              video.currentTime = (Number(progress.value) / 100) * video.duration;
+            }
+          });
+        });
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              const slide = entry.target;
+              const video = slide.querySelector('.episode-video');
+              if (!video) return;
+
+              if (entry.isIntersecting && entry.intersectionRatio >= 0.65) {
+                attachSource(slide);
+                video.muted = isMuted;
+                video.play().catch(() => {});
+                if (indicator) {
+                  indicator.textContent = tt('shortPlay.episodeIndicator', {
+                    current: slide.dataset.episode,
+                    total: slides.length,
+                  });
+                }
+                 setActiveEpisode(Number(slide.dataset.index ?? 0));
+                 recordView();
+              } else {
+                video.pause();
+              }
+            });
+          },
+          { threshold: [0.65] },
+        );
+
+        slides.forEach((s) => observer.observe(s));
+        attachSource(slides[0]);
+      })();
+    </script>
+
+    <style is:global>
+      @import "tailwindcss";
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      #episode-sheet {
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+      }
+      #episode-sheet [data-sheet-panel] {
+        transform: translateY(100%);
+        transition: transform 0.22s ease;
+      }
+      #episode-sheet.is-open {
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+      }
+      #episode-sheet.is-open [data-sheet-panel] {
+        transform: translateY(0);
+      }
+      #episode-sheet .episode-item[aria-current="true"] {
+        background: rgba(139, 92, 246, 0.14);
+        border-color: rgba(139, 92, 246, 0.35);
+      }
+
+      #login-prompt {
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+      }
+      #login-prompt [data-login-panel] {
+        transform: translateY(24px);
+        transition: transform 0.22s ease;
+      }
+      #login-prompt.is-open {
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+      }
+      #login-prompt.is-open [data-login-panel] {
+        transform: translateY(0);
+      }
+
+      #player-toast {
+        opacity: 0;
+        transform: translate(-50%, -8px);
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+      #player-toast.is-visible {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+
+      .save-btn svg {
+        fill: none;
+        transition: fill 0.15s ease;
+      }
+      #player-root[data-saved="true"] .save-btn {
+        border-color: rgba(139, 92, 246, 0.6);
+        background: rgba(124, 58, 237, 0.32);
+      }
+      #player-root[data-saved="true"] .save-btn svg {
+        fill: currentColor;
+      }
+      .save-btn:disabled {
+        opacity: 0.6;
+        cursor: wait;
+      }
+
+      [dir="rtl"] .rtl-flip {
+        transform: scaleX(-1);
+      }
+    </style>
+    <AdModal />
+  </body>
+</html>

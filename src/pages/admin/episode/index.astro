@@ -1,0 +1,155 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+const dramaUuid = Astro.url.searchParams.get('drama') ?? '';
+if (!dramaUuid) {
+  return Astro.redirect('/admin/drama');
+}
+
+const drama = await prisma.short_drama.findUnique({
+  where: { uuid: dramaUuid },
+  select: { uuid: true, title: true },
+});
+
+if (!drama) {
+  return Astro.redirect('/admin/drama');
+}
+
+let errorMsg = '';
+let successMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const action = String(form.get('action') ?? '');
+
+  try {
+    if (action === 'delete') {
+      const id = Number(form.get('id'));
+      if (id) {
+        await prisma.short_drama_episode.delete({ where: { id } });
+        return Astro.redirect(`/admin/episode?drama=${dramaUuid}&msg=deleted`);
+      }
+    }
+  } catch (err: any) {
+    errorMsg = err?.message ?? t('admin.b.dbError');
+  }
+}
+
+const msgParam = Astro.url.searchParams.get('msg');
+if (msgParam === 'created') successMsg = t('admin.b.episodeCreated');
+if (msgParam === 'updated') successMsg = t('admin.b.episodeUpdated');
+if (msgParam === 'deleted') successMsg = t('admin.b.episodeDeleted');
+
+const episodes = await prisma.short_drama_episode.findMany({
+  where: { uuid_short_drama: dramaUuid },
+  orderBy: { episode: 'asc' },
+});
+---
+
+<AdminLayout
+  title={t('admin.b.episodeListTitleForDrama', { title: drama.title })}
+  subtitle={t('admin.b.episodeSubtitle')}
+  activeMenu="drama"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <a
+          href="/admin/drama"
+          class="rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+        >
+          {t('admin.b.backToDrama')}
+        </a>
+        <h2 class="text-sm font-semibold text-white">{t('admin.b.episodeListHeading')}</h2>
+        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
+          {t('admin.b.total', { count: episodes.length })}
+        </span>
+      </div>
+      <a
+        href={`/admin/episode/create?drama=${dramaUuid}`}
+        class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
+      >
+        {t('admin.b.addEpisode')}
+      </a>
+    </div>
+
+    {episodes.length === 0 ? (
+      <p class="px-5 py-12 text-center text-sm text-zinc-400">{t('admin.b.noEpisodes')}</p>
+    ) : (
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-zinc-800/80 bg-zinc-950/40 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <tr>
+              <th class="px-5 py-3">{t('admin.b.colEp')}</th>
+              <th class="px-5 py-3">{t('admin.b.colType')}</th>
+              <th class="px-5 py-3">{t('admin.b.colSlug')}</th>
+              <th class="px-5 py-3">{t('admin.b.colUrl')}</th>
+              <th class="px-5 py-3 text-right">{t('admin.b.colActions')}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/60">
+            {episodes.map((ep) => (
+              <tr class="transition hover:bg-zinc-800/30">
+                <td class="px-5 py-3.5">
+                  <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
+                    #{ep.episode}
+                  </span>
+                </td>
+                <td class="px-5 py-3.5">
+                  <span
+                    class:list={[
+                      'rounded-md border px-2 py-0.5 font-mono text-[11px] font-medium uppercase',
+                      ep.type === 'm3u8'
+                        ? 'border-violet-500/30 bg-violet-500/10 text-violet-300'
+                        : 'border-sky-500/30 bg-sky-500/10 text-sky-300',
+                    ]}
+                  >
+                    {ep.type}
+                  </span>
+                </td>
+                <td class="px-5 py-3.5 font-mono text-xs text-zinc-400">{ep.slug}</td>
+                <td class="max-w-xs truncate px-5 py-3.5 text-xs text-zinc-400">{ep.url}</td>
+                <td class="px-5 py-3.5 text-right">
+                  <div class="inline-flex items-center gap-1.5">
+                    <a
+                      href={`/admin/episode/edit/${ep.id}`}
+                      class="rounded-md border border-zinc-800 bg-zinc-950 px-2.5 py-1 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+                    >
+                      {t('common.edit')}
+                    </a>
+                    <form method="POST" data-confirm={t('admin.b.confirmDeleteEpisode')}>
+                      <input type="hidden" name="action" value="delete" />
+                      <input type="hidden" name="id" value={ep.id} />
+                      <button
+                        type="submit"
+                        class="rounded-md border border-red-500/20 bg-red-500/10 px-2.5 py-1 text-xs font-medium text-red-400 transition hover:bg-red-500/20"
+                      >
+                        {t('common.delete')}
+                      </button>
+                    </form>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</AdminLayout>

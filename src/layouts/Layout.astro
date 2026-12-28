@@ -1,0 +1,119 @@
+---
+import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from '@vercel/speed-insights/astro';
+import '../styles/global.css';
+import { LOCALE_META, type Locale } from '../i18n/config';
+import { getClientPayload, useTranslator } from '../i18n/server';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const meta = LOCALE_META[locale];
+const t = useTranslator(locale);
+const payload = getClientPayload(locale);
+const canonicalUrl = new URL(
+  `${Astro.url.pathname}${Astro.url.search}`,
+  Astro.site ?? Astro.url.origin,
+).toString();
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'KlipX',
+  url: new URL('/', Astro.site ?? Astro.url.origin).toString(),
+  inLanguage: meta.htmlLang,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${new URL('/', Astro.site ?? Astro.url.origin).toString()}?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+const {
+  title = t('meta.title'),
+  description = t('meta.description'),
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={meta.htmlLang} dir={meta.dir} class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content={description} />
+    <meta
+      name="google-site-verification"
+      content="mnwcXIKoHC2cV0TkL0UCH6e9RtMhOI24ERKW9unLdsU"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={meta.ogLocale} />
+    <meta property="og:site_name" content="KlipX" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <title>{title}</title>
+    <script is:inline define:vars={{ payload }}>
+      window.__KLIPX_I18N__ = payload;
+      window.__klipxT = function (key, vars) {
+        var template = (payload && payload.messages && payload.messages[key]) || key;
+        if (!vars) return template;
+        return template.replace(/\{(\w+)\}/g, function (match, name) {
+          return name in vars ? String(vars[name]) : match;
+        });
+      };
+    </script>
+  </head>
+  <body>
+    <div
+      id="page-skeleton"
+      hidden
+      class="pointer-events-none fixed inset-0 z-30 mx-auto w-full max-w-[440px] bg-surface-900/95 px-4 pt-18 pb-24 backdrop-blur-sm"
+      aria-hidden="true"
+    >
+      <div class="grid grid-cols-3 gap-2.5">
+        {Array.from({ length: 9 }).map(() => (
+          <div class="aspect-[3/4] animate-pulse rounded-xl bg-white/10" />
+        ))}
+      </div>
+    </div>
+    <slot />
+    <Analytics />
+    <SpeedInsights />
+    <script is:inline>
+      document.addEventListener('astro:before-preparation', () => {
+        document.getElementById('page-skeleton')?.removeAttribute('hidden');
+      });
+      document.addEventListener('astro:after-swap', () => {
+        document.getElementById('page-skeleton')?.setAttribute('hidden', '');
+        if (window.__KLIPX_I18N__) {
+          document.documentElement.lang = window.__KLIPX_I18N__.locale;
+        }
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  html,
+  body {
+    overflow-x: hidden;
+  }
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  *::-webkit-scrollbar {
+    display: none;
+  }
+</style>

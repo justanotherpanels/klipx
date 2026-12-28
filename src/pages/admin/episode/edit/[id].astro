@@ -1,0 +1,130 @@
+---
+import AdminLayout from '../../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+const id = Number(Astro.params.id);
+if (!id) return Astro.redirect('/admin/drama');
+
+const item = await prisma.short_drama_episode.findUnique({
+  where: { id },
+  include: { short_drama: { select: { title: true } } },
+});
+
+if (!item) return Astro.redirect('/admin/drama');
+
+let errorMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const episode = Number(form.get('episode') ?? 1);
+  const rawSlug = String(form.get('slug') ?? '').trim();
+  const url = String(form.get('url') ?? '').trim();
+  const type = String(form.get('type') ?? 'mp4') === 'm3u8' ? 'm3u8' : 'mp4';
+
+  const slug = rawSlug ? slugify(rawSlug) : `${item.uuid_short_drama.slice(0, 8)}-ep-${episode}`;
+
+  if (!episode || !url) {
+    errorMsg = t('admin.b.episodeRequired');
+  } else {
+    try {
+      await prisma.short_drama_episode.update({
+        where: { id },
+        data: { episode, slug, url, type },
+      });
+      return Astro.redirect(`/admin/episode?drama=${item.uuid_short_drama}&msg=updated`);
+    } catch (err: any) {
+      errorMsg = err?.message ?? t('admin.b.dbError');
+    }
+  }
+}
+---
+
+<AdminLayout
+  title={t('admin.b.editEpisodeTitle', { number: item.episode })}
+  subtitle={t('admin.b.dramaLabelWithTitle', { title: item.short_drama.title })}
+  activeMenu="drama"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+
+  <section class="w-full rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5 sm:p-6">
+    <form method="POST" class="space-y-4">
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.episodeNumberLabel')}</label>
+          <input
+            type="number"
+            name="episode"
+            min="1"
+            required
+            value={item.episode}
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white tabular-nums transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+          />
+        </div>
+
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.videoTypeLabel')}</label>
+          <select
+            name="type"
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+          >
+            <option value="mp4" selected={item.type === 'mp4'}>mp4</option>
+            <option value="m3u8" selected={item.type === 'm3u8'}>m3u8</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.slugLabel')}</label>
+        <input
+          type="text"
+          name="slug"
+          required
+          value={item.slug}
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 font-mono text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        />
+      </div>
+
+      <div>
+        <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.videoUrlLabel')}</label>
+        <input
+          type="url"
+          name="url"
+          required
+          value={item.url}
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
+        />
+      </div>
+
+      <div class="flex items-center gap-2 pt-2">
+        <button
+          type="submit"
+          class="rounded-lg bg-violet-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-violet-500"
+        >
+          {t('admin.b.saveChanges')}
+        </button>
+        <a
+          href={`/admin/episode?drama=${item.uuid_short_drama}`}
+          class="rounded-lg border border-zinc-800 bg-zinc-950 px-4 py-2 text-sm font-medium text-zinc-300 transition hover:bg-zinc-800"
+        >
+          {t('common.cancel')}
+        </a>
+      </div>
+    </form>
+  </section>
+</AdminLayout>

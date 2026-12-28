@@ -1,0 +1,57 @@
+---
+import Icon from './Icon.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+---
+
+<header
+  class="fixed left-1/2 top-0 z-40 flex h-14 w-full max-w-[440px] -translate-x-1/2 items-center justify-between border-b border-white/[0.06] bg-surface-900/85 px-4 backdrop-blur-xl"
+  aria-label={t('header.aria')}
+>
+  <a
+    href="#home"
+    data-goto-tab="home"
+    class="pressable flex items-center gap-2 rounded-xl"
+    aria-label={t('header.homeAria')}
+  >
+    <span
+      class="grid h-7 w-7 place-items-center rounded-lg bg-gradient-to-br from-brand-light via-brand to-brand-hover shadow-[0_6px_16px_-6px_rgba(229,9,20,0.95)]"
+    >
+      <Icon name="play" size={13} filled strokeWidth={1.5} class="ml-0.5 text-white rtl-flip" />
+    </span>
+    <span class="text-[19px] font-extrabold leading-none tracking-tight text-white">
+      Klip<span class="text-brand">X</span>
+    </span>
+  </a>
+
+  <div class="flex items-center gap-0.5">
+    <button
+      type="button"
+      data-open-search
+      class="pressable grid h-9 w-9 place-items-center rounded-full text-zinc-300 transition hover:bg-white/5 hover:text-white"
+      aria-label={t('header.searchAria')}
+    >
+      <Icon name="search" size={20} />
+    </button>
+
+    <LanguageSwitcher compact />
+
+    <a
+      href="/user/my-account"
+      class="pressable ms-1 block h-8 w-8 rounded-full bg-gradient-to-br from-brand-light/80 via-white/25 to-transparent p-[1.5px]"
+      aria-label={t('header.accountAria')}
+    >
+      <img
+        src="/images/avatar-user.webp"
+        alt=""
+        width="32"
+        height="32"
+        class="h-full w-full rounded-full border border-surface-900 object-cover"
+      />
+    </a>
+  </div>
+</header>

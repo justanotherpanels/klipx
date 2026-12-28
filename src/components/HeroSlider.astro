@@ -1,0 +1,106 @@
+---
+import { prisma } from '../lib/prisma';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+
+const [films, channels] = await Promise.all([
+  prisma.film.findMany({
+    where: { type: { in: ['Movie', 'Series'] } },
+    orderBy: { create_at: 'desc' },
+    take: 8,
+    select: { slug: true, name: true, type: true, cover: true, desc: true },
+  }),
+  prisma.live_tv.findMany({
+    orderBy: { id: 'desc' },
+    take: 1,
+    select: { slug: true, name: true, cover: true, url_stream: true },
+  }),
+]);
+
+const movie = films.find((film) => film.type === 'Movie');
+const series = films.find((film) => film.type === 'Series');
+type HeroItem = {
+  id: string;
+  href: string;
+  title: string;
+  description: string;
+  image: string;
+  badge: string;
+  tone: 'sky' | 'violet' | 'red';
+};
+
+const slides = [
+  movie && {
+    id: `movie-${movie.slug}`,
+    href: `/movie/play?slug=${movie.slug}`,
+    title: movie.name,
+    description: movie.desc ?? t('hero.watchMovie'),
+    image: movie.cover ?? '/images/hero-jakarta.webp',
+    badge: t('media.movie'),
+    tone: 'sky',
+  },
+  series && {
+    id: `series-${series.slug}`,
+    href: `/series/play?slug=${series.slug}`,
+    title: series.name,
+    description: series.desc ?? t('hero.watchSeries'),
+    image: series.cover ?? '/images/hero-kopi.webp',
+    badge: t('media.series'),
+    tone: 'violet',
+  },
+  channels[0] && {
+    id: `tv-${channels[0].slug}`,
+    href: `/tv/play?slug=${channels[0].slug}`,
+    title: channels[0].name,
+    description: t('hero.watchTv'),
+    image: channels[0].cover ?? '/images/hero-liga.webp',
+    badge: t('common.live'),
+    tone: 'red',
+  },
+] .filter((slide): slide is HeroItem => Boolean(slide));
+---
+
+{slides.length > 0 && (
+  <section class="px-4 pt-4" aria-label={t('hero.aria')}>
+    <div id="hero-slider" class="hero-slider no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto pb-1">
+      {slides.map((slide, index) => (
+        <a
+          href={slide.href}
+          data-hero-slide
+          class="hero-slide group relative min-w-[calc(100%-1rem)] snap-center overflow-hidden rounded-2xl border border-white/10 bg-zinc-900"
+          data-slide-index={index}
+        >
+          <img
+            src={slide.image}
+            alt={slide.title}
+            class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            loading={index === 0 ? 'eager' : 'lazy'}
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
+          <div class="relative flex min-h-[220px] flex-col justify-end p-4">
+            <span class:list={[
+              'mb-2 w-fit rounded-md px-2 py-1 text-[10px] font-bold uppercase text-white',
+              slide.tone === 'sky' && 'bg-sky-600/90',
+              slide.tone === 'violet' && 'bg-violet-600/90',
+              slide.tone === 'red' && 'bg-red-600/90',
+            ]}>
+              {slide.badge}
+            </span>
+            <h1 class="line-clamp-2 text-lg font-extrabold leading-tight text-white">{slide.title}</h1>
+            <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-zinc-300">{slide.description}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+    {slides.length > 1 && (
+      <div class="mt-2 flex justify-center gap-1.5" aria-hidden="true">
+        {slides.map((_, index) => (
+          <span class:list={['hero-dot', index === 0 && 'is-active']} data-hero-dot={index}></span>
+        ))}
+      </div>
+    )}
+  </section>
+)}

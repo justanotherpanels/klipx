@@ -1,0 +1,120 @@
+<div id="klipx-ad-modal" class="klipx-ad-modal" hidden>
+  <div class="klipx-ad-backdrop" data-close-ad aria-hidden="true"></div>
+  <section class="klipx-ad-dialog" role="dialog" aria-modal="true" aria-label="Advertisement">
+    <button type="button" class="klipx-ad-close" data-close-ad aria-label="Close advertisement">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="klipx-ad-content">
+      <script is:inline>
+        window['atOptions'] = {
+          key: 'cfef27402eb0869ada8a5b00a4f6cfc2',
+          format: 'iframe',
+          height: 250,
+          width: 300,
+          params: {},
+        };
+      </script>
+      <script
+        data-cfasync="false"
+        src="https://bancadeltempoidea.org/22/cfef27402eb0869ada8a5b00a4f6cfc2"
+      ></script>
+    </div>
+  </section>
+</div>
+
+<script is:inline>
+  (() => {
+    const modal = document.getElementById('klipx-ad-modal');
+    if (!modal) return;
+    const contentKey = `${window.location.pathname}${window.location.search}`;
+    const storageKey = `klipx-square-ad-shown:${contentKey}`;
+    let alreadyShown = false;
+    try {
+      alreadyShown = sessionStorage.getItem(storageKey) === '1';
+    } catch {}
+    if (!alreadyShown) {
+      try {
+        sessionStorage.setItem(storageKey, '1');
+      } catch {}
+      window.setTimeout(() => {
+        modal.hidden = false;
+        document.body.classList.add('klipx-ad-open');
+      }, 350);
+    }
+    modal.querySelectorAll('[data-close-ad]').forEach((button) => {
+      button.addEventListener('click', () => {
+        modal.hidden = true;
+        document.body.classList.remove('klipx-ad-open');
+      });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || modal.hidden) return;
+      modal.hidden = true;
+      document.body.classList.remove('klipx-ad-open');
+    });
+  })();
+</script>
+
+<style is:global>
+  .klipx-ad-modal {
+    position: fixed;
+    z-index: 100;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: max(1rem, env(safe-area-inset-top, 0px))
+      max(1rem, env(safe-area-inset-right, 0px))
+      max(1rem, env(safe-area-inset-bottom, 0px))
+      max(1rem, env(safe-area-inset-left, 0px));
+  }
+  .klipx-ad-modal[hidden] { display: none; }
+  .klipx-ad-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 0.72);
+    backdrop-filter: blur(3px);
+  }
+  .klipx-ad-dialog {
+    position: relative;
+    z-index: 1;
+    width: min(300px, calc(100vw - 2rem));
+    min-height: 250px;
+    border: 1px solid rgb(255 255 255 / 0.12);
+    border-radius: 1rem;
+    background: #09090b;
+    box-shadow: 0 24px 70px rgb(0 0 0 / 0.6);
+  }
+  .klipx-ad-content {
+    display: grid;
+    min-height: 250px;
+    place-items: center;
+    overflow: hidden;
+    border-radius: inherit;
+  }
+  .klipx-ad-content iframe {
+    display: block;
+    width: min(300px, 100%);
+    max-width: 100%;
+    height: 250px;
+    border: 0;
+  }
+  .klipx-ad-close {
+    position: absolute;
+    z-index: 2;
+    top: -0.75rem;
+    right: -0.75rem;
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: 9999px;
+    background: #18181b;
+    color: #fff;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .klipx-ad-close:hover { background: #27272a; }
+  body.klipx-ad-open { overflow: hidden; }
+</style>

@@ -1,0 +1,79 @@
+---
+import { prisma } from '../lib/prisma';
+import { useTranslator } from '../i18n/server';
+import type { Locale } from '../i18n/config';
+
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+
+const films = await prisma.film.findMany({
+  orderBy: { create_at: 'desc' },
+  include: {
+    genre: { select: { name: true } },
+    genres: { select: { name: true } },
+    country: { select: { name: true } },
+    _count: { select: { movie_streams: true, series_streams: true } },
+  },
+});
+---
+
+<div
+  data-tab-panel="movie"
+  hidden
+  class="space-y-5 px-4 py-4 pb-24"
+  role="tabpanel"
+  aria-label={t('movie.aria')}
+>
+  {films.length === 0 ? (
+    <div class="rounded-2xl border border-white/10 bg-white/5 px-4 py-12 text-center">
+      <p class="text-sm font-medium text-zinc-300">{t('movie.emptyTitle')}</p>
+      <p class="mt-1 text-xs text-zinc-500">{t('movie.emptyDesc')}</p>
+    </div>
+  ) : (
+    <div class="grid grid-cols-3 gap-2.5">
+      {films.map((f) => {
+        const genreLabel =
+          f.genres.length > 0 ? f.genres.map((g) => g.name).join(', ') : f.genre.name;
+        const href = f.type === 'Series' ? `/series/play?slug=${f.slug}` : `/movie/play?slug=${f.slug}`;
+        return (
+          <a
+            href={href}
+            class="group relative overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60"
+          >
+            <div class="relative aspect-[3/4] w-full overflow-hidden bg-zinc-800">
+              {f.cover ? (
+                <img
+                  src={f.cover}
+                  alt={f.name}
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              ) : (
+                <div class="flex h-full w-full items-center justify-center text-[11px] font-medium text-zinc-500">
+                  {t('common.noCover')}
+                </div>
+              )}
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent" />
+              <span
+                class:list={[
+                  'absolute top-1.5 start-1.5 rounded px-1.5 py-0.5 text-[9px] font-bold uppercase text-white',
+                  f.type === 'Series' ? 'bg-violet-600/90' : 'bg-sky-600/90',
+                ]}
+              >
+                {f.type === 'Series' ? t('media.series') : t('media.movie')}
+              </span>
+              <div class="absolute inset-x-0 bottom-0 p-2">
+                <h3 class="line-clamp-2 text-[11px] font-semibold leading-snug text-white">
+                  {f.name}
+                </h3>
+                <p class="mt-0.5 truncate text-[9px] text-zinc-400">
+                  {genreLabel} • {f.country.name}
+                </p>
+              </div>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  )}
+</div>

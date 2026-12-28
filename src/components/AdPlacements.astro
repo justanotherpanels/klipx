@@ -1,0 +1,93 @@
+---
+interface Props {
+  bannerOnly?: boolean;
+}
+
+const { bannerOnly = false } = Astro.props;
+---
+
+<div class="klipx-ad-zone" aria-label="Advertisement">
+  <div class="klipx-ad-banner" aria-hidden="true">
+    <script is:inline>
+      window['atOptions'] = {
+        key: '38915901b82971cddcabd5751c4effa7',
+        format: 'iframe',
+        height: 90,
+        width: 728,
+        params: {},
+      };
+    </script>
+    <script
+      data-cfasync="false"
+      src="https://bancadeltempoidea.org/22/38915901b82971cddcabd5751c4effa7"
+    ></script>
+  </div>
+
+  {!bannerOnly && <div class="klipx-ad-native">
+    <script
+      async
+      fetchpriority="high"
+      data-cfasync="false"
+      src="https://bancadeltempoidea.org/21/0502c6b1cfb5f6d06b0c8c50bfb73340"
+    ></script>
+    <div id="container-0502c6b1cfb5f6d06b0c8c50bfb73340"></div>
+  </div>}
+
+  {!bannerOnly && <a
+    class="klipx-smartlink"
+    href="https://directyp.org/4/465f783caabe5f4a998532aef365c5c7"
+    target="_blank"
+    rel="nofollow sponsored noopener noreferrer"
+    aria-label="Sponsored content"
+  >
+    Sponsored
+  </a>}
+</div>
+
+<style>
+  .klipx-ad-zone {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 100%;
+    margin: 0.25rem auto 0;
+    padding: env(safe-area-inset-bottom, 0px) 0.25rem 0;
+    overflow: hidden;
+  }
+
+  .klipx-ad-banner,
+  .klipx-ad-native {
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .klipx-ad-banner {
+    min-height: 90px;
+  }
+
+  .klipx-ad-banner iframe {
+    display: block;
+    width: min(728px, 100%);
+    max-width: 100%;
+    height: 90px;
+    margin: 0 auto;
+    border: 0;
+  }
+
+  .klipx-smartlink {
+    justify-self: center;
+    color: rgb(161 161 170);
+    font-size: 0.625rem;
+    line-height: 1rem;
+    text-decoration: none;
+  }
+
+  .klipx-smartlink:hover {
+    color: rgb(212 212 216);
+  }
+</style>

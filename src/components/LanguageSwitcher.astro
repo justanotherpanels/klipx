@@ -1,0 +1,115 @@
+---
+import Flag from './Flag.astro';
+import { LOCALES, LOCALE_META, type Locale } from '../i18n/config';
+import { useTranslator } from '../i18n/server';
+
+interface Props {
+  /** Compact icon-only trigger (used in the main header next to search). */
+  compact?: boolean;
+  /** Optional visual theme for dark/light surfaces. */
+  tone?: 'dark' | 'admin';
+  class?: string;
+}
+
+const { compact = false, tone = 'dark', class: className = '' } = Astro.props;
+const locale = (Astro.locals.locale ?? 'en') as Locale;
+const t = useTranslator(locale);
+const meta = LOCALE_META[locale];
+const next = Astro.url.pathname + Astro.url.search;
+
+const triggerClass = [
+  `pressable inline-flex items-center justify-center gap-1.5 text-zinc-300 transition ${compact ? 'rounded-lg border-0 bg-transparent' : 'rounded-full border'}`,
+  compact
+    ? 'hover:bg-white/[0.06] hover:text-white'
+    : tone === 'admin'
+      ? 'border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-zinc-700 hover:text-white'
+      : 'border-white/10 bg-white/[0.04] text-zinc-300 hover:border-white/20 hover:text-white',
+  compact ? 'h-9 w-9' : 'h-9 px-3 text-xs font-medium',
+].join(' ');
+---
+
+<details
+  class:list={['lang-switcher relative', className]}
+  data-lang-switcher
+  data-locale={locale}
+>
+  <summary
+    class={triggerClass}
+    aria-label={t('lang.switchLabel')}
+    title={t('lang.switchLabel')}
+  >
+    <Flag code={locale} class="h-3.5 w-5 shrink-0 rounded-[2px]" />
+    {!compact && <span>{meta.nativeName}</span>}
+    <svg
+      class="h-3 w-3 shrink-0 opacity-70"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  </summary>
+
+  <div
+    class:list={[
+      'absolute top-full z-[80] mt-2 w-56 overflow-hidden rounded-2xl border p-1.5 shadow-2xl backdrop-blur-xl',
+      tone === 'admin'
+        ? 'border-zinc-700 bg-zinc-950/95'
+        : 'border-white/10 bg-surface-800/95',
+      'end-0',
+    ]}
+    role="menu"
+    aria-label={t('lang.menuLabel')}
+  >
+    <p class="px-2.5 pt-1 pb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+      {t('lang.menuLabel')}
+    </p>
+    {
+      LOCALES.map((code) => {
+        const item = LOCALE_META[code];
+        const active = code === locale;
+        return (
+          <a
+            href={`/api/locale?lang=${code}&next=${encodeURIComponent(next)}`}
+            data-astro-reload
+            hreflang={item.htmlLang}
+            lang={item.htmlLang}
+            dir={item.dir}
+            role="menuitemradio"
+            aria-checked={active ? 'true' : 'false'}
+            class:list={[
+              'flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-medium transition',
+              active
+                ? 'bg-brand/15 text-white'
+                : 'text-zinc-300 hover:bg-white/[0.06] hover:text-white',
+            ]}
+          >
+            <Flag code={code} class="h-3.5 w-5 shrink-0 rounded-[2px]" />
+            <span class="min-w-0 flex-1 truncate">{item.nativeName}</span>
+            <span class="truncate text-[10px] font-normal text-zinc-500">
+              {code === 'en' ? t('lang.default') : item.label}
+            </span>
+            {active && (
+              <svg class="h-3.5 w-3.5 shrink-0 text-brand-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="m5 13 4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            )}
+          </a>
+        );
+      })
+    }
+  </div>
+</details>
+
+<style>
+  .lang-switcher > summary {
+    list-style: none;
+  }
+  .lang-switcher > summary::-webkit-details-marker {
+    display: none;
+  }
+</style>
