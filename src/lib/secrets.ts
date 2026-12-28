@@ -1,7 +1,9 @@
 import { createCipheriv, createDecipheriv, randomBytes } from 'node:crypto';
 
 function encryptionKey(): Buffer {
-  const encoded = process.env.APP_ENCRYPTION_KEY;
+  const runtimeKey = process.env.APP_ENCRYPTION_KEY;
+  const buildTimeKey = (import.meta.env as unknown as Record<string, string | undefined>).APP_ENCRYPTION_KEY;
+  const encoded = runtimeKey || buildTimeKey;
   if (!encoded) throw new Error('APP_ENCRYPTION_KEY is not configured.');
   const key = Buffer.from(encoded, 'base64');
   if (key.length !== 32) throw new Error('APP_ENCRYPTION_KEY must be a base64-encoded 32-byte key.');

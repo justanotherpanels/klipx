@@ -39,6 +39,18 @@ if (Astro.request.method === 'POST') {
 }
 
 const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' } });
+const configured = Boolean(config);
+const lastSaved = config?.update_at
+  ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' }).format(config.update_at)
+  : '';
+let savedSecret = '';
+if (config) {
+  try {
+    savedSecret = decryptSecret(config.api_secret);
+  } catch {
+    savedSecret = '';
+  }
+}
 ---
 
 <AdminLayout title={t('admin.nav.cloudinary')} subtitle="Configure Cloudinary API credentials" activeMenu="cloudinary">
@@ -47,8 +59,27 @@ const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' }
 
   <section class="w-full min-w-0 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
     <div class="border-b border-zinc-800/80 px-4 py-4 sm:px-6">
-      <h2 class="text-sm font-semibold text-white">Cloudinary API setup</h2>
-      <p class="mt-1 text-xs text-zinc-400">Credentials are stored in the database. Set APP_ENCRYPTION_KEY to encrypt the API secret. Leave the secret blank to keep the current value.</p>
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-semibold text-white">Cloudinary API setup</h2>
+          <p class="mt-1 text-xs text-zinc-400">Credentials are stored in the database. Set APP_ENCRYPTION_KEY to encrypt the API secret. Leave the secret blank to keep the current value.</p>
+        </div>
+        <span
+          class={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium ${
+            configured
+              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
+              : 'border-amber-500/30 bg-amber-500/10 text-amber-300'
+          }`}
+        >
+          <span
+            class={`h-1.5 w-1.5 rounded-full ${configured ? 'bg-emerald-400' : 'bg-amber-400'}`}
+          ></span>
+          {configured ? 'Saved in database' : 'Not saved yet'}
+        </span>
+      </div>
+      {configured && lastSaved && (
+        <p class="mt-2 text-xs text-zinc-500">Last updated: {lastSaved}</p>
+      )}
     </div>
     <form method="POST" class="grid grid-cols-1 gap-5 p-4 sm:grid-cols-2 sm:gap-6 sm:p-6">
       <div class="min-w-0">
@@ -60,9 +91,30 @@ const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' }
         <input id="api_key" name="api_key" required autocomplete="off" value={config?.api_key ?? ''} class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
       </div>
       <div class="min-w-0 sm:col-span-2">
-        <label for="api_secret" class="mb-1.5 block text-xs font-medium text-zinc-300">API secret</label>
-        <input id="api_secret" name="api_secret" type="password" autocomplete="new-password" placeholder={config ? 'Saved; leave blank to keep current secret' : 'Enter API secret'} class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none" />
-        <p class="mt-1.5 text-xs text-zinc-500">{config ? 'A secret is configured. It is never displayed in this form.' : 'Required for the initial setup.'}</p>
+        <label for="api_secret" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-zinc-300">
+          <span>API secret</span>
+          {configured && (
+            <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-300">
+              Saved
+            </span>
+          )}
+        </label>
+        <div class="relative">
+          <input id="api_secret" name="api_secret" type="text" autocomplete="new-password" spellcheck="false" value={savedSecret} placeholder={config ? 'Saved; leave blank to keep current secret' : 'Enter API secret'} class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 pr-20 font-mono text-sm text-white focus:border-violet-500 focus:outline-none" />
+          <button
+            type="button"
+            data-toggle-secret
+            aria-label="Hide API secret"
+            class="absolute inset-y-1 right-1 rounded-md border border-zinc-700 bg-zinc-900 px-2.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white"
+          >
+            Hide
+          </button>
+        </div>
+        <p class="mt-1.5 text-xs text-zinc-500">
+          {config
+            ? 'The saved secret is shown here. Paste the complete Cloudinary API secret to replace it, then save.'
+            : 'No secret is saved yet. Enter the complete API secret from Cloudinary.'}
+        </p>
       </div>
       <div class="sm:col-span-2">
         <button type="submit" class="w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-violet-500 sm:w-auto">Save configuration</button>
@@ -70,3 +122,16 @@ const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' }
     </form>
   </section>
 </AdminLayout>
+
+<script>
+  const secretInput = document.querySelector<HTMLInputElement>('#api_secret');
+  const toggleSecretButton = document.querySelector<HTMLButtonElement>('[data-toggle-secret]');
+  if (secretInput && toggleSecretButton) {
+    toggleSecretButton.addEventListener('click', () => {
+      const hidden = secretInput.type === 'password';
+      secretInput.type = hidden ? 'text' : 'password';
+      toggleSecretButton.textContent = hidden ? 'Hide' : 'Show';
+      toggleSecretButton.setAttribute('aria-label', hidden ? 'Hide API secret' : 'Show API secret');
+    });
+  }
+</script>
