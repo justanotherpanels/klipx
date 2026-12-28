@@ -1,4 +1,4 @@
-import { PrismaClient, type PrismaClient as PrismaClientType } from '@prisma/client';
+import { PrismaClient, type PrismaClient as PrismaClientType } from '../generated/prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
 
 const ENV_KEYS = [
