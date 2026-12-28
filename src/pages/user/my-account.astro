@@ -33,7 +33,7 @@ if (msgParam === 'password_updated') successMsg = t('user.msg.passwordUpdated');
 if (msgParam === 'deleted') successMsg = t('user.msg.deleted');
 ---
 
-<Layout title={t('user.account.title')}>
+<Layout transitions={false} title={t('user.account.title')}>
   <div class="relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <a

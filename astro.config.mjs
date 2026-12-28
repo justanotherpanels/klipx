@@ -11,7 +11,9 @@ const isVercel = Boolean(process.env.VERCEL);
 // https://astro.build/config
 export default defineConfig({
   output: 'server',
-  adapter: isVercel ? vercel() : node({ mode: 'standalone' }),
+  // Batasi durasi function agar request macet tidak menahan slot/anggaran
+  // komputasi terlalu lama ketika traffic sedang tinggi.
+  adapter: isVercel ? vercel({ maxDuration: 10 }) : node({ mode: 'standalone' }),
   site: 'https://xclips-liard.vercel.app',
   // Astro origin check complements the explicit Origin and Fetch Metadata checks in middleware.
   security: {

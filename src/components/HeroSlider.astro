@@ -1,24 +1,16 @@
 ---
-import { prisma } from '../lib/prisma';
 import { useTranslator } from '../i18n/server';
 import type { Locale } from '../i18n/config';
+import type { HomeChannel, HomeFilm } from '../lib/catalog-data';
 
+interface Props {
+  films: HomeFilm[];
+  channel: HomeChannel | null;
+}
+
+const { films, channel } = Astro.props;
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
-
-const [films, channels] = await Promise.all([
-  prisma.film.findMany({
-    where: { type: { in: ['Movie', 'Series'] } },
-    orderBy: { create_at: 'desc' },
-    take: 8,
-    select: { slug: true, name: true, type: true, cover: true, desc: true },
-  }),
-  prisma.live_tv.findMany({
-    orderBy: { id: 'desc' },
-    take: 1,
-    select: { slug: true, name: true, cover: true, url_stream: true },
-  }),
-]);
 
 const movie = films.find((film) => film.type === 'Movie');
 const series = films.find((film) => film.type === 'Series');
@@ -51,16 +43,16 @@ const slides = [
     badge: t('media.series'),
     tone: 'violet',
   },
-  channels[0] && {
-    id: `tv-${channels[0].slug}`,
-    href: `/tv/play?slug=${channels[0].slug}`,
-    title: channels[0].name,
+  channel && {
+    id: `tv-${channel.slug}`,
+    href: `/tv/play?slug=${channel.slug}`,
+    title: channel.name,
     description: t('hero.watchTv'),
-    image: channels[0].cover ?? '/images/hero-liga.webp',
+    image: channel.cover ?? '/images/hero-liga.webp',
     badge: t('common.live'),
     tone: 'red',
   },
-] .filter((slide): slide is HeroItem => Boolean(slide));
+].filter((slide): slide is HeroItem => Boolean(slide));
 ---
 
 {slides.length > 0 && (
@@ -69,6 +61,7 @@ const slides = [
       {slides.map((slide, index) => (
         <a
           href={slide.href}
+          data-astro-reload
           data-hero-slide
           class="hero-slide group relative min-w-[calc(100%-1rem)] snap-center overflow-hidden rounded-2xl border border-white/10 bg-zinc-900"
           data-slide-index={index}
@@ -78,6 +71,8 @@ const slides = [
             alt={slide.title}
             class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
             loading={index === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+            fetchpriority={index === 0 ? 'high' : 'auto'}
           />
           <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
           <div class="relative flex min-h-[220px] flex-col justify-end p-4">
@@ -104,3 +99,7 @@ const slides = [
     )}
   </section>
 )}
+
+<script>
+  import '../scripts/hero-slider';
+</script>

@@ -35,10 +35,54 @@ Proyek ini SSR (`output: 'server'`). Adapter dipilih otomatis di `astro.config.m
 Langkah deploy:
 
 1. Push/upload proyek lalu deploy ke Vercel (Framework Preset: Astro; Build Command `npm run build`; Install Command `npm install`; Output Directory biarkan default).
-2. Tambahkan environment variable **`DATABASE_URL`** di Vercel → Project Settings → Environment Variables (pilih Production, Preview, Development), lalu **redeploy** (perubahan env tidak berlaku pada deployment lama). Aplikasi juga menerima `POSTGRES_URL`, `PRISMA_DATABASE_URL`, atau `DATABASE_URL_POOLED` dengan format `postgres://`/`postgresql://`. Tanpa env database, route dinamis akan gagal 500; cek Vercel → Deployments → Functions/Runtime Logs untuk pesan `DATABASE_URL belum diatur`.
+2. Tambahkan environment variable **`DATABASE_URL`** di Vercel → Project Settings → Environment Variables (pilih Production, Preview, Development), lalu **redeploy** (perubahan env tidak berlaku pada deployment lama). Aplikasi juga menerima `POSTGRES_URL`, `PRISMA_DATABASE_URL`, atau `DATABASE_URL_POOLED` dengan format `postgres://`/`postgresql://`. Urutan prioritas runtime: `DATABASE_URL_POOLED`, `POSTGRES_URL`, `PRISMA_DATABASE_URL`, lalu `DATABASE_URL`. Untuk serverless sebaiknya isi **`DATABASE_URL_POOLED`** dengan connection string pooled (PgBouncer/Neon/Prisma pooled), sedangkan migrasi `prisma7 db push` tetap memakai URL direct. Tanpa env database, route dinamis akan gagal 500; cek Vercel → Deployments → Functions/Runtime Logs untuk pesan `DATABASE_URL belum diatur`.
 3. Bila sebelumnya pernah mengubah Output Directory ke `dist`, kembalikan ke default — serverless function Vercel ada di `.vercel/output`, bukan `dist`.
 4. Node.js 20.19+ (Vercel default 22.x sudah memenuhi syarat Prisma 7).
 5. Set `APP_ENCRYPTION_KEY` pada environment lokal/deployment untuk mengenkripsi secret integrasi sebelum menyimpan konfigurasi. Buat key 32-byte dengan `node -e "console.log(require('node:crypto').randomBytes(32).toString('base64'))"`; simpan sebagai secret dan jangan commit nilainya.
+
+### Perlindungan lonjakan traffic di Vercel
+
+Kode sudah menyiapkan beberapa lapis perlindungan agar traffic bersamaan tidak menghabiskan koneksi PostgreSQL atau membebani function:
+
+- **CDN cache untuk API publik locale-neutral** — `GET /api/short-dramas` dan `GET /api/search` mengirim `Vercel-CDN-Cache-Control: public, max-age=30, stale-while-revalidate=60` (serta `CDN-Cache-Control`/`Cache-Control`). Request identik dilayani edge cache tanpa memanggil function; response error selalu `no-store`.
+- **Cache katalog + SWR di memori** — data katalog dan detail halaman play memakai deduplikasi request + stale-while-revalidate. Jika refresh gagal, retry di-backoff 5 detik agar tidak terjadi badai query saat database bermasalah.
+- **Pool & antrean query database** — Prisma memakai pool kecil (`DB_POOL_MAX`, default 3 di Vercel, 10 lokal), timeout koneksi, timeout query (`DB_QUERY_TIMEOUT_MS`, default 8000 ms), antrean konkurensi per instance (`DB_MAX_CONCURRENCY`, default 6 di Vercel), batas antrean (`DB_MAX_QUEUE`, default 40), timeout antrean (`DB_QUEUE_TIMEOUT_MS`, default 2500 ms), dan circuit breaker singkat (`DB_FAILURE_THRESHOLD`, `DB_CIRCUIT_COOLDOWN_MS`) yang menjawab `503` + `Retry-After` saat database kelebihan beban.
+- **Batas request bersamaan per instance** — middleware menolak cepat dengan `503` + `Retry-After` bila melewati `MAX_CONCURRENT_REQUESTS` (default 80).
+- **Rate limit lintas instance** — login/reset memakai pre-filter memori lalu limiter Redis atomik (`INCR` + `EXPIRE`) jika `REDIS_URL` tersedia; counter dibagikan lintas function Vercel. Bila Redis tidak dikonfigurasi, limiter memakai PostgreSQL; bila Redis sedang gagal, sistem mencoba fallback PostgreSQL.
+- **Rate limit hemat database** — endpoint list/search/view/save tetap memakai limiter memori proses agar request publik berfrekuensi tinggi tidak menulis ke database pada setiap request.
+- **Function lebih singkat** — adapter Vercel memakai `maxDuration: 10` detik agar request macet tidak menahan slot lama.
+
+Environment tambahan yang bisa diatur di Vercel (opsional): `DB_POOL_MAX`, `DB_CONNECT_TIMEOUT_MS`, `DB_IDLE_TIMEOUT_MS`, `DB_QUERY_TIMEOUT_MS`, `DB_MAX_CONCURRENCY`, `DB_MAX_QUEUE`, `DB_QUEUE_TIMEOUT_MS`, `DB_FAILURE_THRESHOLD`, `DB_CIRCUIT_COOLDOWN_MS`, `MAX_CONCURRENT_REQUESTS`.
+
+Set `REDIS_URL` di environment lokal dan Vercel untuk mengaktifkan limiter Redis. Untuk endpoint TLS, utamakan skema `rediss://`; bila provider memberi URL `redis://` tetapi mensyaratkan `--tls`, set juga `REDIS_TLS=true`. CA opsional dapat diberikan lewat `REDIS_TLS_CA_PATH` (path file lokal) atau `REDIS_TLS_CA` (isi PEM untuk environment deployment). Koneksi dibuat secara lazy, key limiter di-hash, dan data counter kedaluwarsa otomatis mengikuti window. Jangan commit URL, password, atau file CA privat.
+
+Di dashboard Vercel, sebaiknya:
+
+1. Pilih region function yang dekat dengan region database (Project Settings → Functions → Region) agar latency query rendah.
+2. Aktifkan **Vercel Firewall / WAF** (rate limit per IP/path untuk `/auth/*` dan `/api/*`, Bot Protection, Attack Challenge Mode saat insiden), dan pasang **Spending Cap** agar biaya tetap terkendali.
+3. Pastikan database memakai connection pooler (PgBouncer/Neon pooler) dan pantau `Runtime Logs` untuk pesan `database busy`/`temporarily_unavailable`.
+
+### Uji beban sebelum produksi
+
+Gunakan tool ringan berbasis Node.js bawaan ini untuk mengukur latensi lokal atau deployment Preview tanpa dependency tambahan:
+
+```bash
+npm run build
+npm run preview
+# pada terminal lain:
+npm run load-test -- --url http://127.0.0.1:4321 --scenario mixed
+```
+
+Scenario `pages` hanya menguji `/`, `/tv`, `/movie`, `/short`; `api` menguji list drama dan search; `mixed` menguji semuanya. Opsi bisa diatur lewat `--duration`, `--concurrency`, `--delay-ms`, dan `--timeout-ms`. Tool menampilkan throughput, p50/p95/p99, status HTTP, ukuran respons, serta header cache.
+
+Untuk Vercel Preview milik sendiri, tambahkan `--allow-remote` dan gunakan URL HTTPS Preview. Target remote dibatasi maksimal 10 koneksi paralel dan 30 detik. **Jangan jalankan load test ke Production atau layanan/database yang tidak Anda miliki izinnya**; untuk uji skala tinggi gunakan staging terpisah dengan data dan batas biaya yang dipantau. Uji lokal tidak dapat memvalidasi perilaku edge CDN maupun autoscaling Vercel.
+
+Checklist hasil:
+
+1. Scenario `mixed` selesai tanpa network error atau HTTP 5xx.
+2. Scenario `api` boleh menghasilkan HTTP 429 ketika kuota limiter terlampaui; pastikan respons membawa `Retry-After`, bukan error database.
+3. Di Vercel Preview, ulangi URL API yang sama dan cek `x-vercel-cache`/response headers serta Function Logs untuk memastikan request cache tidak memicu 5xx.
+4. Sebelum promosi ke Production, cocokkan latensi dan jumlah koneksi database dengan kapasitas paket Vercel/database yang dipakai.
 
 Setelah schema Prisma berubah, jalankan `npx prisma7 db push` lalu `npx prisma7 generate` sebelum deploy.
 

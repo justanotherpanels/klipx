@@ -434,6 +434,7 @@ export const zh: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': '退出登录',
   'mw.csrfOrigin': '请求被拒绝：来源无效。',
   'mw.csrfCrossSite': '请求被拒绝：不允许跨站请求。',
+  'mw.overloaded': '服务器繁忙，请稍后再试。',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

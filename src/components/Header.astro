@@ -10,11 +10,12 @@ const t = useTranslator(locale);
 
 <header
   class="fixed left-1/2 top-0 z-40 flex h-14 w-full max-w-[440px] -translate-x-1/2 items-center justify-between border-b border-white/[0.06] bg-surface-900/85 px-4 backdrop-blur-xl"
+  transition:name="site-header"
   aria-label={t('header.aria')}
 >
   <a
-    href="#home"
-    data-goto-tab="home"
+    href="/"
+    data-astro-prefetch="viewport"
     class="pressable flex items-center gap-2 rounded-xl"
     aria-label={t('header.homeAria')}
   >
@@ -42,6 +43,7 @@ const t = useTranslator(locale);
 
     <a
       href="/user/my-account"
+      data-astro-reload
       class="pressable ms-1 block h-8 w-8 rounded-full bg-gradient-to-br from-brand-light/80 via-white/25 to-transparent p-[1.5px]"
       aria-label={t('header.accountAria')}
     >

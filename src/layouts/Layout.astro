@@ -1,6 +1,7 @@
 ---
 import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
+import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
 import { LOCALE_META, type Locale } from '../i18n/config';
 import { getClientPayload, useTranslator } from '../i18n/server';
@@ -8,12 +9,36 @@ import { getClientPayload, useTranslator } from '../i18n/server';
 interface Props {
   title?: string;
   description?: string;
+  /** Enable SPA-style view transitions + prefetching for this page. */
+  transitions?: boolean;
 }
 
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const meta = LOCALE_META[locale];
 const t = useTranslator(locale);
-const payload = getClientPayload(locale);
+const fullPayload = getClientPayload(locale);
+// Only send messages that are actually consumed by client-side scripts on the
+// shared public layout. Server-rendered text does not need a JSON duplicate, and
+// keeping this payload tiny cuts tens of KB from every HTML response.
+const clientMessageKeys = [
+  'common.noPoster',
+  'short.episodesCount',
+  'search.hint',
+  'search.searching',
+  'search.empty',
+  'search.error',
+  'media.movie',
+  'media.series',
+  'media.shortDrama',
+  'kind.live',
+] as const;
+const payload = {
+  locale: fullPayload.locale,
+  dir: fullPayload.dir,
+  messages: Object.fromEntries(
+    clientMessageKeys.map((key) => [key, fullPayload.messages[key] ?? key]),
+  ),
+};
 const canonicalUrl = new URL(
   `${Astro.url.pathname}${Astro.url.search}`,
   Astro.site ?? Astro.url.origin,
@@ -34,6 +59,7 @@ const structuredData = {
 const {
   title = t('meta.title'),
   description = t('meta.description'),
+  transitions = true,
 } = Astro.props;
 ---
 
@@ -62,6 +88,8 @@ const {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="preconnect" href="https://res.cloudinary.com" />
+    {transitions && <ClientRouter />}
     <title>{title}</title>
     <script is:inline define:vars={{ payload }}>
       window.__KLIPX_I18N__ = payload;
@@ -75,32 +103,48 @@ const {
     </script>
   </head>
   <body>
-    <div
-      id="page-skeleton"
-      hidden
-      class="pointer-events-none fixed inset-0 z-30 mx-auto w-full max-w-[440px] bg-surface-900/95 px-4 pt-18 pb-24 backdrop-blur-sm"
-      aria-hidden="true"
-    >
-      <div class="grid grid-cols-3 gap-2.5">
-        {Array.from({ length: 9 }).map(() => (
-          <div class="aspect-[3/4] animate-pulse rounded-xl bg-white/10" />
-        ))}
+    {transitions && (
+      <div
+        id="page-skeleton"
+        hidden
+        class="pointer-events-none fixed inset-0 z-30 mx-auto w-full max-w-[440px] bg-surface-900/95 px-4 pt-18 pb-24 backdrop-blur-sm"
+        aria-hidden="true"
+      >
+        <div class="grid grid-cols-3 gap-2.5">
+          {Array.from({ length: 9 }).map(() => (
+            <div class="aspect-[3/4] animate-pulse rounded-xl bg-white/10" />
+          ))}
+        </div>
       </div>
-    </div>
+    )}
     <slot />
     <Analytics />
     <SpeedInsights />
-    <script is:inline>
-      document.addEventListener('astro:before-preparation', () => {
-        document.getElementById('page-skeleton')?.removeAttribute('hidden');
-      });
-      document.addEventListener('astro:after-swap', () => {
-        document.getElementById('page-skeleton')?.setAttribute('hidden', '');
-        if (window.__KLIPX_I18N__) {
-          document.documentElement.lang = window.__KLIPX_I18N__.locale;
-        }
-      });
-    </script>
+    {transitions && (
+      <script is:inline>
+        (function () {
+          var skeletonTimer = 0;
+          function clearSkeletonTimer() {
+            if (skeletonTimer) {
+              window.clearTimeout(skeletonTimer);
+              skeletonTimer = 0;
+            }
+          }
+          document.addEventListener('astro:before-preparation', function () {
+            clearSkeletonTimer();
+            // Prefetched transitions usually finish instantly; only reveal the
+            // skeleton when the request takes long enough to notice.
+            skeletonTimer = window.setTimeout(function () {
+              document.getElementById('page-skeleton')?.removeAttribute('hidden');
+            }, 140);
+          });
+          document.addEventListener('astro:after-swap', function () {
+            clearSkeletonTimer();
+            document.getElementById('page-skeleton')?.setAttribute('hidden', '');
+          });
+        })();
+      </script>
+    )}
   </body>
 </html>
 

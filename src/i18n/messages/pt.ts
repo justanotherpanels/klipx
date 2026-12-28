@@ -435,6 +435,7 @@ export const pt: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'Terminar sessão',
   'mw.csrfOrigin': 'Pedido rejeitado: origem inválida.',
   'mw.csrfCrossSite': 'Pedido rejeitado: não são permitidos pedidos entre sites.',
+  'mw.overloaded': 'O servidor está ocupado. Tente novamente em instantes.',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

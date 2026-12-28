@@ -4,12 +4,16 @@ import Header from '../components/Header.astro';
 import TvView from '../components/TvView.astro';
 import BottomNav from '../components/BottomNav.astro';
 import SearchOverlay from '../components/SearchOverlay.astro';
-import Toast from '../components/Toast.astro';
+import { getTvData } from '../lib/catalog-data';
+import { setPageCache } from '../lib/page-cache';
 import { useTranslator } from '../i18n/server';
 import type { Locale } from '../i18n/config';
 
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
+
+setPageCache(Astro.response.headers);
+const { categories, channels } = await getTvData();
 ---
 
 <Layout title={t('meta.tvTitle')}>
@@ -19,19 +23,9 @@ const t = useTranslator(locale);
   >
     <Header />
     <main id="main-content" class="flex-1 pt-14">
-      <TvView />
+      <TvView categories={categories} channels={channels} />
     </main>
     <BottomNav />
     <SearchOverlay />
-    <Toast />
   </div>
 </Layout>
-
-<script is:inline>
-  function showTvPanel() {
-    document.querySelector('[data-tab-panel="tv"]')?.removeAttribute('hidden');
-  }
-
-  showTvPanel();
-  document.addEventListener('astro:page-load', showTvPanel);
-</script>

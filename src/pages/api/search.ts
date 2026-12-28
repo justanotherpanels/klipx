@@ -1,63 +1,100 @@
 import type { APIRoute } from 'astro';
 import { prisma } from '../../lib/prisma';
-import { getLocale } from '../../i18n/server';
-import { t } from '../../i18n/translate';
-import { consumeRateLimit } from '../../lib/rate-limit';
+import { cachedQuery } from '../../lib/catalog-cache';
+import { consumeMemoryRateLimit } from '../../lib/memory-rate-limit';
+import { isTransientDbError } from '../../lib/overload';
+import { setPublicApiCache } from '../../lib/page-cache';
 
-export const GET: APIRoute = async ({ url, locals, clientAddress }) => {
-  const locale = getLocale({ locals });
+interface SearchItem {
+  title: string;
+  kind: 'shortDrama' | 'movie' | 'series' | 'live';
+  cover: string | null;
+  href: string;
+}
+
+function json(data: unknown, status: number, headers: HeadersInit = {}): Response {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      ...headers,
+    },
+  });
+}
+
+export const GET: APIRoute = async ({ url, clientAddress }) => {
   const q = (url.searchParams.get('q') ?? '').trim();
-  if (q.length > 100) return new Response(JSON.stringify({ error: 'query_too_long' }), { status: 400 });
-  const rate = await consumeRateLimit('search', clientAddress || 'unknown', 60, 60);
-  if (!rate.allowed) return new Response(JSON.stringify({ error: rate.unavailable ? 'temporarily_unavailable' : 'rate_limited' }), { status: rate.unavailable ? 503 : 429, headers: { 'Retry-After': String(rate.retryAfter), 'Cache-Control': 'no-store' } });
-  if (!q) {
-    return new Response(JSON.stringify({ results: [] }), {
-      status: 200,
-      headers: { 'Content-Type': 'application/json' },
+  if (q.length > 100) {
+    return json({ error: 'query_too_long' }, 400, { 'Cache-Control': 'no-store' });
+  }
+
+  const rate = consumeMemoryRateLimit('search', clientAddress || 'unknown', 60, 60);
+  if (!rate.allowed) {
+    return json({ error: 'rate_limited' }, 429, {
+      'Retry-After': String(rate.retryAfter),
+      'Cache-Control': 'no-store',
     });
   }
 
-  const [dramas, films, channels] = await Promise.all([
-    prisma.short_drama.findMany({
-      where: { title: { contains: q, mode: 'insensitive' } },
-      take: 6,
-      select: { uuid: true, title: true, cover_url: true },
-    }),
-    prisma.film.findMany({
-      where: { name: { contains: q, mode: 'insensitive' } },
-      take: 6,
-      select: { slug: true, name: true, cover: true, type: true },
-    }),
-    prisma.live_tv.findMany({
-      where: { name: { contains: q, mode: 'insensitive' } },
-      take: 6,
-      select: { slug: true, name: true, cover: true },
-    }),
-  ]);
+  if (!q) {
+    const headers = new Headers();
+    setPublicApiCache(headers, 60, 60);
+    return json({ results: [] }, 200, Object.fromEntries(headers));
+  }
 
-  const results = [
-    ...dramas.map((d) => ({
-      title: d.title,
-      category: t(locale, 'media.shortDrama'),
-      cover: d.cover_url,
-      href: `/short/play?drama=${d.uuid}`,
-    })),
-    ...films.map((f) => ({
-      title: f.name,
-      category: f.type === 'Series' ? t(locale, 'media.series') : t(locale, 'media.movie'),
-      cover: f.cover,
-      href: f.type === 'Series' ? `/series/play?slug=${f.slug}` : `/movie/play?slug=${f.slug}`,
-    })),
-    ...channels.map((c) => ({
-      title: c.name,
-      category: t(locale, 'kind.live'),
-      cover: c.cover,
-      href: `/tv/play?slug=${c.slug}`,
-    })),
-  ];
+  try {
+    const results = await cachedQuery<SearchItem[]>(`search:${q.toLowerCase()}`, 30_000, async () => {
+      const [dramas, films, channels] = await Promise.all([
+        prisma.short_drama.findMany({
+          where: { title: { contains: q, mode: 'insensitive' } },
+          take: 6,
+          select: { uuid: true, title: true, cover_url: true },
+        }),
+        prisma.film.findMany({
+          where: { name: { contains: q, mode: 'insensitive' } },
+          take: 6,
+          select: { slug: true, name: true, cover: true, type: true },
+        }),
+        prisma.live_tv.findMany({
+          where: { name: { contains: q, mode: 'insensitive' } },
+          take: 6,
+          select: { slug: true, name: true, cover: true },
+        }),
+      ]);
 
-  return new Response(JSON.stringify({ results }), {
-    status: 200,
-    headers: { 'Content-Type': 'application/json' },
-  });
+      return [
+        ...dramas.map((drama) => ({
+          title: drama.title,
+          kind: 'shortDrama' as const,
+          cover: drama.cover_url,
+          href: `/short/play?drama=${drama.uuid}`,
+        })),
+        ...films.map((film) => ({
+          title: film.name,
+          kind: film.type === 'Series' ? ('series' as const) : ('movie' as const),
+          cover: film.cover,
+          href: film.type === 'Series' ? `/series/play?slug=${film.slug}` : `/movie/play?slug=${film.slug}`,
+        })),
+        ...channels.map((channel) => ({
+          title: channel.name,
+          kind: 'live' as const,
+          cover: channel.cover,
+          href: `/tv/play?slug=${channel.slug}`,
+        })),
+      ];
+    });
+
+    const headers = new Headers();
+    setPublicApiCache(headers, 30, 60);
+    return json({ results }, 200, Object.fromEntries(headers));
+  } catch (error) {
+    if (isTransientDbError(error)) {
+      return json({ error: 'temporarily_unavailable' }, 503, {
+        'Retry-After': '2',
+        'Cache-Control': 'no-store',
+      });
+    }
+    console.error('[api/search]', error);
+    return json({ error: 'server_error' }, 500, { 'Cache-Control': 'no-store' });
+  }
 };

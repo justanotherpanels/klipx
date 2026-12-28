@@ -11,6 +11,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "load-test": "node scripts/load-test.mjs",
     "create-admin": "node scripts/create-admin.mjs"
   },
   "dependencies": {
@@ -24,6 +25,7 @@
     "@vercel/speed-insights": "^2.1.1",
     "astro": "^7.5.3",
     "pg": "^8.23.1",
+    "redis": "^6.4.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {

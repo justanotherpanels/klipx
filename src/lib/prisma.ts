@@ -1,11 +1,12 @@
 import { PrismaClient, type PrismaClient as PrismaClientType } from '../generated/prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
+import { withDbSlot } from './overload';
 
 const ENV_KEYS = [
-  'DATABASE_URL',
+  'DATABASE_URL_POOLED',
   'POSTGRES_URL',
   'PRISMA_DATABASE_URL',
-  'DATABASE_URL_POOLED',
+  'DATABASE_URL',
 ] as const;
 
 type EnvSource = Record<string, string | undefined>;
@@ -31,15 +32,68 @@ function resolveConnectionString(): string | undefined {
   return undefined;
 }
 
+function readIntEnv(name: string, fallback: number, min: number, max: number): number {
+  const raw = process.env[name];
+  if (!raw) return fallback;
+  const parsed = Number(raw);
+  if (!Number.isFinite(parsed)) return fallback;
+  return Math.min(max, Math.max(min, Math.trunc(parsed)));
+}
+
+function isServerlessRuntime(): boolean {
+  return Boolean(process.env.VERCEL) || Boolean(process.env.AWS_LAMBDA_FUNCTION_NAME);
+}
+
 function createPrismaClient(): PrismaClientType {
   const connectionString = resolveConnectionString();
   if (!connectionString) {
     throw new Error(
-      'DATABASE_URL belum diatur. Tambahkan environment variable DATABASE_URL (di Vercel: Project Settings → Environment Variables untuk Production, lalu redeploy; atau POSTGRES_URL / PRISMA_DATABASE_URL).',
+      'DATABASE_URL belum diatur. Tambahkan environment variable DATABASE_URL (di Vercel: Project Settings → Environment Variables untuk Production, lalu redeploy; atau POSTGRES_URL / PRISMA_DATABASE_URL / DATABASE_URL_POOLED).',
     );
   }
-  const adapter = new PrismaPg({ connectionString });
-  return new PrismaClient({ adapter });
+
+  const serverless = isServerlessRuntime();
+  const poolMax = readIntEnv('DB_POOL_MAX', serverless ? 3 : 10, 1, 50);
+  const connectionTimeoutMillis = readIntEnv('DB_CONNECT_TIMEOUT_MS', 5_000, 500, 30_000);
+  const idleTimeoutMillis = readIntEnv('DB_IDLE_TIMEOUT_MS', serverless ? 10_000 : 30_000, 1_000, 120_000);
+  const queryTimeoutMs = readIntEnv('DB_QUERY_TIMEOUT_MS', 8_000, 1_000, 60_000);
+
+  const adapter = new PrismaPg(
+    {
+      connectionString,
+      max: poolMax,
+      min: 0,
+      idleTimeoutMillis,
+      connectionTimeoutMillis,
+      allowExitOnIdle: serverless,
+      maxLifetimeSeconds: 300,
+      // query_timeout adalah timeout sisi klien pg (kompatibel dengan pooler
+      // seperti Prisma Postgres/PgBouncer); hindari parameter startup yang ditolak pooler.
+      query_timeout: queryTimeoutMs,
+      application_name: 'klipx',
+    },
+    {
+      onPoolError(error) {
+        console.error('[db] pool error:', error.message);
+      },
+      onConnectionError(error) {
+        console.error('[db] connection error:', error.message);
+      },
+    },
+  );
+
+  const base = new PrismaClient({ adapter });
+  // Setiap operasi Prisma melewati antrean/limit per instance + circuit breaker
+  // agar lonjakan traffic tidak membanjiri PostgreSQL dengan koneksi baru.
+  const client = base.$extends({
+    query: {
+      $allOperations({ args, query }) {
+        return withDbSlot(() => query(args));
+      },
+    },
+  });
+
+  return client as unknown as PrismaClientType;
 }
 
 const globalForPrisma = globalThis as unknown as {

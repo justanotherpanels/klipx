@@ -4,12 +4,19 @@ import Header from '../components/Header.astro';
 import ShortView from '../components/ShortView.astro';
 import BottomNav from '../components/BottomNav.astro';
 import SearchOverlay from '../components/SearchOverlay.astro';
-import Toast from '../components/Toast.astro';
+import { getShortPageData } from '../lib/catalog-data';
+import { setPageCache } from '../lib/page-cache';
 import { useTranslator } from '../i18n/server';
 import type { Locale } from '../i18n/config';
 
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
+
+setPageCache(Astro.response.headers);
+const data = await getShortPageData(
+  Astro.url.searchParams.get('tab'),
+  Astro.url.searchParams.get('cat'),
+);
 ---
 
 <Layout title={t('meta.shortTitle')}>
@@ -19,19 +26,9 @@ const t = useTranslator(locale);
   >
     <Header />
     <main id="main-content" class="flex-1 pt-14">
-      <ShortView />
+      <ShortView data={data} />
     </main>
     <BottomNav />
     <SearchOverlay />
-    <Toast />
   </div>
 </Layout>
-
-<script is:inline>
-  function showShortPanel() {
-    document.querySelector('[data-tab-panel="short"]')?.removeAttribute('hidden');
-  }
-
-  showShortPanel();
-  document.addEventListener('astro:page-load', showShortPanel);
-</script>

@@ -17,7 +17,7 @@ import {
   setSessionCookie,
   verifyPassword,
 } from '../../lib/auth';
-import { clearRateLimit, consumeRateLimit } from '../../lib/rate-limit';
+import { clearRateLimit, consumeRateLimitGuarded } from '../../lib/rate-limit';
 
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
@@ -48,17 +48,18 @@ if (Astro.request.method === 'POST') {
   }
 
   const throttleIdentity = `${ip}|${email}`;
-  const throttle = await consumeRateLimit('login', throttleIdentity, 8, 600);
-  const ipThrottle = await consumeRateLimit('login-ip', ip, 40, 600);
+  const throttle = await consumeRateLimitGuarded('login', throttleIdentity, 8, 600);
+  const ipThrottle = await consumeRateLimitGuarded('login-ip', ip, 40, 600);
+  const blocked = !throttle.allowed ? throttle : !ipThrottle.allowed ? ipThrottle : null;
 
   if (!email || !password) {
     errorMsg = t('auth.error.loginRequired');
   } else if (!EMAIL_PATTERN.test(email) || email.length > 254) {
     errorMsg = t('auth.error.loginInvalid');
-  } else if (!throttle.allowed || !ipThrottle.allowed) {
-    errorMsg = throttle.unavailable || ipThrottle.unavailable
+  } else if (blocked) {
+    errorMsg = blocked.unavailable
       ? t('auth.error.server')
-      : t('auth.error.throttled', { minutes: Math.max(1, Math.ceil(throttle.retryAfter / 60)) });
+      : t('auth.error.throttled', { minutes: Math.max(1, Math.ceil(blocked.retryAfter / 60)) });
   } else {
     try {
       const user = await prisma.user.findUnique({ where: { email } });

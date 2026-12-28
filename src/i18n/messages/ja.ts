@@ -435,6 +435,7 @@ export const ja: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'ログアウト',
   'mw.csrfOrigin': 'リクエストが拒否されました：無効なオリジンです。',
   'mw.csrfCrossSite': 'リクエストが拒否されました：クロスサイトリクエストは許可されていません。',
+  'mw.overloaded': 'サーバーが混雑しています。しばらくしてからもう一度お試しください。',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

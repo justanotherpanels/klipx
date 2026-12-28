@@ -26,6 +26,7 @@ const navItems: Array<{ id: TabId; label: string; icon: IconName; href: string }
 
 <nav
   class="bottom-nav fixed bottom-0 left-1/2 z-50 flex w-full max-w-[440px] -translate-x-1/2 flex-col border-t border-white/[0.07] bg-surface-900/95 px-2 backdrop-blur-xl"
+  transition:name="bottom-nav"
   aria-label={t('nav.aria')}
 >
   <div class="flex flex-1 items-center justify-around gap-0.5">
@@ -36,6 +37,7 @@ const navItems: Array<{ id: TabId; label: string; icon: IconName; href: string }
         return (
           <a
             href={item.href}
+            data-astro-prefetch="viewport"
             class:list={['nav-btn', { 'is-active': isActive }]}
             aria-label={t('nav.openAria', { label: item.label })}
             aria-current={isActive ? 'page' : undefined}

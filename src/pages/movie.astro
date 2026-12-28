@@ -4,12 +4,16 @@ import Header from '../components/Header.astro';
 import MovieView from '../components/MovieView.astro';
 import BottomNav from '../components/BottomNav.astro';
 import SearchOverlay from '../components/SearchOverlay.astro';
-import Toast from '../components/Toast.astro';
+import { getMovieData } from '../lib/catalog-data';
+import { setPageCache } from '../lib/page-cache';
 import { useTranslator } from '../i18n/server';
 import type { Locale } from '../i18n/config';
 
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
+
+setPageCache(Astro.response.headers);
+const films = await getMovieData();
 ---
 
 <Layout title={t('meta.movieTitle')}>
@@ -19,19 +23,9 @@ const t = useTranslator(locale);
   >
     <Header />
     <main id="main-content" class="flex-1 pt-14">
-      <MovieView />
+      <MovieView films={films} />
     </main>
     <BottomNav />
     <SearchOverlay />
-    <Toast />
   </div>
 </Layout>
-
-<script is:inline>
-  function showMoviePanel() {
-    document.querySelector('[data-tab-panel="movie"]')?.removeAttribute('hidden');
-  }
-
-  showMoviePanel();
-  document.addEventListener('astro:page-load', showMoviePanel);
-</script>

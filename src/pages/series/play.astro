@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import AdPlacements from '../../components/AdPlacements.astro';
 import AdModal from '../../components/AdModal.astro';
 import { prisma } from '../../lib/prisma';
+import { cachedQuery } from '../../lib/catalog-cache';
 import { getLocale, useTranslator } from '../../i18n/server';
 
 const locale = getLocale(Astro);
@@ -11,26 +12,28 @@ const t = useTranslator(locale);
 const slug = Astro.url.searchParams.get('slug') ?? '';
 const epParam = Number(Astro.url.searchParams.get('ep') ?? 0);
 
-const film = slug
-  ? await prisma.film.findUnique({
-      where: { slug },
-      include: {
-        genre: { select: { name: true } },
-        genres: { select: { name: true } },
-        country: { select: { name: true } },
-        series_streams: { orderBy: { episode: 'asc' } },
-      },
-    })
-  : await prisma.film.findFirst({
-      where: { type: 'Series' },
-      orderBy: { create_at: 'desc' },
-      include: {
-        genre: { select: { name: true } },
-        genres: { select: { name: true } },
-        country: { select: { name: true } },
-        series_streams: { orderBy: { episode: 'asc' } },
-      },
-    });
+const film = await cachedQuery(`series:play:${slug || 'first'}`, 30_000, () =>
+  slug
+    ? prisma.film.findUnique({
+        where: { slug },
+        include: {
+          genre: { select: { name: true } },
+          genres: { select: { name: true } },
+          country: { select: { name: true } },
+          series_streams: { orderBy: { episode: 'asc' } },
+        },
+      })
+    : prisma.film.findFirst({
+        where: { type: 'Series' },
+        orderBy: { create_at: 'desc' },
+        include: {
+          genre: { select: { name: true } },
+          genres: { select: { name: true } },
+          country: { select: { name: true } },
+          series_streams: { orderBy: { episode: 'asc' } },
+        },
+      }),
+);
 
 const episodes = film?.series_streams ?? [];
 const activeEp =
@@ -43,7 +46,7 @@ const genreLabel = film
   : '';
 ---
 
-<Layout title={film ? `${film.name} — ${t('media.series')}` : t('media.series')}>
+<Layout transitions={false} title={film ? `${film.name} — ${t('media.series')}` : t('media.series')}>
   <div class="relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <a

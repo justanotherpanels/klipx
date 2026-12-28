@@ -435,6 +435,7 @@ export const nl: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'Uitloggen',
   'mw.csrfOrigin': 'Verzoek afgewezen: ongeldige origin.',
   'mw.csrfCrossSite': 'Verzoek afgewezen: cross-site verzoeken zijn niet toegestaan.',
+  'mw.overloaded': 'De server is druk. Probeer het over een ogenblik opnieuw.',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

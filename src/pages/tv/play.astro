@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import AdPlacements from '../../components/AdPlacements.astro';
 import AdModal from '../../components/AdModal.astro';
 import { prisma } from '../../lib/prisma';
+import { cachedQuery } from '../../lib/catalog-cache';
 import { getLocale, useTranslator } from '../../i18n/server';
 
 const locale = getLocale(Astro);
@@ -10,39 +11,43 @@ const t = useTranslator(locale);
 
 const slug = Astro.url.searchParams.get('slug') ?? '';
 
-const channel = slug
-  ? await prisma.live_tv.findUnique({
-      where: { slug },
-      include: {
-        category_tv: { select: { id: true, name: true } },
-        country: { select: { name: true } },
-      },
-    })
-  : await prisma.live_tv.findFirst({
-      orderBy: { id: 'desc' },
-      include: {
-        category_tv: { select: { id: true, name: true } },
-        country: { select: { name: true } },
-      },
-    });
+const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first'}`, 30_000, async () => {
+  const channel = slug
+    ? await prisma.live_tv.findUnique({
+        where: { slug },
+        include: {
+          category_tv: { select: { id: true, name: true } },
+          country: { select: { name: true } },
+        },
+      })
+    : await prisma.live_tv.findFirst({
+        orderBy: { id: 'desc' },
+        include: {
+          category_tv: { select: { id: true, name: true } },
+          country: { select: { name: true } },
+        },
+      });
 
-const similarChannels = channel
-  ? await prisma.live_tv.findMany({
-      where: {
-        id_category_tv: channel.id_category_tv,
-        id: { not: channel.id },
-      },
-      orderBy: { id: 'desc' },
-      take: 6,
-      include: {
-        category_tv: { select: { name: true } },
-        country: { select: { name: true } },
-      },
-    })
-  : [];
+  const similarChannels = channel
+    ? await prisma.live_tv.findMany({
+        where: {
+          id_category_tv: channel.id_category_tv,
+          id: { not: channel.id },
+        },
+        orderBy: { id: 'desc' },
+        take: 6,
+        include: {
+          category_tv: { select: { name: true } },
+          country: { select: { name: true } },
+        },
+      })
+    : [];
+
+  return { channel, similarChannels };
+});
 ---
 
-<Layout title={channel ? `${channel.name} — ${t('common.liveTv')}` : t('common.liveTv')}>
+<Layout transitions={false} title={channel ? `${channel.name} — ${t('common.liveTv')}` : t('common.liveTv')}>
   <div class="relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <a

@@ -2,20 +2,15 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import HomeView from '../components/HomeView.astro';
-import TvView from '../components/TvView.astro';
-import ShortView from '../components/ShortView.astro';
-import MovieView from '../components/MovieView.astro';
-import MusicView from '../components/MusicView.astro';
 import BottomNav from '../components/BottomNav.astro';
-import MiniPlayer from '../components/MiniPlayer.astro';
-import PlayerModal from '../components/PlayerModal.astro';
 import SearchOverlay from '../components/SearchOverlay.astro';
-import NotificationsSheet from '../components/NotificationsSheet.astro';
-import ProfileSheet from '../components/ProfileSheet.astro';
-import CommentsSheet from '../components/CommentsSheet.astro';
-import Toast from '../components/Toast.astro';
 import AdPlacements from '../components/AdPlacements.astro';
 import HeroSlider from '../components/HeroSlider.astro';
+import { getHomeData } from '../lib/catalog-data';
+import { setPageCache } from '../lib/page-cache';
+
+setPageCache(Astro.response.headers);
+const homeData = await getHomeData();
 ---
 
 <Layout>
@@ -26,12 +21,12 @@ import HeroSlider from '../components/HeroSlider.astro';
     <Header />
 
     <main id="main-content" class="flex-1 pt-14">
-      <HeroSlider />
-      <HomeView />
-      <TvView />
-      <ShortView />
-      <MovieView />
-      <MusicView />
+      <HeroSlider films={homeData.heroFilms} channel={homeData.featureChannel} />
+      <HomeView
+        shortDramas={homeData.latestShorts}
+        films={homeData.latestFilms}
+        channels={homeData.channels}
+      />
     </main>
 
     <div class="px-4 pb-20">
@@ -39,19 +34,6 @@ import HeroSlider from '../components/HeroSlider.astro';
     </div>
 
     <BottomNav />
-    <MiniPlayer />
-
-    <PlayerModal />
     <SearchOverlay />
-    <NotificationsSheet />
-    <ProfileSheet />
-    <CommentsSheet />
-    <Toast />
   </div>
 </Layout>
-
-<script>
-  import { initApp } from '../scripts/app';
-
-  initApp();
-</script>

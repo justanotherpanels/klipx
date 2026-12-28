@@ -9,6 +9,7 @@ import {
 } from './lib/auth';
 import { LOCALE_COOKIE, LOCALE_META, resolveLocale, type Locale } from './i18n/config';
 import { t } from './i18n/translate';
+import { acquireRequestSlot, isTransientDbError } from './lib/overload';
 
 function escapeHtml(value: string): string {
   return value
@@ -188,6 +189,59 @@ function forbiddenResponse(user: SessionUser, nextPath: string, locale: Locale):
   });
 }
 
+function overloadedResponse(pathname: string, locale: Locale, secure: boolean): Response {
+  const message = t(locale, 'mw.overloaded');
+  const headers: Record<string, string> = {
+    'Cache-Control': 'no-store',
+    'Retry-After': '2',
+  };
+
+  if (pathname.startsWith('/api/')) {
+    headers['Content-Type'] = 'application/json; charset=utf-8';
+    return applySecurityHeaders(
+      new Response(JSON.stringify({ error: 'temporarily_unavailable', message }), {
+        status: 503,
+        headers,
+      }),
+      secure,
+    );
+  }
+
+  const meta = LOCALE_META[locale];
+  headers['Content-Type'] = 'text/html; charset=utf-8';
+  const html = `<!doctype html>
+<html lang="${meta.htmlLang}" dir="${meta.dir}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>503 · ${escapeHtml(message)}</title>
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #050506; color: #f4f4f5; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { min-height: 100dvh; display: grid; place-items: center; padding: 24px; }
+    main { max-width: 380px; padding: 28px 24px; text-align: center; border: 1px solid rgba(255,255,255,.08); border-radius: 20px; background: rgba(18,18,21,.9); }
+    h1 { margin: 0 0 10px; font-size: 22px; }
+    p { margin: 0; color: #a1a1aa; line-height: 1.6; font-size: 14px; }
+    a { display: inline-block; margin-top: 18px; color: #ff8a91; text-decoration: none; font-weight: 600; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>503 · ${escapeHtml(message)}</h1>
+    <p>${escapeHtml(message)}</p>
+    <a href="/">KlipX</a>
+  </main>
+</body>
+</html>`;
+  return applySecurityHeaders(
+    new Response(html, {
+      status: 503,
+      headers,
+    }),
+    secure,
+  );
+}
+
 export const onRequest = defineMiddleware(async (context, next) => {
   const { cookies, url, request, locals } = context;
   const pathname = url.pathname;
@@ -197,67 +251,108 @@ export const onRequest = defineMiddleware(async (context, next) => {
   const locale = resolveLocale(cookies.get(LOCALE_COOKIE)?.value);
   locals.locale = locale;
 
-  // 1. Muat user dari cookie session (token mentah -> hash -> database).
-  let user: SessionUser | null = null;
-  const token = cookies.get(SESSION_COOKIE)?.value;
-  if (token) {
-    user = await getSessionUser(token);
-    if (!user) {
-      // Cookie kedaluwarsa / tidak dikenal: bersihkan agar tidak dikirim terus-menerus.
-      cookies.delete(SESSION_COOKIE, { path: '/' });
-    }
+  // Batasi request bersamaan per instance agar lonjakan traffic tidak
+  // menghabiskan memori/event loop; kelebihan langsung dijawab 503.
+  const releaseRequestSlot = acquireRequestSlot();
+  if (!releaseRequestSlot) {
+    return overloadedResponse(pathname, locale, secureRequest);
   }
-  locals.user = user;
 
-  const adminRoute = isAdminPath(pathname);
+  try {
+    const adminRoute = isAdminPath(pathname);
 
-  // 2. Proteksi CSRF: setiap request non-GET harus berasal dari host yang sama.
-  //    Dicek terhadap header Host / X-Forwarded-Host (bukan url.host) agar tetap benar
-  //    saat aplikasi diakses lewat domain, reverse proxy, atau IP lokal.
-  if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
-    const forwardedHost = request.headers.get('x-forwarded-host')?.split(',')[0]?.trim().toLowerCase();
-    const requestHost = forwardedHost || request.headers.get('host')?.trim().toLowerCase() || url.host.toLowerCase();
+    // 1. Muat user dari cookie session (token mentah -> hash -> database).
+    // Halaman katalog publik tidak memakai data user, jadi lewati query session
+    // agar request pertama (juga saat prefetch) tidak menunggu database.
+    // Endpoint view tidak butuh user, jadi jangan ikut query session.
+    const needsSession =
+      adminRoute ||
+      pathname === '/auth/login' ||
+      pathname === '/auth/register' ||
+      pathname === '/short/play' ||
+      pathname === '/user' ||
+      pathname.startsWith('/user/') ||
+      (pathname.startsWith('/api/short-dramas/') && pathname.endsWith('/save'));
 
-    const origin = request.headers.get('origin');
-    if (origin) {
-      let originHost: string | null = null;
-      try {
-        originHost = new URL(origin).host.toLowerCase();
-      } catch {
-        originHost = null;
+    let user: SessionUser | null = null;
+    if (needsSession) {
+      const token = cookies.get(SESSION_COOKIE)?.value;
+      if (token) {
+        try {
+          user = await getSessionUser(token);
+        } catch (error) {
+          if (isTransientDbError(error)) {
+            console.error('[middleware] session database busy:', error instanceof Error ? error.message : error);
+            return overloadedResponse(pathname, locale, secureRequest);
+          }
+          throw error;
+        }
+        if (!user) {
+          // Cookie kedaluwarsa / tidak dikenal: bersihkan agar tidak dikirim terus-menerus.
+          cookies.delete(SESSION_COOKIE, { path: '/' });
+        }
       }
-      if (originHost !== requestHost) {
-        return applySecurityHeaders(new Response(t(locale, 'mw.csrfOrigin'), {
+    }
+    locals.user = user;
+
+    // 2. Proteksi CSRF: setiap request non-GET harus berasal dari host yang sama.
+    //    Dicek terhadap header Host / X-Forwarded-Host (bukan url.host) agar tetap benar
+    //    saat aplikasi diakses lewat domain, reverse proxy, atau IP lokal.
+    if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
+      const forwardedHost = request.headers.get('x-forwarded-host')?.split(',')[0]?.trim().toLowerCase();
+      const requestHost = forwardedHost || request.headers.get('host')?.trim().toLowerCase() || url.host.toLowerCase();
+
+      const origin = request.headers.get('origin');
+      if (origin) {
+        let originHost: string | null = null;
+        try {
+          originHost = new URL(origin).host.toLowerCase();
+        } catch {
+          originHost = null;
+        }
+        if (originHost !== requestHost) {
+          return applySecurityHeaders(new Response(t(locale, 'mw.csrfOrigin'), {
+            status: 403,
+            headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
+          }), secureRequest);
+        }
+      }
+
+      const fetchSite = request.headers.get('sec-fetch-site');
+      if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
+        return applySecurityHeaders(new Response(t(locale, 'mw.csrfCrossSite'), {
           status: 403,
           headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
         }), secureRequest);
       }
     }
 
-    const fetchSite = request.headers.get('sec-fetch-site');
-    if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
-      return applySecurityHeaders(new Response(t(locale, 'mw.csrfCrossSite'), {
-        status: 403,
-        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
-      }), secureRequest);
+    // 3. Semua halaman /admin dan /admin/* wajib session login dengan level Admin.
+    if (adminRoute) {
+      if (!user) {
+        const nextUrl = encodeURIComponent(pathname + url.search);
+        return applySecurityHeaders(context.redirect(`/auth/login?next=${nextUrl}`, 303), secureRequest);
+      }
+      if (!isAdmin(user)) {
+        return applySecurityHeaders(forbiddenResponse(user, pathname + url.search, locale), secureRequest);
+      }
     }
-  }
 
-  // 3. Semua halaman /admin dan /admin/* wajib session login dengan level Admin.
-  if (adminRoute) {
-    if (!user) {
-      const nextUrl = encodeURIComponent(pathname + url.search);
-      return applySecurityHeaders(context.redirect(`/auth/login?next=${nextUrl}`, 303), secureRequest);
+    // 4. Admin yang sudah login tidak perlu melihat halaman login/register lagi.
+    if ((pathname === '/auth/login' || pathname === '/auth/register') && request.method === 'GET' && isAdmin(user)) {
+      return applySecurityHeaders(context.redirect(sanitizeNext(url.searchParams.get('next')) ?? '/admin', 302), secureRequest);
     }
-    if (!isAdmin(user)) {
-      return applySecurityHeaders(forbiddenResponse(user, pathname + url.search, locale), secureRequest);
+
+    try {
+      return applySecurityHeaders(await next(), secureRequest);
+    } catch (error) {
+      if (isTransientDbError(error)) {
+        console.error('[middleware] database busy:', error instanceof Error ? error.message : error);
+        return overloadedResponse(pathname, locale, secureRequest);
+      }
+      throw error;
     }
+  } finally {
+    releaseRequestSlot();
   }
-
-  // 4. Admin yang sudah login tidak perlu melihat halaman login/register lagi.
-  if ((pathname === '/auth/login' || pathname === '/auth/register') && request.method === 'GET' && isAdmin(user)) {
-    return applySecurityHeaders(context.redirect(sanitizeNext(url.searchParams.get('next')) ?? '/admin', 302), secureRequest);
-  }
-
-  return applySecurityHeaders(await next(), secureRequest);
 });

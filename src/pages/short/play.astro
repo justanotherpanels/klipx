@@ -1,5 +1,6 @@
 ---
 import { prisma } from '../../lib/prisma';
+import { cachedQuery } from '../../lib/catalog-cache';
 import { LOCALE_META } from '../../i18n/config';
 import { getClientPayload, getLocale, useTranslator } from '../../i18n/server';
 import { formatNumber } from '../../i18n/translate';
@@ -13,22 +14,25 @@ const payload = getClientPayload(locale);
 const dramaUuid = Astro.url.searchParams.get('drama') ?? '';
 const user = Astro.locals.user;
 
-const drama = dramaUuid
-  ? await prisma.short_drama.findUnique({
-      where: { uuid: dramaUuid },
-      include: {
-        episodes: { orderBy: { episode: 'asc' } },
-        _count: { select: { saves: true } },
-      },
-    })
-  : await prisma.short_drama.findFirst({
-      where: { episodes: { some: {} } },
-      orderBy: { create_at: 'desc' },
-      include: {
-        episodes: { orderBy: { episode: 'asc' } },
-        _count: { select: { saves: true } },
-      },
-    });
+const drama = await cachedQuery(`short:play:${dramaUuid || 'first'}`, 30_000, () =>
+  dramaUuid
+    ? prisma.short_drama.findUnique({
+        where: { uuid: dramaUuid },
+        include: {
+          episodes: { orderBy: { episode: 'asc' } },
+          _count: { select: { saves: true } },
+        },
+      })
+    : prisma.short_drama.findFirst({
+        where: { episodes: { some: {} } },
+        orderBy: { create_at: 'desc' },
+        include: {
+          episodes: { orderBy: { episode: 'asc' } },
+          _count: { select: { saves: true } },
+        },
+      }),
+);
+Astro.response.headers.set('Cache-Control', 'private, no-store');
 
 const episodes = drama?.episodes ?? [];
 const totalView = drama?.total_view ?? 0;

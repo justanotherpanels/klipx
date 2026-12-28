@@ -460,6 +460,7 @@ export const en = {
   'mw.forbidden.logout': 'Log out',
   'mw.csrfOrigin': 'Request rejected: invalid origin.',
   'mw.csrfCrossSite': 'Request rejected: cross-site requests are not allowed.',
+  'mw.overloaded': 'Server is busy. Please try again in a moment.',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

@@ -435,6 +435,7 @@ export const ar: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'تسجيل الخروج',
   'mw.csrfOrigin': 'تم رفض الطلب: أصل غير صالح.',
   'mw.csrfCrossSite': 'تم رفض الطلب: الطلبات عبر المواقع غير مسموح بها.',
+  'mw.overloaded': 'الخادم مشغول. يرجى المحاولة مرة أخرى بعد قليل.',
 
   // Admin shell
   'admin.brand': 'KlipX Studio',

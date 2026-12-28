@@ -378,6 +378,7 @@ export const ur: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'لاگ آؤٹ',
   'mw.csrfOrigin': 'درخواست مسترد: origin غلط ہے۔',
   'mw.csrfCrossSite': 'درخواست مسترد: کراس سائٹ درخواستیں قابل اجازت نہیں۔',
+  'mw.overloaded': 'سرور مصروف ہے۔ براہ کرم تھوڑی دیر بعد دوبارہ کوشش کریں۔',
   'admin.brand': 'KlipX Studio',
   'admin.console': 'ایڈمن کنسول',
   'admin.contentManagement': 'مواد کا انتظام',

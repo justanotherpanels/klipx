@@ -378,6 +378,7 @@ export const hi: Partial<Record<MessageKey, string>> = {
   'mw.forbidden.logout': 'लॉग आउट',
   'mw.csrfOrigin': 'अनुरोध अस्वीकृत: अमान्य origin।',
   'mw.csrfCrossSite': 'अनुरोध अस्वीकृत: क्रॉस-साइट अनुरोध अनुमत नहीं हैं।',
+  'mw.overloaded': 'सर्वर व्यस्त है। कृपया कुछ क्षण बाद पुनः प्रयास करें।',
   'admin.brand': 'KlipX Studio',
   'admin.console': 'एडमिन कंसोल',
   'admin.contentManagement': 'कंटेंट प्रबंधन',

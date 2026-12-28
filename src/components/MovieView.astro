@@ -1,25 +1,19 @@
 ---
-import { prisma } from '../lib/prisma';
 import { useTranslator } from '../i18n/server';
 import type { Locale } from '../i18n/config';
+import type { MovieCard } from '../lib/catalog-data';
 
+interface Props {
+  films: MovieCard[];
+}
+
+const { films } = Astro.props;
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
-
-const films = await prisma.film.findMany({
-  orderBy: { create_at: 'desc' },
-  include: {
-    genre: { select: { name: true } },
-    genres: { select: { name: true } },
-    country: { select: { name: true } },
-    _count: { select: { movie_streams: true, series_streams: true } },
-  },
-});
 ---
 
 <div
   data-tab-panel="movie"
-  hidden
   class="space-y-5 px-4 py-4 pb-24"
   role="tabpanel"
   aria-label={t('movie.aria')}
@@ -38,6 +32,7 @@ const films = await prisma.film.findMany({
         return (
           <a
             href={href}
+            data-astro-reload
             class="group relative overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60"
           >
             <div class="relative aspect-[3/4] w-full overflow-hidden bg-zinc-800">
@@ -46,6 +41,7 @@ const films = await prisma.film.findMany({
                   src={f.cover}
                   alt={f.name}
                   loading="lazy"
+                  decoding="async"
                   class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                 />
               ) : (

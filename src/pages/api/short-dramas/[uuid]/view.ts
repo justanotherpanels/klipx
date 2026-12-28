@@ -2,14 +2,16 @@ import type { APIRoute } from 'astro';
 import { prisma } from '../../../../lib/prisma';
 import { getLocale } from '../../../../i18n/server';
 import { t } from '../../../../i18n/translate';
-import { consumeRateLimit } from '../../../../lib/rate-limit';
+import { consumeMemoryRateLimit } from '../../../../lib/memory-rate-limit';
+import { isTransientDbError } from '../../../../lib/overload';
 
-function json(data: unknown, status = 200): Response {
+function json(data: unknown, status = 200, headers: HeadersInit = {}): Response {
   return new Response(JSON.stringify(data), {
     status,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
       'Cache-Control': 'no-store',
+      ...headers,
     },
   });
 }
@@ -17,8 +19,10 @@ function json(data: unknown, status = 200): Response {
 /** Increment short_drama.total_view by 1 (called when an episode starts playing). */
 export const POST: APIRoute = async ({ params, locals, clientAddress }) => {
   const locale = getLocale({ locals });
-  const rate = await consumeRateLimit('drama-view', clientAddress || 'unknown', 30, 60);
-  if (!rate.allowed) return json({ error: rate.unavailable ? 'temporarily_unavailable' : 'rate_limited' }, rate.unavailable ? 503 : 429);
+  const rate = consumeMemoryRateLimit('drama-view', clientAddress || 'unknown', 30, 60);
+  if (!rate.allowed) {
+    return json({ error: 'rate_limited' }, 429, { 'Retry-After': String(rate.retryAfter) });
+  }
   const uuid = params.uuid ?? '';
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(uuid)) {
     return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
@@ -35,6 +39,11 @@ export const POST: APIRoute = async ({ params, locals, clientAddress }) => {
   } catch (err: any) {
     if (err?.code === 'P2025') {
       return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
+    }
+    if (isTransientDbError(err)) {
+      return json({ error: 'temporarily_unavailable', message: t(locale, 'api.viewFailed') }, 503, {
+        'Retry-After': '2',
+      });
     }
     console.error('[api/short-dramas/view]', err);
     return json({ error: 'server_error', message: t(locale, 'api.viewFailed') }, 500);
