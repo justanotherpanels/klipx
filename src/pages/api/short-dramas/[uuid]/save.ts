@@ -33,7 +33,9 @@ export const POST: APIRoute = async ({ params, locals, request, clientAddress })
   if (!rate.allowed) return json({ error: rate.unavailable ? 'temporarily_unavailable' : 'rate_limited' }, rate.unavailable ? 503 : 429);
 
   const uuid = params.uuid ?? '';
-  if (!uuid) return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(uuid)) {
+    return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
+  }
 
   let desired: boolean | null = null;
   try {

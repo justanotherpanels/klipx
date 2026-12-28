@@ -13,8 +13,7 @@ export default defineConfig({
   output: 'server',
   adapter: isVercel ? vercel() : node({ mode: 'standalone' }),
   site: 'https://xclips-liard.vercel.app',
-  // Proteksi CSRF ditangani sendiri di src/middleware.ts (cek Origin terhadap header Host),
-  // sehingga tetap bekerja di domain/reverse proxy apa pun tanpa perlu allowedDomains.
+  // Astro origin check complements the explicit Origin and Fetch Metadata checks in middleware.
   security: {
     checkOrigin: true,
     csp: {
@@ -22,6 +21,7 @@ export default defineConfig({
         "default-src 'self'",
         "img-src 'self' data: blob: https:",
         "media-src 'self' blob: https:",
+        "worker-src 'self' blob:",
         "connect-src 'self' https: wss:",
         "frame-src 'self' https:",
         "object-src 'none'",

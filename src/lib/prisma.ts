@@ -1,5 +1,11 @@
-import { PrismaClient } from '@prisma/client';
+import { createRequire } from 'node:module';
+import type { PrismaClient as PrismaClientType } from '@prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
+
+// Prisma's generated package is CommonJS. Loading it through createRequire avoids
+// Vercel's ESM runtime failing to synthesize a named PrismaClient export.
+const require = createRequire(import.meta.url);
+const { PrismaClient } = require('@prisma/client') as typeof import('@prisma/client');
 
 const ENV_KEYS = [
   'DATABASE_URL',
@@ -31,7 +37,7 @@ function resolveConnectionString(): string | undefined {
   return undefined;
 }
 
-function createPrismaClient(): PrismaClient {
+function createPrismaClient(): PrismaClientType {
   const connectionString = resolveConnectionString();
   if (!connectionString) {
     throw new Error(
@@ -43,10 +49,10 @@ function createPrismaClient(): PrismaClient {
 }
 
 const globalForPrisma = globalThis as unknown as {
-  prisma: PrismaClient | undefined;
+  prisma: PrismaClientType | undefined;
 };
 
-function getPrismaClient(): PrismaClient {
+function getPrismaClient(): PrismaClientType {
   if (!globalForPrisma.prisma) {
     globalForPrisma.prisma = createPrismaClient();
   }
@@ -55,7 +61,7 @@ function getPrismaClient(): PrismaClient {
 
 // Inisialisasi lazy: kekurangan DATABASE_URL tidak lagi membuat seluruh
 // serverless function crash saat modul di-import (semua route jadi 500).
-export const prisma = new Proxy({} as PrismaClient, {
+export const prisma = new Proxy({} as PrismaClientType, {
   get(_target, prop) {
     const client = getPrismaClient();
     const value = Reflect.get(client, prop, client);

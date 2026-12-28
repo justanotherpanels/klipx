@@ -70,6 +70,7 @@ if (Astro.request.method === 'POST') {
             name="new_password"
             required
             minlength="6"
+            maxlength="128"
             placeholder={t('user.update.newPlaceholder')}
             class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"
           />
@@ -82,6 +83,7 @@ if (Astro.request.method === 'POST') {
             name="confirm_password"
             required
             minlength="6"
+            maxlength="128"
             placeholder={t('user.update.confirmPlaceholder')}
             class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"
           />

@@ -7,6 +7,7 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
   if (!rate.allowed) return new Response(JSON.stringify({ error: rate.unavailable ? 'temporarily_unavailable' : 'rate_limited' }), { status: rate.unavailable ? 503 : 429, headers: { 'Retry-After': String(rate.retryAfter), 'Cache-Control': 'no-store' } });
   const tab = url.searchParams.get('tab') ?? 'new-post';
   const cat = url.searchParams.get('cat') ?? '';
+  if (cat.length > 80) return new Response(JSON.stringify({ error: 'invalid_category' }), { status: 400 });
   const page = Math.min(10000, Math.max(1, Number(url.searchParams.get('page') ?? 1) || 1));
   const limit = Math.min(30, Math.max(1, Number(url.searchParams.get('limit') ?? 9) || 9));
   const skip = (page - 1) * limit;

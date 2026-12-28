@@ -20,7 +20,9 @@ export const POST: APIRoute = async ({ params, locals, clientAddress }) => {
   const rate = await consumeRateLimit('drama-view', clientAddress || 'unknown', 30, 60);
   if (!rate.allowed) return json({ error: rate.unavailable ? 'temporarily_unavailable' : 'rate_limited' }, rate.unavailable ? 503 : 429);
   const uuid = params.uuid ?? '';
-  if (!uuid) return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(uuid)) {
+    return json({ error: 'not_found', message: t(locale, 'api.dramaNotFound') }, 404);
+  }
 
   try {
     const drama = await prisma.short_drama.update({
