@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 import { defineMiddleware } from 'astro:middleware';
 import {
   SESSION_COOKIE,
@@ -10,6 +11,7 @@ import {
 import { LOCALE_COOKIE, LOCALE_META, resolveLocale, type Locale } from './i18n/config';
 import { t } from './i18n/translate';
 import { acquireRequestSlot, isTransientDbError } from './lib/overload';
+import { logAppError, logSecurityEvent } from './lib/security-log';
 
 function escapeHtml(value: string): string {
   return value
@@ -20,15 +22,27 @@ function escapeHtml(value: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function applySecurityHeaders(response: Response, secure: boolean): Response {
+function applySecurityHeaders(response: Response, secure: boolean, requestId: string): Response {
   const headers = new Headers(response.headers);
+  headers.set('X-Request-ID', requestId);
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   headers.set('X-Frame-Options', 'DENY');
   headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   headers.set('Cross-Origin-Opener-Policy', 'same-origin');
-  headers.set('Content-Security-Policy', "frame-ancestors 'none'");
-  if (secure) headers.set('Strict-Transport-Security', 'max-age=63072000; includeSubDomains; preload');
+  // Preserve Astro's full CSP policy and add clickjacking protection only when
+  // it is not already present. Replacing this header would discard script-src,
+  // object-src, form-action, and the other directives configured in Astro.
+  const existingCsp = headers.get('Content-Security-Policy');
+  if (!existingCsp) {
+    headers.set('Content-Security-Policy', "frame-ancestors 'none'");
+  } else if (!/(?:^|;)\s*frame-ancestors\b/i.test(existingCsp)) {
+    headers.set('Content-Security-Policy', `${existingCsp.replace(/;\s*$/, '')}; frame-ancestors 'none'`);
+  }
+  // Do not assert control of every subdomain here. A subdomain without HTTPS
+  // would become unreachable for HSTS clients; add those directives only after
+  // inventorying and validating all deployed subdomains.
+  if (secure) headers.set('Strict-Transport-Security', 'max-age=63072000');
   return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
@@ -189,8 +203,9 @@ function forbiddenResponse(user: SessionUser, nextPath: string, locale: Locale):
   });
 }
 
-function overloadedResponse(pathname: string, locale: Locale, secure: boolean): Response {
+function overloadedResponse(pathname: string, locale: Locale, secure: boolean, requestId: string): Response {
   const message = t(locale, 'mw.overloaded');
+  logSecurityEvent('request.overloaded', { requestId, route: pathname, status: 503, reason: 'admission_or_database' });
   const headers: Record<string, string> = {
     'Cache-Control': 'no-store',
     'Retry-After': '2',
@@ -204,6 +219,7 @@ function overloadedResponse(pathname: string, locale: Locale, secure: boolean): 
         headers,
       }),
       secure,
+      requestId,
     );
   }
 
@@ -239,6 +255,7 @@ function overloadedResponse(pathname: string, locale: Locale, secure: boolean): 
       headers,
     }),
     secure,
+    requestId,
   );
 }
 
@@ -246,6 +263,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
   const { cookies, url, request, locals } = context;
   const pathname = url.pathname;
   const secureRequest = url.protocol === 'https:' || request.headers.get('x-forwarded-proto')?.split(',')[0]?.trim().toLowerCase() === 'https';
+  const requestId = randomUUID();
+  locals.requestId = requestId;
 
   // 0. Tentukan bahasa aktif dari cookie (default English).
   const locale = resolveLocale(cookies.get(LOCALE_COOKIE)?.value);
@@ -255,7 +274,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   // menghabiskan memori/event loop; kelebihan langsung dijawab 503.
   const releaseRequestSlot = acquireRequestSlot();
   if (!releaseRequestSlot) {
-    return overloadedResponse(pathname, locale, secureRequest);
+    return overloadedResponse(pathname, locale, secureRequest, requestId);
   }
 
   try {
@@ -282,8 +301,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
           user = await getSessionUser(token);
         } catch (error) {
           if (isTransientDbError(error)) {
-            console.error('[middleware] session database busy:', error instanceof Error ? error.message : error);
-            return overloadedResponse(pathname, locale, secureRequest);
+            logAppError('middleware.session-db-busy', error, requestId);
+            return overloadedResponse(pathname, locale, secureRequest, requestId);
           }
           throw error;
         }
@@ -311,19 +330,21 @@ export const onRequest = defineMiddleware(async (context, next) => {
           originHost = null;
         }
         if (originHost !== requestHost) {
+          logSecurityEvent('csrf.blocked', { requestId, route: pathname, status: 403, reason: 'origin_mismatch' });
           return applySecurityHeaders(new Response(t(locale, 'mw.csrfOrigin'), {
             status: 403,
             headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
-          }), secureRequest);
+          }), secureRequest, requestId);
         }
       }
 
       const fetchSite = request.headers.get('sec-fetch-site');
       if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
+        logSecurityEvent('csrf.blocked', { requestId, route: pathname, status: 403, reason: 'fetch_metadata' });
         return applySecurityHeaders(new Response(t(locale, 'mw.csrfCrossSite'), {
           status: 403,
           headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
-        }), secureRequest);
+        }), secureRequest, requestId);
       }
     }
 
@@ -331,24 +352,30 @@ export const onRequest = defineMiddleware(async (context, next) => {
     if (adminRoute) {
       if (!user) {
         const nextUrl = encodeURIComponent(pathname + url.search);
-        return applySecurityHeaders(context.redirect(`/auth/login?next=${nextUrl}`, 303), secureRequest);
+        logSecurityEvent('admin.access.blocked', { requestId, route: pathname, status: 303, reason: 'anonymous' });
+        return applySecurityHeaders(context.redirect(`/auth/login?next=${nextUrl}`, 303), secureRequest, requestId);
       }
       if (!isAdmin(user)) {
-        return applySecurityHeaders(forbiddenResponse(user, pathname + url.search, locale), secureRequest);
+        logSecurityEvent('admin.access.blocked', { requestId, route: pathname, actorId: user.id, status: 403, reason: 'member_role' });
+        return applySecurityHeaders(forbiddenResponse(user, pathname + url.search, locale), secureRequest, requestId);
+      }
+      if (!user.mfa_enabled) {
+        logSecurityEvent('admin.mfa.required', { requestId, route: pathname, actorId: user.id, status: 303, reason: 'not_enabled' });
+        return applySecurityHeaders(context.redirect('/user/security?required=1', 303), secureRequest, requestId);
       }
     }
 
     // 4. Admin yang sudah login tidak perlu melihat halaman login/register lagi.
     if ((pathname === '/auth/login' || pathname === '/auth/register') && request.method === 'GET' && isAdmin(user)) {
-      return applySecurityHeaders(context.redirect(sanitizeNext(url.searchParams.get('next')) ?? '/admin', 302), secureRequest);
+      return applySecurityHeaders(context.redirect(sanitizeNext(url.searchParams.get('next')) ?? '/admin', 302), secureRequest, requestId);
     }
 
     try {
-      return applySecurityHeaders(await next(), secureRequest);
+      return applySecurityHeaders(await next(), secureRequest, requestId);
     } catch (error) {
       if (isTransientDbError(error)) {
-        console.error('[middleware] database busy:', error instanceof Error ? error.message : error);
-        return overloadedResponse(pathname, locale, secureRequest);
+        logAppError('middleware.database-busy', error, requestId);
+        return overloadedResponse(pathname, locale, secureRequest, requestId);
       }
       throw error;
     }

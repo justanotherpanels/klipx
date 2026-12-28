@@ -8,6 +8,7 @@ import {
   consumeRedisRateLimit,
   type RedisRateLimitClient,
 } from './redis-rate-limit';
+import { logAppError } from './security-log';
 
 export type RateLimitResult =
   | { allowed: true }
@@ -42,10 +43,7 @@ function logRedisFallback(error: unknown): void {
   const now = Date.now();
   if (now - state.lastFailureLogAt < 30_000) return;
   state.lastFailureLogAt = now;
-  console.error(
-    '[rate-limit] Redis unavailable; using PostgreSQL fallback:',
-    error instanceof Error ? error.message : error,
-  );
+  logAppError('rate-limit.redis-fallback', error);
 }
 
 async function getRedisClient(): Promise<RedisClient | null> {
@@ -157,7 +155,7 @@ async function consumeDatabaseRateLimit(
       ? { allowed: false, retryAfter: Math.max(1, Math.ceil((resetAt.getTime() - now) / 1000)) }
       : { allowed: true };
   } catch (error) {
-    console.error('[rate-limit] database unavailable:', error);
+    logAppError('rate-limit.database-unavailable', error);
     return { allowed: false, retryAfter: 30, unavailable: true };
   }
 }

@@ -57,6 +57,11 @@ export type session = Prisma.sessionModel
  */
 export type password_reset_token = Prisma.password_reset_tokenModel
 /**
+ * Model mfa_recovery_code
+ * 
+ */
+export type mfa_recovery_code = Prisma.mfa_recovery_codeModel
+/**
  * Model short_drama_category
  * 
  */

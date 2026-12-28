@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { prisma } from '../../../lib/prisma';
 import { decryptSecret } from '../../../lib/secrets';
 import { buildCloudinaryUploadSignature } from '../../../lib/cloudinary-signature';
+import { logAppError } from '../../../lib/security-log';
 
 function json(data: unknown, status = 200): Response {
   return new Response(JSON.stringify(data), {
@@ -33,7 +34,7 @@ export const POST: APIRoute = async () => {
       ),
     );
   } catch (error) {
-    console.error('[admin/episode/upload-signature]', error);
+    logAppError('admin.episode.upload-signature.error', error);
     return json({ error: 'Could not create Cloudinary upload signature.' }, 500);
   }
 };

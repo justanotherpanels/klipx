@@ -1,0 +1,284 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import DynamicToast from '../../components/DynamicToast.astro';
+import { prisma } from '../../lib/prisma';
+import { verifyPassword } from '../../lib/auth';
+import { decryptSecret, encryptSecret } from '../../lib/secrets';
+import {
+  createRecoveryCodes,
+  createTotpSecret,
+  createTotpUri,
+  hashRecoveryCode,
+  isRecoveryCodeFormat,
+  verifyTotp,
+} from '../../lib/mfa';
+import { consumeRateLimitGuarded } from '../../lib/rate-limit';
+import { getLocale, useTranslator } from '../../i18n/server';
+import { logSecurityEvent } from '../../lib/security-log';
+
+export const prerender = false;
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+const sessionUser = Astro.locals.user;
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+if (!sessionUser) {
+  return Astro.redirect(`/auth/login?next=${encodeURIComponent(Astro.url.pathname)}`, 303);
+}
+const authenticatedUser = sessionUser;
+
+let errorMsg = '';
+let successMsg = '';
+let setupSecret = '';
+let oneTimeRecoveryCodes: string[] = [];
+
+async function freshUser() {
+  return prisma.user.findUnique({
+    where: { uuid: authenticatedUser.uuid },
+    select: {
+      uuid: true,
+      email: true,
+      password: true,
+      mfa_enabled: true,
+      mfa_secret_encrypted: true,
+      mfa_pending_secret_encrypted: true,
+    },
+  });
+}
+
+async function verifySecondFactor(
+  userUuid: string,
+  encryptedSecret: string | null,
+  code: string,
+  allowRecoveryCode: boolean,
+): Promise<boolean> {
+  if (!encryptedSecret || code.length > 64) return false;
+  try {
+    if (verifyTotp(decryptSecret(encryptedSecret), code)) return true;
+    if (!allowRecoveryCode || !isRecoveryCodeFormat(code)) return false;
+    const consumed = await prisma.mfa_recovery_code.deleteMany({
+      where: { user_uuid: userUuid, code_hash: hashRecoveryCode(code) },
+    });
+    return consumed.count === 1;
+  } catch {
+    return false;
+  }
+}
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const action = String(form.get('action') ?? '');
+  const password = String(form.get('current_password') ?? '');
+  const code = String(form.get('code') ?? '').trim();
+  const limit = await consumeRateLimitGuarded('mfa-settings', authenticatedUser.uuid, 12, 600);
+  const user = await freshUser();
+
+  if (!limit.allowed) {
+    errorMsg = t('security.mfa.rateLimited');
+  } else if (!user || password.length > 128 || !(await verifyPassword(password, user.password))) {
+    errorMsg = t('security.mfa.passwordInvalid');
+  } else if (action === 'begin') {
+    if (user.mfa_enabled) {
+      errorMsg = t('security.mfa.alreadyEnabled');
+    } else {
+      setupSecret = createTotpSecret();
+      await prisma.user.update({
+        where: { uuid: user.uuid },
+        data: { mfa_pending_secret_encrypted: encryptSecret(setupSecret) },
+      });
+      successMsg = t('security.mfa.scanSetup');
+    }
+  } else if (action === 'enable') {
+    if (user.mfa_enabled || !user.mfa_pending_secret_encrypted) {
+      errorMsg = t('security.mfa.setupRequired');
+    } else if (code.length > 64 || !verifyTotp(decryptSecret(user.mfa_pending_secret_encrypted), code)) {
+      errorMsg = t('security.mfa.codeInvalid');
+    } else {
+      oneTimeRecoveryCodes = createRecoveryCodes();
+      const enabled = await prisma.$transaction(async (tx) => {
+        const transition = await tx.user.updateMany({
+          where: {
+            uuid: user.uuid,
+            mfa_enabled: false,
+            mfa_pending_secret_encrypted: user.mfa_pending_secret_encrypted,
+          },
+          data: {
+            mfa_enabled: true,
+            mfa_secret_encrypted: user.mfa_pending_secret_encrypted,
+            mfa_pending_secret_encrypted: null,
+          },
+        });
+        if (transition.count !== 1) return false;
+        await tx.mfa_recovery_code.deleteMany({ where: { user_uuid: user.uuid } });
+        await tx.mfa_recovery_code.createMany({
+          data: oneTimeRecoveryCodes.map((recoveryCode) => ({
+            user_uuid: user.uuid,
+            code_hash: hashRecoveryCode(recoveryCode),
+          })),
+        });
+        return true;
+      });
+      if (enabled) {
+        successMsg = t('security.mfa.enabled');
+      } else {
+        oneTimeRecoveryCodes = [];
+        errorMsg = t('security.mfa.setupRequired');
+      }
+    }
+  } else if (action === 'disable') {
+    if (!user.mfa_enabled) {
+      errorMsg = t('security.mfa.notEnabled');
+    } else if (!(await verifySecondFactor(user.uuid, user.mfa_secret_encrypted, code, true))) {
+      errorMsg = t('security.mfa.codeInvalid');
+    } else {
+      await prisma.$transaction([
+        prisma.user.update({
+          where: { uuid: user.uuid },
+          data: {
+            mfa_enabled: false,
+            mfa_secret_encrypted: null,
+            mfa_pending_secret_encrypted: null,
+          },
+        }),
+        prisma.mfa_recovery_code.deleteMany({ where: { user_uuid: user.uuid } }),
+      ]);
+      successMsg = t('security.mfa.disabled');
+    }
+  } else if (action === 'regenerate-recovery') {
+    if (!user.mfa_enabled || !user.mfa_secret_encrypted) {
+      errorMsg = t('security.mfa.notEnabled');
+    } else if (code.length > 64 || !verifyTotp(decryptSecret(user.mfa_secret_encrypted), code)) {
+      errorMsg = t('security.mfa.codeInvalid');
+    } else {
+      oneTimeRecoveryCodes = createRecoveryCodes();
+      await prisma.$transaction([
+        prisma.mfa_recovery_code.deleteMany({ where: { user_uuid: user.uuid } }),
+        prisma.mfa_recovery_code.createMany({
+          data: oneTimeRecoveryCodes.map((recoveryCode) => ({
+            user_uuid: user.uuid,
+            code_hash: hashRecoveryCode(recoveryCode),
+          })),
+        }),
+      ]);
+      successMsg = t('security.mfa.recoveryRegenerated');
+    }
+  } else {
+    errorMsg = t('security.mfa.invalidAction');
+  }
+
+  logSecurityEvent(errorMsg ? 'auth.mfa.settings.failure' : 'auth.mfa.settings.updated', {
+    requestId: Astro.locals.requestId,
+    route: '/user/security',
+    actorId: authenticatedUser.id,
+    status: errorMsg ? 400 : 200,
+    reason: ['begin', 'enable', 'disable', 'regenerate-recovery'].includes(action) ? action : 'invalid_action',
+  });
+}
+
+const currentUser = await freshUser();
+const recoveryCount = currentUser?.mfa_enabled
+  ? await prisma.mfa_recovery_code.count({ where: { user_uuid: authenticatedUser.uuid } })
+  : 0;
+const provisioningUri = setupSecret && currentUser
+  ? createTotpUri(setupSecret, currentUser.email)
+  : '';
+---
+
+<Layout transitions={false} title={t('security.mfa.title')}>
+  <div class="mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
+    <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
+      <a href="/user/my-account" class="text-sm font-medium text-zinc-300">{t('common.back')}</a>
+      <span class="text-sm font-semibold text-white">{t('security.mfa.title')}</span>
+      <span class="w-8"></span>
+    </header>
+
+    <main class="flex-1 space-y-4 p-4">
+      <DynamicToast message={errorMsg || successMsg} type={errorMsg ? 'error' : 'success'} />
+
+      <section class="rounded-2xl border border-white/10 bg-white/5 p-4">
+        <h1 class="text-base font-bold text-white">{t('security.mfa.heading')}</h1>
+        <p class="mt-1 text-xs leading-relaxed text-zinc-400">{t('security.mfa.description')}</p>
+        <p class="mt-3 text-xs font-semibold text-white">
+          {currentUser?.mfa_enabled ? t('security.mfa.statusEnabled') : t('security.mfa.statusDisabled')}
+        </p>
+      </section>
+
+      {oneTimeRecoveryCodes.length > 0 && (
+        <section class="rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4">
+          <h2 class="font-semibold text-amber-100">{t('security.mfa.recoveryTitle')}</h2>
+          <p class="mt-1 text-xs leading-relaxed text-amber-100/80">{t('security.mfa.recoveryWarning')}</p>
+          <ul class="mt-3 grid grid-cols-2 gap-2 font-mono text-xs text-white">
+            {oneTimeRecoveryCodes.map((recoveryCode) => <li class="rounded bg-black/30 p-2">{recoveryCode}</li>)}
+          </ul>
+        </section>
+      )}
+
+      {!currentUser?.mfa_enabled ? (
+        <>
+          {!setupSecret && (
+            <form method="POST" class="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+              <input type="hidden" name="action" value="begin" />
+              <label class="block text-xs font-medium text-zinc-300" for="mfa-current-password">
+                {t('security.mfa.currentPassword')}
+              </label>
+              <input id="mfa-current-password" name="current_password" type="password" required maxlength="128" autocomplete="current-password" class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+              <button class="w-full rounded-xl bg-violet-600 px-4 py-3 text-sm font-semibold text-white" type="submit">
+                {t('security.mfa.beginSetup')}
+              </button>
+            </form>
+          )}
+
+          {setupSecret && (
+            <>
+              <section class="space-y-2 rounded-2xl border border-violet-400/20 bg-violet-400/5 p-4">
+                <h2 class="font-semibold text-white">{t('security.mfa.manualSetup')}</h2>
+                <p class="text-xs text-zinc-400">{t('security.mfa.secretLabel')}</p>
+                <code class="block break-all rounded-lg bg-black/40 p-3 font-mono text-sm text-white">{setupSecret}</code>
+                <p class="text-xs text-zinc-400">{t('security.mfa.uriLabel')}</p>
+                <code class="block break-all rounded-lg bg-black/40 p-3 font-mono text-[10px] text-zinc-200">{provisioningUri}</code>
+              </section>
+              <form method="POST" class="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <input type="hidden" name="action" value="enable" />
+                <label class="block text-xs font-medium text-zinc-300" for="mfa-confirm-password">
+                  {t('security.mfa.currentPassword')}
+                </label>
+                <input id="mfa-confirm-password" name="current_password" type="password" required maxlength="128" autocomplete="current-password" class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+                <label class="block text-xs font-medium text-zinc-300" for="mfa-confirm-code">
+                  {t('security.mfa.verifyCode')}
+                </label>
+                <input id="mfa-confirm-code" name="code" required maxlength="6" inputmode="numeric" autocomplete="one-time-code" class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+                <button class="w-full rounded-xl bg-violet-600 px-4 py-3 text-sm font-semibold text-white" type="submit">
+                  {t('security.mfa.enable')}
+                </button>
+              </form>
+            </>
+          )}
+        </>
+      ) : (
+        <>
+          <section class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <p class="text-sm text-zinc-200">{t('security.mfa.recoveryRemaining', { count: recoveryCount })}</p>
+          </section>
+          <form method="POST" class="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+            <input type="hidden" name="action" value="regenerate-recovery" />
+            <h2 class="font-semibold text-white">{t('security.mfa.regenerateTitle')}</h2>
+            <input name="current_password" type="password" required maxlength="128" autocomplete="current-password" aria-label={t('security.mfa.currentPassword')} placeholder={t('security.mfa.currentPassword')} class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+            <input name="code" type="text" required maxlength="6" inputmode="numeric" autocomplete="one-time-code" aria-label={t('security.mfa.verifyCode')} placeholder={t('security.mfa.verifyCode')} class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+            <button class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-white" type="submit">
+              {t('security.mfa.regenerate')}
+            </button>
+          </form>
+          <form method="POST" class="space-y-3 rounded-2xl border border-red-500/20 bg-red-500/5 p-4">
+            <input type="hidden" name="action" value="disable" />
+            <h2 class="font-semibold text-white">{t('security.mfa.disableTitle')}</h2>
+            <input name="current_password" type="password" required maxlength="128" autocomplete="current-password" aria-label={t('security.mfa.currentPassword')} placeholder={t('security.mfa.currentPassword')} class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+            <input name="code" type="text" required maxlength="64" autocomplete="one-time-code" aria-label={t('security.mfa.verifyCode')} placeholder={t('security.mfa.verifyCode')} class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white" />
+            <button class="w-full rounded-xl bg-red-700 px-4 py-3 text-sm font-semibold text-white" type="submit">
+              {t('security.mfa.disable')}
+            </button>
+          </form>
+        </>
+      )}
+    </main>
+  </div>
+</Layout>

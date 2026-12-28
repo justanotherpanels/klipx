@@ -444,10 +444,6 @@ export type sessionUncheckedUpdateManyWithoutUserNestedInput = {
   deleteMany?: Prisma.sessionScalarWhereInput | Prisma.sessionScalarWhereInput[]
 }
 
-export type NullableStringFieldUpdateOperationsInput = {
-  set?: string | null
-}
-
 export type sessionCreateWithoutUserInput = {
   token_hash: string
   user_agent?: string | null

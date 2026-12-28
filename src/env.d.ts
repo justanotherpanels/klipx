@@ -6,5 +6,7 @@ declare namespace App {
     user: import('./lib/auth').SessionUser | null;
     /** Bahasa aktif berdasarkan cookie `klipx_lang` (default: en). */
     locale: import('./i18n/config').Locale;
+    /** Correlation ID untuk respons dan log server. */
+    requestId: string;
   }
 }

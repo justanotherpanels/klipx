@@ -18,9 +18,33 @@ import {
   verifyPassword,
 } from '../../lib/auth';
 import { clearRateLimit, consumeRateLimitGuarded } from '../../lib/rate-limit';
+import { decryptSecret } from '../../lib/secrets';
+import { hashRecoveryCode, isRecoveryCodeFormat, verifyTotp } from '../../lib/mfa';
+import { logAppError, logSecurityEvent } from '../../lib/security-log';
 
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
+Astro.response.headers.set('Cache-Control', 'private, no-store');
+
+async function verifyUserMfa(
+  user: { uuid: string; mfa_enabled: boolean; mfa_secret_encrypted: string | null },
+  code: string,
+): Promise<boolean> {
+  if (!user.mfa_enabled) return true;
+  if (!user.mfa_secret_encrypted || !code || code.length > 64) return false;
+
+  try {
+    if (verifyTotp(decryptSecret(user.mfa_secret_encrypted), code)) return true;
+    if (!isRecoveryCodeFormat(code)) return false;
+    const recovery = await prisma.mfa_recovery_code.deleteMany({
+      where: { user_uuid: user.uuid, code_hash: hashRecoveryCode(code) },
+    });
+    return recovery.count === 1;
+  } catch (error) {
+    logAppError('auth.login.mfa-verification-error', error, Astro.locals.requestId);
+    return false;
+  }
+}
 
 const DUMMY_HASH =
   'scrypt$WOh3cROMmIB2cbjsYtv9JA$KzI_VQScwxJaZRqtyGOW0L4ftBtJy5Eugbqhyi6WrpXm0hBdNyPEpIuaSb9JZzJnV-y4iNyF-ixVtBc9myLEgw';
@@ -38,6 +62,7 @@ if (Astro.request.method === 'POST') {
   const form = await Astro.request.formData();
   email = normalizeEmail(form.get('email'));
   const password = String(form.get('password') ?? '');
+  const mfaCode = String(form.get('mfa_code') ?? '').trim();
   remember = form.get('remember') === '1';
 
   let ip = 'unknown';
@@ -56,7 +81,15 @@ if (Astro.request.method === 'POST') {
     errorMsg = t('auth.error.loginRequired');
   } else if (!EMAIL_PATTERN.test(email) || email.length > 254) {
     errorMsg = t('auth.error.loginInvalid');
+  } else if (password.length > 128 || mfaCode.length > 64) {
+    errorMsg = t('auth.error.loginInvalid');
   } else if (blocked) {
+    logSecurityEvent('auth.login.rate-limited', {
+      requestId: Astro.locals.requestId,
+      route: '/auth/login',
+      status: 429,
+      reason: blocked.unavailable ? 'limiter_unavailable' : 'quota',
+    });
     errorMsg = blocked.unavailable
       ? t('auth.error.server')
       : t('auth.error.throttled', { minutes: Math.max(1, Math.ceil(blocked.retryAfter / 60)) });
@@ -66,7 +99,21 @@ if (Astro.request.method === 'POST') {
       const valid = await verifyPassword(password, user?.password ?? DUMMY_HASH);
 
       if (!user || !valid) {
+        logSecurityEvent('auth.login.failure', {
+          requestId: Astro.locals.requestId,
+          route: '/auth/login',
+          status: 401,
+          reason: 'invalid_credentials',
+        });
         errorMsg = t('auth.error.loginInvalid');
+      } else if (!(await verifyUserMfa(user, mfaCode))) {
+        logSecurityEvent('auth.login.failure', {
+          requestId: Astro.locals.requestId,
+          route: '/auth/login',
+          status: 401,
+          reason: 'invalid_mfa',
+        });
+        errorMsg = t('auth.mfa.invalid');
       } else {
         await clearRateLimit('login', throttleIdentity, 600);
 
@@ -80,6 +127,12 @@ if (Astro.request.method === 'POST') {
           ip,
         });
         setSessionCookie(Astro.cookies, token, maxAge, secure);
+        logSecurityEvent('auth.login.success', {
+          requestId: Astro.locals.requestId,
+          route: '/auth/login',
+          actorId: user.id,
+          status: 303,
+        });
 
         const adminUser = isAdmin(user);
         let destination = next ?? (adminUser ? '/admin' : '/');
@@ -90,7 +143,7 @@ if (Astro.request.method === 'POST') {
         return Astro.redirect(destination, 303);
       }
     } catch (err) {
-      console.error('[auth/login]', err);
+      logAppError('auth.login.error', err, Astro.locals.requestId);
       errorMsg = t('auth.error.server');
     }
   }
@@ -227,6 +280,25 @@ const inputClass =
           </span>
         </button>
       </div>
+    </div>
+
+    <div>
+      <label for="login-mfa-code" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-zinc-400">
+        {t('auth.mfa.loginCode')}
+      </label>
+      <input
+        id="login-mfa-code"
+        name="mfa_code"
+        type="text"
+        maxlength="64"
+        autocomplete="one-time-code"
+        autocapitalize="characters"
+        spellcheck="false"
+        inputmode="numeric"
+        placeholder={t('auth.mfa.loginCodePlaceholder')}
+        class={inputClass}
+      />
+      <p class="mt-1.5 text-[11px] leading-relaxed text-zinc-500">{t('auth.mfa.loginCodeHint')}</p>
     </div>
 
     <div class="flex items-center justify-between gap-3 pt-0.5">

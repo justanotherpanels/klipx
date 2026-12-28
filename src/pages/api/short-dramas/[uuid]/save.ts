@@ -2,8 +2,9 @@ import type { APIRoute } from 'astro';
 import { prisma } from '../../../../lib/prisma';
 import { getLocale } from '../../../../i18n/server';
 import { t } from '../../../../i18n/translate';
-import { consumeMemoryRateLimit } from '../../../../lib/memory-rate-limit';
+import { consumeRateLimitGuarded } from '../../../../lib/rate-limit';
 import { isTransientDbError } from '../../../../lib/overload';
+import { logAppError } from '../../../../lib/security-log';
 
 function json(data: unknown, status = 200, headers: HeadersInit = {}): Response {
   return new Response(JSON.stringify(data), {
@@ -31,7 +32,7 @@ export const POST: APIRoute = async ({ params, locals, request }) => {
       401,
     );
   }
-  const rate = consumeMemoryRateLimit('drama-save', user.uuid, 60, 60);
+  const rate = await consumeRateLimitGuarded('drama-save', user.uuid, 60, 60);
   if (!rate.allowed) {
     return json({ error: 'rate_limited' }, 429, { 'Retry-After': String(rate.retryAfter) });
   }
@@ -99,7 +100,7 @@ export const POST: APIRoute = async ({ params, locals, request }) => {
         'Retry-After': '2',
       });
     }
-    console.error('[api/short-dramas/save]', err);
+    logAppError('api.short-drama.save.error', err);
     return json({ error: 'server_error', message: t(locale, 'api.saveFailed') }, 500);
   }
 };

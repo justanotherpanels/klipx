@@ -54,6 +54,7 @@ export const ModelName = {
   user: 'user',
   session: 'session',
   password_reset_token: 'password_reset_token',
+  mfa_recovery_code: 'mfa_recovery_code',
   short_drama_category: 'short_drama_category',
   short_drama: 'short_drama',
   short_drama_save: 'short_drama_save',
@@ -92,6 +93,9 @@ export const UserScalarFieldEnum = {
   email: 'email',
   password: 'password',
   level: 'level',
+  mfa_enabled: 'mfa_enabled',
+  mfa_secret_encrypted: 'mfa_secret_encrypted',
+  mfa_pending_secret_encrypted: 'mfa_pending_secret_encrypted',
   create_at: 'create_at',
   update_at: 'update_at'
 } as const
@@ -121,6 +125,16 @@ export const Password_reset_tokenScalarFieldEnum = {
 } as const
 
 export type Password_reset_tokenScalarFieldEnum = (typeof Password_reset_tokenScalarFieldEnum)[keyof typeof Password_reset_tokenScalarFieldEnum]
+
+
+export const Mfa_recovery_codeScalarFieldEnum = {
+  id: 'id',
+  user_uuid: 'user_uuid',
+  code_hash: 'code_hash',
+  create_at: 'create_at'
+} as const
+
+export type Mfa_recovery_codeScalarFieldEnum = (typeof Mfa_recovery_codeScalarFieldEnum)[keyof typeof Mfa_recovery_codeScalarFieldEnum]
 
 
 export const Short_drama_categoryScalarFieldEnum = {

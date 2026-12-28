@@ -1,8 +1,9 @@
 import type { APIRoute } from 'astro';
 import { getShortDramaPage } from '../../lib/catalog-data';
-import { consumeMemoryRateLimit } from '../../lib/memory-rate-limit';
+import { consumeRateLimitGuarded } from '../../lib/rate-limit';
 import { isTransientDbError } from '../../lib/overload';
 import { setPublicApiCache } from '../../lib/page-cache';
+import { logAppError } from '../../lib/security-log';
 
 function json(data: unknown, status: number, headers: HeadersInit = {}): Response {
   return new Response(JSON.stringify(data), {
@@ -15,7 +16,7 @@ function json(data: unknown, status: number, headers: HeadersInit = {}): Respons
 }
 
 export const GET: APIRoute = async ({ url, clientAddress }) => {
-  const rate = consumeMemoryRateLimit('drama-list', clientAddress || 'unknown', 120, 60);
+  const rate = await consumeRateLimitGuarded('drama-list', clientAddress || 'unknown', 120, 60);
   if (!rate.allowed) {
     return json({ error: 'rate_limited' }, 429, {
       'Retry-After': String(rate.retryAfter),
@@ -41,7 +42,7 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
         'Cache-Control': 'no-store',
       });
     }
-    console.error('[api/short-dramas]', error);
+    logAppError('api.short-dramas.error', error);
     return json({ error: 'server_error' }, 500, { 'Cache-Control': 'no-store' });
   }
 };

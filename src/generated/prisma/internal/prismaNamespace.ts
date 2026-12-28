@@ -400,6 +400,7 @@ export const ModelName = {
   user: 'user',
   session: 'session',
   password_reset_token: 'password_reset_token',
+  mfa_recovery_code: 'mfa_recovery_code',
   short_drama_category: 'short_drama_category',
   short_drama: 'short_drama',
   short_drama_save: 'short_drama_save',
@@ -428,7 +429,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "rate_limit_bucket"
+    modelProps: "user" | "session" | "password_reset_token" | "mfa_recovery_code" | "short_drama_category" | "short_drama" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "rate_limit_bucket"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -651,6 +652,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.password_reset_tokenCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.Password_reset_tokenCountAggregateOutputType> | number
+        }
+      }
+    }
+    mfa_recovery_code: {
+      payload: Prisma.$mfa_recovery_codePayload<ExtArgs>
+      fields: Prisma.mfa_recovery_codeFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.mfa_recovery_codeFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.mfa_recovery_codeFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        findFirst: {
+          args: Prisma.mfa_recovery_codeFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.mfa_recovery_codeFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        findMany: {
+          args: Prisma.mfa_recovery_codeFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>[]
+        }
+        create: {
+          args: Prisma.mfa_recovery_codeCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        createMany: {
+          args: Prisma.mfa_recovery_codeCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.mfa_recovery_codeCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>[]
+        }
+        delete: {
+          args: Prisma.mfa_recovery_codeDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        update: {
+          args: Prisma.mfa_recovery_codeUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        deleteMany: {
+          args: Prisma.mfa_recovery_codeDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.mfa_recovery_codeUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.mfa_recovery_codeUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>[]
+        }
+        upsert: {
+          args: Prisma.mfa_recovery_codeUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$mfa_recovery_codePayload>
+        }
+        aggregate: {
+          args: Prisma.Mfa_recovery_codeAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateMfa_recovery_code>
+        }
+        groupBy: {
+          args: Prisma.mfa_recovery_codeGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Mfa_recovery_codeGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.mfa_recovery_codeCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Mfa_recovery_codeCountAggregateOutputType> | number
         }
       }
     }
@@ -1662,6 +1737,9 @@ export const UserScalarFieldEnum = {
   email: 'email',
   password: 'password',
   level: 'level',
+  mfa_enabled: 'mfa_enabled',
+  mfa_secret_encrypted: 'mfa_secret_encrypted',
+  mfa_pending_secret_encrypted: 'mfa_pending_secret_encrypted',
   create_at: 'create_at',
   update_at: 'update_at'
 } as const
@@ -1691,6 +1769,16 @@ export const Password_reset_tokenScalarFieldEnum = {
 } as const
 
 export type Password_reset_tokenScalarFieldEnum = (typeof Password_reset_tokenScalarFieldEnum)[keyof typeof Password_reset_tokenScalarFieldEnum]
+
+
+export const Mfa_recovery_codeScalarFieldEnum = {
+  id: 'id',
+  user_uuid: 'user_uuid',
+  code_hash: 'code_hash',
+  create_at: 'create_at'
+} as const
+
+export type Mfa_recovery_codeScalarFieldEnum = (typeof Mfa_recovery_codeScalarFieldEnum)[keyof typeof Mfa_recovery_codeScalarFieldEnum]
 
 
 export const Short_drama_categoryScalarFieldEnum = {
@@ -1933,6 +2021,13 @@ export type ListEnumUserLevelFieldRefInput<$PrismaModel> = FieldRefInputType<$Pr
 
 
 /**
+ * Reference to a field of type 'Boolean'
+ */
+export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
+    
+
+
+/**
  * Reference to a field of type 'DateTime'
  */
 export type DateTimeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'DateTime'>
@@ -2141,6 +2236,7 @@ export type GlobalOmitConfig = {
   user?: Prisma.userOmit
   session?: Prisma.sessionOmit
   password_reset_token?: Prisma.password_reset_tokenOmit
+  mfa_recovery_code?: Prisma.mfa_recovery_codeOmit
   short_drama_category?: Prisma.short_drama_categoryOmit
   short_drama?: Prisma.short_dramaOmit
   short_drama_save?: Prisma.short_drama_saveOmit

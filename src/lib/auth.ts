@@ -2,6 +2,7 @@ import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } fr
 import { promisify } from 'node:util';
 import type { AstroCookies } from 'astro';
 import { prisma } from './prisma';
+import { logAppError } from './security-log';
 
 const scrypt = promisify(scryptCallback);
 
@@ -23,6 +24,7 @@ export interface SessionUser {
   full_name: string;
   email: string;
   level: UserLevel;
+  mfa_enabled: boolean;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -98,7 +100,14 @@ export async function getSessionUser(token: string | undefined | null): Promise<
       where: { token_hash: hashToken(token) },
       include: {
         user: {
-          select: { id: true, uuid: true, full_name: true, email: true, level: true },
+          select: {
+            id: true,
+            uuid: true,
+            full_name: true,
+            email: true,
+            level: true,
+            mfa_enabled: true,
+          },
         },
       },
     });
@@ -112,7 +121,7 @@ export async function getSessionUser(token: string | undefined | null): Promise<
 
     return session.user;
   } catch (err) {
-    console.error('[auth] gagal membaca session:', err);
+    logAppError('auth.session.read-error', err);
     return null;
   }
 }
@@ -122,7 +131,7 @@ export async function destroySession(token: string | undefined | null): Promise<
   try {
     await prisma.session.deleteMany({ where: { token_hash: hashToken(token) } });
   } catch (err) {
-    console.error('[auth] gagal menghapus session:', err);
+    logAppError('auth.session.delete-error', err);
   }
 }
 

@@ -2,8 +2,10 @@
 import Layout from '../../layouts/Layout.astro';
 import DynamicToast from '../../components/DynamicToast.astro';
 import { prisma } from '../../lib/prisma';
-import { clearSessionCookie, hashPassword, isSecureRequest } from '../../lib/auth';
+import { clearSessionCookie, hashPassword, isSecureRequest, verifyPassword } from '../../lib/auth';
+import { consumeRateLimitGuarded } from '../../lib/rate-limit';
 import { getLocale, useTranslator } from '../../i18n/server';
+import { logSecurityEvent } from '../../lib/security-log';
 
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
@@ -18,26 +20,44 @@ let errorMsg = '';
 
 if (Astro.request.method === 'POST') {
   const form = await Astro.request.formData();
+  const currentPassword = String(form.get('current_password') ?? '');
   const newPassword = String(form.get('new_password') ?? '');
   const confirmPassword = String(form.get('confirm_password') ?? '');
 
-  if (newPassword.length < 8) {
-    errorMsg = t('auth.error.passwordMin');
-  } else if (newPassword.length > 128) {
-    errorMsg = t('auth.error.passwordMax');
-  } else if (newPassword !== confirmPassword) {
-    errorMsg = t('user.error.confirmMismatch');
+  const limit = await consumeRateLimitGuarded('password-change', currentUser.uuid, 5, 600);
+  if (!limit.allowed) {
+    errorMsg = t('user.update.rateLimited');
   } else {
-    try {
-      await prisma.user.update({
-        where: { id: currentUser.id },
-        data: { password: await hashPassword(newPassword) },
-      });
-      await prisma.session.deleteMany({ where: { user_uuid: currentUser.uuid } });
-      clearSessionCookie(Astro.cookies, isSecureRequest(Astro.url, Astro.request));
-      return Astro.redirect('/auth/login?loggedout=1', 303);
-    } catch (err: any) {
-      errorMsg = err?.message ?? t('user.error.passwordUpdateFail');
+    const account = await prisma.user.findUnique({
+      where: { uuid: currentUser.uuid },
+      select: { password: true },
+    });
+    if (!account || currentPassword.length > 128 || !(await verifyPassword(currentPassword, account.password))) {
+      errorMsg = t('user.update.currentPasswordInvalid');
+    } else if (newPassword.length < 8) {
+      errorMsg = t('auth.error.passwordMin');
+    } else if (newPassword.length > 128) {
+      errorMsg = t('auth.error.passwordMax');
+    } else if (newPassword !== confirmPassword) {
+      errorMsg = t('user.error.confirmMismatch');
+    } else {
+      try {
+        await prisma.user.update({
+          where: { id: currentUser.id },
+          data: { password: await hashPassword(newPassword) },
+        });
+        await prisma.session.deleteMany({ where: { user_uuid: currentUser.uuid } });
+        logSecurityEvent('auth.password.changed', {
+          requestId: Astro.locals.requestId,
+          route: '/user/update',
+          actorId: currentUser.id,
+          status: 303,
+        });
+        clearSessionCookie(Astro.cookies, isSecureRequest(Astro.url, Astro.request));
+        return Astro.redirect('/auth/login?loggedout=1', 303);
+      } catch (err: any) {
+        errorMsg = err?.message ?? t('user.error.passwordUpdateFail');
+      }
     }
   }
 }
@@ -64,12 +84,24 @@ if (Astro.request.method === 'POST') {
 
       <form method="POST" class="space-y-4 rounded-2xl border border-white/10 bg-white/5 p-4">
         <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('user.update.currentLabel')}</label>
+          <input
+            type="password"
+            name="current_password"
+            required
+            maxlength="128"
+            autocomplete="current-password"
+            placeholder={t('user.update.currentLabel')}
+            class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"
+          />
+        </div>
+        <div>
           <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('user.update.newLabel')}</label>
           <input
             type="password"
             name="new_password"
             required
-            minlength="6"
+            minlength="8"
             maxlength="128"
             placeholder={t('user.update.newPlaceholder')}
             class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"
@@ -82,7 +114,7 @@ if (Astro.request.method === 'POST') {
             type="password"
             name="confirm_password"
             required
-            minlength="6"
+            minlength="8"
             maxlength="128"
             placeholder={t('user.update.confirmPlaceholder')}
             class="w-full rounded-xl border border-white/10 bg-zinc-950 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"

@@ -1,6 +1,7 @@
 import { PrismaClient, type PrismaClient as PrismaClientType } from '../generated/prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
 import { withDbSlot } from './overload';
+import { logAppError } from './security-log';
 
 const ENV_KEYS = [
   'DATABASE_URL_POOLED',
@@ -74,10 +75,10 @@ function createPrismaClient(): PrismaClientType {
     },
     {
       onPoolError(error) {
-        console.error('[db] pool error:', error.message);
+        logAppError('db.pool.error', error);
       },
       onConnectionError(error) {
-        console.error('[db] connection error:', error.message);
+        logAppError('db.connection.error', error);
       },
     },
   );

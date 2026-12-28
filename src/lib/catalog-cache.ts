@@ -1,3 +1,5 @@
+import { logAppError } from './security-log';
+
 interface CacheEntry<T> {
   value: T;
   expiresAt: number;
@@ -57,7 +59,7 @@ function scheduleRefresh<T>(
       // Jangan mencoba query database lagi pada setiap request ketika DB
       // sedang down/lambat; beri jeda singkat lalu coba lagi.
       store.retryAt.set(key, Date.now() + REFRESH_FAILURE_BACKOFF_MS);
-      console.error(`[catalog-cache] refresh failed for ${key}:`, error);
+      logAppError('catalog-cache.refresh-failed', error);
     })
     .finally(() => {
       store.refreshing.delete(key);

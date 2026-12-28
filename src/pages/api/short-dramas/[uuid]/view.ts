@@ -2,8 +2,9 @@ import type { APIRoute } from 'astro';
 import { prisma } from '../../../../lib/prisma';
 import { getLocale } from '../../../../i18n/server';
 import { t } from '../../../../i18n/translate';
-import { consumeMemoryRateLimit } from '../../../../lib/memory-rate-limit';
+import { consumeRateLimitGuarded } from '../../../../lib/rate-limit';
 import { isTransientDbError } from '../../../../lib/overload';
+import { logAppError } from '../../../../lib/security-log';
 
 function json(data: unknown, status = 200, headers: HeadersInit = {}): Response {
   return new Response(JSON.stringify(data), {
@@ -19,7 +20,7 @@ function json(data: unknown, status = 200, headers: HeadersInit = {}): Response 
 /** Increment short_drama.total_view by 1 (called when an episode starts playing). */
 export const POST: APIRoute = async ({ params, locals, clientAddress }) => {
   const locale = getLocale({ locals });
-  const rate = consumeMemoryRateLimit('drama-view', clientAddress || 'unknown', 30, 60);
+  const rate = await consumeRateLimitGuarded('drama-view', clientAddress || 'unknown', 30, 60);
   if (!rate.allowed) {
     return json({ error: 'rate_limited' }, 429, { 'Retry-After': String(rate.retryAfter) });
   }
@@ -45,7 +46,7 @@ export const POST: APIRoute = async ({ params, locals, clientAddress }) => {
         'Retry-After': '2',
       });
     }
-    console.error('[api/short-dramas/view]', err);
+    logAppError('api.short-drama.view.error', err);
     return json({ error: 'server_error', message: t(locale, 'api.viewFailed') }, 500);
   }
 };

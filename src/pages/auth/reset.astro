@@ -5,6 +5,7 @@ import { prisma } from '../../lib/prisma';
 import { EMAIL_PATTERN, hashPassword, normalizeEmail } from '../../lib/auth';
 import { consumeRateLimitGuarded } from '../../lib/rate-limit';
 import { getLocale, useTranslator } from '../../i18n/server';
+import { logAppError, logSecurityEvent } from '../../lib/security-log';
 
 export const prerender = false;
 
@@ -51,10 +52,15 @@ if (Astro.request.method === 'POST') {
             prisma.password_reset_token.deleteMany({ where: { user_uuid: reset.user_uuid } }),
             prisma.session.deleteMany({ where: { user_uuid: reset.user_uuid } }),
           ]);
+          logSecurityEvent('auth.password-reset.completed', {
+            requestId: Astro.locals.requestId,
+            route: '/auth/reset',
+            status: 303,
+          });
           return Astro.redirect('/auth/login?reset=1', 303);
         }
       } catch (err) {
-        console.error('[auth/reset:complete]', err);
+        logAppError('auth.password-reset.complete-error', err, Astro.locals.requestId);
         errorMsg = t('auth.reset.serverError');
       }
     }
@@ -91,15 +97,25 @@ if (Astro.request.method === 'POST') {
             }),
           });
           if (!response.ok) {
-            const detail = await response.text();
-            console.error('[auth/reset:resend]', response.status, detail);
+            logSecurityEvent('auth.password-reset.email-provider-error', {
+              requestId: Astro.locals.requestId,
+              route: '/auth/reset',
+              status: response.status,
+              reason: 'provider_rejected',
+            });
             throw new Error('Resend failed');
           }
         }
         // Pesan sama untuk alamat terdaftar dan tidak terdaftar agar tidak membocorkan akun.
         notice = t('auth.reset.requestNotice');
+        logSecurityEvent('auth.password-reset.requested', {
+          requestId: Astro.locals.requestId,
+          route: '/auth/reset',
+          status: 200,
+          reason: 'accepted',
+        });
       } catch (err) {
-        console.error('[auth/reset:request]', err);
+        logAppError('auth.password-reset.request-error', err, Astro.locals.requestId);
         errorMsg = t('auth.reset.sendError');
       }
     }

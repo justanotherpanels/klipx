@@ -3,6 +3,7 @@ import AuthLayout from '../../layouts/AuthLayout.astro';
 import { prisma } from '../../lib/prisma';
 import { EMAIL_PATTERN, hashPassword, normalizeEmail, sanitizeNext } from '../../lib/auth';
 import { getLocale, useTranslator } from '../../i18n/server';
+import { logAppError, logSecurityEvent } from '../../lib/security-log';
 
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
@@ -49,6 +50,11 @@ if (Astro.request.method === 'POST') {
           },
         });
 
+        logSecurityEvent('auth.register.success', {
+          requestId: Astro.locals.requestId,
+          route: '/auth/register',
+          status: 303,
+        });
         const loginUrl = `/auth/login?registered=1${next ? `&next=${encodeURIComponent(next)}` : ''}`;
         return Astro.redirect(loginUrl, 303);
       }
@@ -56,7 +62,7 @@ if (Astro.request.method === 'POST') {
       if (err?.code === 'P2002') {
         errorMsg = t('auth.error.emailTaken');
       } else {
-        console.error('[auth/register]', err);
+        logAppError('auth.register.error', err, Astro.locals.requestId);
         errorMsg = t('auth.error.server');
       }
     }

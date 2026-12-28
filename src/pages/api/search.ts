@@ -1,9 +1,10 @@
 import type { APIRoute } from 'astro';
 import { prisma } from '../../lib/prisma';
 import { cachedQuery } from '../../lib/catalog-cache';
-import { consumeMemoryRateLimit } from '../../lib/memory-rate-limit';
+import { consumeRateLimitGuarded } from '../../lib/rate-limit';
 import { isTransientDbError } from '../../lib/overload';
 import { setPublicApiCache } from '../../lib/page-cache';
+import { logAppError } from '../../lib/security-log';
 
 interface SearchItem {
   title: string;
@@ -28,7 +29,7 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
     return json({ error: 'query_too_long' }, 400, { 'Cache-Control': 'no-store' });
   }
 
-  const rate = consumeMemoryRateLimit('search', clientAddress || 'unknown', 60, 60);
+  const rate = await consumeRateLimitGuarded('search', clientAddress || 'unknown', 60, 60);
   if (!rate.allowed) {
     return json({ error: 'rate_limited' }, 429, {
       'Retry-After': String(rate.retryAfter),
@@ -94,7 +95,7 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
         'Cache-Control': 'no-store',
       });
     }
-    console.error('[api/search]', error);
+    logAppError('api.search.error', error);
     return json({ error: 'server_error' }, 500, { 'Cache-Control': 'no-store' });
   }
 };

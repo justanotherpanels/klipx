@@ -49,12 +49,41 @@ Kode sudah menyiapkan beberapa lapis perlindungan agar traffic bersamaan tidak m
 - **Pool & antrean query database** — Prisma memakai pool kecil (`DB_POOL_MAX`, default 3 di Vercel, 10 lokal), timeout koneksi, timeout query (`DB_QUERY_TIMEOUT_MS`, default 8000 ms), antrean konkurensi per instance (`DB_MAX_CONCURRENCY`, default 6 di Vercel), batas antrean (`DB_MAX_QUEUE`, default 40), timeout antrean (`DB_QUEUE_TIMEOUT_MS`, default 2500 ms), dan circuit breaker singkat (`DB_FAILURE_THRESHOLD`, `DB_CIRCUIT_COOLDOWN_MS`) yang menjawab `503` + `Retry-After` saat database kelebihan beban.
 - **Batas request bersamaan per instance** — middleware menolak cepat dengan `503` + `Retry-After` bila melewati `MAX_CONCURRENT_REQUESTS` (default 80).
 - **Rate limit lintas instance** — login/reset memakai pre-filter memori lalu limiter Redis atomik (`INCR` + `EXPIRE`) jika `REDIS_URL` tersedia; counter dibagikan lintas function Vercel. Bila Redis tidak dikonfigurasi, limiter memakai PostgreSQL; bila Redis sedang gagal, sistem mencoba fallback PostgreSQL.
-- **Rate limit hemat database** — endpoint list/search/view/save tetap memakai limiter memori proses agar request publik berfrekuensi tinggi tidak menulis ke database pada setiap request.
+- **Rate limit hemat database** — endpoint list/search/view/save memakai pre-filter memori lokal lalu limiter Redis bersama; PostgreSQL menjadi fallback bila Redis tidak dikonfigurasi atau sedang gagal.
 - **Function lebih singkat** — adapter Vercel memakai `maxDuration: 10` detik agar request macet tidak menahan slot lama.
 
 Environment tambahan yang bisa diatur di Vercel (opsional): `DB_POOL_MAX`, `DB_CONNECT_TIMEOUT_MS`, `DB_IDLE_TIMEOUT_MS`, `DB_QUERY_TIMEOUT_MS`, `DB_MAX_CONCURRENCY`, `DB_MAX_QUEUE`, `DB_QUEUE_TIMEOUT_MS`, `DB_FAILURE_THRESHOLD`, `DB_CIRCUIT_COOLDOWN_MS`, `MAX_CONCURRENT_REQUESTS`.
 
 Set `REDIS_URL` di environment lokal dan Vercel untuk mengaktifkan limiter Redis. Untuk endpoint TLS, utamakan skema `rediss://`; bila provider memberi URL `redis://` tetapi mensyaratkan `--tls`, set juga `REDIS_TLS=true`. CA opsional dapat diberikan lewat `REDIS_TLS_CA_PATH` (path file lokal) atau `REDIS_TLS_CA` (isi PEM untuk environment deployment). Koneksi dibuat secara lazy, key limiter di-hash, dan data counter kedaluwarsa otomatis mengikuti window. Jangan commit URL, password, atau file CA privat.
+
+### Fase keamanan 2: MFA TOTP
+
+Pengguna dapat mengatur authenticator TOTP di `/user/security`. Recovery code hanya ditampilkan sekali dan disimpan dalam bentuk hash. Akun Admin akan diarahkan ke setup MFA sebelum dapat membuka `/admin/*`.
+
+Sebelum deploy versi ini, buat backup database dan terapkan perubahan schema. Gunakan cara yang sama dengan yang selama ini dipakai database:
+
+```bash
+# Jika database dikelola dengan migration history:
+npx prisma7 migrate deploy
+# Jika database selama ini memakai db push:
+npx prisma7 db push
+# Generate client sesudah schema berhasil diterapkan:
+npx prisma7 generate
+```
+
+SQL migration additive ada di `prisma/migrations/20261228120000_add_totp_mfa`. Jangan deploy source MFA sebelum kolom dan tabel baru tersedia. `APP_ENCRYPTION_KEY` harus sudah disetel dan disimpan permanen; menggantinya tanpa migrasi secret membuat secret MFA/Cloudinary yang sudah terenkripsi tidak dapat dibuka.
+
+### Fase keamanan 3: Vercel
+
+WAF, bot protection, DDoS, sertifikat, serta pengalihan HTTPS berada di dashboard Vercel dan tidak dapat diaktifkan oleh source aplikasi. Ikuti [`docs/security-phase3-vercel.md`](docs/security-phase3-vercel.md), lalu verifikasi status dashboard setelah deploy.
+
+### Fase keamanan 4: backup dan monitoring
+
+Event keamanan dikirim sebagai JSON ke stdout/stderr dengan request ID dan field allowlist. Backup/restore, log retention, log drain, serta alert harus diaktifkan di provider; ikuti [`docs/security-phase4-operations.md`](docs/security-phase4-operations.md).
+
+### Fase keamanan 5: rollout
+
+Terapkan migration dan source bertahap melalui staging, verifikasi smoke test, lalu rollout Production sesuai [`docs/security-phase5-rollout.md`](docs/security-phase5-rollout.md). Jangan menjalankan schema command sebelum memastikan database target.
 
 Di dashboard Vercel, sebaiknya:
 
@@ -84,14 +113,14 @@ Checklist hasil:
 3. Di Vercel Preview, ulangi URL API yang sama dan cek `x-vercel-cache`/response headers serta Function Logs untuk memastikan request cache tidak memicu 5xx.
 4. Sebelum promosi ke Production, cocokkan latensi dan jumlah koneksi database dengan kapasitas paket Vercel/database yang dipakai.
 
-Setelah schema Prisma berubah, jalankan `npx prisma7 db push` lalu `npx prisma7 generate` sebelum deploy.
+Untuk perubahan schema lain yang belum memiliki migration, jalankan `npx prisma7 db push` lalu `npx prisma7 generate` sebelum deploy.
 
 Build Vercel lokal untuk mengecek output: `$env:VERCEL='1'; npm run build` (PowerShell), lalu `.vercel/output/config.json` dan `.vercel/output/functions/_render.func` akan terbentuk. Jangan commit `.env` maupun folder `.vercel`.
 
 ## Autentikasi & hak akses
 
 - **Registrasi** — `/auth/register` membuat akun dengan level `Member` (level tidak pernah diambil dari input pengguna). Setelah berhasil diarahkan ke `/auth/login?registered=1`.
-- **Masuk** — `/auth/login` memverifikasi email + kata sandi (scrypt), lalu membuat session baru di database. Ada opsi "Ingat saya" (30 hari; default 7 hari) dan pembatasan percobaan gagal (8x per 10 menit per IP+email). Admin diarahkan ke `/admin` (atau parameter `next` yang aman); Member diarahkan ke `/`.
+- **Masuk** — `/auth/login` memverifikasi email + kata sandi (scrypt), lalu membuat session baru di database. Akun yang mengaktifkan MFA memerlukan kode TOTP atau recovery code sekali pakai; Admin wajib mengaktifkan MFA. Ada opsi "Ingat saya" (30 hari; default 7 hari) dan pembatasan percobaan gagal (8x per 10 menit per IP+email). Admin diarahkan ke `/admin` (atau parameter `next` yang aman); Member diarahkan ke `/`.
 - **Keluar** — `POST /auth/logout` menghapus session di database dan cookie `klipx_session`.
 - **Session** — token acak 32 byte hanya disimpan di cookie `HttpOnly`, `SameSite=Lax`, `Secure` saat HTTPS; database hanya menyimpan hash SHA-256 token di tabel `session`.
 - **Proteksi admin** — `src/middleware.ts` menjaga semua rute `/admin` dan `/admin/*`:

@@ -19,10 +19,14 @@ model user {
   email     String    @unique
   password  String
   level     UserLevel @default(Member)
+  mfa_enabled Boolean @default(false)
+  mfa_secret_encrypted String?
+  mfa_pending_secret_encrypted String?
   create_at DateTime            @default(now())
   update_at DateTime            @updatedAt
   sessions  session[]
   password_reset_tokens password_reset_token[]
+  mfa_recovery_codes mfa_recovery_code[]
   saves     short_drama_save[]
 }
 
@@ -50,6 +54,16 @@ model password_reset_token {
 
   @@index([user_uuid])
   @@index([expires_at])
+}
+
+model mfa_recovery_code {
+  id         Int       @id @default(autoincrement())
+  user_uuid  String
+  code_hash  String    @unique
+  create_at  DateTime  @default(now())
+  user       user      @relation(fields: [user_uuid], references: [uuid], onDelete: Cascade)
+
+  @@index([user_uuid])
 }
 
 model short_drama_category {
