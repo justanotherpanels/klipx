@@ -342,14 +342,103 @@ const navItems = [
         </main>
       </div>
     </div>
+    <dialog id="admin-confirm-dialog" class="m-auto w-[min(92vw,26rem)] rounded-2xl border border-zinc-700 bg-zinc-950 p-0 text-white shadow-2xl backdrop:bg-black/70" aria-labelledby="admin-confirm-title">
+      <div class="p-5 sm:p-6">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-red-500/20 bg-red-500/10 text-red-300" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        </div>
+        <h2 id="admin-confirm-title" class="text-lg font-semibold">{t('common.delete')}</h2>
+        <p id="admin-confirm-message" class="mt-2 text-sm leading-relaxed text-zinc-400"></p>
+        <div class="mt-6 flex justify-end gap-2">
+          <button id="admin-confirm-cancel" type="button" class="rounded-lg border border-zinc-700 px-4 py-2 text-sm font-medium text-zinc-300 transition hover:bg-zinc-800">{t('common.cancel')}</button>
+          <button id="admin-confirm-accept" type="button" class="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-500">{t('common.delete')}</button>
+        </div>
+      </div>
+    </dialog>
+    <div id="admin-toast" class="pointer-events-none fixed inset-x-0 top-4 z-[100] flex justify-center px-4" role="status" aria-live="polite" aria-atomic="true" hidden>
+      <div id="admin-toast-card" class="flex max-w-lg items-center gap-3 rounded-xl border px-4 py-3 text-sm font-medium shadow-2xl backdrop-blur-xl">
+        <span id="admin-toast-dot" class="h-2.5 w-2.5 shrink-0 rounded-full"></span>
+        <span id="admin-toast-message"></span>
+      </div>
+    </div>
   </body>
 </html>
 <script>
+  const confirmDialog = document.getElementById('admin-confirm-dialog');
+  const confirmMessage = document.getElementById('admin-confirm-message');
+  const confirmCancel = document.getElementById('admin-confirm-cancel');
+  const confirmAccept = document.getElementById('admin-confirm-accept');
+  const confirmedForms = new WeakSet<HTMLFormElement>();
+  let pendingForm: HTMLFormElement | null = null;
+  let pendingSubmitter: HTMLElement | null = null;
+
   document.addEventListener('submit', (event) => {
     const form = event.target;
-    if (form instanceof HTMLFormElement && form.dataset.confirm && !window.confirm(form.dataset.confirm)) {
-      event.preventDefault();
+    if (!(form instanceof HTMLFormElement) || !form.dataset.confirm) return;
+    if (confirmedForms.has(form)) {
+      confirmedForms.delete(form);
+      return;
     }
+    event.preventDefault();
+    if (!(confirmDialog instanceof HTMLDialogElement) || !(confirmMessage instanceof HTMLElement)) return;
+    pendingForm = form;
+    pendingSubmitter = event.submitter instanceof HTMLElement ? event.submitter : null;
+    confirmMessage.textContent = form.dataset.confirm;
+    confirmDialog.showModal();
+  });
+
+  confirmCancel?.addEventListener('click', () => {
+    if (confirmDialog instanceof HTMLDialogElement) confirmDialog.close();
+    pendingForm = null;
+    pendingSubmitter = null;
+  });
+
+  confirmAccept?.addEventListener('click', () => {
+    const form = pendingForm;
+    const submitter = pendingSubmitter;
+    if (!form) return;
+    pendingForm = null;
+    pendingSubmitter = null;
+    if (confirmDialog instanceof HTMLDialogElement) confirmDialog.close();
+    confirmedForms.add(form);
+    if (submitter instanceof HTMLButtonElement || submitter instanceof HTMLInputElement) form.requestSubmit(submitter);
+    else form.requestSubmit();
+  });
+
+  confirmDialog?.addEventListener('click', (event) => {
+    if (event.target === confirmDialog && confirmDialog instanceof HTMLDialogElement) confirmDialog.close();
+  });
+  confirmDialog?.addEventListener('close', () => {
+    pendingForm = null;
+    pendingSubmitter = null;
+  });
+
+  const toast = document.getElementById('admin-toast');
+  const toastCard = document.getElementById('admin-toast-card');
+  const toastDot = document.getElementById('admin-toast-dot');
+  const toastMessage = document.getElementById('admin-toast-message');
+  let toastTimer: number | undefined;
+  const showAdminToast = (message: string, type: 'success' | 'error') => {
+    if (!(toast instanceof HTMLElement) || !(toastCard instanceof HTMLElement) || !(toastDot instanceof HTMLElement) || !(toastMessage instanceof HTMLElement)) return;
+    toastMessage.textContent = message;
+    toastCard.className = type === 'error'
+      ? 'flex max-w-lg items-center gap-3 rounded-xl border border-red-500/30 bg-zinc-950/95 px-4 py-3 text-sm font-medium text-red-300 shadow-2xl backdrop-blur-xl'
+      : 'flex max-w-lg items-center gap-3 rounded-xl border border-emerald-500/30 bg-zinc-950/95 px-4 py-3 text-sm font-medium text-emerald-300 shadow-2xl backdrop-blur-xl';
+    toastDot.className = type === 'error' ? 'h-2.5 w-2.5 shrink-0 rounded-full bg-red-400' : 'h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400';
+    toast.hidden = false;
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => { toast.hidden = true; }, 3600);
+  };
+
+  document.querySelectorAll<HTMLElement>('body *').forEach((element) => {
+    const classes = element.classList;
+    const isError = classes.contains('bg-red-500/10') && classes.contains('border-red-500/30');
+    const isSuccess = classes.contains('bg-emerald-500/10') && classes.contains('border-emerald-500/30');
+    if (!isError && !isSuccess) return;
+    const message = element.textContent?.trim();
+    if (!message) return;
+    element.remove();
+    showAdminToast(message, isError ? 'error' : 'success');
   });
 </script>
 

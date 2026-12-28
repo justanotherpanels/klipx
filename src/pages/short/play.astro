@@ -105,7 +105,7 @@ const pageStructuredData = {
       data-register-url={registerHref}
       data-number-locale={meta.numberLocale}
     >
-      <header class="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-center justify-between gap-2 bg-gradient-to-b from-black/80 via-black/40 to-transparent px-4 pt-4 pb-8">
+      <header data-player-chrome class="player-chrome pointer-events-none absolute inset-x-0 top-0 z-20 flex items-center justify-between gap-2 bg-gradient-to-b from-black/80 via-black/40 to-transparent px-4 pt-4 pb-8">
         <a
           href="/short"
           class="pointer-events-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/50 text-white backdrop-blur-md transition hover:bg-black/70"
@@ -198,7 +198,7 @@ const pageStructuredData = {
                 </div>
               </div>
 
-              <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent px-4 pt-16 pb-5">
+              <div data-player-chrome class="player-chrome pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent px-4 pt-16 pb-5">
                 <div class="mb-2 flex flex-wrap items-center gap-1.5">
                   <span class="rounded-md bg-violet-600 px-2 py-0.5 text-[11px] font-semibold text-white">
                     {t('shortPlay.episodeBadge', { number: ep.episode })}
@@ -438,6 +438,21 @@ const pageStructuredData = {
         const loginPrompt = document.getElementById('login-prompt');
         let isMuted = true;
         const hlsInstances = new Map();
+        let activeSlide = null;
+        let chromeTimer = 0;
+
+        function showPlayerChrome() {
+          window.clearTimeout(chromeTimer);
+          root?.classList.remove('is-chrome-hidden');
+        }
+        function schedulePlayerChromeHide() {
+          showPlayerChrome();
+          chromeTimer = window.setTimeout(() => {
+            if (activeSlide?.querySelector('.episode-video')?.paused === false) {
+              root?.classList.add('is-chrome-hidden');
+            }
+          }, 3000);
+        }
 
         let toastTimer = 0;
         function showToast(message) {
@@ -660,6 +675,13 @@ const pageStructuredData = {
           const overlay = slide.querySelector('.play-overlay');
           const progress = slide.querySelector('.episode-progress');
 
+          video?.addEventListener('play', () => {
+            if (activeSlide === slide) schedulePlayerChromeHide();
+          });
+          video?.addEventListener('pause', () => {
+            if (activeSlide === slide) showPlayerChrome();
+          });
+
           video?.addEventListener('click', (e) => {
             e.preventDefault();
             if (video.paused) {
@@ -692,6 +714,7 @@ const pageStructuredData = {
               if (!video) return;
 
               if (entry.isIntersecting && entry.intersectionRatio >= 0.65) {
+                activeSlide = slide;
                 attachSource(slide);
                 video.muted = isMuted;
                 video.play().catch(() => {});
@@ -770,6 +793,22 @@ const pageStructuredData = {
       #player-toast.is-visible {
         opacity: 1;
         transform: translate(-50%, 0);
+      }
+
+      .player-chrome {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+      }
+      #player-root.is-chrome-hidden .player-chrome {
+        opacity: 0;
+        transform: translateY(-8px);
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #player-root.is-chrome-hidden .player-chrome.absolute.inset-x-0.bottom-0 {
+        transform: translateY(8px);
       }
 
       .save-btn svg {

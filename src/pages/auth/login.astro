@@ -132,7 +132,7 @@ const inputClass =
 
   {justReset && !errorMsg && (
     <div role="status" class="mb-4 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-3.5 py-3 text-sm text-emerald-200">
-      Password berhasil diperbarui. Silakan login dengan password baru.
+      {t('auth.reset.loginSuccess')}
     </div>
   )}
 
@@ -240,7 +240,7 @@ const inputClass =
         />
         {t('auth.login.remember')}
       </label>
-      <a href="/auth/reset" class="text-xs font-medium text-brand-light transition hover:text-white">Lupa password?</a>
+      <a href="/auth/reset" class="text-xs font-medium text-brand-light transition hover:text-white">{t('auth.reset.forgotLink')}</a>
     </div>
 
     <button
