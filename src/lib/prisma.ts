@@ -1,11 +1,5 @@
-import { createRequire } from 'node:module';
-import type { PrismaClient as PrismaClientType } from '@prisma/client';
+import { PrismaClient, type PrismaClient as PrismaClientType } from '@prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
-
-// Prisma's generated package is CommonJS. Loading it through createRequire avoids
-// Vercel's ESM runtime failing to synthesize a named PrismaClient export.
-const require = createRequire(import.meta.url);
-const { PrismaClient } = require('@prisma/client') as typeof import('@prisma/client');
 
 const ENV_KEYS = [
   'DATABASE_URL',
