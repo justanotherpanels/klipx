@@ -5,6 +5,7 @@ export interface CloudinaryUploadSignature {
   apiKey: string;
   timestamp: string;
   folder: string;
+  public_id: string;
   allowed_formats: string;
   signature: string;
 }
@@ -25,9 +26,11 @@ export function signCloudinaryParams(
 export function buildCloudinaryUploadSignature(
   credentials: { cloudName: string; apiKey: string; apiSecret: string },
   timestamp: string,
+  publicId: string,
 ): CloudinaryUploadSignature {
   const params = {
     folder: 'short-drama-episodes',
+    public_id: publicId,
     allowed_formats: 'mp4',
     timestamp,
   };

@@ -56,6 +56,7 @@ export const ModelName = {
   password_reset_token: 'password_reset_token',
   short_drama_category: 'short_drama_category',
   short_drama: 'short_drama',
+  short_drama_category_link: 'short_drama_category_link',
   short_drama_save: 'short_drama_save',
   short_drama_episode: 'short_drama_episode',
   genre: 'genre',
@@ -66,6 +67,7 @@ export const ModelName = {
   category_tv: 'category_tv',
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
+  imagekit_api: 'imagekit_api',
   rate_limit_bucket: 'rate_limit_bucket'
 } as const
 
@@ -151,6 +153,16 @@ export const Short_dramaScalarFieldEnum = {
 } as const
 
 export type Short_dramaScalarFieldEnum = (typeof Short_dramaScalarFieldEnum)[keyof typeof Short_dramaScalarFieldEnum]
+
+
+export const Short_drama_category_linkScalarFieldEnum = {
+  id: 'id',
+  uuid_short_drama: 'uuid_short_drama',
+  uuid_short_drama_category: 'uuid_short_drama_category',
+  create_at: 'create_at'
+} as const
+
+export type Short_drama_category_linkScalarFieldEnum = (typeof Short_drama_category_linkScalarFieldEnum)[keyof typeof Short_drama_category_linkScalarFieldEnum]
 
 
 export const Short_drama_saveScalarFieldEnum = {
@@ -279,6 +291,18 @@ export const Cloudinary_configScalarFieldEnum = {
 } as const
 
 export type Cloudinary_configScalarFieldEnum = (typeof Cloudinary_configScalarFieldEnum)[keyof typeof Cloudinary_configScalarFieldEnum]
+
+
+export const Imagekit_apiScalarFieldEnum = {
+  id: 'id',
+  secret_key: 'secret_key',
+  url: 'url',
+  public_key: 'public_key',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type Imagekit_apiScalarFieldEnum = (typeof Imagekit_apiScalarFieldEnum)[keyof typeof Imagekit_apiScalarFieldEnum]
 
 
 export const Rate_limit_bucketScalarFieldEnum = {

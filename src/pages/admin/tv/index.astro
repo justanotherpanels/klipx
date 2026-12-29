@@ -40,7 +40,6 @@ const channels = await prisma.live_tv.findMany({
 
 <AdminLayout
   title={t('common.liveTv')}
-  subtitle={t('admin.d.tv.subtitle')}
   activeMenu="tv"
 >
   {errorMsg && (
@@ -54,13 +53,26 @@ const channels = await prisma.live_tv.findMany({
     </div>
   )}
 
-  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+  <section data-datatable class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
-      <div class="flex items-center gap-3">
-        <h2 class="text-sm font-semibold text-white">{t('admin.d.tv.listTitle')}</h2>
-        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
-          {t('admin.d.total', { count: channels.length })}
-        </span>
+      <div class="flex flex-wrap items-center gap-2">
+        <input
+          type="search"
+          data-dt-search
+          placeholder="Search..."
+          aria-label="Search"
+          class="h-9 w-48 rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none sm:w-56"
+        />
+        <select
+          data-dt-per-page
+          aria-label="Per page"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="10" selected>10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
       </div>
       <a
         href="/admin/tv/create"
@@ -131,5 +143,6 @@ const channels = await prisma.live_tv.findMany({
         </table>
       </div>
     )}
+    <div data-dt-pagination hidden class="flex items-center justify-end gap-1.5 border-t border-zinc-800/80 px-5 py-3"></div>
   </section>
 </AdminLayout>

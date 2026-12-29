@@ -60,7 +60,8 @@ model short_drama_category {
   is_menu   Int           @default(0)
   create_at DateTime      @default(now())
   update_at DateTime      @updatedAt
-  dramas    short_drama[]
+  dramas         short_drama[]
+  category_links short_drama_category_link[]
 }
 
 model short_drama {
@@ -78,7 +79,20 @@ model short_drama {
   category                   short_drama_category? @relation(fields: [uuid_short_drama_category], references: [uuid], onDelete: SetNull)
   episodes                   short_drama_episode[]
   saves                      short_drama_save[]
+  category_links             short_drama_category_link[]
 
+  @@index([uuid_short_drama_category])
+}
+
+model short_drama_category_link {
+  id                        Int                  @id @default(autoincrement())
+  uuid_short_drama          String
+  uuid_short_drama_category String
+  create_at                 DateTime             @default(now())
+  short_drama               short_drama          @relation(fields: [uuid_short_drama], references: [uuid], onDelete: Cascade)
+  category                  short_drama_category @relation(fields: [uuid_short_drama_category], references: [uuid], onDelete: Cascade)
+
+  @@unique([uuid_short_drama, uuid_short_drama_category])
   @@index([uuid_short_drama_category])
 }
 
@@ -220,6 +234,15 @@ model cloudinary_config {
   api_secret  String
   create_at   DateTime @default(now())
   update_at   DateTime @updatedAt
+}
+
+model imagekit_api {
+  id         Int      @id @default(autoincrement())
+  secret_key String
+  url        String
+  public_key String
+  create_at  DateTime @default(now())
+  update_at  DateTime @updatedAt
 }
 
 model rate_limit_bucket {

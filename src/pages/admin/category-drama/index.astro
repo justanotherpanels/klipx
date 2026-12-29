@@ -36,7 +36,6 @@ const categories = await prisma.short_drama_category.findMany({ orderBy: { id: '
 
 <AdminLayout
   title={t('admin.a.categoryDramaTitle')}
-  subtitle={t('admin.a.categoryDramaSubtitle')}
   activeMenu="category-drama"
 >
   {errorMsg && (
@@ -50,13 +49,35 @@ const categories = await prisma.short_drama_category.findMany({ orderBy: { id: '
     </div>
   )}
 
-  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+  <section data-datatable class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
-      <div class="flex items-center gap-3">
-        <h2 class="text-sm font-semibold text-white">{t('admin.a.categoryList')}</h2>
-        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
-          {t('admin.a.totalCount', { count: categories.length })}
-        </span>
+      <div class="flex flex-wrap items-center gap-2">
+        <input
+          type="search"
+          data-dt-search
+          placeholder="Search..."
+          aria-label="Search"
+          class="h-9 w-48 rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none sm:w-56"
+        />
+        <select
+          data-dt-filter
+          aria-label="Filter"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="">All</option>
+          <option value="1">Menu: Yes</option>
+          <option value="0">Menu: No</option>
+        </select>
+        <select
+          data-dt-per-page
+          aria-label="Per page"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="10" selected>10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
       </div>
       <a
         href="/admin/category-drama/create"
@@ -82,7 +103,7 @@ const categories = await prisma.short_drama_category.findMany({ orderBy: { id: '
           </thead>
           <tbody class="divide-y divide-zinc-800/60">
             {categories.map((cat) => (
-              <tr class="transition hover:bg-zinc-800/30">
+              <tr data-filter={String(cat.is_menu)} class="transition hover:bg-zinc-800/30">
                 <td class="px-5 py-3.5 text-xs text-zinc-500 tabular-nums">#{cat.id}</td>
                 <td class="px-5 py-3.5 font-medium text-zinc-100">{cat.name}</td>
                 <td class="px-5 py-3.5">
@@ -128,5 +149,6 @@ const categories = await prisma.short_drama_category.findMany({ orderBy: { id: '
         </table>
       </div>
     )}
+    <div data-dt-pagination hidden class="flex items-center justify-end gap-1.5 border-t border-zinc-800/80 px-5 py-3"></div>
   </section>
 </AdminLayout>

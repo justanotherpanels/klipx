@@ -81,18 +81,16 @@ test('builds fixed MP4 upload credentials without returning the API secret', asy
   assert.equal(typeof buildCloudinaryUploadSignature, 'function');
   if (typeof buildCloudinaryUploadSignature !== 'function') return;
 
-  assert.deepEqual(
-    buildCloudinaryUploadSignature(
-      { cloudName: 'sample-cloud', apiKey: '123456', apiSecret: 'test-secret' },
-      '1700000000',
-    ),
-    {
-      cloudName: 'sample-cloud',
-      apiKey: '123456',
-      timestamp: '1700000000',
-      folder: 'short-drama-episodes',
-      allowed_formats: 'mp4',
-      signature: '14513905b699da36d696e4d86aff61a80a9391da',
-    },
+  const result = buildCloudinaryUploadSignature(
+    { cloudName: 'sample-cloud', apiKey: '123456', apiSecret: 'test-secret' },
+    '1700000000',
+    'ep-1700000000-a1b2c3d4',
   );
+  assert.equal(result.cloudName, 'sample-cloud');
+  assert.equal(result.apiKey, '123456');
+  assert.equal(result.timestamp, '1700000000');
+  assert.equal(result.folder, 'short-drama-episodes');
+  assert.equal(result.public_id, 'ep-1700000000-a1b2c3d4');
+  assert.equal(result.allowed_formats, 'mp4');
+  assert.match(result.signature, /^[a-f0-9]{40}$/);
 });

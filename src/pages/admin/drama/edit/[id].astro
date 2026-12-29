@@ -14,7 +14,10 @@ let errorMsg = '';
 if (Astro.request.method === 'POST') {
   const form = await Astro.request.formData();
   const title = String(form.get('title') ?? '').trim();
-  const uuid_short_drama_category = String(form.get('uuid_short_drama_category') ?? '').trim() || null;
+  const categoryUuids = Array.from(
+    new Set(form.getAll('category_uuids').map((v) => String(v).trim()).filter(Boolean)),
+  );
+  const uuid_short_drama_category = categoryUuids[0] ?? null;
   const seo_title = String(form.get('seo_title') ?? '').trim() || title || null;
   const desc = String(form.get('desc') ?? '').trim() || null;
   const seo_desc = String(form.get('seo_desc') ?? '').trim() || desc || null;
@@ -27,7 +30,21 @@ if (Astro.request.method === 'POST') {
     try {
       await prisma.short_drama.update({
         where: { id },
-        data: { title, uuid_short_drama_category, seo_title, desc, seo_desc, cover_url, total_view },
+        data: {
+          title,
+          uuid_short_drama_category,
+          seo_title,
+          desc,
+          seo_desc,
+          cover_url,
+          total_view,
+          category_links: {
+            deleteMany: {},
+            ...(categoryUuids.length
+              ? { create: categoryUuids.map((uuid) => ({ uuid_short_drama_category: uuid })) }
+              : {}),
+          },
+        },
       });
       return Astro.redirect('/admin/drama?msg=updated');
     } catch (err: any) {
@@ -37,10 +54,21 @@ if (Astro.request.method === 'POST') {
 }
 
 const [item, categories] = await Promise.all([
-  prisma.short_drama.findUnique({ where: { id } }),
+  prisma.short_drama.findUnique({
+    where: { id },
+    include: { category_links: { select: { uuid_short_drama_category: true } } },
+  }),
   prisma.short_drama_category.findMany({ orderBy: { name: 'asc' }, select: { uuid: true, name: true } }),
 ]);
 if (!item) return Astro.redirect('/admin/drama');
+
+const selectedCategories = new Set(
+  item.category_links.length > 0
+    ? item.category_links.map((link) => link.uuid_short_drama_category)
+    : item.uuid_short_drama_category
+      ? [item.uuid_short_drama_category]
+      : [],
+);
 ---
 
 <AdminLayout
@@ -58,15 +86,20 @@ if (!item) return Astro.redirect('/admin/drama');
     <form method="POST" class="space-y-4">
       <div>
         <label class="mb-1.5 block text-xs font-medium text-zinc-300">{t('admin.b.dramaCategoryLabel')}</label>
-        <select
-          name="uuid_short_drama_category"
-          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
-        >
-          <option value="">{t('admin.b.selectCategory')}</option>
+        <div class="grid grid-cols-2 gap-2 rounded-lg border border-zinc-800 bg-zinc-950 p-3 sm:grid-cols-3">
           {categories.map((c) => (
-            <option value={c.uuid} selected={item.uuid_short_drama_category === c.uuid}>{c.name}</option>
+            <label class="flex cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm text-zinc-200 transition hover:bg-zinc-900">
+              <input
+                type="checkbox"
+                name="category_uuids"
+                value={c.uuid}
+                checked={selectedCategories.has(c.uuid)}
+                class="h-4 w-4 rounded border-zinc-700 bg-zinc-900 text-violet-600 focus:ring-violet-500/40"
+              />
+              <span class="truncate">{c.name}</span>
+            </label>
           ))}
-        </select>
+        </div>
       </div>
 
       <div>

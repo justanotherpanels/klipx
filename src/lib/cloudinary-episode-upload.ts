@@ -19,6 +19,8 @@ export function isCloudinaryUploadSignature(value: unknown): value is Cloudinary
     typeof value.timestamp === 'string' &&
     /^\d+$/.test(value.timestamp) &&
     value.folder === 'short-drama-episodes' &&
+    typeof value.public_id === 'string' &&
+    value.public_id.length > 0 &&
     value.allowed_formats === 'mp4' &&
     typeof value.signature === 'string' &&
     /^[a-f0-9]{40}$/.test(value.signature)
@@ -99,6 +101,7 @@ export async function uploadEpisodeMp4(
   form.append('api_key', signature.apiKey);
   form.append('timestamp', signature.timestamp);
   form.append('folder', signature.folder);
+  form.append('public_id', signature.public_id);
   form.append('allowed_formats', signature.allowed_formats);
   form.append('signature', signature.signature);
 

@@ -1,0 +1,171 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { decryptSecret, encryptSecret } from '../../../lib/secrets';
+
+let errorMsg = '';
+let successMsg = Astro.url.searchParams.get('saved') === '1' ? 'ImageKit configuration saved.' : '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const url = String(form.get('url') ?? '').trim();
+  const publicKey = String(form.get('public_key') ?? '').trim();
+  const secretKeyInput = String(form.get('secret_key') ?? '').trim();
+
+  try {
+    const existing = await prisma.imagekit_api.findFirst({ orderBy: { id: 'asc' } });
+    const secretKey = secretKeyInput || (existing ? decryptSecret(existing.secret_key) : '');
+
+    if (!url || !publicKey || !secretKey) {
+      errorMsg = 'URL, public key, and secret key are required.';
+    } else {
+      if (existing) {
+        await prisma.imagekit_api.update({
+          where: { id: existing.id },
+          data: {
+            url,
+            public_key: publicKey,
+            secret_key: encryptSecret(secretKey),
+          },
+        });
+      } else {
+        await prisma.imagekit_api.create({
+          data: {
+            url,
+            public_key: publicKey,
+            secret_key: encryptSecret(secretKey),
+          },
+        });
+      }
+      return Astro.redirect('/admin/imagekit?saved=1');
+    }
+  } catch (err: any) {
+    errorMsg = err?.message ?? 'Could not save ImageKit configuration.';
+  }
+}
+
+const config = await prisma.imagekit_api.findFirst({ orderBy: { id: 'asc' } });
+const configured = Boolean(config);
+
+let savedSecret = '';
+if (config) {
+  try {
+    savedSecret = decryptSecret(config.secret_key);
+  } catch {
+    savedSecret = '';
+  }
+}
+---
+
+<AdminLayout title="ImageKit" activeMenu="imagekit">
+  {errorMsg && <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">{errorMsg}</div>}
+  {successMsg && <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">{successMsg}</div>}
+
+  <section class="w-full min-w-0 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="border-b border-zinc-800/80 px-4 py-4 sm:px-6">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-semibold text-white">ImageKit API setup</h2>
+        </div>
+        <span
+          class={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium ${
+            configured
+              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
+              : 'border-amber-500/30 bg-amber-500/10 text-amber-300'
+          }`}
+        >
+          <span class={`h-1.5 w-1.5 rounded-full ${configured ? 'bg-emerald-400' : 'bg-amber-400'}`}></span>
+          {configured ? 'Saved in database' : 'Not saved yet'}
+        </span>
+      </div>
+    </div>
+
+    <form method="POST" class="grid grid-cols-1 gap-5 p-4 sm:grid-cols-2 sm:gap-6 sm:p-6">
+      <div class="min-w-0 sm:col-span-2">
+        <label for="url" class="mb-1.5 block text-xs font-medium text-zinc-300">URL Endpoint</label>
+        <input
+          id="url"
+          name="url"
+          type="url"
+          required
+          autocomplete="off"
+          value={config?.url ?? ''}
+          placeholder="https://ik.imagekit.io/your_imagekit_id"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"
+        />
+      </div>
+
+      <div class="min-w-0 sm:col-span-2">
+        <label for="public_key" class="mb-1.5 block text-xs font-medium text-zinc-300">Public key</label>
+        <input
+          id="public_key"
+          name="public_key"
+          required
+          autocomplete="off"
+          value={config?.public_key ?? ''}
+          placeholder="public_..."
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 font-mono text-sm text-white focus:border-violet-500 focus:outline-none"
+        />
+      </div>
+
+      <div class="min-w-0 sm:col-span-2">
+        <label for="secret_key" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-zinc-300">
+          <span>Secret key</span>
+          {configured && (
+            <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-300">
+              Saved
+            </span>
+          )}
+        </label>
+        <div class="relative">
+          <input
+            id="secret_key"
+            name="secret_key"
+            type="text"
+            autocomplete="new-password"
+            spellcheck="false"
+            value={savedSecret}
+            placeholder={config ? 'Saved; leave blank to keep current secret' : 'private_...'}
+            class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 pr-20 font-mono text-sm text-white focus:border-violet-500 focus:outline-none"
+          />
+          <button
+            type="button"
+            data-toggle-secret
+            aria-label="Hide secret key"
+            class="absolute inset-y-1 right-1 rounded-md border border-zinc-700 bg-zinc-900 px-2.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white"
+          >
+            Hide
+          </button>
+        </div>
+        <p class="mt-1.5 text-xs text-zinc-500">
+          {config
+            ? 'The saved secret is shown here. Paste the complete ImageKit secret key to replace it, then save.'
+            : 'No secret is saved yet. Enter the complete secret key from ImageKit.'}
+        </p>
+      </div>
+
+      <div class="sm:col-span-2">
+        <button
+          type="submit"
+          class="w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-violet-500 sm:w-auto"
+        >
+          Save configuration
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const btn = document.querySelector('[data-toggle-secret]');
+      const input = document.getElementById('secret_key');
+      if (!btn || !input) return;
+      btn.addEventListener('click', () => {
+        const isText = input.type === 'text';
+        input.type = isText ? 'password' : 'text';
+        btn.textContent = isText ? 'Show' : 'Hide';
+        btn.setAttribute('aria-label', isText ? 'Show secret key' : 'Hide secret key');
+      });
+    })();
+  </script>
+</AdminLayout>

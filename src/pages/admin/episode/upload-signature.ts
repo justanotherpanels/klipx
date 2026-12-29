@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import type { APIRoute } from 'astro';
 import { prisma } from '../../../lib/prisma';
 import { decryptSecret } from '../../../lib/secrets';
@@ -27,10 +28,12 @@ export const POST: APIRoute = async () => {
     }
 
     const timestamp = Math.floor(Date.now() / 1000).toString();
+    const publicId = `ep-${timestamp}-${randomBytes(4).toString('hex')}`;
     return json(
       buildCloudinaryUploadSignature(
         { cloudName: config.cloud_name, apiKey: config.api_key, apiSecret },
         timestamp,
+        publicId,
       ),
     );
   } catch (error) {

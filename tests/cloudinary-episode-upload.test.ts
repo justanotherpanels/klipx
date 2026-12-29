@@ -22,6 +22,7 @@ const signature = {
   apiKey: '123456',
   timestamp: '1700000000',
   folder: 'short-drama-episodes',
+  public_id: 'ep-1700000000-a1b2c3d4',
   allowed_formats: 'mp4',
   signature: '14513905b699da36d696e4d86aff61a80a9391da',
 };
@@ -42,6 +43,7 @@ test('uploads MP4 to Cloudinary with signed fields and returns secure_url', asyn
     assert.equal(init.body.get('api_key'), '123456');
     assert.equal(init.body.get('timestamp'), '1700000000');
     assert.equal(init.body.get('folder'), 'short-drama-episodes');
+    assert.equal(init.body.get('public_id'), 'ep-1700000000-a1b2c3d4');
     assert.equal(init.body.get('allowed_formats'), 'mp4');
     assert.equal(init.body.get('signature'), signature.signature);
     assert.equal(init.body.has('api_secret'), false);

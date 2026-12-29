@@ -271,6 +271,7 @@ export type short_dramaWhereInput = {
   category?: Prisma.XOR<Prisma.Short_drama_categoryNullableScalarRelationFilter, Prisma.short_drama_categoryWhereInput> | null
   episodes?: Prisma.Short_drama_episodeListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
+  category_links?: Prisma.Short_drama_category_linkListRelationFilter
 }
 
 export type short_dramaOrderByWithRelationInput = {
@@ -288,6 +289,7 @@ export type short_dramaOrderByWithRelationInput = {
   category?: Prisma.short_drama_categoryOrderByWithRelationInput
   episodes?: Prisma.short_drama_episodeOrderByRelationAggregateInput
   saves?: Prisma.short_drama_saveOrderByRelationAggregateInput
+  category_links?: Prisma.short_drama_category_linkOrderByRelationAggregateInput
 }
 
 export type short_dramaWhereUniqueInput = Prisma.AtLeast<{
@@ -308,6 +310,7 @@ export type short_dramaWhereUniqueInput = Prisma.AtLeast<{
   category?: Prisma.XOR<Prisma.Short_drama_categoryNullableScalarRelationFilter, Prisma.short_drama_categoryWhereInput> | null
   episodes?: Prisma.Short_drama_episodeListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
+  category_links?: Prisma.Short_drama_category_linkListRelationFilter
 }, "id" | "uuid">
 
 export type short_dramaOrderByWithAggregationInput = {
@@ -359,6 +362,7 @@ export type short_dramaCreateInput = {
   category?: Prisma.short_drama_categoryCreateNestedOneWithoutDramasInput
   episodes?: Prisma.short_drama_episodeCreateNestedManyWithoutShort_dramaInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaUncheckedCreateInput = {
@@ -375,6 +379,7 @@ export type short_dramaUncheckedCreateInput = {
   update_at?: Date | string
   episodes?: Prisma.short_drama_episodeUncheckedCreateNestedManyWithoutShort_dramaInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkUncheckedCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaUpdateInput = {
@@ -390,6 +395,7 @@ export type short_dramaUpdateInput = {
   category?: Prisma.short_drama_categoryUpdateOneWithoutDramasNestedInput
   episodes?: Prisma.short_drama_episodeUpdateManyWithoutShort_dramaNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaUncheckedUpdateInput = {
@@ -406,6 +412,7 @@ export type short_dramaUncheckedUpdateInput = {
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   episodes?: Prisma.short_drama_episodeUncheckedUpdateManyWithoutShort_dramaNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUncheckedUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaCreateManyInput = {
@@ -557,6 +564,20 @@ export type short_dramaUncheckedUpdateManyWithoutCategoryNestedInput = {
   deleteMany?: Prisma.short_dramaScalarWhereInput | Prisma.short_dramaScalarWhereInput[]
 }
 
+export type short_dramaCreateNestedOneWithoutCategory_linksInput = {
+  create?: Prisma.XOR<Prisma.short_dramaCreateWithoutCategory_linksInput, Prisma.short_dramaUncheckedCreateWithoutCategory_linksInput>
+  connectOrCreate?: Prisma.short_dramaCreateOrConnectWithoutCategory_linksInput
+  connect?: Prisma.short_dramaWhereUniqueInput
+}
+
+export type short_dramaUpdateOneRequiredWithoutCategory_linksNestedInput = {
+  create?: Prisma.XOR<Prisma.short_dramaCreateWithoutCategory_linksInput, Prisma.short_dramaUncheckedCreateWithoutCategory_linksInput>
+  connectOrCreate?: Prisma.short_dramaCreateOrConnectWithoutCategory_linksInput
+  upsert?: Prisma.short_dramaUpsertWithoutCategory_linksInput
+  connect?: Prisma.short_dramaWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.short_dramaUpdateToOneWithWhereWithoutCategory_linksInput, Prisma.short_dramaUpdateWithoutCategory_linksInput>, Prisma.short_dramaUncheckedUpdateWithoutCategory_linksInput>
+}
+
 export type short_dramaCreateNestedOneWithoutSavesInput = {
   create?: Prisma.XOR<Prisma.short_dramaCreateWithoutSavesInput, Prisma.short_dramaUncheckedCreateWithoutSavesInput>
   connectOrCreate?: Prisma.short_dramaCreateOrConnectWithoutSavesInput
@@ -597,6 +618,7 @@ export type short_dramaCreateWithoutCategoryInput = {
   update_at?: Date | string
   episodes?: Prisma.short_drama_episodeCreateNestedManyWithoutShort_dramaInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaUncheckedCreateWithoutCategoryInput = {
@@ -612,6 +634,7 @@ export type short_dramaUncheckedCreateWithoutCategoryInput = {
   update_at?: Date | string
   episodes?: Prisma.short_drama_episodeUncheckedCreateNestedManyWithoutShort_dramaInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkUncheckedCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaCreateOrConnectWithoutCategoryInput = {
@@ -657,6 +680,84 @@ export type short_dramaScalarWhereInput = {
   update_at?: Prisma.DateTimeFilter<"short_drama"> | Date | string
 }
 
+export type short_dramaCreateWithoutCategory_linksInput = {
+  uuid?: string
+  title: string
+  seo_title?: string | null
+  desc?: string | null
+  seo_desc?: string | null
+  cover_url?: string | null
+  total_view?: number
+  create_at?: Date | string
+  update_at?: Date | string
+  category?: Prisma.short_drama_categoryCreateNestedOneWithoutDramasInput
+  episodes?: Prisma.short_drama_episodeCreateNestedManyWithoutShort_dramaInput
+  saves?: Prisma.short_drama_saveCreateNestedManyWithoutShort_dramaInput
+}
+
+export type short_dramaUncheckedCreateWithoutCategory_linksInput = {
+  id?: number
+  uuid?: string
+  uuid_short_drama_category?: string | null
+  title: string
+  seo_title?: string | null
+  desc?: string | null
+  seo_desc?: string | null
+  cover_url?: string | null
+  total_view?: number
+  create_at?: Date | string
+  update_at?: Date | string
+  episodes?: Prisma.short_drama_episodeUncheckedCreateNestedManyWithoutShort_dramaInput
+  saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutShort_dramaInput
+}
+
+export type short_dramaCreateOrConnectWithoutCategory_linksInput = {
+  where: Prisma.short_dramaWhereUniqueInput
+  create: Prisma.XOR<Prisma.short_dramaCreateWithoutCategory_linksInput, Prisma.short_dramaUncheckedCreateWithoutCategory_linksInput>
+}
+
+export type short_dramaUpsertWithoutCategory_linksInput = {
+  update: Prisma.XOR<Prisma.short_dramaUpdateWithoutCategory_linksInput, Prisma.short_dramaUncheckedUpdateWithoutCategory_linksInput>
+  create: Prisma.XOR<Prisma.short_dramaCreateWithoutCategory_linksInput, Prisma.short_dramaUncheckedCreateWithoutCategory_linksInput>
+  where?: Prisma.short_dramaWhereInput
+}
+
+export type short_dramaUpdateToOneWithWhereWithoutCategory_linksInput = {
+  where?: Prisma.short_dramaWhereInput
+  data: Prisma.XOR<Prisma.short_dramaUpdateWithoutCategory_linksInput, Prisma.short_dramaUncheckedUpdateWithoutCategory_linksInput>
+}
+
+export type short_dramaUpdateWithoutCategory_linksInput = {
+  uuid?: Prisma.StringFieldUpdateOperationsInput | string
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  seo_title?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  desc?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  seo_desc?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cover_url?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  total_view?: Prisma.IntFieldUpdateOperationsInput | number
+  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  category?: Prisma.short_drama_categoryUpdateOneWithoutDramasNestedInput
+  episodes?: Prisma.short_drama_episodeUpdateManyWithoutShort_dramaNestedInput
+  saves?: Prisma.short_drama_saveUpdateManyWithoutShort_dramaNestedInput
+}
+
+export type short_dramaUncheckedUpdateWithoutCategory_linksInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  uuid?: Prisma.StringFieldUpdateOperationsInput | string
+  uuid_short_drama_category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  seo_title?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  desc?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  seo_desc?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cover_url?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  total_view?: Prisma.IntFieldUpdateOperationsInput | number
+  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  episodes?: Prisma.short_drama_episodeUncheckedUpdateManyWithoutShort_dramaNestedInput
+  saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutShort_dramaNestedInput
+}
+
 export type short_dramaCreateWithoutSavesInput = {
   uuid?: string
   title: string
@@ -669,6 +770,7 @@ export type short_dramaCreateWithoutSavesInput = {
   update_at?: Date | string
   category?: Prisma.short_drama_categoryCreateNestedOneWithoutDramasInput
   episodes?: Prisma.short_drama_episodeCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaUncheckedCreateWithoutSavesInput = {
@@ -684,6 +786,7 @@ export type short_dramaUncheckedCreateWithoutSavesInput = {
   create_at?: Date | string
   update_at?: Date | string
   episodes?: Prisma.short_drama_episodeUncheckedCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkUncheckedCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaCreateOrConnectWithoutSavesInput = {
@@ -714,6 +817,7 @@ export type short_dramaUpdateWithoutSavesInput = {
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   category?: Prisma.short_drama_categoryUpdateOneWithoutDramasNestedInput
   episodes?: Prisma.short_drama_episodeUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaUncheckedUpdateWithoutSavesInput = {
@@ -729,6 +833,7 @@ export type short_dramaUncheckedUpdateWithoutSavesInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   episodes?: Prisma.short_drama_episodeUncheckedUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUncheckedUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaCreateWithoutEpisodesInput = {
@@ -743,6 +848,7 @@ export type short_dramaCreateWithoutEpisodesInput = {
   update_at?: Date | string
   category?: Prisma.short_drama_categoryCreateNestedOneWithoutDramasInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaUncheckedCreateWithoutEpisodesInput = {
@@ -758,6 +864,7 @@ export type short_dramaUncheckedCreateWithoutEpisodesInput = {
   create_at?: Date | string
   update_at?: Date | string
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutShort_dramaInput
+  category_links?: Prisma.short_drama_category_linkUncheckedCreateNestedManyWithoutShort_dramaInput
 }
 
 export type short_dramaCreateOrConnectWithoutEpisodesInput = {
@@ -788,6 +895,7 @@ export type short_dramaUpdateWithoutEpisodesInput = {
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   category?: Prisma.short_drama_categoryUpdateOneWithoutDramasNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaUncheckedUpdateWithoutEpisodesInput = {
@@ -803,6 +911,7 @@ export type short_dramaUncheckedUpdateWithoutEpisodesInput = {
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUncheckedUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaCreateManyCategoryInput = {
@@ -830,6 +939,7 @@ export type short_dramaUpdateWithoutCategoryInput = {
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   episodes?: Prisma.short_drama_episodeUpdateManyWithoutShort_dramaNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaUncheckedUpdateWithoutCategoryInput = {
@@ -845,6 +955,7 @@ export type short_dramaUncheckedUpdateWithoutCategoryInput = {
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   episodes?: Prisma.short_drama_episodeUncheckedUpdateManyWithoutShort_dramaNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutShort_dramaNestedInput
+  category_links?: Prisma.short_drama_category_linkUncheckedUpdateManyWithoutShort_dramaNestedInput
 }
 
 export type short_dramaUncheckedUpdateManyWithoutCategoryInput = {
@@ -868,11 +979,13 @@ export type short_dramaUncheckedUpdateManyWithoutCategoryInput = {
 export type Short_dramaCountOutputType = {
   episodes: number
   saves: number
+  category_links: number
 }
 
 export type Short_dramaCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   episodes?: boolean | Short_dramaCountOutputTypeCountEpisodesArgs
   saves?: boolean | Short_dramaCountOutputTypeCountSavesArgs
+  category_links?: boolean | Short_dramaCountOutputTypeCountCategory_linksArgs
 }
 
 /**
@@ -899,6 +1012,13 @@ export type Short_dramaCountOutputTypeCountSavesArgs<ExtArgs extends runtime.Typ
   where?: Prisma.short_drama_saveWhereInput
 }
 
+/**
+ * Short_dramaCountOutputType without action
+ */
+export type Short_dramaCountOutputTypeCountCategory_linksArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.short_drama_category_linkWhereInput
+}
+
 
 export type short_dramaSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
@@ -915,6 +1035,7 @@ export type short_dramaSelect<ExtArgs extends runtime.Types.Extensions.InternalA
   category?: boolean | Prisma.short_drama$categoryArgs<ExtArgs>
   episodes?: boolean | Prisma.short_drama$episodesArgs<ExtArgs>
   saves?: boolean | Prisma.short_drama$savesArgs<ExtArgs>
+  category_links?: boolean | Prisma.short_drama$category_linksArgs<ExtArgs>
   _count?: boolean | Prisma.Short_dramaCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["short_drama"]>
 
@@ -967,6 +1088,7 @@ export type short_dramaInclude<ExtArgs extends runtime.Types.Extensions.Internal
   category?: boolean | Prisma.short_drama$categoryArgs<ExtArgs>
   episodes?: boolean | Prisma.short_drama$episodesArgs<ExtArgs>
   saves?: boolean | Prisma.short_drama$savesArgs<ExtArgs>
+  category_links?: boolean | Prisma.short_drama$category_linksArgs<ExtArgs>
   _count?: boolean | Prisma.Short_dramaCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type short_dramaIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -982,6 +1104,7 @@ export type $short_dramaPayload<ExtArgs extends runtime.Types.Extensions.Interna
     category: Prisma.$short_drama_categoryPayload<ExtArgs> | null
     episodes: Prisma.$short_drama_episodePayload<ExtArgs>[]
     saves: Prisma.$short_drama_savePayload<ExtArgs>[]
+    category_links: Prisma.$short_drama_category_linkPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
@@ -1392,6 +1515,7 @@ export interface Prisma__short_dramaClient<T, Null = never, ExtArgs extends runt
   category<T extends Prisma.short_drama$categoryArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.short_drama$categoryArgs<ExtArgs>>): Prisma.Prisma__short_drama_categoryClient<runtime.Types.Result.GetResult<Prisma.$short_drama_categoryPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   episodes<T extends Prisma.short_drama$episodesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.short_drama$episodesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$short_drama_episodePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   saves<T extends Prisma.short_drama$savesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.short_drama$savesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$short_drama_savePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  category_links<T extends Prisma.short_drama$category_linksArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.short_drama$category_linksArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$short_drama_category_linkPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1897,6 +2021,30 @@ export type short_drama$savesArgs<ExtArgs extends runtime.Types.Extensions.Inter
   take?: number
   skip?: number
   distinct?: Prisma.Short_drama_saveScalarFieldEnum | Prisma.Short_drama_saveScalarFieldEnum[]
+}
+
+/**
+ * short_drama.category_links
+ */
+export type short_drama$category_linksArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the short_drama_category_link
+   */
+  select?: Prisma.short_drama_category_linkSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the short_drama_category_link
+   */
+  omit?: Prisma.short_drama_category_linkOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.short_drama_category_linkInclude<ExtArgs> | null
+  where?: Prisma.short_drama_category_linkWhereInput
+  orderBy?: Prisma.short_drama_category_linkOrderByWithRelationInput | Prisma.short_drama_category_linkOrderByWithRelationInput[]
+  cursor?: Prisma.short_drama_category_linkWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.Short_drama_category_linkScalarFieldEnum | Prisma.Short_drama_category_linkScalarFieldEnum[]
 }
 
 /**

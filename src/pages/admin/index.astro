@@ -7,141 +7,592 @@ import { formatNumber, formatDate } from '../../i18n/translate';
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
 
-const [totalCategories, totalDramas, totalEpisodes, viewsAgg, recentDramas] = await Promise.all([
+const now = new Date();
+const rangeParam = Astro.url.searchParams.get('range') ?? 'week';
+const range = ['day', 'week', 'month', 'year', 'custom'].includes(rangeParam) ? rangeParam : 'week';
+
+const customStartParam = Astro.url.searchParams.get('start') ?? '';
+const customEndParam = Astro.url.searchParams.get('end') ?? '';
+
+let startDate = new Date(now);
+let endDate = new Date(now);
+endDate.setHours(23, 59, 59, 999);
+
+if (range === 'day') {
+  startDate = new Date(now);
+  startDate.setHours(0, 0, 0, 0);
+} else if (range === 'week') {
+  startDate = new Date(now);
+  startDate.setDate(startDate.getDate() - 6);
+  startDate.setHours(0, 0, 0, 0);
+} else if (range === 'month') {
+  startDate = new Date(now);
+  startDate.setDate(startDate.getDate() - 29);
+  startDate.setHours(0, 0, 0, 0);
+} else if (range === 'year') {
+  startDate = new Date(now.getFullYear(), now.getMonth() - 11, 1, 0, 0, 0, 0);
+} else if (range === 'custom') {
+  const parsedStart = customStartParam ? new Date(`${customStartParam}T00:00:00`) : null;
+  const parsedEnd = customEndParam ? new Date(`${customEndParam}T23:59:59.999`) : null;
+  if (parsedStart && !Number.isNaN(parsedStart.getTime())) {
+    startDate = parsedStart;
+  } else {
+    startDate = new Date(now);
+    startDate.setDate(startDate.getDate() - 6);
+    startDate.setHours(0, 0, 0, 0);
+  }
+  if (parsedEnd && !Number.isNaN(parsedEnd.getTime()) && parsedEnd >= startDate) {
+    endDate = parsedEnd;
+  }
+}
+
+const startInputValue = startDate.toISOString().slice(0, 10);
+const endInputValue = endDate.toISOString().slice(0, 10);
+
+const [
+  totalCategories,
+  totalDramas,
+  totalEpisodes,
+  dramaViewsAgg,
+  totalFilms,
+  filmViewsAgg,
+  totalTv,
+  totalUsers,
+  activeSessions,
+  totalSaves,
+  topDramas,
+  topCategories,
+  recentDramas,
+  recentEpisodes,
+  recentUsers,
+  recentSaves,
+] = await Promise.all([
   prisma.short_drama_category.count(),
   prisma.short_drama.count(),
   prisma.short_drama_episode.count(),
   prisma.short_drama.aggregate({ _sum: { total_view: true } }),
+  prisma.film.count(),
+  prisma.film.aggregate({ _sum: { view_count: true } }),
+  prisma.live_tv.count(),
+  prisma.user.count(),
+  prisma.session.count({ where: { expires_at: { gt: now } } }),
+  prisma.short_drama_save.count(),
   prisma.short_drama.findMany({
-    orderBy: { create_at: 'desc' },
+    orderBy: { total_view: 'desc' },
+    take: 5,
+    include: {
+      category: { select: { name: true } },
+      _count: { select: { episodes: true, saves: true } },
+    },
+  }),
+  prisma.short_drama_category.findMany({
     take: 6,
-    include: { _count: { select: { episodes: true } } },
+    include: {
+      dramas: { select: { total_view: true } },
+      _count: { select: { dramas: true } },
+    },
+  }),
+  prisma.short_drama.findMany({
+    where: { create_at: { gte: startDate, lte: endDate } },
+    select: { create_at: true, total_view: true },
+  }),
+  prisma.short_drama_episode.findMany({
+    where: { create_at: { gte: startDate, lte: endDate } },
+    select: { create_at: true },
+  }),
+  prisma.user.findMany({
+    where: { create_at: { gte: startDate, lte: endDate } },
+    select: { create_at: true },
+  }),
+  prisma.short_drama_save.findMany({
+    where: { create_at: { gte: startDate, lte: endDate } },
+    select: { create_at: true },
   }),
 ]);
 
-const totalViews = viewsAgg._sum.total_view ?? 0;
+const dramaViews = dramaViewsAgg._sum.total_view ?? 0;
+const filmViews = filmViewsAgg._sum.view_count ?? 0;
+const totalViews = dramaViews + filmViews;
+const totalContent = totalDramas + totalFilms + totalTv;
 
-const stats = [
-  {
-    label: t('admin.a.categoryDramaTitle'),
-    value: totalCategories,
-    href: '/admin/category-drama',
-    accent: 'text-violet-400 bg-violet-500/10 border-violet-500/20',
-    icon: 'M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z',
-  },
-  {
-    label: t('admin.a.totalDrama'),
-    value: totalDramas,
-    href: '/admin/drama',
-    accent: 'text-sky-400 bg-sky-500/10 border-sky-500/20',
-    icon: 'M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z',
-  },
-  {
-    label: t('admin.a.totalEpisode'),
-    value: totalEpisodes,
-    href: '/admin/episode',
-    accent: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20',
-    icon: 'M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
-  },
-  {
-    label: t('admin.a.totalViews'),
-    value: formatNumber(totalViews, locale),
-    href: '/admin/drama',
-    accent: 'text-amber-400 bg-amber-500/10 border-amber-500/20',
-    icon: 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z',
-  },
-];
+// Build time buckets based on selected range
+const bucketKeys: string[] = [];
+const bucketLabels: string[] = [];
+
+const getBucketKey = (date: Date): string => {
+  if (range === 'day') {
+    return `${date.toISOString().slice(0, 10)}-${String(date.getHours()).padStart(2, '0')}`;
+  }
+  if (range === 'year') {
+    return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`;
+  }
+  return date.toISOString().slice(0, 10);
+};
+
+if (range === 'day') {
+  for (let h = 0; h < 24; h += 1) {
+    const d = new Date(startDate);
+    d.setHours(h, 0, 0, 0);
+    bucketKeys.push(getBucketKey(d));
+    bucketLabels.push(`${String(h).padStart(2, '0')}:00`);
+  }
+} else if (range === 'year') {
+  for (let m = 0; m < 12; m += 1) {
+    const d = new Date(startDate.getFullYear(), startDate.getMonth() + m, 1);
+    bucketKeys.push(getBucketKey(d));
+    bucketLabels.push(new Intl.DateTimeFormat(locale, { month: 'short', year: '2-digit' }).format(d));
+  }
+} else {
+  const totalDays = Math.min(366, Math.max(1, Math.round((endDate.getTime() - startDate.getTime()) / 86400000) + 1));
+  for (let i = 0; i < totalDays; i += 1) {
+    const d = new Date(startDate);
+    d.setDate(startDate.getDate() + i);
+    bucketKeys.push(getBucketKey(d));
+    bucketLabels.push(new Intl.DateTimeFormat(locale, { month: 'short', day: 'numeric' }).format(d));
+  }
+}
+
+const viewsSeries = new Array<number>(bucketKeys.length).fill(0);
+const contentSeries = new Array<number>(bucketKeys.length).fill(0);
+const engagementSeries = new Array<number>(bucketKeys.length).fill(0);
+
+for (const d of recentDramas) {
+  const idx = bucketKeys.indexOf(getBucketKey(d.create_at));
+  if (idx >= 0) {
+    viewsSeries[idx] += d.total_view;
+    contentSeries[idx] += 1;
+  }
+}
+for (const ep of recentEpisodes) {
+  const idx = bucketKeys.indexOf(getBucketKey(ep.create_at));
+  if (idx >= 0) contentSeries[idx] += 1;
+}
+for (const u of recentUsers) {
+  const idx = bucketKeys.indexOf(getBucketKey(u.create_at));
+  if (idx >= 0) engagementSeries[idx] += 1;
+}
+for (const s of recentSaves) {
+  const idx = bucketKeys.indexOf(getBucketKey(s.create_at));
+  if (idx >= 0) engagementSeries[idx] += 1;
+}
+
+const categoryStats = topCategories
+  .map((cat) => ({
+    name: cat.name,
+    count: cat._count.dramas,
+    views: cat.dramas.reduce((sum, d) => sum + d.total_view, 0),
+  }))
+  .sort((a, b) => b.views - a.views);
+
+const maxDramaViews = Math.max(1, ...topDramas.map((d) => d.total_view));
+const maxCategoryViews = Math.max(1, ...categoryStats.map((c) => c.views));
+const maxContentMix = Math.max(1, totalDramas, totalEpisodes, totalFilms, totalTv, totalCategories);
+
+const chartPayload = JSON.stringify({
+  labels: bucketLabels,
+  views: viewsSeries,
+  content: contentSeries,
+  engagement: engagementSeries,
+});
+
+const rangeLabels: Record<string, string> = {
+  day: 'Hari ini (24 jam)',
+  week: '7 hari terakhir',
+  month: '30 hari terakhir',
+  year: '12 bulan terakhir',
+  custom: `${startInputValue} – ${endInputValue}`,
+};
 ---
 
 <AdminLayout
   title={t('admin.nav.dashboard')}
-  subtitle={t('admin.a.dashboardSubtitle')}
   activeMenu="dashboard"
 >
-  <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-    {stats.map((item) => (
-      <a
-        href={item.href}
-        class="group rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5 transition-all hover:border-zinc-700 hover:bg-zinc-900"
-      >
-        <div class="flex items-center justify-between">
-          <p class="text-xs font-medium text-zinc-400">{item.label}</p>
-          <span class:list={['flex h-8 w-8 items-center justify-center rounded-lg border', item.accent]}>
-            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d={item.icon} />
-            </svg>
-          </span>
-        </div>
-        <p class="mt-3 text-3xl font-semibold tracking-tight text-white tabular-nums">{item.value}</p>
-        <p class="mt-1 text-xs text-zinc-500 group-hover:text-zinc-400">{t('admin.a.viewDetail')}</p>
-      </a>
-    ))}
-  </div>
-
-  <section class="mt-8 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
-    <div class="flex items-center justify-between border-b border-zinc-800/80 px-5 py-4">
-      <div>
-        <h2 class="text-sm font-semibold text-white">{t('admin.a.recentDramas')}</h2>
-        <p class="text-xs text-zinc-400">{t('admin.a.recentDramasDesc')}</p>
+  <!-- Top KPI Cards -->
+  <section class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-medium text-zinc-400">Total Views</span>
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-violet-500/20 bg-violet-500/10 text-violet-400">
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+          </svg>
+        </span>
       </div>
-      <a
-        href="/admin/drama"
-        class="rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
-      >
-        {t('admin.a.manageDramas')}
-      </a>
+      <p class="mt-3 text-2xl font-bold tracking-tight text-white tabular-nums">{formatNumber(totalViews, locale)}</p>
+      <p class="mt-1 text-xs text-zinc-500">
+        Drama {formatNumber(dramaViews, locale)} · Film {formatNumber(filmViews, locale)}
+      </p>
     </div>
 
-    {recentDramas.length === 0 ? (
-      <div class="px-5 py-12 text-center">
-        <p class="text-sm text-zinc-400">{t('admin.a.noDramasYet')}</p>
-        <a href="/admin/drama" class="mt-2 inline-block text-xs font-medium text-violet-400 hover:text-violet-300">
-          {t('admin.a.addFirstDrama')}
-        </a>
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-medium text-zinc-400">Published Content</span>
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-sky-500/20 bg-sky-500/10 text-sky-400">
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z" />
+          </svg>
+        </span>
       </div>
-    ) : (
-      <div class="overflow-x-auto">
-        <table class="w-full text-left text-sm">
-          <thead class="border-b border-zinc-800/80 bg-zinc-950/40 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-            <tr>
-              <th class="px-5 py-3">{t('admin.a.dramaTitle')}</th>
-              <th class="px-5 py-3">{t('common.episode')}</th>
-              <th class="px-5 py-3">{t('admin.a.views')}</th>
-              <th class="px-5 py-3 text-right">{t('admin.a.createdDate')}</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-zinc-800/60">
-            {recentDramas.map((drama) => (
-              <tr class="transition hover:bg-zinc-800/30">
-                <td class="px-5 py-3.5">
-                  <div class="flex items-center gap-3">
-                    {drama.cover_url ? (
-                      <img src={drama.cover_url} alt={drama.title} class="h-10 w-8 rounded object-cover ring-1 ring-zinc-800" />
-                    ) : (
-                      <div class="flex h-10 w-8 items-center justify-center rounded bg-zinc-800 text-[10px] font-semibold text-zinc-500">
-                        {t('admin.a.noCoverShort')}
-                      </div>
-                    )}
-                    <div>
-                      <div class="font-medium text-zinc-100">{drama.title}</div>
-                      <div class="font-mono text-[11px] text-zinc-500">{drama.uuid.slice(0, 8)}…</div>
-                    </div>
-                  </div>
-                </td>
-                <td class="px-5 py-3.5">
-                  <span class="inline-flex items-center rounded-md bg-zinc-800 px-2 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
-                    {t('admin.a.epsShort', { count: drama._count.episodes })}
-                  </span>
-                </td>
-                <td class="px-5 py-3.5 text-zinc-300 tabular-nums">{formatNumber(drama.total_view, locale)}</td>
-                <td class="px-5 py-3.5 text-right text-xs text-zinc-400 tabular-nums">
-                  {formatDate(drama.create_at, locale)}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <p class="mt-3 text-2xl font-bold tracking-tight text-white tabular-nums">{formatNumber(totalContent, locale)}</p>
+      <p class="mt-1 text-xs text-zinc-500">
+        {totalDramas} dramas · {totalEpisodes} eps · {totalFilms} films · {totalTv} TV
+      </p>
+    </div>
+
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-medium text-zinc-400">Audience & Saves</span>
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+          </svg>
+        </span>
       </div>
-    )}
+      <p class="mt-3 text-2xl font-bold tracking-tight text-white tabular-nums">{formatNumber(totalSaves, locale)}</p>
+      <p class="mt-1 text-xs text-zinc-500">
+        {formatNumber(totalUsers, locale)} registered users
+      </p>
+    </div>
+
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-medium text-zinc-400">Realtime Active</span>
+        <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-300">
+          <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400"></span>
+          Live
+        </span>
+      </div>
+      <p class="mt-3 text-2xl font-bold tracking-tight text-white tabular-nums">{formatNumber(activeSessions, locale)}</p>
+      <p class="mt-1 text-xs text-zinc-500">Active authenticated sessions</p>
+    </div>
   </section>
+
+  <!-- Main Chart + Content Mix -->
+  <section class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-3">
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5 lg:col-span-2">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 pb-4">
+        <div>
+          <h2 class="text-sm font-semibold text-white">Performance Overview</h2>
+          <p class="mt-0.5 text-xs text-zinc-400">{rangeLabels[range]}</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex rounded-lg border border-zinc-800 bg-zinc-950 p-1">
+            {[
+              { id: 'day', label: 'Hari' },
+              { id: 'week', label: 'Minggu' },
+              { id: 'month', label: 'Bulan' },
+              { id: 'year', label: 'Tahun' },
+            ].map((item) => (
+              <a
+                href={`/admin?range=${item.id}`}
+                class={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
+                  range === item.id ? 'bg-zinc-800 text-white' : 'text-zinc-400 hover:text-white'
+                }`}
+              >
+                {item.label}
+              </a>
+            ))}
+            <button
+              type="button"
+              id="toggle-custom-range"
+              class={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
+                range === 'custom' ? 'bg-zinc-800 text-white' : 'text-zinc-400 hover:text-white'
+              }`}
+            >
+              Custom
+            </button>
+          </div>
+          <div class="inline-flex rounded-lg border border-zinc-800 bg-zinc-950 p-1" role="tablist">
+            <button type="button" data-chart-tab="views" class="rounded-md bg-violet-600 px-3 py-1 text-xs font-medium text-white transition">
+              Views
+            </button>
+            <button type="button" data-chart-tab="content" class="rounded-md px-3 py-1 text-xs font-medium text-zinc-400 transition hover:text-white">
+              Content
+            </button>
+            <button type="button" data-chart-tab="engagement" class="rounded-md px-3 py-1 text-xs font-medium text-zinc-400 transition hover:text-white">
+              Engagement
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <form
+        id="custom-range-form"
+        method="GET"
+        action="/admin"
+        class={`mt-3 flex flex-wrap items-center gap-2 rounded-lg border border-zinc-800/80 bg-zinc-950/60 p-2.5 ${
+          range === 'custom' ? '' : 'hidden'
+        }`}
+      >
+        <input type="hidden" name="range" value="custom" />
+        <input
+          type="date"
+          name="start"
+          value={startInputValue}
+          required
+          aria-label="Start date"
+          class="h-8 rounded-md border border-zinc-800 bg-zinc-900 px-2.5 text-xs text-white focus:border-violet-500 focus:outline-none"
+        />
+        <span class="text-xs text-zinc-500">–</span>
+        <input
+          type="date"
+          name="end"
+          value={endInputValue}
+          required
+          aria-label="End date"
+          class="h-8 rounded-md border border-zinc-800 bg-zinc-900 px-2.5 text-xs text-white focus:border-violet-500 focus:outline-none"
+        />
+        <button
+          type="submit"
+          class="h-8 rounded-md bg-violet-600 px-3 text-xs font-medium text-white transition hover:bg-violet-500"
+        >
+          Terapkan
+        </button>
+      </form>
+
+      <div class="relative mt-4">
+        <div id="analytics-chart" data-chart={chartPayload} class="relative h-64 w-full"></div>
+        <div
+          id="chart-tooltip"
+          class="pointer-events-none absolute hidden -translate-x-1/2 -translate-y-full rounded-lg border border-zinc-700 bg-zinc-900/95 px-2.5 py-1.5 text-xs text-white shadow-xl backdrop-blur"
+        ></div>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <h2 class="text-sm font-semibold text-white">Content Distribution</h2>
+      <p class="mt-0.5 text-xs text-zinc-400">Catalog breakdown</p>
+
+      <div class="mt-5 space-y-4">
+        {[
+          { label: 'Short Dramas', value: totalDramas, color: 'bg-violet-500' },
+          { label: 'Episodes', value: totalEpisodes, color: 'bg-sky-500' },
+          { label: 'Categories', value: totalCategories, color: 'bg-emerald-500' },
+          { label: 'Films & Series', value: totalFilms, color: 'bg-amber-500' },
+          { label: 'TV Channels', value: totalTv, color: 'bg-fuchsia-500' },
+        ].map((item) => (
+          <div>
+            <div class="mb-1.5 flex items-center justify-between text-xs">
+              <span class="text-zinc-300">{item.label}</span>
+              <span class="font-semibold text-white tabular-nums">{formatNumber(item.value, locale)}</span>
+            </div>
+            <div class="h-2 w-full overflow-hidden rounded-full bg-zinc-800">
+              <div
+                class={`h-full rounded-full ${item.color}`}
+                style={`width: ${Math.max(4, Math.round((item.value / maxContentMix) * 100))}%`}
+              ></div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Content & Top Categories -->
+  <section class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+    <div class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex items-center justify-between border-b border-zinc-800/80 px-5 py-4">
+        <h2 class="text-sm font-semibold text-white">Top Performing Dramas</h2>
+        <a href="/admin/drama" class="text-xs font-medium text-violet-400 hover:text-violet-300">View all</a>
+      </div>
+      {topDramas.length === 0 ? (
+        <p class="px-5 py-10 text-center text-sm text-zinc-400">No drama data yet.</p>
+      ) : (
+        <div class="divide-y divide-zinc-800/60">
+          {topDramas.map((drama, idx) => (
+            <div class="flex items-center gap-3 px-5 py-3.5 transition hover:bg-zinc-800/30">
+              <span class="w-5 text-xs font-semibold text-zinc-500 tabular-nums">#{idx + 1}</span>
+              {drama.cover_url ? (
+                <img src={drama.cover_url} alt={drama.title} class="h-11 w-8 shrink-0 rounded object-cover ring-1 ring-zinc-800" />
+              ) : (
+                <div class="flex h-11 w-8 shrink-0 items-center justify-center rounded bg-zinc-800 text-[10px] font-semibold text-zinc-500">
+                  N/A
+                </div>
+              )}
+              <div class="min-w-0 flex-1">
+                <a href={`/admin/drama/edit/${drama.id}`} class="block truncate text-sm font-medium text-white hover:text-violet-300">
+                  {drama.title}
+                </a>
+                <p class="mt-0.5 text-xs text-zinc-500">
+                  {drama.category?.name ?? 'Uncategorized'} · {drama._count.episodes} eps · {drama._count.saves} saves
+                </p>
+                <div class="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-zinc-800">
+                  <div
+                    class="h-full rounded-full bg-violet-500"
+                    style={`width: ${Math.max(4, Math.round((drama.total_view / maxDramaViews) * 100))}%`}
+                  ></div>
+                </div>
+              </div>
+              <div class="text-right">
+                <p class="text-sm font-semibold text-white tabular-nums">{formatNumber(drama.total_view, locale)}</p>
+                <p class="text-[11px] text-zinc-500">views</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+
+    <div class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex items-center justify-between border-b border-zinc-800/80 px-5 py-4">
+        <h2 class="text-sm font-semibold text-white">Top Categories</h2>
+        <a href="/admin/category-drama" class="text-xs font-medium text-violet-400 hover:text-violet-300">View all</a>
+      </div>
+      {categoryStats.length === 0 ? (
+        <p class="px-5 py-10 text-center text-sm text-zinc-400">No category data yet.</p>
+      ) : (
+        <div class="divide-y divide-zinc-800/60">
+          {categoryStats.map((cat) => (
+            <div class="px-5 py-3.5 transition hover:bg-zinc-800/30">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-medium text-white">{cat.name}</span>
+                <span class="text-xs text-zinc-400 tabular-nums">
+                  {formatNumber(cat.views, locale)} views · {cat.count} dramas
+                </span>
+              </div>
+              <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-zinc-800">
+                <div
+                  class="h-full rounded-full bg-emerald-500"
+                  style={`width: ${Math.max(4, Math.round((cat.views / maxCategoryViews) * 100))}%`}
+                ></div>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const customBtn = document.getElementById('toggle-custom-range');
+      const customForm = document.getElementById('custom-range-form');
+      if (customBtn && customForm) {
+        customBtn.addEventListener('click', () => {
+          customForm.classList.toggle('hidden');
+        });
+      }
+
+      const container = document.getElementById('analytics-chart');
+      const tooltip = document.getElementById('chart-tooltip');
+      if (!container) return;
+      const raw = container.dataset.chart;
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      const tabs = Array.from(document.querySelectorAll('[data-chart-tab]'));
+
+      let activeMetric = 'views';
+
+      function renderChart(metric, animate = true) {
+        const values = data[metric] || [];
+        const labels = data.labels || [];
+        const maxVal = Math.max(1, ...values);
+        const w = container.clientWidth || 640;
+        const h = container.clientHeight || 256;
+        const pad = { top: 16, right: 16, bottom: 28, left: 36 };
+        const innerW = Math.max(10, w - pad.left - pad.right);
+        const innerH = Math.max(10, h - pad.top - pad.bottom);
+
+        const points = values.map((val, i) => {
+          const x = pad.left + (values.length <= 1 ? innerW / 2 : (i / (values.length - 1)) * innerW);
+          const y = pad.top + innerH - (val / maxVal) * innerH;
+          return { x, y, val, label: labels[i] || '' };
+        });
+
+        const linePath = points.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+        const areaPath = points.length
+          ? `${linePath} L${points[points.length - 1].x.toFixed(1)},${(pad.top + innerH).toFixed(1)} L${points[0].x.toFixed(1)},${(pad.top + innerH).toFixed(1)} Z`
+          : '';
+
+        const gridLines = [0, 0.25, 0.5, 0.75, 1].map((ratio) => {
+          const y = pad.top + innerH - ratio * innerH;
+          const label = Math.round(maxVal * ratio);
+          return `
+            <line x1="${pad.left}" y1="${y}" x2="${w - pad.right}" y2="${y}" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+            <text x="${pad.left - 8}" y="${y + 4}" text-anchor="end" fill="#71717a" font-size="10">${label}</text>
+          `;
+        }).join('');
+
+        const xLabels = points
+          .filter((_, i) => i === 0 || i === Math.floor(points.length / 2) || i === points.length - 1)
+          .map((p) => `<text x="${p.x}" y="${h - 6}" text-anchor="middle" fill="#71717a" font-size="10">${p.label}</text>`)
+          .join('');
+
+        const dots = points
+          .map(
+            (p, idx) =>
+              `<circle class="chart-dot cursor-pointer transition-all duration-300" data-label="${p.label}" data-val="${p.val}" cx="${p.x}" cy="${p.y}" r="${animate ? '0' : '3.5'}" fill="#8b5cf6" stroke="#09090b" stroke-width="1.5" style="transition-delay:${Math.min(idx * 25, 450)}ms"></circle>`,
+          )
+          .join('');
+
+        container.innerHTML = `
+          <svg viewBox="0 0 ${w} ${h}" class="h-full w-full overflow-visible">
+            <defs>
+              <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            ${gridLines}
+            <path id="chart-area" d="${areaPath}" fill="url(#chartGrad)" style="opacity:${animate ? '0' : '1'};transition:opacity 650ms ease-out" />
+            <path id="chart-line" d="${linePath}" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            ${dots}
+            ${xLabels}
+          </svg>
+        `;
+
+        const lineEl = container.querySelector('#chart-line');
+        const areaEl = container.querySelector('#chart-area');
+        const dotEls = Array.from(container.querySelectorAll('.chart-dot'));
+
+        if (animate && lineEl && typeof lineEl.getTotalLength === 'function') {
+          const len = lineEl.getTotalLength();
+          lineEl.style.strokeDasharray = `${len}`;
+          lineEl.style.strokeDashoffset = `${len}`;
+          requestAnimationFrame(() => {
+            lineEl.style.transition = 'stroke-dashoffset 750ms cubic-bezier(0.22, 1, 0.36, 1)';
+            lineEl.style.strokeDashoffset = '0';
+            if (areaEl) areaEl.style.opacity = '1';
+            dotEls.forEach((dot) => dot.setAttribute('r', '3.5'));
+          });
+        }
+
+        if (tooltip) {
+          dotEls.forEach((dot) => {
+            dot.addEventListener('mouseenter', () => {
+              dot.setAttribute('r', '5.5');
+              const cx = Number(dot.getAttribute('cx') || 0);
+              const cy = Number(dot.getAttribute('cy') || 0);
+              tooltip.innerHTML = `<span class="text-zinc-400">${dot.getAttribute('data-label')}:</span> <strong class="ml-1 text-white">${dot.getAttribute('data-val')}</strong>`;
+              tooltip.style.left = `${cx}px`;
+              tooltip.style.top = `${Math.max(24, cy - 10)}px`;
+              tooltip.classList.remove('hidden');
+            });
+            dot.addEventListener('mouseleave', () => {
+              dot.setAttribute('r', '3.5');
+              tooltip.classList.add('hidden');
+            });
+          });
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeMetric = tab.getAttribute('data-chart-tab') || 'views';
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.className = active
+              ? 'rounded-md bg-violet-600 px-3 py-1 text-xs font-medium text-white transition'
+              : 'rounded-md px-3 py-1 text-xs font-medium text-zinc-400 transition hover:text-white';
+          });
+          renderChart(activeMetric, true);
+        });
+      });
+
+      renderChart(activeMetric, true);
+      window.addEventListener('resize', () => renderChart(activeMetric, false));
+    })();
+  </script>
 </AdminLayout>

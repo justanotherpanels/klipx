@@ -402,6 +402,7 @@ export const ModelName = {
   password_reset_token: 'password_reset_token',
   short_drama_category: 'short_drama_category',
   short_drama: 'short_drama',
+  short_drama_category_link: 'short_drama_category_link',
   short_drama_save: 'short_drama_save',
   short_drama_episode: 'short_drama_episode',
   genre: 'genre',
@@ -412,6 +413,7 @@ export const ModelName = {
   category_tv: 'category_tv',
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
+  imagekit_api: 'imagekit_api',
   rate_limit_bucket: 'rate_limit_bucket'
 } as const
 
@@ -428,7 +430,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "rate_limit_bucket"
+    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_category_link" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "imagekit_api" | "rate_limit_bucket"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -799,6 +801,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.short_dramaCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.Short_dramaCountAggregateOutputType> | number
+        }
+      }
+    }
+    short_drama_category_link: {
+      payload: Prisma.$short_drama_category_linkPayload<ExtArgs>
+      fields: Prisma.short_drama_category_linkFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.short_drama_category_linkFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.short_drama_category_linkFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        findFirst: {
+          args: Prisma.short_drama_category_linkFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.short_drama_category_linkFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        findMany: {
+          args: Prisma.short_drama_category_linkFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>[]
+        }
+        create: {
+          args: Prisma.short_drama_category_linkCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        createMany: {
+          args: Prisma.short_drama_category_linkCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.short_drama_category_linkCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>[]
+        }
+        delete: {
+          args: Prisma.short_drama_category_linkDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        update: {
+          args: Prisma.short_drama_category_linkUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        deleteMany: {
+          args: Prisma.short_drama_category_linkDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.short_drama_category_linkUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.short_drama_category_linkUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>[]
+        }
+        upsert: {
+          args: Prisma.short_drama_category_linkUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$short_drama_category_linkPayload>
+        }
+        aggregate: {
+          args: Prisma.Short_drama_category_linkAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateShort_drama_category_link>
+        }
+        groupBy: {
+          args: Prisma.short_drama_category_linkGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Short_drama_category_linkGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.short_drama_category_linkCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Short_drama_category_linkCountAggregateOutputType> | number
         }
       }
     }
@@ -1542,6 +1618,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    imagekit_api: {
+      payload: Prisma.$imagekit_apiPayload<ExtArgs>
+      fields: Prisma.imagekit_apiFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.imagekit_apiFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.imagekit_apiFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        findFirst: {
+          args: Prisma.imagekit_apiFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.imagekit_apiFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        findMany: {
+          args: Prisma.imagekit_apiFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>[]
+        }
+        create: {
+          args: Prisma.imagekit_apiCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        createMany: {
+          args: Prisma.imagekit_apiCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.imagekit_apiCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>[]
+        }
+        delete: {
+          args: Prisma.imagekit_apiDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        update: {
+          args: Prisma.imagekit_apiUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        deleteMany: {
+          args: Prisma.imagekit_apiDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.imagekit_apiUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.imagekit_apiUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>[]
+        }
+        upsert: {
+          args: Prisma.imagekit_apiUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$imagekit_apiPayload>
+        }
+        aggregate: {
+          args: Prisma.Imagekit_apiAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateImagekit_api>
+        }
+        groupBy: {
+          args: Prisma.imagekit_apiGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Imagekit_apiGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.imagekit_apiCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Imagekit_apiCountAggregateOutputType> | number
+        }
+      }
+    }
     rate_limit_bucket: {
       payload: Prisma.$rate_limit_bucketPayload<ExtArgs>
       fields: Prisma.rate_limit_bucketFieldRefs
@@ -1723,6 +1873,16 @@ export const Short_dramaScalarFieldEnum = {
 export type Short_dramaScalarFieldEnum = (typeof Short_dramaScalarFieldEnum)[keyof typeof Short_dramaScalarFieldEnum]
 
 
+export const Short_drama_category_linkScalarFieldEnum = {
+  id: 'id',
+  uuid_short_drama: 'uuid_short_drama',
+  uuid_short_drama_category: 'uuid_short_drama_category',
+  create_at: 'create_at'
+} as const
+
+export type Short_drama_category_linkScalarFieldEnum = (typeof Short_drama_category_linkScalarFieldEnum)[keyof typeof Short_drama_category_linkScalarFieldEnum]
+
+
 export const Short_drama_saveScalarFieldEnum = {
   id: 'id',
   user_uuid: 'user_uuid',
@@ -1849,6 +2009,18 @@ export const Cloudinary_configScalarFieldEnum = {
 } as const
 
 export type Cloudinary_configScalarFieldEnum = (typeof Cloudinary_configScalarFieldEnum)[keyof typeof Cloudinary_configScalarFieldEnum]
+
+
+export const Imagekit_apiScalarFieldEnum = {
+  id: 'id',
+  secret_key: 'secret_key',
+  url: 'url',
+  public_key: 'public_key',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type Imagekit_apiScalarFieldEnum = (typeof Imagekit_apiScalarFieldEnum)[keyof typeof Imagekit_apiScalarFieldEnum]
 
 
 export const Rate_limit_bucketScalarFieldEnum = {
@@ -2143,6 +2315,7 @@ export type GlobalOmitConfig = {
   password_reset_token?: Prisma.password_reset_tokenOmit
   short_drama_category?: Prisma.short_drama_categoryOmit
   short_drama?: Prisma.short_dramaOmit
+  short_drama_category_link?: Prisma.short_drama_category_linkOmit
   short_drama_save?: Prisma.short_drama_saveOmit
   short_drama_episode?: Prisma.short_drama_episodeOmit
   genre?: Prisma.genreOmit
@@ -2153,6 +2326,7 @@ export type GlobalOmitConfig = {
   category_tv?: Prisma.category_tvOmit
   live_tv?: Prisma.live_tvOmit
   cloudinary_config?: Prisma.cloudinary_configOmit
+  imagekit_api?: Prisma.imagekit_apiOmit
   rate_limit_bucket?: Prisma.rate_limit_bucketOmit
 }
 

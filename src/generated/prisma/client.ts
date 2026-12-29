@@ -67,6 +67,11 @@ export type short_drama_category = Prisma.short_drama_categoryModel
  */
 export type short_drama = Prisma.short_dramaModel
 /**
+ * Model short_drama_category_link
+ * 
+ */
+export type short_drama_category_link = Prisma.short_drama_category_linkModel
+/**
  * Model short_drama_save
  * 
  */
@@ -116,6 +121,11 @@ export type live_tv = Prisma.live_tvModel
  * 
  */
 export type cloudinary_config = Prisma.cloudinary_configModel
+/**
+ * Model imagekit_api
+ * 
+ */
+export type imagekit_api = Prisma.imagekit_apiModel
 /**
  * Model rate_limit_bucket
  * 

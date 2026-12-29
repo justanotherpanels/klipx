@@ -67,19 +67,41 @@ const episodes = await prisma.short_drama_episode.findMany({
     </div>
   )}
 
-  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+  <section data-datatable class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
-      <div class="flex items-center gap-3">
+      <div class="flex flex-wrap items-center gap-2">
         <a
           href="/admin/drama"
-          class="rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+          class="inline-flex h-9 items-center rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
         >
           {t('admin.b.backToDrama')}
         </a>
-        <h2 class="text-sm font-semibold text-white">{t('admin.b.episodeListHeading')}</h2>
-        <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
-          {t('admin.b.total', { count: episodes.length })}
-        </span>
+        <input
+          type="search"
+          data-dt-search
+          placeholder="Search..."
+          aria-label="Search"
+          class="h-9 w-48 rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none sm:w-56"
+        />
+        <select
+          data-dt-filter
+          aria-label="Filter"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="">All</option>
+          <option value="mp4">MP4</option>
+          <option value="m3u8">M3U8</option>
+        </select>
+        <select
+          data-dt-per-page
+          aria-label="Per page"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="10" selected>10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
       </div>
       <a
         href={`/admin/episode/create?drama=${dramaUuid}`}
@@ -105,7 +127,7 @@ const episodes = await prisma.short_drama_episode.findMany({
           </thead>
           <tbody class="divide-y divide-zinc-800/60">
             {episodes.map((ep) => (
-              <tr class="transition hover:bg-zinc-800/30">
+              <tr data-filter={ep.type} class="transition hover:bg-zinc-800/30">
                 <td class="px-5 py-3.5">
                   <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-xs font-medium text-zinc-300 tabular-nums">
                     #{ep.episode}
@@ -151,5 +173,6 @@ const episodes = await prisma.short_drama_episode.findMany({
         </table>
       </div>
     )}
+    <div data-dt-pagination hidden class="flex items-center justify-end gap-1.5 border-t border-zinc-800/80 px-5 py-3"></div>
   </section>
 </AdminLayout>
