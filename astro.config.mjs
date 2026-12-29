@@ -31,10 +31,10 @@ export default defineConfig({
         "form-action 'self'",
       ],
       scriptDirective: {
-        resources: ["'self'", 'https://cdn.jsdelivr.net'],
+        resources: ["'self'", "'unsafe-inline'", 'https://cdn.jsdelivr.net'],
       },
       styleDirective: {
-        resources: ["'self'"],
+        resources: ["'self'", "'unsafe-inline'"],
       },
     },
   },
