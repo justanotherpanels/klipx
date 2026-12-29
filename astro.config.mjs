@@ -21,15 +21,14 @@ export default defineConfig({
     csp: {
       directives: [
         "default-src 'self'",
-        "img-src 'self' data: blob: https:",
-        "media-src 'self' blob: https:",
+        "img-src 'self' data: blob: https: http:",
+        "media-src 'self' blob: https: http:",
         "worker-src 'self' blob:",
-        "connect-src 'self' https: wss:",
-        "frame-src 'self' https:",
+        "connect-src 'self' https: http: wss: ws:",
+        "frame-src 'self' https: http:",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
-        'upgrade-insecure-requests',
       ],
       scriptDirective: {
         resources: ["'self'", 'https://cdn.jsdelivr.net'],
