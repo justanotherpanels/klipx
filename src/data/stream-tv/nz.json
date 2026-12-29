@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Firstlight (576p)",
+    "url": "https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8",
+    "tvg_id": "Firstlight.nz@SD",
+    "logo": "https://i.imgur.com/gtDROeT.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.firstlight.org.nz/"
+  },
+  {
+    "name": "HGTV (1080p)",
+    "url": "https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8",
+    "tvg_id": "HGTV.nz@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Sky Free",
+    "website": "https://www.hgtv.co.nz/"
+  },
+  {
+    "name": "Juice TV (1080p)",
+    "url": "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
+    "tvg_id": "JuiceTV.nz@SD",
+    "logo": "https://i.imgur.com/WaaaW0w.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.juicetv.live/"
+  },
+  {
+    "name": "Parliament TV (1080p)",
+    "url": "https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8",
+    "tvg_id": "ParliamentTV.nz@SD",
+    "logo": "https://i.imgur.com/2aHW4q7.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://ondemand.parliament.nz/"
+  },
+  {
+    "name": "Te Reo (1080p)",
+    "url": "https://i.mjh.nz/.r/te-reo.m3u8",
+    "tvg_id": "TeReo.nz@SD",
+    "logo": "https://i.imgur.com/3CNvYUN.png",
+    "country": "NZ",
+    "languages": [
+      "Maori"
+    ],
+    "website": "https://www.maoritelevision.com/tv/te-reo-channel"
+  },
+  {
+    "name": "Wairarapa TV (1080p) [Not 24/7]",
+    "url": "https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8",
+    "tvg_id": "WairarapaTV.nz@SD",
+    "logo": "https://i.imgur.com/xm4KBwE.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.wairarapatv.co.nz/"
+  },
+  {
+    "name": "Wairarapa TV (360p) [Not 24/7]",
+    "url": "https://stream.wairarapatv.co.nz/Cellular_High/playlist.m3u8",
+    "tvg_id": "WairarapaTV.nz@SD",
+    "logo": "https://i.imgur.com/xm4KBwE.png",
+    "country": "NZ",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.wairarapatv.co.nz/"
+  },
+  {
+    "name": "Whakaata Maori (1080p)",
+    "url": "https://i.mjh.nz/.r/maori-tv.m3u8",
+    "tvg_id": "WhakaataMaori.nz@SD",
+    "logo": "https://i.imgur.com/oT3PrHZ.png",
+    "country": "NZ",
+    "languages": [
+      "Maori"
+    ],
+    "website": "https://www.maoritelevision.com/live"
+  }
+]

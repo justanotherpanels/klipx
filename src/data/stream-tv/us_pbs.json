@@ -1,0 +1,109 @@
+[
+  {
+    "name": "PBS KET KY (480p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_132/amlst:200914-1315486/playlist.m3u8",
+    "tvg_id": "KentuckyEducationalTelevision.us@WKPCTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kentucky_Educational_Television_logo_in_2019_PBS_color.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.ket.org/"
+  },
+  {
+    "name": "PBS KET World (480p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8",
+    "tvg_id": "KentuckyEducationalTelevision.us@WKMJTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kentucky_Educational_Television_logo_in_2019_PBS_color.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.ket.org/"
+  },
+  {
+    "name": "PBS KET2 (720p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1315484/playlist.m3u8"
+  },
+  {
+    "name": "PBS Kids Alaska (1080p)",
+    "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8",
+    "tvg_id": "PBSKidsAlaska.us@SD",
+    "logo": "https://i.imgur.com/ambc9le.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "network": "PBS"
+  },
+  {
+    "name": "PBS Kids Eastern/Central (720p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
+    "tvg_id": "PBSKidsEasternCentral.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "network": "PBS",
+    "website": "https://www.pbs.org/"
+  },
+  {
+    "name": "PBS Kids Mountain (1080p)",
+    "url": "https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8",
+    "tvg_id": "PBSKidsMountain.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "network": "PBS",
+    "website": "https://www.pbs.org/"
+  },
+  {
+    "name": "PBS Kids Pacific (1080p)",
+    "url": "https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8",
+    "tvg_id": "PBSKidsPacific.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "network": "PBS",
+    "website": "https://www.pbs.org/"
+  },
+  {
+    "name": "PBS MPT Baltimore MD (WMPB) (1080p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8"
+  },
+  {
+    "name": "WMPT-DT2 (PBS Create) (720p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8",
+    "tvg_id": "Create.us@WMPT",
+    "logo": "https://i.imgur.com/dOk1cDN.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://createtv.com/"
+  }
+]

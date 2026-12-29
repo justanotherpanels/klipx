@@ -1,0 +1,940 @@
+[
+  {
+    "name": "123TV (480p)",
+    "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8",
+    "tvg_id": "123TV.ve@SD",
+    "logo": "https://i.imgur.com/xXGeZms.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://123tvinfantil.blogspot.com/"
+  },
+  {
+    "name": "Aguacate TV (1080p)",
+    "url": "https://stream.aguacatetv.com:3949/hybrid/play.m3u8",
+    "tvg_id": "AguacateTV.ve@SD",
+    "logo": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://aguacatetv.com/"
+  },
+  {
+    "name": "Anzoátegui TV (360p) [Not 24/7]",
+    "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8",
+    "tvg_id": "AnzoateguiTV.ve@SD",
+    "logo": "https://i.imgur.com/SLqrEOz.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://anzoategui.tv/"
+  },
+  {
+    "name": "AS3 Sport TV (1080p)",
+    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+    "tvg_id": "AS3SportTV.ve@SD",
+    "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "BTA TV (720p)",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8",
+    "tvg_id": "BTATV.ve@SD",
+    "logo": "https://i.imgur.com/vygOosC.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://btatv.tv/"
+  },
+  {
+    "name": "Canal C del Zulia (1080p)",
+    "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+    "tvg_id": "CanalCdelZulia.ve@HD",
+    "logo": "https://i.imgur.com/ew44KOZ.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalc.vercel.app"
+  },
+  {
+    "name": "Canal Diplomatico",
+    "url": "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8",
+    "tvg_id": "CanalDiplomatico.ve@SD",
+    "logo": "https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://canaldiplomatico.com/"
+  },
+  {
+    "name": "Canal I (1080p)",
+    "url": "https://streaming.canal-i.com/canal-i/live/master.m3u8",
+    "tvg_id": "CanalI.ve@SD",
+    "logo": "https://i.imgur.com/vKfOavW.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://canal-i.com/"
+  },
+  {
+    "name": "Catatumbo TV (406p)",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8",
+    "tvg_id": "CatatumboTV.ve@SD",
+    "logo": "https://i.imgur.com/LBI2la0.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://catatumbo.tv/"
+  },
+  {
+    "name": "Colombeia (576p)",
+    "url": "http://200.59.191.177:8000/play/a0la/index.m3u8",
+    "tvg_id": "Colombeia.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.colombeia.edu.ve/"
+  },
+  {
+    "name": "Conexion TV (1080p)",
+    "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8",
+    "tvg_id": "ConexionTV.ve@HD",
+    "logo": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "eSports Max TV (1080p)",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8",
+    "tvg_id": "eSportsMaxTV.ve@SD",
+    "logo": "https://i.imgur.com/OprRgQN.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "website": "http://esportsmaxnetwork.com/"
+  },
+  {
+    "name": "Globovision (480p)",
+    "url": "http://200.59.191.177:8000/play/a0lh/index.m3u8",
+    "tvg_id": "Globovision.ve@SD",
+    "logo": "https://i.imgur.com/v6nRdxQ.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://globovision.com/"
+  },
+  {
+    "name": "Globovision (576p)",
+    "url": "http://181.78.8.199:8000/play/a09k/index.m3u8",
+    "tvg_id": "Globovision.ve@SD",
+    "logo": "https://i.imgur.com/v6nRdxQ.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://globovision.com/"
+  },
+  {
+    "name": "Globovision (720p)",
+    "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+    "tvg_id": "Globovision.ve@SD",
+    "logo": "https://i.imgur.com/v6nRdxQ.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://globovision.com/"
+  },
+  {
+    "name": "Grande TV",
+    "url": "https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8",
+    "tvg_id": "GrandeTV.ve@SD",
+    "logo": "https://i.imgur.com/jxCirrP.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.grandefmtv.com.ve/television"
+  },
+  {
+    "name": "Guaro TV (720p)",
+    "url": "https://stream.guarotv.net:3592/hybrid/play.m3u8",
+    "tvg_id": "GuaroTV.ve@SD",
+    "logo": "https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "interTV (1080p)",
+    "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+    "tvg_id": "InterTV.ve@SD",
+    "logo": "https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://intervenhosting.net/"
+  },
+  {
+    "name": "Isla TV (480p)",
+    "url": "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8",
+    "tvg_id": "IslaTV.ve@SD",
+    "logo": "https://i.imgur.com/l11Ixhi.jpeg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://islatv.tv/"
+  },
+  {
+    "name": "IVC (480p)",
+    "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
+    "tvg_id": "IVC.ve@Venezuela",
+    "logo": "https://i.imgur.com/HyXYR2o.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ivcnetworks.com/"
+  },
+  {
+    "name": "KandelaTV (480p)",
+    "url": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
+    "tvg_id": "KandelaTV.ve@SD",
+    "logo": "https://i.imgur.com/cCFxyIp.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "LaPuraCrema Television (1080p)",
+    "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
+    "tvg_id": "LaPuraCremaTelevision.ve@SD",
+    "logo": "https://i.imgur.com/EJf1eRt.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://lapuracrema.net/"
+  },
+  {
+    "name": "Latina TV (1080p)",
+    "url": "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8",
+    "tvg_id": "LatinaTV.ve@SD",
+    "logo": "https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://latinamedios.com/en-vivo-tv/"
+  },
+  {
+    "name": "LGD Television (720p)",
+    "url": "https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8",
+    "tvg_id": "LGDTelevision.ve@SD",
+    "logo": "https://i.imgur.com/a9E0DTY.jpeg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Mas Network Television (720p)",
+    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+    "tvg_id": "MasNetworkTelevision.ve@SD",
+    "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment",
+      "Music"
+    ],
+    "website": "https://masnetworktv.blogspot.com/"
+  },
+  {
+    "name": "MAX Anime (1080p)",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+    "tvg_id": "MAXAnime.ve@SD",
+    "logo": "https://i.imgur.com/Oj3hEBh.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "website": "https://esportsmax.tv/max-anime/"
+  },
+  {
+    "name": "Más Talk (1080p)",
+    "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
+    "tvg_id": "MasTalk.ve@SD",
+    "logo": "https://i.imgur.com/unE2LGz.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.venevisionplay.com/"
+  },
+  {
+    "name": "Nortena Tv (1080p)",
+    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
+    "tvg_id": "NortenaTv.ve@HD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.xn--nortearadio-5db.com/"
+  },
+  {
+    "name": "Onza TV (1080p)",
+    "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
+    "tvg_id": "OnzaTV.ve@SD",
+    "logo": "https://i.imgur.com/usrP6T2.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://onzatv.com/"
+  },
+  {
+    "name": "Optiradio FM (480i) [Not 24/7]",
+    "url": "https://cdn.kift.live/live/optiradiotv/index.m3u8",
+    "tvg_id": "OptiradioFM.ve@SD",
+    "logo": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://optiradiofm.oplustv.com/"
+  },
+  {
+    "name": "Plous TV (1080p)",
+    "url": "https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8",
+    "tvg_id": "PlousTV.ve@SD",
+    "logo": "https://i.imgur.com/OSet4en.png",
+    "country": "VE",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://www.ploustv.com/"
+  },
+  {
+    "name": "PortuTV (480p) [Not 24/7]",
+    "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
+    "tvg_id": "PortuguesaTelevision.ve@SD",
+    "logo": "https://intervenhosting.net/roku/portutv/portutv.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://portutv.com/"
+  },
+  {
+    "name": "PromarTV (1080p) [Not 24/7]",
+    "url": "http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8",
+    "tvg_id": "PromarTV.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.promar.tv/"
+  },
+  {
+    "name": "PromarTV (576p)",
+    "url": "https://vcp.myplaytv.com/promar/promar/playlist.m3u8",
+    "tvg_id": "PromarTV.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.promar.tv/"
+  },
+  {
+    "name": "Reforma TV (1080p)",
+    "url": "https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8",
+    "tvg_id": "ReformaTV.ve@SD",
+    "logo": "https://i.imgur.com/iZMDddR.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.reformatv.net/"
+  },
+  {
+    "name": "ShowVen TV (480p)",
+    "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8",
+    "tvg_id": "ShowVenTV.ve@SD",
+    "logo": "https://i.imgur.com/AJIN8Dc.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture",
+      "Music"
+    ],
+    "website": "https://corazonllanero.com/"
+  },
+  {
+    "name": "Siembra TV (720p) [Not 24/7]",
+    "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
+    "tvg_id": "SiembraTV.ve@SD",
+    "logo": "https://i.imgur.com/zRX91Xr.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://siembratv.com/"
+  },
+  {
+    "name": "TeleAragua (480p)",
+    "url": "http://45.173.198.59:8080/hls/nginx3.m3u8?tla=",
+    "tvg_id": "TeleAragua.ve@SD",
+    "logo": "https://i.imgur.com/jPzcb2S.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tla.gob.ve/"
+  },
+  {
+    "name": "Telecentro (480p) [Not 24/7]",
+    "url": "https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8",
+    "tvg_id": "Telecentro.ve@SD",
+    "logo": "https://i.imgur.com/QtRNfaj.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://telecentrocanal.com/"
+  },
+  {
+    "name": "Telesur (1080p)",
+    "url": "http://181.78.211.244:8005/play/a0cc/index.m3u8",
+    "tvg_id": "Telesur.ve@SD",
+    "logo": "https://i.imgur.com/P50VjRX.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Telesur",
+    "website": "https://www.telesurtv.net/"
+  },
+  {
+    "name": "Telesur (480p)",
+    "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8",
+    "tvg_id": "Telesur.ve@SD",
+    "logo": "https://i.imgur.com/P50VjRX.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Telesur",
+    "website": "https://www.telesurtv.net/"
+  },
+  {
+    "name": "Telesur English (480p)",
+    "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8",
+    "tvg_id": "Telesur.ve@English",
+    "logo": "https://i.imgur.com/P50VjRX.png",
+    "country": "VE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Telesur",
+    "website": "https://www.telesurtv.net/"
+  },
+  {
+    "name": "Telesur English HD (1080p)",
+    "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8",
+    "tvg_id": "Telesur.ve@EnglishHD",
+    "logo": "https://i.imgur.com/P50VjRX.png",
+    "country": "VE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Telesur",
+    "website": "https://www.telesurtv.net/"
+  },
+  {
+    "name": "Telesur HD (1080p)",
+    "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+    "tvg_id": "Telesur.ve@HD",
+    "logo": "https://i.imgur.com/P50VjRX.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Telesur",
+    "website": "https://www.telesurtv.net/"
+  },
+  {
+    "name": "Televen (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2pz/index.m3u8",
+    "tvg_id": "Televen.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.televen.com/"
+  },
+  {
+    "name": "Televen (1080p)",
+    "url": "http://38.134.250.110:8000/play/a02i/index.m3u8",
+    "tvg_id": "Televen.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.televen.com/"
+  },
+  {
+    "name": "Televen (480p)",
+    "url": "http://200.59.191.177:8000/play/a00k/index.m3u8",
+    "tvg_id": "Televen.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.televen.com/"
+  },
+  {
+    "name": "Televen (576p)",
+    "url": "http://181.78.8.199:8000/play/a09j/index.m3u8",
+    "tvg_id": "Televen.ve@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.televen.com/"
+  },
+  {
+    "name": "Televisora de Oriente (406p)",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8",
+    "tvg_id": "TelevisoradeOriente.ve@SD",
+    "logo": "https://i.imgur.com/wFC6Xxq.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tvo.com.ve/"
+  },
+  {
+    "name": "Tu TV (720p)",
+    "url": "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8",
+    "tvg_id": "TuTV.ve@SD",
+    "logo": "https://i.imgur.com/OBEmXQF.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://multitel.com.ve/tv.php"
+  },
+  {
+    "name": "TV Familia (576p)",
+    "url": "https://59d39900ebfb8.streamlock.net/tvfamilia_270p/tvfamilia_270p/playlist.m3u8",
+    "tvg_id": "TVFamilia.ve@SD",
+    "logo": "https://i.imgur.com/A3bU5e7.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.tvfamilia.com/"
+  },
+  {
+    "name": "TV FANB (576p)",
+    "url": "http://200.59.191.177:8000/play/a0le/index.m3u8",
+    "tvg_id": "TVFANB.ve@SD",
+    "logo": "https://i.imgur.com/yaEyv29.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvfanb.mil.ve/"
+  },
+  {
+    "name": "TVes (1080p)",
+    "url": "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8",
+    "tvg_id": "TVes.ve@SD",
+    "logo": "https://i.imgur.com/QX5DVUB.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tves.gob.ve/"
+  },
+  {
+    "name": "TVes (1080p)",
+    "url": "http://45.226.205.96:48000/play/a0dn/index.m3u8",
+    "tvg_id": "TVes.ve@SD",
+    "logo": "https://i.imgur.com/QX5DVUB.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tves.gob.ve/"
+  },
+  {
+    "name": "TVM para ti (1080p)",
+    "url": "https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8",
+    "tvg_id": "TVMparati.ve@SD",
+    "logo": "https://intervenhosting.net/imagenes/tvmparati.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvmparati.com.ve/"
+  },
+  {
+    "name": "TVS (720p)",
+    "url": "https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8",
+    "tvg_id": "TVS.ve@SD",
+    "logo": "https://i.imgur.com/J8ztiAN.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.lorini.net/tvs/"
+  },
+  {
+    "name": "UN24 (720p)",
+    "url": "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8",
+    "tvg_id": "UN24.ve@SD",
+    "logo": "https://i.imgur.com/nGJlulj.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ultimasnoticias.com.ve/"
+  },
+  {
+    "name": "UniTV (720p)",
+    "url": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
+    "tvg_id": "UniTV.ve@SD",
+    "logo": "https://i.imgur.com/KLGeznX.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lorini.net/unitv/"
+  },
+  {
+    "name": "Vale TV (480p) [Not 24/7]",
+    "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8",
+    "tvg_id": "ValeTV.ve@SD",
+    "logo": "https://i.imgur.com/NMI2Wed.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://valetv.info/"
+  },
+  {
+    "name": "Ve Plus (720p)",
+    "url": "http://186.148.196.100:8000/play/a01d",
+    "tvg_id": "VePlus.ve@Venezuela",
+    "logo": "https://i.imgur.com/uc3zqcP.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://veplusgo.com/"
+  },
+  {
+    "name": "Venevision (480p)",
+    "url": "http://200.59.191.177:8000/play/a0li/index.m3u8",
+    "tvg_id": "Venevision.ve@SD",
+    "logo": "https://i.imgur.com/gm1m8hW.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.venevision.com/"
+  },
+  {
+    "name": "Venevision (576p)",
+    "url": "http://181.78.8.199:8000/play/a0if/index.m3u8",
+    "tvg_id": "Venevision.ve@SD",
+    "logo": "https://i.imgur.com/gm1m8hW.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.venevision.com/"
+  },
+  {
+    "name": "Venevisión Internacional (720p)",
+    "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
+    "tvg_id": "VenevisionInternacional.ve@SD",
+    "logo": "https://i.imgur.com/vtGED07.jpg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.venevisionplay.com/"
+  },
+  {
+    "name": "Venezolana de Television (480p)",
+    "url": "http://200.59.191.177:8000/play/a0l5/index.m3u8",
+    "tvg_id": "VenezolanadeTelevision.ve@SD",
+    "logo": "https://i.imgur.com/FeRTDqz.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vtv.gob.ve/"
+  },
+  {
+    "name": "Vepaco TV (480p)",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8",
+    "tvg_id": "VepacoTV.ve@SD",
+    "logo": "https://i.imgur.com/0bqJksL.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://vepacotv.com.ve/"
+  },
+  {
+    "name": "Vive (576p)",
+    "url": "http://200.59.191.177:8000/play/a0l6/index.m3u8",
+    "tvg_id": "Vive.ve@SD",
+    "logo": "https://i.imgur.com/VEYhkDq.png",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://www.vive.gob.ve/"
+  },
+  {
+    "name": "Wata Vision (1080p)",
+    "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+    "tvg_id": "WataVision.ve@SD",
+    "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg",
+    "country": "VE",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://watavision.net/"
+  }
+]

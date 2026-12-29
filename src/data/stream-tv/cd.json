@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Baraka Television (720p) [Not 24/7]",
+    "url": "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8",
+    "tvg_id": "BarakaTelevision.cd@SD",
+    "logo": "https://i.imgur.com/IKXddHN.png",
+    "country": "CD",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Espoir TV (720p)",
+    "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
+    "tvg_id": "EspoirTV.cd@SD",
+    "logo": "https://i.imgur.com/sBsAHqb.jpeg",
+    "country": "CD",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "EVI TV (720p)",
+    "url": "https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8",
+    "tvg_id": "EVITV.cd@SD",
+    "logo": "https://i.imgur.com/fBc9JSM.png",
+    "country": "CD",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  }
+]

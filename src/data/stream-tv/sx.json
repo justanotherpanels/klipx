@@ -1,0 +1,75 @@
+[
+  {
+    "name": "98.1 Pearl FM (720p)",
+    "url": "https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8",
+    "tvg_id": "981PearlFM.sx@SD",
+    "logo": "https://i.imgur.com/GY750xh.jpg",
+    "country": "SX",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://pearlfmradio.sx/"
+  },
+  {
+    "name": "TVCARiB Cinema (720p) [Not 24/7]",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8",
+    "tvg_id": "TVCARiBCinema.sx@SD",
+    "logo": "https://i.imgur.com/fvGlwKo.png",
+    "country": "SX",
+    "languages": [
+      "Dutch",
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://tvcarib.com/"
+  },
+  {
+    "name": "TVCARiB Gospel (480p) [Not 24/7]",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8",
+    "tvg_id": "TVCARiBGospel.sx@SD",
+    "logo": "https://i.imgur.com/fvGlwKo.png",
+    "country": "SX",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvcarib.com/"
+  },
+  {
+    "name": "TVCARiB Kids & Teens (720p) [Not 24/7]",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
+    "tvg_id": "TVCARiBKidsTeens.sx@SD",
+    "logo": "https://i.imgur.com/fvGlwKo.png",
+    "country": "SX",
+    "languages": [
+      "Dutch",
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://tvcarib.com/"
+  },
+  {
+    "name": "TVCARiB Latino (720p) [Not 24/7]",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8",
+    "tvg_id": "TVCARiBLatino.sx@SD",
+    "logo": "https://i.imgur.com/fvGlwKo.png",
+    "country": "SX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvcarib.com/"
+  }
+]

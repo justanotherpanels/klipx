@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Folk Klub (720p)",
+    "url": "http://tv1.intv.mk:1935/live2/folkklub/index.m3u8",
+    "tvg_id": "FolkKlubTV.au@SD",
+    "logo": "https://i.imgur.com/Seq7Od7.png",
+    "country": "AU",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "INTV Australia (720p)",
+    "url": "http://tv1.intv.mk:1935/live/intv/index.m3u8",
+    "tvg_id": "INTVAustralia.au@SD",
+    "logo": "https://i.imgur.com/1nJl0Pv.png",
+    "country": "AU",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://intvaustralia.com/"
+  },
+  {
+    "name": "Kanal 8 (1080p)",
+    "url": "https://tv.kanal8.mk/live/kanal8.m3u8",
+    "tvg_id": "Kanal8.mk@HD",
+    "logo": "https://i.imgur.com/Jpbqb3N.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.kanal8.mk/"
+  },
+  {
+    "name": "Naša TV (1080p) [Not 24/7]",
+    "url": "https://stream.nasatv.com.mk/hls/nasatv_live.m3u8",
+    "tvg_id": "NasaTV.mk@SD",
+    "logo": "https://i.imgur.com/9rB4VZy.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://nasatv.com.mk/"
+  },
+  {
+    "name": "Sitel (480p)",
+    "url": "https://teve.mk/tvstanici/s1/playlist.m3u8",
+    "tvg_id": "Sitel.mk@SD",
+    "logo": "https://i.imgur.com/pdobwKt.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "website": "https://sitel.com.mk/"
+  },
+  {
+    "name": "Sky Folk TV (720p) [Not 24/7]",
+    "url": "https://skyfolk.mk/live.m3u8",
+    "tvg_id": "SkyFolkTV.mk@SD",
+    "logo": "https://i.imgur.com/ya5xpUL.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Sky Folk TV (720p) [Not 24/7]",
+    "url": "https://eu.live.skyfolk.mk/live.m3u8",
+    "tvg_id": "SkyFolkTV.mk@SD",
+    "logo": "https://i.imgur.com/ya5xpUL.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "TopEstrada TV (720p)",
+    "url": "http://live.topestrada.com/live/topestrada/playlist.m3u8",
+    "tvg_id": "TopEstradaTV.mk@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5Regf9pPTMfNnFdU23otlXsvGzUmjsuHxfYaTdrWwA&s",
+    "country": "MK",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://topestrada.tv/"
+  },
+  {
+    "name": "TV Zdravkin (400p)",
+    "url": "http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8",
+    "tvg_id": "TVZdravkin.mk@SD",
+    "logo": "https://i.imgur.com/w4rRUNQ.png",
+    "country": "MK",
+    "languages": [
+      "Macedonian"
+    ],
+    "categories": [
+      "General"
+    ]
+  }
+]

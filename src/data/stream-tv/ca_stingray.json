@@ -1,0 +1,507 @@
+[
+  {
+    "name": "Qello Concerts by Stingray (1080p)",
+    "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "QelloConcertsbyStingray.ca@SD",
+    "logo": "https://i.imgur.com/IRyFTWq.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://qello.com/en/"
+  },
+  {
+    "name": "Stingray Alternative (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayAlternative.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Christian Hits (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Cityscapes (1080p)",
+    "url": "https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8",
+    "tvg_id": "StingrayCityscapes.ca@HD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/consumer/products/cityscapes/"
+  },
+  {
+    "name": "Stingray Classic Rock (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayClassicRock.ca@SD",
+    "logo": "https://i.imgur.com/FBgu8yB.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Classica (1080p)",
+    "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayClassica.ca@SD",
+    "logo": "https://i.imgur.com/nh1k5RC.png",
+    "country": "CA",
+    "languages": [
+      "English",
+      "German",
+      "Spanish",
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://classica.stingray.com/"
+  },
+  {
+    "name": "Stingray Country Greats (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Cozy Cafe (1080p)",
+    "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
+    "tvg_id": "StingrayCozyCafe.ca@HD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/consumer/products/cozy-cafe/"
+  },
+  {
+    "name": "Stingray DJAZZ (1080p)",
+    "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayDJAZZ.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://djazz.stingray.com/"
+  },
+  {
+    "name": "Stingray Easy Listening (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayEasyListening.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Epoca Dorada Del Cine Mexicano (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-219ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Euro Hits (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Exitos Regional Mexicanos (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Fado Classics (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-346ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Flashback 70s (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayFlashback70s.ca@SD",
+    "logo": "https://i.imgur.com/jf5C9QF.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Franco Country (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Franco Pop (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Franco Retro (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Greatest Hits (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-455ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Green Noise (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Hip Hop R&B (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Hit List (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayHitList.ca@SD",
+    "logo": "https://i.imgur.com/lgpIwId.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/CA/channels/007/hit-list"
+  },
+  {
+    "name": "Stingray Holiday Hits (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayHolidayHits.ca@SD",
+    "logo": "https://i.imgur.com/4xVVKH8.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Holidayscapes (1080p)",
+    "url": "https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayHolidayscapes.ca@HD",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/consumer/products/stingray-holidayscapes/"
+  },
+  {
+    "name": "Stingray Holidayscapes (1080p)",
+    "url": "https://d10cyxntpn0bwm.cloudfront.net/master.m3u8",
+    "tvg_id": "StingrayHolidayscapes.ca@HD",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/consumer/products/stingray-holidayscapes/"
+  },
+  {
+    "name": "Stingray Holidayscapes (1080p)",
+    "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8",
+    "tvg_id": "StingrayHolidayscapes.ca@HD",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/consumer/products/stingray-holidayscapes/"
+  },
+  {
+    "name": "Stingray Hot Country (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayHotCountry.ca@SD",
+    "logo": "https://i.imgur.com/PZhxyIT.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/008/hot-country"
+  },
+  {
+    "name": "Stingray Italo Disco (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Jukebox Oldies (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayJukeboxOldies.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Karaoke (1080p)",
+    "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayKaraoke.ca@SD",
+    "logo": "https://i.imgur.com/9TLTLS3.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://karaoke.stingray.com/en/"
+  },
+  {
+    "name": "Stingray le Palmares (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Movie Music (1080p)",
+    "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "MovieMusicbyStingray.ca@HD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray MPB (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Music For Focus (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Naturescape (1080p)",
+    "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayNaturescape.ca@SD",
+    "logo": "https://i.imgur.com/882kd90.png",
+    "country": "CA",
+    "languages": [
+      "English",
+      "Turkish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/stingray-naturescape"
+  },
+  {
+    "name": "Stingray Nostalgie (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Nothin' But 90s (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayNothinBut90s.ca@SD",
+    "logo": "https://i.imgur.com/Tq3I0po.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/042/nothin-but-90s"
+  },
+  {
+    "name": "Stingray Peaceful Piano (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Pop Adult (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayPopAdult.ca@SD",
+    "logo": "https://i.imgur.com/H2ugC9L.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/CA/channels/004/pop-adult"
+  },
+  {
+    "name": "Stingray Pop Mexicano 80s (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Reggaeton (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Remember the 80s (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayEverything80s.ca@SD",
+    "logo": "https://i.imgur.com/6E3wYrb.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/BS/channels/128/everything-80s"
+  },
+  {
+    "name": "Stingray Romance Latino (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayRomanceLatino.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Smooth Jazz (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingraySmoothJazz.ca@SD",
+    "logo": "https://i.imgur.com/h1DsOzH.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/040/smooth-jazz"
+  },
+  {
+    "name": "Stingray Soccer Anthems (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Soft Hits (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-237ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Soul Storm (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingraySoulStorm.ca@SD",
+    "logo": "https://i.imgur.com/dU1KC3f.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/134/soul-storm"
+  },
+  {
+    "name": "Stingray Souvenirs (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Thai Pop (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray The Spa (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayTheSpa.ca@SD",
+    "logo": "https://i.imgur.com/ywAN923.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/022/the-spa"
+  },
+  {
+    "name": "Stingray TikTok Radio (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray Today's KPOP (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayTodaysKPop.ca@SD",
+    "logo": "https://i.imgur.com/mMbntB5.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://music.stingray.com/en/channels/317/todays-k-pop"
+  },
+  {
+    "name": "Stingray Today's Latin Pop (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "StingrayTodaysLatinPop.ca@SD",
+    "logo": "https://i.imgur.com/Os3kRRP.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Stingray Y2K (1080p)",
+    "url": "https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u8"
+  },
+  {
+    "name": "Stingray ZenLIFE (1080p)",
+    "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8",
+    "tvg_id": "ZenLIFEbyStingray.ca@HD",
+    "logo": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Relax"
+    ],
+    "website": "https://stingray.com/consumer/products/zen-life/"
+  }
+]

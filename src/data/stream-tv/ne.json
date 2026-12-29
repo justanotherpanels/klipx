@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Tal TV (1080p)",
+    "url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8",
+    "tvg_id": "TalTV.ne@SD",
+    "logo": "https://i.imgur.com/KWMP0t1.png",
+    "country": "NE",
+    "languages": [
+      "French",
+      "Hausa",
+      "Zarma",
+      "Tamashek"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://taltv.rtn.ne/"
+  },
+  {
+    "name": "Tele Sahel (1080p)",
+    "url": "https://mediaserver1.castpin.com/hls/telesahel/index.m3u8",
+    "tvg_id": "TeleSahel.ne@SD",
+    "logo": "https://i.imgur.com/vboq428.png",
+    "country": "NE",
+    "languages": [
+      "French",
+      "Hausa",
+      "Zarma",
+      "Tamashek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.ortn.ne/"
+  }
+]

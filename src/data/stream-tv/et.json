@@ -1,0 +1,45 @@
+[
+  {
+    "name": "EBS Cinema (720p)",
+    "url": "https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8",
+    "tvg_id": "EBSCinema.us@SD",
+    "logo": "https://i.imgur.com/fewPTFE.png",
+    "country": "US",
+    "languages": [
+      "Amharic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://ebstv.tv/"
+  },
+  {
+    "name": "EBS HD (1080p)",
+    "url": "https://rpn.bozztv.com/ebstv/ebstv/index.m3u8",
+    "tvg_id": "EBS.us@HD",
+    "logo": "https://i.imgur.com/zqbK2IB.png",
+    "country": "US",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://ebstv.tv/"
+  },
+  {
+    "name": "EBS Musika (720p)",
+    "url": "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8",
+    "tvg_id": "EBSMusika.us@SD",
+    "logo": "https://i.imgur.com/lSpplhD.png",
+    "country": "US",
+    "languages": [
+      "Amharic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://ebstv.tv/"
+  }
+]

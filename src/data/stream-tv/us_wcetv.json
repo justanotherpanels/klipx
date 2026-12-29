@@ -1,0 +1,120 @@
+[
+  {
+    "name": "CCTV-4 America",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+    "tvg_id": "CCTV4America.cn@SD",
+    "logo": "https://i.imgur.com/VAm2Ofz.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv4america/"
+  },
+  {
+    "name": "CGTN Documentary",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8",
+    "tvg_id": "CGTNDocumentary.cn@SD",
+    "logo": "https://i.imgur.com/JHv0WxM.png",
+    "country": "CN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/channel/documentary"
+  },
+  {
+    "name": "CGTN English",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN French",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8",
+    "tvg_id": "CGTNFrench.cn@SD",
+    "logo": "https://i.imgur.com/BwhledK.png",
+    "country": "CN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://francais.cgtn.com/"
+  },
+  {
+    "name": "CGTN Spanish",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
+    "tvg_id": "CGTNSpanish.cn@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",
+    "country": "CN",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://espanol.cgtn.com/"
+  },
+  {
+    "name": "Guangdong TV America",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8",
+    "tvg_id": "GuangdongTVAmerica.us@SD",
+    "logo": "https://i.imgur.com/7J4qGjA.png",
+    "country": "US",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://wcetvdigital.com"
+  },
+  {
+    "name": "TTV News [Not 24/7]",
+    "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
+    "tvg_id": "TTVNews.tw@SD",
+    "logo": "https://i.imgur.com/AfkK0gv.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ttv.com.tw/news/"
+  },
+  {
+    "name": "WCETV Digital Channel 31.8",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8",
+    "tvg_id": "WCETVDigitalChannel318.us@SD",
+    "logo": "https://i.imgur.com/l0UO27k.png",
+    "country": "US",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://wcetvdigital.com"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Luxe TV Mongolia [Geo-blocked]",
+    "url": "https://xykt-fix.github.io/channel/ottliv-038/index.m3u8",
+    "tvg_id": "LuxeTVMongolia.mn@SD",
+    "logo": "https://i.postimg.cc/N0hvnVRk/Screenshot-2026-10-19-at-09-32-28.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.luxetv.mn"
+  },
+  {
+    "name": "MN+ (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8",
+    "tvg_id": "MNPlus.mn@SD",
+    "logo": "https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.skytel.mn/skytel"
+  },
+  {
+    "name": "MNB (576p)",
+    "url": "https://live.mnb.mn/hls/mnb.stream.m3u8",
+    "tvg_id": "MNB.mn@SD",
+    "logo": "https://i.imgur.com/RdRd0to.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "MNB Sport (1080p)",
+    "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
+    "tvg_id": "MNBSport.mn@SD",
+    "logo": "https://i.imgur.com/z854PC3.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "MNB World (576p)",
+    "url": "https://live.mnb.mn/hls/mnb_world.stream.m3u8",
+    "tvg_id": "MNBWorld.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+    "country": "MN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mnb.mn/live/world"
+  },
+  {
+    "name": "MNB Монголын Мэдээ (576p)",
+    "url": "https://live.mnb.mn/hls/mn2.stream.m3u8",
+    "tvg_id": "MNBMongoliinMedee.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/21.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "NTV [Geo-blocked]",
+    "url": "https://xykt-fix.github.io/channel/ottliv-036/index.m3u8",
+    "tvg_id": "NTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/10.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ntv.mn/"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Nevis Television (720p)",
+    "url": "https://media.slactech.com:1936/NTvDirect/ngrp:NTvDirect_all/playlist.m3u8",
+    "tvg_id": "NevisTelevision.kn@SD",
+    "logo": "https://i.imgur.com/u76GqAi.png",
+    "country": "KN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nevistvonline.com/"
+  },
+  {
+    "name": "Television Caribbean (1080p)",
+    "url": "https://live.kingdom-tv.com:3545/stream/play.m3u8",
+    "tvg_id": "TelevisionCaribbean.kn@SD",
+    "logo": "https://i.imgur.com/Ogw0COv.png",
+    "country": "KN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvcplus.live/"
+  },
+  {
+    "name": "ZIZ TV (720p)",
+    "url": "https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8",
+    "tvg_id": "ZIZTV.kn@SD",
+    "logo": "https://i.imgur.com/fB09i6X.png",
+    "country": "KN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://zizonline.com/"
+  }
+]

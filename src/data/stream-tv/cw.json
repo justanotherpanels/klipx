@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Bonce TV (480p) [Not 24/7]",
+    "url": "https://seswa.bonce.tv/hls/bonceswa.m3u8",
+    "tvg_id": "BonceTV.cw@SD",
+    "logo": "https://i.imgur.com/7cVkllH.png",
+    "country": "CW",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.bonce.tv/"
+  },
+  {
+    "name": "Hype Radio TV (1080p)",
+    "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+    "tvg_id": "HypeRadioTV.cw@SD",
+    "logo": "https://i.imgur.com/yYAW34T.png",
+    "country": "CW",
+    "languages": [
+      "Papiamento",
+      "Dutch",
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://hyperadio.nl/"
+  },
+  {
+    "name": "VAM Vid's & More (720p)",
+    "url": "https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8",
+    "tvg_id": "VAMTV.cw@SD",
+    "logo": "https://i.imgur.com/CD1PffA.png",
+    "country": "CW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://vamcuracao.com/"
+  }
+]

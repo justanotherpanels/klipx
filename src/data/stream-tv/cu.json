@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Cubavision Internacional (1080p)",
+    "url": "http://90.183.52.46:4000/play/a04a/index.m3u8",
+    "tvg_id": "CubavisionInternacional.cu@SD",
+    "logo": "https://i.imgur.com/0ZHm9f6.png",
+    "country": "CU",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ICRT",
+    "website": "https://www.cvi.icrt.cu/"
+  },
+  {
+    "name": "Prensa Latina TV (1080p)",
+    "url": "https://eu1.servers10.com:8081/8192/index.m3u8",
+    "tvg_id": "PrensaLatinaTV.cu@SD",
+    "logo": "https://i.imgur.com/jbm2S9O.jpg",
+    "country": "CU",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.prensa-latina.cu/"
+  }
+]

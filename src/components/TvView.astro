@@ -11,6 +11,18 @@ interface Props {
 const { categories, channels } = Astro.props;
 const locale = (Astro.locals.locale ?? 'en') as Locale;
 const t = useTranslator(locale);
+
+const INITIAL_COUNT = 20; // 2 kolom x 10 baris
+const initialChannels = channels.slice(0, INITIAL_COUNT);
+const serializedChannels = JSON.stringify(
+  channels.map((ch) => ({
+    s: ch.slug,
+    n: ch.name,
+    c: ch.cover ?? '',
+    cat: ch.category_tv.name,
+    co: ch.country.name,
+  })),
+);
 ---
 
 <div
@@ -20,14 +32,22 @@ const t = useTranslator(locale);
   aria-label={t('tv.aria')}
 >
   {categories.length > 0 && (
-    <div class="no-scrollbar flex items-center gap-2 overflow-x-auto">
-      <span class="whitespace-nowrap rounded-full bg-violet-600 px-3 py-1 text-xs font-semibold text-white">
+    <div id="tv-category-bar" class="no-scrollbar flex items-center gap-2 overflow-x-auto">
+      <button
+        type="button"
+        data-tv-cat=""
+        class="whitespace-nowrap rounded-full bg-violet-600 px-3 py-1 text-xs font-semibold text-white transition"
+      >
         {t('tv.all')}
-      </span>
+      </button>
       {categories.map((cat) => (
-        <span class="whitespace-nowrap rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-zinc-300">
+        <button
+          type="button"
+          data-tv-cat={cat.name}
+          class="whitespace-nowrap rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-zinc-300 transition hover:bg-white/10"
+        >
           {cat.name}
-        </span>
+        </button>
       ))}
     </div>
   )}
@@ -38,40 +58,140 @@ const t = useTranslator(locale);
       <p class="mt-1 text-xs text-zinc-500">{t('tv.emptyDesc')}</p>
     </div>
   ) : (
-    <div class="grid grid-cols-2 gap-3">
-      {channels.map((ch) => (
-        <a
-          href={`/tv/play?slug=${ch.slug}`}
-          data-astro-reload
-          class="group overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60"
-        >
-          <div class="relative aspect-video w-full overflow-hidden bg-zinc-800">
-            {ch.cover ? (
-              <img
-                src={ch.cover}
-                alt={ch.name}
-                loading="lazy"
-                decoding="async"
-                class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-              />
-            ) : (
-              <div class="flex h-full w-full items-center justify-center text-xs font-semibold text-zinc-500">
-                {t('common.liveTv')}
-              </div>
-            )}
-            <span class="absolute top-2 start-2 inline-flex items-center gap-1 rounded bg-red-600/90 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">
-              <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-white"></span>
-              {t('common.live')}
-            </span>
-          </div>
-          <div class="p-2.5">
-            <h3 class="truncate text-xs font-semibold text-white">{ch.name}</h3>
-            <p class="mt-0.5 truncate text-[10px] text-zinc-400">
-              {ch.category_tv.name} • {ch.country.name}
-            </p>
-          </div>
-        </a>
-      ))}
-    </div>
+    <>
+      <div
+        id="tv-grid"
+        data-live-label={t('common.live')}
+        data-fallback-label={t('common.liveTv')}
+        class="grid grid-cols-2 gap-3"
+      >
+        {initialChannels.map((ch) => (
+          <a
+            href={`/tv/play?slug=${ch.slug}`}
+            data-astro-reload
+            class="group overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60"
+          >
+            <div class="relative aspect-video w-full overflow-hidden bg-zinc-800">
+              {ch.cover ? (
+                <img
+                  src={ch.cover}
+                  alt={ch.name}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              ) : (
+                <div class="flex h-full w-full items-center justify-center text-xs font-semibold text-zinc-500">
+                  {t('common.liveTv')}
+                </div>
+              )}
+              <span class="absolute top-2 start-2 inline-flex items-center gap-1 rounded bg-red-600/90 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">
+                <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-white"></span>
+                {t('common.live')}
+              </span>
+            </div>
+            <div class="p-2.5">
+              <h3 class="truncate text-xs font-semibold text-white">{ch.name}</h3>
+              <p class="mt-0.5 truncate text-[10px] text-zinc-400">
+                {ch.category_tv.name} • {ch.country.name}
+              </p>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div id="tv-scroll-sentinel" class="h-6 w-full" aria-hidden="true"></div>
+      <script id="tv-channels-data" type="application/json" set:html={serializedChannels}></script>
+    </>
   )}
 </div>
+
+<script is:inline>
+  (() => {
+    const grid = document.getElementById('tv-grid');
+    const dataEl = document.getElementById('tv-channels-data');
+    const sentinel = document.getElementById('tv-scroll-sentinel');
+    const catBar = document.getElementById('tv-category-bar');
+    if (!grid || !dataEl || !sentinel) return;
+
+    const allChannels = JSON.parse(dataEl.textContent || '[]');
+    const liveLabel = grid.dataset.liveLabel || 'LIVE';
+    const fallbackLabel = grid.dataset.fallbackLabel || 'Live TV';
+    const INITIAL = 20; // 2x10
+    const STEP = 10;    // load 10 per scroll
+
+    let filtered = allChannels;
+    let renderedCount = Math.min(INITIAL, filtered.length);
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function buildCard(ch) {
+      const slug = encodeURIComponent(ch.s);
+      const name = escapeHtml(ch.n);
+      const cat = escapeHtml(ch.cat);
+      const country = escapeHtml(ch.co);
+      const media = ch.c
+        ? `<img src="${escapeHtml(ch.c)}" alt="${name}" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />`
+        : `<div class="flex h-full w-full items-center justify-center text-xs font-semibold text-zinc-500">${escapeHtml(fallbackLabel)}</div>`;
+
+      return `<a href="/tv/play?slug=${slug}" data-astro-reload class="group overflow-hidden rounded-xl border border-white/10 bg-zinc-900 transition hover:border-violet-500/60">
+        <div class="relative aspect-video w-full overflow-hidden bg-zinc-800">
+          ${media}
+          <span class="absolute top-2 start-2 inline-flex items-center gap-1 rounded bg-red-600/90 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">
+            <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-white"></span>
+            ${escapeHtml(liveLabel)}
+          </span>
+        </div>
+        <div class="p-2.5">
+          <h3 class="truncate text-xs font-semibold text-white">${name}</h3>
+          <p class="mt-0.5 truncate text-[10px] text-zinc-400">${cat} • ${country}</p>
+        </div>
+      </a>`;
+    }
+
+    function appendBatch(count) {
+      if (renderedCount >= filtered.length) return;
+      const next = filtered.slice(renderedCount, renderedCount + count);
+      if (!next.length) return;
+      grid.insertAdjacentHTML('beforeend', next.map(buildCard).join(''));
+      renderedCount += next.length;
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            appendBatch(STEP);
+          }
+        },
+        { rootMargin: '240px 0px' },
+      );
+      observer.observe(sentinel);
+    }
+
+    if (catBar) {
+      const buttons = Array.from(catBar.querySelectorAll('[data-tv-cat]'));
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-tv-cat') || '';
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'whitespace-nowrap rounded-full bg-violet-600 px-3 py-1 text-xs font-semibold text-white transition'
+              : 'whitespace-nowrap rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-zinc-300 transition hover:bg-white/10';
+          });
+          filtered = cat ? allChannels.filter((ch) => ch.cat === cat) : allChannels;
+          grid.innerHTML = '';
+          renderedCount = 0;
+          appendBatch(INITIAL);
+        });
+      });
+    }
+  })();
+</script>

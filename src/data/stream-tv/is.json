@@ -1,0 +1,58 @@
+[
+  {
+    "name": "K100 (1080p)",
+    "url": "https://k100streymi.mbl.is/beint/k100/index.m3u8",
+    "tvg_id": "K100.is@SD",
+    "logo": "https://i.imgur.com/tv60ogG.png",
+    "country": "IS",
+    "languages": [
+      "Icelandic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://k100.mbl.is/"
+  },
+  {
+    "name": "RÚV (720p)",
+    "url": "https://ruv-web-live.akamaized.net/streymi/ruverl/ruverl.m3u8",
+    "tvg_id": "RUV.is@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/R%C3%9AV_ohf_2019_logo.svg/960px-R%C3%9AV_ohf_2019_logo.svg.png",
+    "country": "IS",
+    "languages": [
+      "Icelandic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ruv.is/ruv/"
+  },
+  {
+    "name": "RÚV 2 (1080p)",
+    "url": "https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8",
+    "tvg_id": "RUV2.is@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/R%C3%9AV_2_2019_logo.svg/960px-R%C3%9AV_2_2019_logo.svg.png",
+    "country": "IS",
+    "languages": [
+      "Icelandic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ruv.is/ruv2/"
+  },
+  {
+    "name": "Vísir (1080p)",
+    "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
+    "tvg_id": "Visir.is@SD",
+    "logo": "https://i.imgur.com/07Vlt6i.jpg",
+    "country": "IS",
+    "languages": [
+      "Icelandic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.visir.is/"
+  }
+]

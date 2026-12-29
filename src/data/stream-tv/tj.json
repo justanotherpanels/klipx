@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Badakhshon (576p)",
+    "url": "http://185.121.1.163:8083/Badakhshon/index.m3u8",
+    "tvg_id": "Badakhshon.tj@SD",
+    "logo": "https://i.imgur.com/iK6AmkZ.png",
+    "country": "TJ",
+    "languages": [
+      "Tajik"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Dushanbe HD (1080p)",
+    "url": "http://185.121.1.163:8083/DushanbeHD/index.m3u8",
+    "tvg_id": "DushanbeHD.tj@SD",
+    "logo": "https://i.imgur.com/WWPIziG.png",
+    "country": "TJ",
+    "languages": [
+      "Tajik"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Futbol (1080p)",
+    "url": "http://185.121.1.163:8083/FootballHD/index.m3u8",
+    "tvg_id": "Futbol.tj@SD",
+    "logo": "https://i.imgur.com/RngmCDn.png",
+    "country": "TJ",
+    "languages": [
+      "Tajik"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://fft.tj/"
+  }
+]

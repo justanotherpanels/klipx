@@ -1,0 +1,955 @@
+[
+  {
+    "name": "4E (1080p)",
+    "url": "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8",
+    "tvg_id": "4E.gr@SD",
+    "logo": "https://i.imgur.com/Na0UCV7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tv4e.gr/"
+  },
+  {
+    "name": "4E (1080p)",
+    "url": "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8",
+    "tvg_id": "4E.gr@SD",
+    "logo": "https://i.imgur.com/Na0UCV7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tv4e.gr/"
+  },
+  {
+    "name": "Acheloos TV (576p)",
+    "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
+    "tvg_id": "AcheloosTV.gr@SD",
+    "logo": "https://i.imgur.com/5SVMxcu.png",
+    "country": "GR",
+    "languages": [
+      "Greek",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.acheloostv.gr/news/"
+  },
+  {
+    "name": "Action 24 (1080p) [Not 24/7]",
+    "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
+    "tvg_id": "Action24.gr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://action24.gr/"
+  },
+  {
+    "name": "Aigaio TV (720p)",
+    "url": "https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8",
+    "tvg_id": "AigaioTV.gr@SD",
+    "logo": "https://i.imgur.com/7LfuDJi.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.aigaiotv.gr/"
+  },
+  {
+    "name": "Alert (576p) [Not 24/7]",
+    "url": "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8",
+    "tvg_id": "AlertTV.gr@SD",
+    "logo": "https://i.imgur.com/xqa87lG.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alerttv.com.gr/epikoinonia/"
+  },
+  {
+    "name": "Alfa Dramas (720p)",
+    "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
+    "tvg_id": "AlfaDramas.gr@SD",
+    "logo": "https://i.imgur.com/wnVEvRM.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Alpha TV (1080p)",
+    "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8",
+    "tvg_id": "AlphaTV.gr@SD",
+    "logo": "https://i.imgur.com/6twzd38.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.alphatv.gr/"
+  },
+  {
+    "name": "Astra TV (1080p)",
+    "url": "https://server.gointernet.gr/live/livestream.m3u8",
+    "tvg_id": "AstraTV.gr@SD",
+    "logo": "https://i.imgur.com/oYRPfZm.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.astratv.gr/live-streaming/"
+  },
+  {
+    "name": "Baraza TV (1080p)",
+    "url": "https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "BarazaTV.gr@SD",
+    "logo": "https://i.imgur.com/TZ1unwF.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Baraza TV Deep House (720p)",
+    "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8",
+    "tvg_id": "BarazaTVDeepHouse.gr@SD",
+    "logo": "https://i.imgur.com/TZ1unwF.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://barazaradio.com/"
+  },
+  {
+    "name": "Baraza TV Relaxing (720p)",
+    "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8",
+    "tvg_id": "BarazaTVRelaxing.gr@SD",
+    "logo": "https://i.imgur.com/TZ1unwF.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://barazaradio.com/"
+  },
+  {
+    "name": "Best TV (720p) [Not 24/7]",
+    "url": "http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8",
+    "tvg_id": "BestTV.gr@SD",
+    "logo": "https://i.imgur.com/AeeeDUc.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://best-tv.gr/"
+  },
+  {
+    "name": "Blue Sky TV (720p)",
+    "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8",
+    "tvg_id": "BlueSkyTV.gr@SD",
+    "logo": "https://i.imgur.com/C9CormG.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://blueskytv.gr/"
+  },
+  {
+    "name": "Center TV (1080p)",
+    "url": "https://eu1.streams.gr:8081/centertv/index.m3u8",
+    "tvg_id": "CenterTV.gr@SD",
+    "logo": "https://i.imgur.com/52JW71Q.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://centertv.gr/"
+  },
+  {
+    "name": "Channel 8 (1080p)",
+    "url": "https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8",
+    "tvg_id": "Channel8.gr@HD",
+    "logo": "https://www.channel8.gr/img/channel8.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://www.channel8.gr/index.php"
+  },
+  {
+    "name": "Choice (1080p)",
+    "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
+    "tvg_id": "Choice.gr@SD",
+    "logo": "https://i.imgur.com/m7gb941.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Corfu Channel (720p)",
+    "url": "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8",
+    "tvg_id": "CorfuChannel.gr@SD",
+    "logo": "https://i.imgur.com/EFL1Tjg.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://corfuchannel.com/"
+  },
+  {
+    "name": "Creta (540p) [Not 24/7]",
+    "url": "http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8",
+    "tvg_id": "TVCreta.gr@SD",
+    "logo": "https://i.imgur.com/CpIeJyt.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://tvcreta.gr/"
+  },
+  {
+    "name": "DELTA TV (720p)",
+    "url": "http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8",
+    "tvg_id": "DELTATV.gr@SD",
+    "logo": "https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://deltatv.gr/"
+  },
+  {
+    "name": "Ecclesia TV (1080p)",
+    "url": "https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8",
+    "tvg_id": "EcclesiaTV.gr@SD",
+    "logo": "https://i.imgur.com/QQSSMZx.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://ecclesiatv.gr/"
+  },
+  {
+    "name": "Egnatia TV (576p)",
+    "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+    "tvg_id": "EgnatiaTV.gr@SD",
+    "logo": "https://i.imgur.com/zuyYIca.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.egnatia.tv/"
+  },
+  {
+    "name": "Ellinikos FM (720p)",
+    "url": "https://rtmp.win:3603/live/ellinikosfmlive.m3u8",
+    "tvg_id": "EllinikosFM.gr@SD",
+    "logo": "https://i.ibb.co/y0ydCNB/unnamed-4.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.ellinikosfm.com/"
+  },
+  {
+    "name": "ENA Channel (1080p)",
+    "url": "https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8",
+    "tvg_id": "ENAChannel.gr@SD",
+    "logo": "https://i.imgur.com/3g3yjAq.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://enachannel.gr/"
+  },
+  {
+    "name": "Epiloges TV (480p)",
+    "url": "https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8",
+    "tvg_id": "EpilogesTV.gr@SD",
+    "logo": "https://i.imgur.com/3S4P7ob.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://epiloges.tv/"
+  },
+  {
+    "name": "Epsilon TV (1080p)",
+    "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+    "tvg_id": "EpsilonTV.gr@SD",
+    "logo": "https://i.imgur.com/ZiiPNf6.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://epsilon-tv.com/"
+  },
+  {
+    "name": "ERT Cosmos (1080p)",
+    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8",
+    "tvg_id": "ERTCosmos.gr@SD",
+    "logo": "https://www.ert.gr/wp-content/uploads/2026/05/ertcosmos-logo.svg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ert.gr/tv/program/ert-cosmos/"
+  },
+  {
+    "name": "ERT News HD (1080p)",
+    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8",
+    "tvg_id": "ERTNews.gr@HD",
+    "logo": "https://www.ert.gr/wp-content/uploads/2025/09/ert-news-white-bg-menu-optimized.svg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ertnews.gr/"
+  },
+  {
+    "name": "Euro TV (480p)",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
+    "tvg_id": "EuroTV.gr@SD",
+    "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.eurotv.gr/"
+  },
+  {
+    "name": "Extra ProNews (576p)",
+    "url": "http://62.1.176.18:8888/extra/index.m3u8",
+    "tvg_id": "ExtraProNews.gr@SD",
+    "logo": "https://i.imgur.com/VKW9xw6.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News",
+      "Entertainment",
+      "Shop"
+    ],
+    "website": "https://www.extra3.tv/"
+  },
+  {
+    "name": "Faros TV2 (480p) [Geo-blocked]",
+    "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
+    "tvg_id": "FarosTV2.gr@SD",
+    "logo": "https://i.imgur.com/7xtz1Jo.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Gnomi TV (1080p)",
+    "url": "https://live.streams.ovh:8081/gnomitv/index.m3u8",
+    "tvg_id": "GnomiTV.gr@SD",
+    "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.gnomi.eu/"
+  },
+  {
+    "name": "Groovy TV (360p)",
+    "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
+    "tvg_id": "GroovyTV.gr@SD",
+    "logo": "https://i.imgur.com/ZYNQuf1.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Hellenic Parliament TV (1080p)",
+    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
+    "tvg_id": "HellenicParliamentTV.gr@SD",
+    "logo": "https://i.imgur.com/o2cvqv3.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.hellenicparliament.gr/en/"
+  },
+  {
+    "name": "High TV (720p) [Not 24/7]",
+    "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+    "tvg_id": "HighTV.gr@SD",
+    "logo": "https://i.imgur.com/8gHuwt7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.hightv.gr/"
+  },
+  {
+    "name": "Hlektra TV (1080p)",
+    "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
+    "tvg_id": "HlektraTV.gr@SD",
+    "logo": "https://i.imgur.com/sbgWQEo.jpg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.hlektra.gr/"
+  },
+  {
+    "name": "Ionian Channel (1080p) [Not 24/7]",
+    "url": "http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8",
+    "tvg_id": "IonianTV.gr@SD",
+    "logo": "https://i.imgur.com/JILN3kS.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ioniantv.gr/"
+  },
+  {
+    "name": "Ionian Channel (720p) [Not 24/7]",
+    "url": "https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8",
+    "tvg_id": "IonianTV.gr@SD",
+    "logo": "https://i.imgur.com/JILN3kS.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ioniantv.gr/"
+  },
+  {
+    "name": "Kontra Channel (1080p)",
+    "url": "https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8",
+    "tvg_id": "KontraChannel.gr@SD",
+    "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://kontrachannel.gr/"
+  },
+  {
+    "name": "Kos TV (720p)",
+    "url": "https://eu1.streams.gr:8081/kostv/index.m3u8",
+    "tvg_id": "KosTV.gr@SD",
+    "logo": "https://i.imgur.com/bdJnQ1W.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kostv.gr/"
+  },
+  {
+    "name": "Kriti TV (1080p)",
+    "url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
+    "tvg_id": "KritiTV.gr@SD",
+    "logo": "https://i.imgur.com/X7jKwYl.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cretetv.gr/contact-us/"
+  },
+  {
+    "name": "Mega News (720p)",
+    "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+    "tvg_id": "MegaNews.gr@HD",
+    "logo": "https://i.imgur.com/Z3k7iA0.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.megatv.com/meganews/"
+  },
+  {
+    "name": "Messatida TV (720p)",
+    "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
+    "tvg_id": "MessatidaTV.gr@SD",
+    "logo": "https://i.imgur.com/WEYrIrC.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.messatidatv.gr/"
+  },
+  {
+    "name": "Naftemporiki TV (1080p)",
+    "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
+    "tvg_id": "NaftemporikiTV.gr@HD",
+    "logo": "https://i.imgur.com/9OFdMud.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.naftemporiki.gr/ntv/"
+  },
+  {
+    "name": "Nea TV (720p)",
+    "url": "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8",
+    "tvg_id": "NeaTV.gr@SD",
+    "logo": "https://i.imgur.com/nvNW8G7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.neatv.gr/"
+  },
+  {
+    "name": "Nea TV (720p)",
+    "url": "https://live.neatv.gr:8888/hls/neatv.m3u8",
+    "tvg_id": "NeaTV.gr@SD",
+    "logo": "https://i.imgur.com/nvNW8G7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.neatv.gr/"
+  },
+  {
+    "name": "Notioi TV (1080p)",
+    "url": "https://srv.streamserver.gr:3451/stream/play.m3u8",
+    "tvg_id": "NotioiTV.gr@SD",
+    "logo": "https://i.imgur.com/Nq00n8h.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.notioi.gr/"
+  },
+  {
+    "name": "NRG 91 (720p) [Not 24/7]",
+    "url": "http://tv.nrg91.gr:1935/onweb/live/master.m3u8",
+    "tvg_id": "NRG91.gr@SD",
+    "logo": "https://i.imgur.com/1Zl1OJ5.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.nrg91.gr/"
+  },
+  {
+    "name": "One Channel (1080p) [Geo-blocked]",
+    "url": "https://onechannel.siliconweb.com/one/stream/chunks.m3u8",
+    "tvg_id": "OneChannel.gr@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.onetv.gr/"
+  },
+  {
+    "name": "Open TV HD (720p)",
+    "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+    "tvg_id": "OpenTV.gr@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvopen.gr/"
+  },
+  {
+    "name": "Panik TV (1080p)",
+    "url": "https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8",
+    "tvg_id": "PanikTV.gr@SD",
+    "logo": "https://i.imgur.com/13C3CPr.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://panikmusic.gr/panik-tv/"
+  },
+  {
+    "name": "Pella TV (576p) [Not 24/7]",
+    "url": "https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8",
+    "tvg_id": "PellaTV.gr@SD",
+    "logo": "https://i.imgur.com/JnDXKZo.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.pellatv.gr/"
+  },
+  {
+    "name": "Play TV (480p) [Not 24/7]",
+    "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
+    "tvg_id": "PlayTV.gr@SD",
+    "logo": "https://i.imgur.com/JWFOYuD.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Pronews TV (720p)",
+    "url": "https://pro.free.hr:3887/live/pronewslive.m3u8",
+    "tvg_id": "PronewsTV.gr@SD",
+    "logo": "https://i.ibb.co/zGQpM3Y/download-7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.pronews.gr/"
+  },
+  {
+    "name": "Real Music TV (720p)",
+    "url": "https://webtv.topwebhost.gr:3302/stream/play.m3u8",
+    "tvg_id": "RealMusicTV.gr@SD",
+    "logo": "https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.realmusic.gr/"
+  },
+  {
+    "name": "Reload Play (720p)",
+    "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
+    "tvg_id": "ReloadPlay.gr@SD",
+    "logo": "https://i.imgur.com/TZUsA2W.jpg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Samiaki TV (540p) [Not 24/7]",
+    "url": "http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8",
+    "tvg_id": "SamiakiTV.gr@SD",
+    "logo": "https://i.imgur.com/9Pf1we6.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://samiaki.tv/"
+  },
+  {
+    "name": "Skai TV (720p)",
+    "url": "http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8",
+    "tvg_id": "SkaiTV.gr@SD",
+    "logo": "https://i.imgur.com/mrKRFnf.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.skai.gr/tv/"
+  },
+  {
+    "name": "Star Channel International",
+    "url": "https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8",
+    "tvg_id": "StarChannelInternational.gr@HD",
+    "logo": "https://i.imgur.com/6NUpxhr.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.star.gr/tv/"
+  },
+  {
+    "name": "STAR HD (1080p)",
+    "url": "http://livestar.siliconweb.com/starvod/star4/star4.m3u8",
+    "tvg_id": "StarChannel.gr@SD",
+    "logo": "https://i.imgur.com/6NUpxhr.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.star.gr/tv/"
+  },
+  {
+    "name": "STAR International (720p)",
+    "url": "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+    "tvg_id": "StarChannelInternational.gr@HD",
+    "logo": "https://i.imgur.com/6NUpxhr.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.star.gr/tv/"
+  },
+  {
+    "name": "Star Kentrikis Elladas (1080p)",
+    "url": "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8",
+    "tvg_id": "StarKentrikisElladas.gr@SD",
+    "logo": "https://i.imgur.com/ZBt6beo.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General",
+      "News"
+    ],
+    "website": "https://tvstar.gr/"
+  },
+  {
+    "name": "Syros TV1 (720p)",
+    "url": "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8",
+    "tvg_id": "SyrosTV1.gr@SD",
+    "logo": "https://i.imgur.com/arQe5qS.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://syrostv1.gr/live-tv/"
+  },
+  {
+    "name": "Top Channel (720p)",
+    "url": "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8",
+    "tvg_id": "TopChannel.gr@SD",
+    "logo": "https://i.imgur.com/SfV2gJg.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://top-channel.gr/"
+  },
+  {
+    "name": "TRT (720p)",
+    "url": "https://av.hellasnet.tv/rst/trt/main_stream.m3u8",
+    "tvg_id": "TRT.gr@SD",
+    "logo": "https://i.imgur.com/g0jPOcC.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://trttv.gr/"
+  },
+  {
+    "name": "TV 100 (720p)",
+    "url": "https://gwebstream.net/hls/master.m3u8",
+    "tvg_id": "TV100.gr@SD",
+    "logo": "https://i.imgur.com/OBH2DfE.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://fm100.gr/"
+  },
+  {
+    "name": "TV Creta (540p) [Not 24/7]",
+    "url": "https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8",
+    "tvg_id": "TVCreta.gr@SD",
+    "logo": "https://i.imgur.com/CpIeJyt.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://tvcreta.gr/"
+  },
+  {
+    "name": "TV Rodopi (1080p)",
+    "url": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8",
+    "tvg_id": "TVRodopi.gr@SD",
+    "logo": "https://i.imgur.com/1u9a6G7.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Vergina TV (1080p)",
+    "url": "https://verginanews.gr:8443/hls_live/stream1.m3u8",
+    "tvg_id": "VerginaTV.gr@SD",
+    "logo": "https://i.imgur.com/abQmFoH.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "News",
+      "Entertainment"
+    ],
+    "website": "https://www.verginanews.gr/"
+  },
+  {
+    "name": "Xplore (714p) [Geo-blocked]",
+    "url": "http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8",
+    "tvg_id": "Xplore.gr@SD",
+    "logo": "https://i.imgur.com/8oy62fX.png",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Zougla TV (720p)",
+    "url": "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8",
+    "tvg_id": "ZouglaTV.gr@SD",
+    "logo": "https://i.imgur.com/AmW9d6H.jpg",
+    "country": "GR",
+    "languages": [
+      "Greek"
+    ]
+  }
+]

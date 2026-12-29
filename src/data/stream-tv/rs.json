@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Belle Amie (1080p)",
+    "url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
+    "tvg_id": "BelleAmie.rs@SD",
+    "logo": "https://i.imgur.com/tOlN5Rz.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.belami.rs/"
+  },
+  {
+    "name": "IDJTV (576p)",
+    "url": "https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv",
+    "tvg_id": "IDJTV.rs@SD",
+    "logo": "https://i.imgur.com/btvyrzr.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://idjtv.com/"
+  },
+  {
+    "name": "Kitchen TV (576p)",
+    "url": "http://213.91.179.28:8000/play/a03n",
+    "tvg_id": "KitchenTV.rs@SD",
+    "logo": "https://i.imgur.com/WcGKc4C.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "https://kitchentv.rs/"
+  },
+  {
+    "name": "KTV (1080p)",
+    "url": "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8",
+    "tvg_id": "KTV.rs@SD",
+    "logo": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
+    "country": "RS",
+    "languages": [
+      "Serrano"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ktv.rs/televizija-uzivo/"
+  },
+  {
+    "name": "Kurir TV (720p)",
+    "url": "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8",
+    "tvg_id": "KurirTV.rs@SD",
+    "logo": "https://i.imgur.com/HBPnUD5.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.kurir.rs/"
+  },
+  {
+    "name": "Nova (1080p)",
+    "url": "https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas",
+    "tvg_id": "Nova.rs@SD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://nova.rs/"
+  },
+  {
+    "name": "Novosadska TV (1080p)",
+    "url": "https://live.novosadska.tv/hls/mystream.m3u8",
+    "tvg_id": "NovosadskaTV.rs@SD",
+    "logo": "https://i.imgur.com/s0SCAeV.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.novosadska.tv/"
+  },
+  {
+    "name": "Radio Hit FM TV (720p)",
+    "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8",
+    "tvg_id": "RadioHitFMTV.rs@SD",
+    "logo": "https://i.imgur.com/gP2OT4S.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.hitfm.rs/"
+  },
+  {
+    "name": "Radio Karolina TV (720p)",
+    "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8",
+    "tvg_id": "RadioKarolinaTV.rs@SD",
+    "logo": "https://i.imgur.com/g2HpLX1.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.karolina.rs/"
+  },
+  {
+    "name": "Radio Lola (720p) [Not 24/7]",
+    "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8",
+    "tvg_id": "RadioLolaTV.rs@SD",
+    "logo": "https://i.imgur.com/41eE8fl.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.karolina.rs/"
+  },
+  {
+    "name": "RTS 1 (720p) [Not 24/7]",
+    "url": "https://webtvstream.bhtelecom.ba/rts1.m3u8",
+    "tvg_id": "RTS1.rs@SD",
+    "logo": "https://i.imgur.com/S1pKHSR.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rts.rs/page/tv/sr/news/20/rts-1.html"
+  },
+  {
+    "name": "RTS 2 (720p) [Not 24/7]",
+    "url": "https://webtvstream.bhtelecom.ba/rts2.m3u8",
+    "tvg_id": "RTS2.rs@SD",
+    "logo": "https://i.imgur.com/jltAf5h.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.rts.rs/page/tv/sr/news/21/rts-2.html"
+  },
+  {
+    "name": "RTS Svet (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/rts_svet.m3u8",
+    "tvg_id": "RTSSvet.rs@SD",
+    "logo": "https://i.imgur.com/LjunOdy.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rts.rs/page/tv/sr/news/22/rts-svet.html"
+  },
+  {
+    "name": "RTV 1 (1080p)",
+    "url": "http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8",
+    "tvg_id": "RTV1.rs@SD",
+    "logo": "https://i.imgur.com/CG44YT3.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtv.rs/"
+  },
+  {
+    "name": "RTV 2 (1080p)",
+    "url": "http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8",
+    "tvg_id": "RTV2.rs@SD",
+    "logo": "https://i.imgur.com/skpr66t.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtv.rs/"
+  },
+  {
+    "name": "RTV 21 Sat (1080p)",
+    "url": "https://rtv21.tv/api/live/cdn/rtv21/index.m3u8",
+    "tvg_id": "RTV21Sat.rs@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg",
+    "country": "RS",
+    "languages": [
+      "Serrano"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtv21.tv/"
+  },
+  {
+    "name": "RTV Novi Pazar (1080p)",
+    "url": "https://tv.rtvnp.rs/stream.m3u8",
+    "tvg_id": "RTVNoviPazar.rs@SD",
+    "logo": "https://i.imgur.com/NpyRVyC.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtvnp.rs/"
+  },
+  {
+    "name": "Sci Fi (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/sci-fi.m3u8",
+    "tvg_id": "SciFi.rs@SD",
+    "logo": "https://i.imgur.com/FPumwfg.png",
+    "country": "RS",
+    "languages": [
+      "Serbian",
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://scifi.rs/"
+  },
+  {
+    "name": "SOS Kanal Plus (1080p)",
+    "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
+    "tvg_id": "SOSKanalPlus.rs@SD",
+    "logo": "https://i.imgur.com/9SD40uH.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.soskanal.net/"
+  },
+  {
+    "name": "Super TV Smederevo (360p)",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8",
+    "tvg_id": "SuperTVSmederevo.rs@SD",
+    "logo": "https://i.imgur.com/IPe4ZdL.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvsuper.rs/"
+  },
+  {
+    "name": "TDI Radio TV (720p)",
+    "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8",
+    "tvg_id": "TDIRadioTV.rs@SD",
+    "logo": "https://i.imgur.com/POdTmaD.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.tdiradio.com/"
+  },
+  {
+    "name": "TV AS (576p)",
+    "url": "https://stream.toobimedia.org/public/assabac.m3u8",
+    "tvg_id": "TVAS.rs@SD",
+    "logo": "https://i.imgur.com/LIUtEgD.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtvas.rs/"
+  },
+  {
+    "name": "TV Duga Plus (720p) [Not 24/7]",
+    "url": "http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8",
+    "tvg_id": "TVDugaPlus.rs@SD",
+    "logo": "https://i.imgur.com/qZV3JW5.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.tvdugaplus.com/"
+  },
+  {
+    "name": "TV Hram (576p) [Not 24/7]",
+    "url": "https://vod1.laki.eu/live/hram/index.m3u8",
+    "tvg_id": "TVHram.rs@SD",
+    "logo": "https://i.imgur.com/XzAYOFK.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.tvhram.rs/"
+  },
+  {
+    "name": "TV Jefimija (576p)",
+    "url": "https://live.jefimija.eu/hls/stream.m3u8",
+    "tvg_id": "TVJefimija.rs@SD",
+    "logo": "https://i.imgur.com/0psj3fj.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.jefimija.tv/"
+  },
+  {
+    "name": "TV Kragujevac (576p)",
+    "url": "https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8",
+    "tvg_id": "TVKragujevac.rs@SD",
+    "logo": "https://i.imgur.com/j0UMFNs.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtk.co.rs/"
+  },
+  {
+    "name": "TV Panon (648p)",
+    "url": "https://stream2.nmih.hu:4102/live.m3u8",
+    "tvg_id": "TVPanon.rs@SD",
+    "logo": "https://i.imgur.com/9ZKA4Gx.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.pannonrtv.com/"
+  },
+  {
+    "name": "TV Pi Kanal (576p) [Not 24/7]",
+    "url": "https://stream.pikanal.rs/pikanal/pgm.m3u8",
+    "tvg_id": "TVPiKanal.rs@SD",
+    "logo": "https://i.imgur.com/8ugnFa3.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.pikanal.rs/"
+  },
+  {
+    "name": "TV Pirot (576p) [Not 24/7]",
+    "url": "https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8",
+    "tvg_id": "TVPirot.rs@SD",
+    "logo": "https://i.imgur.com/o5y1ok6.png",
+    "country": "RS",
+    "languages": [
+      "Serbian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "ZICO TV (720p)",
+    "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8",
+    "tvg_id": "ZICOTV.rs@SD",
+    "logo": "https://i.imgur.com/8wbTnNW.png",
+    "country": "RS",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://zico.tv/"
+  }
+]

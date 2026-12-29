@@ -1,0 +1,70 @@
+[
+  {
+    "name": "DRTV (1080p)",
+    "url": "https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8",
+    "tvg_id": "DRTV.dk@SD",
+    "logo": "https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png",
+    "country": "DK",
+    "languages": [
+      "Danish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.dr.dk/drtv/"
+  },
+  {
+    "name": "Folketinget (1080p) [Not 24/7]",
+    "url": "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
+    "tvg_id": "TVfromtheDanishParliament.dk@SD",
+    "logo": "https://i.imgur.com/RqQDUzX.png",
+    "country": "DK",
+    "languages": [
+      "Danish",
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget"
+  },
+  {
+    "name": "Kanal Hovedstaden (720p) [Not 24/7]",
+    "url": "http://khkbh.dk:8080/hls/livestream/index.m3u8",
+    "tvg_id": "KanalHovedstaden.dk@SD",
+    "logo": "https://i.imgur.com/afujBQs.jpeg",
+    "country": "DK",
+    "languages": [
+      "Danish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kanalhovedstaden.net/"
+  },
+  {
+    "name": "TV 2/Bornholm (1080p) [Not 24/7]",
+    "url": "https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8",
+    "tvg_id": "TV2Bornholm.dk@SD",
+    "logo": "https://i.imgur.com/cEOpXU6.png",
+    "country": "DK",
+    "languages": [
+      "Danish"
+    ],
+    "website": "http://www.tv2bornholm.dk/"
+  },
+  {
+    "name": "TVMarineret (1080p)",
+    "url": "http://sdream.info:8080/hls/livestream/index.m3u8",
+    "tvg_id": "TVMarineret.dk@SD",
+    "logo": "https://i.imgur.com/r1Caske.jpg",
+    "country": "DK",
+    "languages": [
+      "Danish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvmarineret.org/"
+  }
+]

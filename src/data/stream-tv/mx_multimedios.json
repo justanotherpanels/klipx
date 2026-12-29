@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Milenio Televisión (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8",
+    "tvg_id": "MilenioTelevision.mx@SD",
+    "logo": "https://i.imgur.com/TG1T5Oh.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.milenio.com/mileniotv"
+  },
+  {
+    "name": "Multimedios Bajío (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8",
+    "tvg_id": "MultimediosBajio.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimedios.com/video/bajio-tv-en-vivo/v17351"
+  },
+  {
+    "name": "Multimedios CDMX (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8",
+    "tvg_id": "MultimediosCDMX.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimedios.com/television"
+  },
+  {
+    "name": "Multimedios Ciudad Juárez (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5d9e440d675235586a92be7f.m3u8",
+    "tvg_id": "MultimediosCiudadJuarez.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimedios.com/video/ciudad-juarez-tv-en-vivo/v19824"
+  },
+  {
+    "name": "Multimedios Guadalajara (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8",
+    "tvg_id": "MultimediosGuadalajara.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimediostv.com/programas"
+  },
+  {
+    "name": "Multimedios Laguna (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8",
+    "tvg_id": "MultimediosLaguna.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimediostv.com/programas"
+  },
+  {
+    "name": "Multimedios Monterrey (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8",
+    "tvg_id": "MultimediosMonterrey.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimediostv.com/programas"
+  },
+  {
+    "name": "Multimedios Puebla (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8",
+    "tvg_id": "MultimediosPuebla.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimedios.com/video/puebla-tv-en-vivo/v17946"
+  },
+  {
+    "name": "Multimedios Saltillo (720p) [Not 24/7]",
+    "url": "https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8",
+    "tvg_id": "MultimediosSaltillo.mx@SD",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.multimedios.com/video/saltillo-tv-en-vivo/v17784"
+  }
+]

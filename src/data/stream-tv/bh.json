@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Bahrain International (720p) [Not 24/7]",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
+    "tvg_id": "BahrainInternational.bh@SD",
+    "logo": "https://i.imgur.com/t6Lmntr.png",
+    "country": "BH",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en"
+  },
+  {
+    "name": "Bahrain Quran (720p) [Not 24/7]",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+    "tvg_id": "BahrainQuran.bh@SD",
+    "logo": "https://i.imgur.com/er5hOK4.png",
+    "country": "BH",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en"
+  },
+  {
+    "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+    "tvg_id": "BahrainSports1.bh@SD",
+    "logo": "https://i.imgur.com/fBpLsbC.png",
+    "country": "BH",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en"
+  },
+  {
+    "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+    "tvg_id": "BahrainSports2.bh@SD",
+    "logo": "https://i.imgur.com/ZkuZmIo.png",
+    "country": "BH",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en"
+  },
+  {
+    "name": "Bahrain TV (720p) [Not 24/7]",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
+    "tvg_id": "BahrainTV.bh@SD",
+    "logo": "https://i.imgur.com/LTD0jIm.png",
+    "country": "BH",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en"
+  }
+]

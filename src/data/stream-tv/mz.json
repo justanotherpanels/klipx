@@ -1,0 +1,86 @@
+[
+  {
+    "name": "EcoTV (1080i)",
+    "url": "https://streaming.ecotv.co.mz/hls/index.m3u8",
+    "tvg_id": "EcoTV.mz@SD",
+    "logo": "https://i.imgur.com/1V6VENw.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.ecotv.co.mz/"
+  },
+  {
+    "name": "Reino Infantil (1080p)",
+    "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+    "tvg_id": "ReinoInfantil.mz@SD",
+    "logo": "https://i.imgur.com/oAygpDw.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://reinoinfantil.tv/"
+  },
+  {
+    "name": "Televisao Academica (576i)",
+    "url": "https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8",
+    "tvg_id": "TelevisaoAcademica.mz@SD",
+    "logo": "https://i.imgur.com/YmxGoPW.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://rtvam.co.mz/"
+  },
+  {
+    "name": "TV Maná Moçambique (1080p)",
+    "url": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+    "tvg_id": "TVManaMocambique.mz@SD",
+    "logo": "https://i.imgur.com/R5YrV5s.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvmana-mocambique.com/"
+  },
+  {
+    "name": "TVM (1080p) [Not 24/7]",
+    "url": "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8",
+    "tvg_id": "TVM.mz@SD",
+    "logo": "https://i.imgur.com/Vqv7R3Y.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvm.co.mz/"
+  },
+  {
+    "name": "TVM Internacional (1080p) [Not 24/7]",
+    "url": "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8",
+    "tvg_id": "TVMInternacional.mz@SD",
+    "logo": "https://i.imgur.com/fRV6p50.png",
+    "country": "MZ",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvm.co.mz/"
+  }
+]

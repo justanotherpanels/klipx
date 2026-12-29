@@ -1,0 +1,2168 @@
+[
+  {
+    "name": "24/7 Canal de Noticias (360p)",
+    "url": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
+    "tvg_id": "247CanaldeNoticias.ar@SD",
+    "logo": "https://i.imgur.com/4hDCB1M.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://cn247.tv/"
+  },
+  {
+    "name": "5tv (608p)",
+    "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+    "tvg_id": "5tv.ar@SD",
+    "logo": "https://i.imgur.com/mSn7ACs.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvcinco.com/"
+  },
+  {
+    "name": "5TV Corrientes (480p) [Not 24/7]",
+    "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+    "tvg_id": "5tv.ar@SD",
+    "logo": "https://i.imgur.com/mSn7ACs.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvcinco.com/"
+  },
+  {
+    "name": "ABTV Bariloche",
+    "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
+    "tvg_id": "ABTVBariloche.ar@SD",
+    "logo": "https://i.imgur.com/l4TSfDr.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://abtvbariloche.com.ar/"
+  },
+  {
+    "name": "Aire de Santa Fe (1080p)",
+    "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
+    "tvg_id": "AiredeSantaFe.ar@SD",
+    "logo": "https://files.catbox.moe/9tm8wx.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.airedesantafe.com.ar/"
+  },
+  {
+    "name": "Alterna TV (720p) [Not 24/7]",
+    "url": "https://tv.alterna.ar/live.m3u8",
+    "tvg_id": "AlternaTV.ar@HD",
+    "logo": "https://tv.alterna.ar/alternatv.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music",
+      "Culture",
+      "Entertainment",
+      "Documentary",
+      "Movies",
+      "General"
+    ],
+    "website": "https://tv.alterna.ar/"
+  },
+  {
+    "name": "Alterna TV (720p) [Not 24/7]",
+    "url": "https://tv.alterna.ar/web/live.m3u8",
+    "tvg_id": "AlternaTV.ar@SD",
+    "logo": "https://tv.alterna.ar/alternatv.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music",
+      "Culture",
+      "Entertainment",
+      "Documentary",
+      "Movies",
+      "General"
+    ],
+    "website": "https://tv.alterna.ar/"
+  },
+  {
+    "name": "America TV (720p)",
+    "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+    "tvg_id": "AmericaTV.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.americatv.com.ar/"
+  },
+  {
+    "name": "Argentinísima Satelital (540p)",
+    "url": "https://stream1.sersat.com/hls/argentinisima.m3u8",
+    "tvg_id": "ArgentinisimaSatelital.ar@SD",
+    "logo": "https://i.imgur.com/xFgJawa.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://argentinisimatv.com.ar/"
+  },
+  {
+    "name": "Azahares Radio Multimedia (720p)",
+    "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+    "tvg_id": "AzaharesRadiovisualMultimedia.ar@SD",
+    "logo": "https://i.imgur.com/g1BFoSs.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Beats Radio (480p)",
+    "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
+    "tvg_id": "BeatsRadio.ar@SD",
+    "logo": "https://i.imgur.com/zkNUO5p.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://beatsradio.com.ar/cinco-tv-en-vivo/"
+  },
+  {
+    "name": "Bragado TV",
+    "url": "https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8",
+    "tvg_id": "BragadoTV.ar@SD",
+    "logo": "https://i.imgur.com/xP88fKG.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bragadotv.com.ar/"
+  },
+  {
+    "name": "BVC",
+    "url": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8",
+    "tvg_id": "BVC.ar@SD",
+    "logo": "https://i.imgur.com/I06TSx0.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://bvconline.com.ar/canal-bvc"
+  },
+  {
+    "name": "Cable Imagen Armstrong (540p) [Not 24/7]",
+    "url": "https://stream.arcast.com.ar/casse/casse/playlist.m3u8",
+    "tvg_id": "CableImagenArmstrong.ar@SD",
+    "logo": "https://i.imgur.com/U9NuJQC.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://cablearmstrong.com.ar/"
+  },
+  {
+    "name": "Cadena103.TV (720p)",
+    "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
+    "tvg_id": "Cadena103TV.ar@SD",
+    "logo": "https://i.imgur.com/vBsry35.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.cadena103.com.ar/"
+  },
+  {
+    "name": "Canal 10 Goya (1080p)",
+    "url": "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8",
+    "tvg_id": "Canal10Goya.ar@SD",
+    "logo": "https://i.ibb.co/cySdXxP/unnamed-5.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.identidadcorrentina.com.ar/"
+  },
+  {
+    "name": "Canal 11 de la Costa (1080p)",
+    "url": "https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8",
+    "tvg_id": "Canal11delaCosta.ar@SD",
+    "logo": "https://i.imgur.com/yYExcq1.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal11delacosta.com.ar/"
+  },
+  {
+    "name": "Canal 11 Machagai (1080i)",
+    "url": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8",
+    "tvg_id": "Canal11Machagai.ar@SD",
+    "logo": "https://i.imgur.com/1pXrcdO.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Canal 12 Venado Tuerto (1080i)",
+    "url": "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8",
+    "tvg_id": "Canal12VenadoTuerto.ar@SD",
+    "logo": "https://i.imgur.com/b93YC0V.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.12informa.com.ar/"
+  },
+  {
+    "name": "Canal 12 Web",
+    "url": "https://nd106.republicaservers.com:4433/c7827.mp4",
+    "tvg_id": "Canal12Web.ar@SD",
+    "logo": "https://i.imgur.com/VYcTRbd.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal12web.com/"
+  },
+  {
+    "name": "Canal 13 Jujuy TV (720p)",
+    "url": "https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8",
+    "tvg_id": "Canal13Jujuy.ar@SD",
+    "logo": "https://i.imgur.com/lmKLiJ3.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.canal13jujuy.com/"
+  },
+  {
+    "name": "Canal 2 de Ushuaia (1080p)",
+    "url": "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8",
+    "tvg_id": "Canal2deUshuaia.ar@SD",
+    "logo": "https://i.ibb.co/q5NPdK2/canal2-logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canal2.com.ar/"
+  },
+  {
+    "name": "Canal 2 Gualeguay (1080p)",
+    "url": "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8",
+    "tvg_id": "Canal2Gualeguay.ar@SD",
+    "logo": "https://i.imgur.com/TOlncyp.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal2gualeguay.com.ar/"
+  },
+  {
+    "name": "Canal 2 Mar del Plata (720p)",
+    "url": "https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8",
+    "tvg_id": "Canal2MardelPlata.ar@SD",
+    "logo": "https://i.imgur.com/wlKFPBW.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal2mdp.com.ar/"
+  },
+  {
+    "name": "Canal 2 Misiones (1080p)",
+    "url": "https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8",
+    "tvg_id": "Canal2Misiones.ar@SD",
+    "logo": "https://i.imgur.com/YqTNXDf.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canal2misiones.com.ar/"
+  },
+  {
+    "name": "Canal 2 NexTV Rafaela (720p)",
+    "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
+    "tvg_id": "Canal2NexTVRafaela.ar@SD",
+    "logo": "https://i.imgur.com/hgj3CaR.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Canal 20 Villa Maria (1080p)",
+    "url": "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8",
+    "tvg_id": "Canal20VillaMaria.ar@SD",
+    "logo": "https://i.imgur.com/PaQH5JM.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Canal 21 TV (1080p)",
+    "url": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
+    "tvg_id": "Canal21TV.ar@SD",
+    "logo": "https://i.imgur.com/Am7yMXg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canal21tv.com.ar/"
+  },
+  {
+    "name": "Canal 22 (1080p)",
+    "url": "https://media.cdnvid.com/public/7c3g8h159tip.m3u8",
+    "tvg_id": "Canal22.ar@SD",
+    "logo": "https://i.imgur.com/R4wXVxf.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal22web.com/"
+  },
+  {
+    "name": "Canal 26 (1080p)",
+    "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+    "tvg_id": "Canal26.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.diario26.com/"
+  },
+  {
+    "name": "Canal 3 Arroyito (1080p)",
+    "url": "https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8",
+    "tvg_id": "Canal3Arroyito.ar@SD",
+    "logo": "https://i.imgur.com/FHVdMwg.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal3.cespalarroyito.coop/"
+  },
+  {
+    "name": "Canal 3 Formosa",
+    "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8",
+    "tvg_id": "Canal3Formosa.ar@SD",
+    "logo": "https://i.imgur.com/rVDrNIy.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://agenfor.com.ar/"
+  },
+  {
+    "name": "Canal 3 La Pampa (1080p)",
+    "url": "https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8",
+    "tvg_id": "Canal3LaPampa.ar@SD",
+    "logo": "https://i.imgur.com/SsNFudZ.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tvpp.lapampa.gob.ar/"
+  },
+  {
+    "name": "Canal 3 Las Heras (720p)",
+    "url": "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8",
+    "tvg_id": "Canal3LasHeras.ar@SD",
+    "logo": "https://i.imgur.com/bd2afET.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.canal3lasheras.com/"
+  },
+  {
+    "name": "Canal 3 Pinamar",
+    "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
+    "tvg_id": "Canal3Pinamar.ar@SD",
+    "logo": "https://i.imgur.com/IABFaH1.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.canal3pinamar.com/"
+  },
+  {
+    "name": "Canal 3 Tacural",
+    "url": "http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8",
+    "tvg_id": "Canal3Tacural.ar@SD",
+    "logo": "https://i.imgur.com/RKvSa52.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal3tacural.com.ar/"
+  },
+  {
+    "name": "Canal 4 Esquel (720p)",
+    "url": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8",
+    "tvg_id": "Canal4Esquel.ar@SD",
+    "logo": "https://i.imgur.com/6kbOr16.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal4esquel.com.ar/"
+  },
+  {
+    "name": "Canal 4 Jujuy (1080p)",
+    "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8",
+    "tvg_id": "Canal4Jujuy.ar@SD",
+    "logo": "https://i.imgur.com/qB6I274.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.elcuatro.com/"
+  },
+  {
+    "name": "Canal 4 Posadas (576p)",
+    "url": "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8",
+    "tvg_id": "Canal4Posadas.ar@SD",
+    "logo": "https://i.imgur.com/tElJr3e.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.canalcuatroposadas.org/"
+  },
+  {
+    "name": "Canal 4 Teleaire",
+    "url": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8",
+    "tvg_id": "Canal4Teleaire.ar@SD",
+    "logo": "https://i.imgur.com/XyiNvbY.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal4teleaire.com.ar/"
+  },
+  {
+    "name": "Canal 4 Villa Dolores",
+    "url": "https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8",
+    "tvg_id": "Canal4VillaDolores.ar@SD",
+    "logo": "https://i.imgur.com/ZKSnGfw.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal4vd.com.ar/"
+  },
+  {
+    "name": "Canal 5 Santa Fe (240p)",
+    "url": "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8",
+    "tvg_id": "Canal5SantaFe.ar@SD",
+    "logo": "https://i.imgur.com/WX0esjQ.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.c5sf.com/"
+  },
+  {
+    "name": "Canal 5 TV Chepes",
+    "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
+    "tvg_id": "Canal5TVChepes.ar@SD",
+    "logo": "https://i.imgur.com/AzEqroq.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal5tvchepes.com.ar/"
+  },
+  {
+    "name": "Canal 50 Morteros",
+    "url": "https://online.coopmorteros.coop/canal50/vivo.m3u8",
+    "tvg_id": "Canal50Morteros.ar@SD",
+    "logo": "https://i.imgur.com/IDhgBav.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal50.tv/"
+  },
+  {
+    "name": "Canal 6 Posadas (1080p)",
+    "url": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
+    "tvg_id": "Canal6Posadas.ar@SD",
+    "logo": "https://i.imgur.com/OamBiS5.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.noticiasdel6.com/"
+  },
+  {
+    "name": "Canal 7 Jujuy (720p)",
+    "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8",
+    "tvg_id": "Canal7Jujuy.ar@SD",
+    "logo": "https://i.imgur.com/K0jk8p4.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.radiovisionjujuy.com.ar/canal7dejujuy"
+  },
+  {
+    "name": "Canal 7 Neuquén (1080p)",
+    "url": "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8",
+    "tvg_id": "Canal7Neuquen.ar@SD",
+    "logo": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.c7neuquen.com.ar/"
+  },
+  {
+    "name": "Canal 7 Salta (1080p)",
+    "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
+    "tvg_id": "Canal7Salta.ar@SD",
+    "logo": "https://i.imgur.com/CudG6sl.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal7salta.com/"
+  },
+  {
+    "name": "Canal 7 Salta (720p)",
+    "url": "https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8",
+    "tvg_id": "Canal7Salta.ar@SD",
+    "logo": "https://i.imgur.com/CudG6sl.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal7salta.com/"
+  },
+  {
+    "name": "Canal 7 Santiago del Estero (720p)",
+    "url": "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8",
+    "tvg_id": "Canal7TV.ar@SD",
+    "logo": "https://i.imgur.com/iJMH0UK.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://canal7.tv/"
+  },
+  {
+    "name": "Canal 79 La Costa (240p)",
+    "url": "https://streamconex.com:19360/lacosta/lacosta.m3u8",
+    "tvg_id": "Canal79LaCosta.ar@SD",
+    "logo": "https://i.imgur.com/HYuSqJy.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal79tv.com.ar/la-costa/"
+  },
+  {
+    "name": "Canal 79 Mar del Plata",
+    "url": "https://streamconex.com:19360/mardelplata/mardelplata.m3u8",
+    "tvg_id": "Canal79MardelPlata.ar@SD",
+    "logo": "https://i.imgur.com/I93ypGY.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Canal 79 Reporte y Clima",
+    "website": "https://canal79tv.com.ar/mardelplata/"
+  },
+  {
+    "name": "Canal 79 Puan (240p)",
+    "url": "https://streamconex.com:19360/puan/puan.m3u8",
+    "tvg_id": "Canal79Puan.ar@SD",
+    "logo": "https://i.imgur.com/HYuSqJy.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal79tv.com.ar/puan/"
+  },
+  {
+    "name": "Canal 79 Santa Clara del Mar (240p)",
+    "url": "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8",
+    "tvg_id": "Canal79SantaClaradelMar.ar@SD",
+    "logo": "https://i.imgur.com/I93ypGY.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Canal 79 Reporte y Clima",
+    "website": "https://canal79tv.com.ar/santa-clara-del-mar/"
+  },
+  {
+    "name": "Canal 79 Villa Maza",
+    "url": "https://streamconex.com:19360/villamaza/villamaza.m3u8",
+    "tvg_id": "Canal79VillaMaza.ar@SD",
+    "logo": "https://i.imgur.com/HYuSqJy.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal79tv.com.ar/villa-maza/"
+  },
+  {
+    "name": "Canal 8 Mar del Plata (720p) [Not 24/7]",
+    "url": "https://canal8mdq.unpocodeawita.workers.dev",
+    "tvg_id": "Canal8MardelPlata.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Canal_8_Mar_del_Plata_%28Logo_2022_-_2%29.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal8mardelplata.com.ar/"
+  },
+  {
+    "name": "Canal 9 Link (720p)",
+    "url": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
+    "tvg_id": "Canal9Link.ar@SD",
+    "logo": "https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.9link.com.ar/"
+  },
+  {
+    "name": "Canal 9 Resistencia (720p)",
+    "url": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
+    "tvg_id": "Canal9Resistencia.ar@SD",
+    "logo": "https://i.imgur.com/xqgRFpC.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "TV Resistencia S.A.I.F.",
+    "website": "http://noticiero9.com.ar/"
+  },
+  {
+    "name": "Canal 99 Miramar",
+    "url": "https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8",
+    "tvg_id": "Canal99Miramar.ar@SD",
+    "logo": "https://i.imgur.com/PblsZxz.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiocardinal.com.ar/canal-99/"
+  },
+  {
+    "name": "Canal Orbe 21 (1080p)",
+    "url": "https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8",
+    "tvg_id": "CanalOrbe21.ar@SD",
+    "logo": "https://i.imgur.com/USD6Wn8.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://canalorbe21.com/"
+  },
+  {
+    "name": "Canal Provincial (360p)",
+    "url": "https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8",
+    "tvg_id": "CanalProvincial.ar@SD",
+    "logo": "https://i.imgur.com/bXHHtcb.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalprovincial.com.ar/"
+  },
+  {
+    "name": "Canal Santa María (360p)",
+    "url": "https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8",
+    "tvg_id": "CanalSantaMaria.ar@SD",
+    "logo": "https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.canalsantamaria.com.ar/"
+  },
+  {
+    "name": "Canal Showsport (720p)",
+    "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+    "tvg_id": "CanalShowsport.ar@SD",
+    "logo": "https://i.imgur.com/0L9tW3Z.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://canalshowsport.com.ar/"
+  },
+  {
+    "name": "Canal TDC",
+    "url": "https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8",
+    "tvg_id": "CanalTDC.ar@SD",
+    "logo": "https://i.imgur.com/nPG38B2.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tdconline.com.ar/"
+  },
+  {
+    "name": "Canal Universidad",
+    "url": "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8",
+    "tvg_id": "CanalUniversidad.ar@SD",
+    "logo": "https://i.imgur.com/trmPKYw.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://canal.mdp.edu.ar/index.php"
+  },
+  {
+    "name": "Catamarca TV (720p)",
+    "url": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=",
+    "tvg_id": "CatamarcaTV.ar@SD",
+    "logo": "https://i.imgur.com/CEuPoqG.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture",
+      "News"
+    ],
+    "website": "http://catamarcartv.com/"
+  },
+  {
+    "name": "Celta TV (240p)",
+    "url": "https://vivo.solumedia.com:19360/celta/celta.m3u8",
+    "tvg_id": "CeltaTV.ar@SD",
+    "logo": "https://i.imgur.com/rwoIF4w.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.celtatv.com.ar/canal-local.php"
+  },
+  {
+    "name": "Chacra TV (1080p)",
+    "url": "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8",
+    "tvg_id": "ChacraTV.ar@SD",
+    "logo": "https://i.imgur.com/gy7AEfO.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "http://www.chacratv.com/"
+  },
+  {
+    "name": "Chamame TV",
+    "url": "https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8",
+    "tvg_id": "ChamameTV.ar@SD",
+    "logo": "https://i.imgur.com/JigzJck.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://chamametv.com.ar/"
+  },
+  {
+    "name": "Ciudad TV Resistencia (720p)",
+    "url": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8",
+    "tvg_id": "CiudadTVResistencia.ar@SD",
+    "logo": "https://i.imgur.com/oL8SMTL.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ciudadtv.com.ar/"
+  },
+  {
+    "name": "CNM Noticias (720p)",
+    "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8",
+    "tvg_id": "CNMNoticias.ar@HD",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News",
+      "Weather",
+      "Outdoor"
+    ],
+    "website": "https://www.centraldenoticiasmadariaga.com"
+  },
+  {
+    "name": "Correa Radiovision (720p)",
+    "url": "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8",
+    "tvg_id": "CorreaRadiovision.ar@SD",
+    "logo": "https://i.imgur.com/bNCGzjf.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.correadigital.com.ar/canal12.html"
+  },
+  {
+    "name": "Corrientes TV (352p)",
+    "url": "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8",
+    "tvg_id": "CorrientesTV.ar@SD",
+    "logo": "https://i.imgur.com/7PBkvRp.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.13maxtv.com/en-vivo/"
+  },
+  {
+    "name": "Cosmos Tv",
+    "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+    "tvg_id": "CosmosTv.ar@SD",
+    "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies",
+      "News"
+    ],
+    "website": "https://fmcosmos.com/"
+  },
+  {
+    "name": "Cosmos Tv",
+    "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+    "tvg_id": "CosmosTv.ar@HD",
+    "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies",
+      "News"
+    ],
+    "website": "https://fmcosmos.com/"
+  },
+  {
+    "name": "Cumbia Mix (720p)",
+    "url": "https://cloud.tvomix.com/CUMBIAMIX/index.m3u8",
+    "tvg_id": "CumbiaMix.ar@HD",
+    "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://cumbiamix.com"
+  },
+  {
+    "name": "Disney Channel Latin America (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
+    "tvg_id": "DisneyChannelLatinAmerica.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/tv"
+  },
+  {
+    "name": "Disney Channel Latin America (1080p)",
+    "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+    "tvg_id": "DisneyChannelLatinAmerica.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/tv"
+  },
+  {
+    "name": "Disney Channel Latin America Center (1080p)",
+    "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
+    "tvg_id": "DisneyChannelLatinAmerica.ar@Center",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/tv"
+  },
+  {
+    "name": "Disney Channel Latin America Mexico (720p)",
+    "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8",
+    "tvg_id": "DisneyChannelLatinAmerica.ar@Mexico",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/tv"
+  },
+  {
+    "name": "Disney Channel Latin America North (576p)",
+    "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8",
+    "tvg_id": "DisneyChannelLatinAmerica.ar@North",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/tv"
+  },
+  {
+    "name": "Disney Jr. Latin America (576p)",
+    "url": "http://190.93.224.42/DISNEY-JR/index.m3u8",
+    "tvg_id": "DisneyJrLatinAmerica.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/"
+  },
+  {
+    "name": "Disney Jr. Latin America North HD (1080p)",
+    "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+    "tvg_id": "DisneyJrLatinAmerica.ar@NorthHD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/"
+  },
+  {
+    "name": "Disney Jr. Latin America South",
+    "url": "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+    "tvg_id": "DisneyJrLatinAmerica.ar@South",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/"
+  },
+  {
+    "name": "Disney Jr. Latin America South (1080p)",
+    "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
+    "tvg_id": "DisneyJrLatinAmerica.ar@South",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.disneylatino.com/"
+  },
+  {
+    "name": "Eco TV (1080p)",
+    "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8",
+    "tvg_id": "EcoTV.ar@SD",
+    "logo": "https://i.imgur.com/V2ldYVd.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.eleco.com.ar/ecotv"
+  },
+  {
+    "name": "El Gourmet (1080p)",
+    "url": "http://138.121.15.230:9002/EL-GOURMET/index.m3u8",
+    "tvg_id": "ElGourmet.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "http://elgourmet.com/"
+  },
+  {
+    "name": "El Gourmet (1080p)",
+    "url": "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
+    "tvg_id": "ElGourmet.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "http://elgourmet.com/"
+  },
+  {
+    "name": "El Gourmet (1080p)",
+    "url": "http://38.250.174.39:8199/play/a01e/index.m3u8",
+    "tvg_id": "ElGourmet.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "http://elgourmet.com/"
+  },
+  {
+    "name": "El Gourmet (480p)",
+    "url": "https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8",
+    "tvg_id": "ElGourmet.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "http://elgourmet.com/"
+  },
+  {
+    "name": "El Gourmet South (1080p)",
+    "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8",
+    "tvg_id": "ElGourmet.ar@South",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "http://elgourmet.com/"
+  },
+  {
+    "name": "El Nueve (1080p)",
+    "url": "http://15.204.246.24:8080/elnueveHD/index.m3u8",
+    "tvg_id": "ElNueve.ar@SD",
+    "logo": "https://i.imgur.com/cJHP7bU.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.elnueve.com.ar/"
+  },
+  {
+    "name": "El Trece (1080p)",
+    "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+    "tvg_id": "ElTrece.ar@SD",
+    "logo": "https://i.imgur.com/TrgBAdA.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.eltrecetv.com.ar/"
+  },
+  {
+    "name": "El Trece (480p)",
+    "url": "http://190.108.83.69:8000/play/a01d/index.m3u8",
+    "tvg_id": "ElTrece.ar@SD",
+    "logo": "https://i.imgur.com/TrgBAdA.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.eltrecetv.com.ar/"
+  },
+  {
+    "name": "El Trece Internacional Latin America",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
+    "tvg_id": "ElTreceInternacionalLatinAmerica.ar@SD",
+    "logo": "https://i.imgur.com/Vo6prbh.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.eltrecetv.com.ar/"
+  },
+  {
+    "name": "ESPN Premium HD",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+    "tvg_id": "ESPNPremium.ar@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://espn.com.ar/"
+  },
+  {
+    "name": "Europa Europa (1080p)",
+    "url": "http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
+    "tvg_id": "EuropaEuropa.ar@SD",
+    "logo": "https://i.imgur.com/w5SOfyJ.png",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.europaeuropa.tv/"
+  },
+  {
+    "name": "Europa Europa (1080p)",
+    "url": "https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
+    "tvg_id": "EuropaEuropa.ar@SD",
+    "logo": "https://i.imgur.com/w5SOfyJ.png",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.europaeuropa.tv/"
+  },
+  {
+    "name": "Europa Europa (1080p)",
+    "url": "https://streaming.onnethn.com/EUROPA/playlist.m3u8",
+    "tvg_id": "EuropaEuropa.ar@SD",
+    "logo": "https://i.imgur.com/w5SOfyJ.png",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.europaeuropa.tv/"
+  },
+  {
+    "name": "Film & Arts (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca131/index.m3u8",
+    "tvg_id": "FilmArts.ar@Panregional",
+    "logo": "https://i.imgur.com/ukdmEKD.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.filmandarts.tv/"
+  },
+  {
+    "name": "Film & Arts (720p)",
+    "url": "https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8",
+    "tvg_id": "FilmArts.ar@Panregional",
+    "logo": "https://i.imgur.com/ukdmEKD.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.filmandarts.tv/"
+  },
+  {
+    "name": "Folcloreando TV",
+    "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
+    "tvg_id": "FolcloreandoTV.ar@SD",
+    "logo": "https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://folcloreando.com/"
+  },
+  {
+    "name": "Garage TV Latin America",
+    "url": "https://stream1.sersat.com/hls/garagetv.m3u8",
+    "tvg_id": "GarageTVLatinAmerica.ar@SD",
+    "logo": "https://i.imgur.com/FqFxog1.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "website": "http://elgarage.com/"
+  },
+  {
+    "name": "Itel TV Canal 2",
+    "url": "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8",
+    "tvg_id": "ItelTVCanal2.ar@SD",
+    "logo": "https://i.imgur.com/OxmpRDx.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://iteltv.com.ar/"
+  },
+  {
+    "name": "Kpop Mix (720p)",
+    "url": "https://cloud.tvomix.com/KPOPMIX/index.m3u8",
+    "tvg_id": "KpopMix.ar@SD",
+    "logo": "https://tvomix.com/Logos/Kpopmix.png",
+    "country": "AR",
+    "languages": [
+      "Spanish",
+      "English"
+    ]
+  },
+  {
+    "name": "La 100 (1080p)",
+    "url": "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8",
+    "tvg_id": "La100.ar@SD",
+    "logo": "https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://la100.cienradios.com/player/la100/"
+  },
+  {
+    "name": "LAMIL35 TV (720p)",
+    "url": "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8",
+    "tvg_id": "LAMIL35TV.ar@SD",
+    "logo": "https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic",
+      "Entertainment",
+      "Animation"
+    ],
+    "website": "https://www.lamil35.com.ar/"
+  },
+  {
+    "name": "Litus TV (720p) [Not 24/7]",
+    "url": "https://edge.enhdtv.com/litustv/index.m3u8",
+    "tvg_id": "LitusTV.ar@SD",
+    "logo": "https://i.imgur.com/QIGSf4L.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.litustv.com.ar/"
+  },
+  {
+    "name": "Mercurio Noticias",
+    "url": "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8",
+    "tvg_id": "MercurioNoticias.ar@SD",
+    "logo": "https://i.imgur.com/sfd87LX.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://videostream.shockmedia.com.ar/public/mercuriotv"
+  },
+  {
+    "name": "Metro TV (720p)",
+    "url": "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8",
+    "tvg_id": "MetroTV.ar@SD",
+    "logo": "https://i.imgur.com/7f7M7zl.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.metropolitanafm.com.ar/"
+  },
+  {
+    "name": "Misiones Cuatro",
+    "url": "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8",
+    "tvg_id": "MisionesCuatro.ar@SD",
+    "logo": "https://i.imgur.com/HXRpRlK.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://misionescuatro.com/videos-de-misionescuatro/"
+  },
+  {
+    "name": "Multivision Federal",
+    "url": "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8",
+    "tvg_id": "MultivisionFederal.ar@SD",
+    "logo": "https://i.imgur.com/jX0lqy3.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://multivision.tv/"
+  },
+  {
+    "name": "Más FM 95.9 (720p)",
+    "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+    "tvg_id": "MasFM.ar@SD",
+    "logo": "https://i.imgur.com/TJ4gWQM.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.masfm.com/"
+  },
+  {
+    "name": "Neo TV",
+    "url": "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8",
+    "tvg_id": "NeoTV.ar@SD",
+    "logo": "https://i.imgur.com/Xtu85tb.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://neotvdigital.com.ar/"
+  },
+  {
+    "name": "Neox TV [Not 24/7]",
+    "url": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
+    "tvg_id": "NeoxTV.ar@SD",
+    "logo": "https://i.imgur.com/eIX71c9.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sonicaargentina.com.ar/"
+  },
+  {
+    "name": "NET TV (1080p)",
+    "url": "http://45.226.205.96:48000/play/a09p/index.m3u8",
+    "tvg_id": "NETTV.ar@SD",
+    "logo": "https://i.imgur.com/IhJ0BjF.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalnet.tv/"
+  },
+  {
+    "name": "NET TV (720p)",
+    "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+    "tvg_id": "NETTV.ar@SD",
+    "logo": "https://i.imgur.com/IhJ0BjF.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalnet.tv/"
+  },
+  {
+    "name": "NET TV (720p)",
+    "url": "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8",
+    "tvg_id": "NETTV.ar@SD",
+    "logo": "https://i.imgur.com/IhJ0BjF.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalnet.tv/"
+  },
+  {
+    "name": "NG Federal (720p)",
+    "url": "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8",
+    "tvg_id": "NGFederal.ar@SD",
+    "logo": "https://i.imgur.com/lJCIqYn.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ngfederal.ar/"
+  },
+  {
+    "name": "NG Federal (720p)",
+    "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
+    "tvg_id": "NGFederal.ar@SD",
+    "logo": "https://i.imgur.com/lJCIqYn.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ngfederal.ar/"
+  },
+  {
+    "name": "Plim Plim (1080p)",
+    "url": "http://45.70.168.162:1503/play/a02a/index.m3u8",
+    "tvg_id": "PlimPlim.ar@SD",
+    "logo": "https://i.imgur.com/MYc8srh.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://plimplim.tv/"
+  },
+  {
+    "name": "Plim Plim (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
+    "tvg_id": "PlimPlim.ar@SD",
+    "logo": "https://i.imgur.com/MYc8srh.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://plimplim.tv/"
+  },
+  {
+    "name": "Power Max Radio TV (720p)",
+    "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
+    "tvg_id": "PowerMaxRadioTV.ar@SD",
+    "logo": "https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.fmpowermax.com.ar/"
+  },
+  {
+    "name": "PowerHD (720p)",
+    "url": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
+    "tvg_id": "PowerHD.ar@SD",
+    "logo": "https://i.imgur.com/15gMDG0.png",
+    "country": "AR",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "website": "https://www.radiopower.com.ar/powerhd/webroot/index.php?altvideoplayer=1"
+  },
+  {
+    "name": "Primired (1080p) [Not 24/7]",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+    "tvg_id": "Primired.ar@HD",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment",
+      "Series",
+      "Movies"
+    ],
+    "website": "https://primired.vercel.app"
+  },
+  {
+    "name": "Primired (1080p) [Not 24/7]",
+    "url": "https://cdn.kift.live/webtv/Primired/index.m3u8",
+    "tvg_id": "Primired.ar@HD",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment",
+      "Series",
+      "Movies"
+    ],
+    "website": "https://primired.vercel.app"
+  },
+  {
+    "name": "Quantica TV",
+    "url": "https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8",
+    "tvg_id": "QuanticaTV.ar@SD",
+    "logo": "https://i.imgur.com/6f8EYC2.jpeg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://quanticaradio.com.ar/"
+  },
+  {
+    "name": "Radio Conexion Web TV (720p)",
+    "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
+    "tvg_id": "RadioConexionWebTV.ar@SD",
+    "logo": "https://i.imgur.com/pXS38zo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radioconexionwebtv.com.ar/"
+  },
+  {
+    "name": "Radio Realpolitik (720p)",
+    "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
+    "tvg_id": "RadioRealpolitik.ar@SD",
+    "logo": "https://i.imgur.com/L9KCdTX.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://realpolitik.fm/"
+  },
+  {
+    "name": "Radio UP (1080p)",
+    "url": "https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8",
+    "tvg_id": "RadioUP.ar@SD",
+    "logo": "https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radioup.com.ar/"
+  },
+  {
+    "name": "Radiocanal San Francisco (1080p)",
+    "url": "http://204.199.3.2/.m3u8",
+    "tvg_id": "Radiocanal.ar@SD",
+    "logo": "https://i.ibb.co/NNyDWsz/download-8.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.radiocanal.com.ar/"
+  },
+  {
+    "name": "Retroclub (720p)",
+    "url": "https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8",
+    "tvg_id": "Retroclub.ar@HD",
+    "logo": "https://i.ibb.co/5ZpmjN4/retroclub.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://retroclub.xyz"
+  },
+  {
+    "name": "Santa Fe Canal (1080p)",
+    "url": "https://canalsantaferts.argtelemax.workers.dev",
+    "tvg_id": "SantaFeCanal.ar@SD",
+    "logo": "https://i.imgur.com/C1mY5X4.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.santafecanal.com.ar/"
+  },
+  {
+    "name": "Senillosa TV (360p)",
+    "url": "https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8",
+    "tvg_id": "SenillosaTV.ar@SD",
+    "logo": "https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.senillosatv.com.ar/"
+  },
+  {
+    "name": "Sicardi TV (720p)",
+    "url": "https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8",
+    "tvg_id": "SicardiTV.ar@SD",
+    "logo": "https://i.imgur.com/W2EUIL2.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://sicarditv.com.ar/"
+  },
+  {
+    "name": "Solive TV",
+    "url": "https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8",
+    "tvg_id": "SoliveTV.ar@SD",
+    "logo": "https://i.imgur.com/dyUxugT.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://solivetv.net/"
+  },
+  {
+    "name": "Sony Channel (1080p)",
+    "url": "http://138.121.15.230:9002/SONY/index.m3u8",
+    "tvg_id": "SonyChannel.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://la.sonychannel.com/"
+  },
+  {
+    "name": "Space (1080p)",
+    "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+    "tvg_id": "Space.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canalspacela.com/"
+  },
+  {
+    "name": "Space (1080p)",
+    "url": "http://190.121.140.222:8081/SPACE/index.m3u8",
+    "tvg_id": "Space.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canalspacela.com/"
+  },
+  {
+    "name": "Space (720p)",
+    "url": "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8",
+    "tvg_id": "Space.ar@Panregional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canalspacela.com/"
+  },
+  {
+    "name": "T5 Satelital",
+    "url": "https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8",
+    "tvg_id": "T5Satelital.ar@SD",
+    "logo": "https://i.imgur.com/ZcD0rUP.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://t5satelital.com/"
+  },
+  {
+    "name": "Telefe (720p)",
+    "url": "http://181.224.255.210:8001/play/a0q5",
+    "tvg_id": "Telefe.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telefe.com/"
+  },
+  {
+    "name": "Telefe Internacional (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca016/index.m3u8",
+    "tvg_id": "TelefeInternacional.ar@SD",
+    "logo": "https://i.imgur.com/HNcCX3h.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Telefe",
+    "website": "http://telefeinternacional.com.ar/"
+  },
+  {
+    "name": "Telefe Internacional (576p)",
+    "url": "http://190.108.83.69:8000/play/a08l/index.m3u8",
+    "tvg_id": "TelefeInternacional.ar@SD",
+    "logo": "https://i.imgur.com/HNcCX3h.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Telefe",
+    "website": "http://telefeinternacional.com.ar/"
+  },
+  {
+    "name": "Telefe Salta (720p)",
+    "url": "https://canal11saltatv.unpocodeawita.workers.dev",
+    "tvg_id": "TelefeSalta.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://salta.mitelefe.com/"
+  },
+  {
+    "name": "Telemax (1080p)",
+    "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
+    "tvg_id": "Telemax.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.diario26.com/"
+  },
+  {
+    "name": "TV Canal 72",
+    "url": "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8",
+    "tvg_id": "TVCanal72.ar@SD",
+    "logo": "https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvcanal72.com.ar/"
+  },
+  {
+    "name": "TV Maná Argentina (576p) [Not 24/7]",
+    "url": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
+    "tvg_id": "TVManaArgentina.ar@SD",
+    "logo": "https://i.imgur.com/jars0mP.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvmana-argentina.com/"
+  },
+  {
+    "name": "TV Publica Fueguina (1080p)",
+    "url": "https://nd106.republicaservers.com/hls/c8094/index.m3u8",
+    "tvg_id": "TVPublicaFueguina.ar@SD",
+    "logo": "https://i.imgur.com/4dUvFqa.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tvpublicafueguina.com.ar/"
+  },
+  {
+    "name": "TV Publica Marcos Paz (720p)",
+    "url": "https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8",
+    "tvg_id": "TVPublicaMarcosPaz.ar@SD",
+    "logo": "https://i.imgur.com/CRmY4Oi.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mediospublicos.marcospaz.net/"
+  },
+  {
+    "name": "TyC Sports (1080p)",
+    "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+    "tvg_id": "TyCSports.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.tycsports.com/"
+  },
+  {
+    "name": "TyC Sports USA",
+    "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
+    "tvg_id": "TyCSportsUSA.ar@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.tycsports.com/global/internacional.php"
+  },
+  {
+    "name": "Unife TV (720p)",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8",
+    "tvg_id": "UnifeTV.ar@SD",
+    "logo": "https://i.imgur.com/TLM592m.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.unifetv.com/"
+  },
+  {
+    "name": "Unife TV (720p)",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8",
+    "tvg_id": "UnifeTV.ar@SD",
+    "logo": "https://i.imgur.com/TLM592m.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.unifetv.com/"
+  },
+  {
+    "name": "Uniteve (720p) [Not 24/7]",
+    "url": "https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8",
+    "tvg_id": "Uniteve.ar@SD",
+    "logo": "https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://uniteve.com.ar/"
+  },
+  {
+    "name": "Urban Mix (720p)",
+    "url": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
+    "tvg_id": "UrbanMix.ar@SD",
+    "logo": "https://tvomix.com/Logos/Urbanmix.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Villa Mantero TV",
+    "url": "https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8",
+    "tvg_id": "VillaManteroTV.ar@SD",
+    "logo": "https://i.imgur.com/mmEenTm.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tv.villamantero.com.ar/"
+  },
+  {
+    "name": "VIVE TV (1080p)",
+    "url": "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8",
+    "tvg_id": "VIVETV.ar@HD",
+    "logo": "https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://vivetv.com.ar/"
+  },
+  {
+    "name": "Xtrema Accion",
+    "url": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8",
+    "tvg_id": "XtremaAccion.ar@SD",
+    "logo": "https://i.imgur.com/z5NwizH.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Xtrema Cartoons",
+    "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
+    "tvg_id": "XtremaCartoons.ar@SD",
+    "logo": "https://i.imgur.com/X2d8y4e.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://xtrematv.com/"
+  },
+  {
+    "name": "Xtrema Cine Clasico",
+    "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8",
+    "tvg_id": "XtremaCineClasico.ar@SD",
+    "logo": "https://i.imgur.com/j91M4Yf.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Xtrema Terror",
+    "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8",
+    "tvg_id": "XtremaTerror.ar@SD",
+    "logo": "https://i.imgur.com/FcaTUym.png",
+    "country": "AR",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://xtrematv.com/?p=1456"
+  }
+]

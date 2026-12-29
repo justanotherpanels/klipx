@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Aruba.TV (1080p)",
+    "url": "https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8",
+    "tvg_id": "ArubaTV.aw@SD",
+    "logo": "https://i.imgur.com/9fWY09U.png",
+    "country": "AW",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://aruba.tv/"
+  },
+  {
+    "name": "Balchi TV (1080p)",
+    "url": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8",
+    "tvg_id": "BalchiTV.aw@SD",
+    "logo": "https://i.imgur.com/XlCaZvF.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.balchitv.com/"
+  },
+  {
+    "name": "Cool FM 98.9 (720p)",
+    "url": "https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8",
+    "tvg_id": "CoolFM989.aw@SD",
+    "logo": "https://i.imgur.com/uGE6lZ2.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://coolaruba.com/"
+  },
+  {
+    "name": "Heart Radio Aruba",
+    "url": "https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8",
+    "tvg_id": "HeartRadioAruba.aw@SD",
+    "logo": "https://i.imgur.com/MKZCskA.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.heartradio.com/"
+  },
+  {
+    "name": "Nos Isla TV (1080p) [Not 24/7]",
+    "url": "https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8",
+    "tvg_id": "NosIslaTV.aw@SD",
+    "logo": "https://i.imgur.com/sH7ZkPx.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://nosisla.tv"
+  },
+  {
+    "name": "Power 101.7 FM (720p)",
+    "url": "https://vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8",
+    "tvg_id": "Power1017FM.aw@SD",
+    "logo": "https://i.imgur.com/bkQrXjB.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.powerfm1017.com/"
+  },
+  {
+    "name": "Telearuba (1080p) [Not 24/7]",
+    "url": "https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8",
+    "tvg_id": "Telearuba.aw@SD",
+    "logo": "https://i.imgur.com/PY3P0aM.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telearuba.aw/"
+  },
+  {
+    "name": "VIP TV",
+    "url": "https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8",
+    "tvg_id": "VIPTV.aw@SD",
+    "logo": "https://i.imgur.com/6N0qITv.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.viponlineradio.com/vip-tv/"
+  },
+  {
+    "name": "Wavez FM",
+    "url": "https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8",
+    "tvg_id": "WavezFM.aw@SD",
+    "logo": "https://i.imgur.com/uyROZSS.png",
+    "country": "AW",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.wavezfmaruba.com/"
+  },
+  {
+    "name": "X 102.7 FM (720p)",
+    "url": "https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8",
+    "tvg_id": "X1027FM.aw@SD",
+    "logo": "https://i.imgur.com/28b810Y.png",
+    "country": "AW",
+    "languages": [
+      "English",
+      "Papiamento"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://xfmaruba.com/"
+  }
+]

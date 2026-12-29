@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Tjil TV (720p)",
+    "url": "https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8",
+    "tvg_id": "TjilTV.na@SD",
+    "logo": "https://i.imgur.com/iBbawJ0.png",
+    "country": "NA",
+    "languages": [
+      "English",
+      "Afrikaans"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://oneuptwo.com/tjilTV"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "MyTime Movie Network Brazil (720p)",
+    "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+    "tvg_id": "MyTimeMovieNetwork.br@SD",
+    "logo": "https://i.imgur.com/aiGQtzI.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://mytimemovienetwork.com/"
+  },
+  {
+    "name": "Trace Brasil (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
+    "tvg_id": "TraceBrazuca.fr@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
+    "country": "FR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-brazuca/"
+  },
+  {
+    "name": "VEJA+ TV (1080p)",
+    "url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
+    "tvg_id": "VEJAPlusTV.br@HD",
+    "logo": "https://i.imgur.com/n0pxHo4.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://veja.abril.com.br/veja-mais-tv/"
+  }
+]

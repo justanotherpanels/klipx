@@ -1,0 +1,1008 @@
+[
+  {
+    "name": "ABN TV (720p)",
+    "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8",
+    "tvg_id": "ABN.kr@SD",
+    "logo": "https://www.abn.co.kr/resources/images/logo.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.abn.co.kr/"
+  },
+  {
+    "name": "Arirang Radio (720p)",
+    "url": "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangRadio.kr@SD",
+    "logo": "https://i.imgur.com/5lPfpmV.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.arirang.com/radio"
+  },
+  {
+    "name": "Arirang Radio (720p)",
+    "url": "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangRadio.kr@SD",
+    "logo": "https://i.imgur.com/5lPfpmV.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.arirang.com/radio"
+  },
+  {
+    "name": "Arirang Radio (720p)",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangRadio.kr@SD",
+    "logo": "https://i.imgur.com/5lPfpmV.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.arirang.com/radio"
+  },
+  {
+    "name": "Arirang Radio (720p)",
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangRadio.kr@SD",
+    "logo": "https://i.imgur.com/5lPfpmV.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.arirang.com/radio"
+  },
+  {
+    "name": "Arirang Radio (720p)",
+    "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangRadio.kr@SD",
+    "logo": "https://i.imgur.com/5lPfpmV.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.arirang.com/radio"
+  },
+  {
+    "name": "Arirang TV Korea (1080p)",
+    "url": "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@Korea",
+    "logo": "https://i.imgur.com/Jdy3WNm.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV UN (1080p)",
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@UN",
+    "logo": "https://i.imgur.com/Jdy3WNm.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (1080p)",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Arirang TV World (720p)",
+    "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "BBS Buddhist Broadcasting (1080p)",
+    "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+    "tvg_id": "BBSTV.kr@SD",
+    "logo": "https://i.imgur.com/01UmXRe.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.bbsi.co.kr/"
+  },
+  {
+    "name": "BTN TV (1080p)",
+    "url": "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8",
+    "tvg_id": "BTNTV.kr@SD",
+    "logo": "https://i.imgur.com/sOoS7RQ.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.btn.co.kr/btntv/main.asp"
+  },
+  {
+    "name": "CJ OnStyle (540p)",
+    "url": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
+    "tvg_id": "CJOnStyle.kr@SD",
+    "logo": "https://i.imgur.com/JiSfEBv.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://display.cjonstyle.com/"
+  },
+  {
+    "name": "CJ OnStyle Plus (540p)",
+    "url": "https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8",
+    "tvg_id": "CJOnStylePlus.kr@SD",
+    "logo": "https://i.imgur.com/OYmOL20.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://display.cjonstyle.com/"
+  },
+  {
+    "name": "EBS 1 (400p) [Not 24/7]",
+    "url": "https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBS1TV.kr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.ebs.co.kr/tv/home"
+  },
+  {
+    "name": "EBS 1 (400p) [Not 24/7]",
+    "url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBS1TV.kr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.ebs.co.kr/tv/home"
+  },
+  {
+    "name": "EBS 2 (400p) [Not 24/7]",
+    "url": "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBS2TV.kr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://www.ebs.co.kr/ebs2tv/introduce"
+  },
+  {
+    "name": "EBS E (400p) [Not 24/7]",
+    "url": "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBSEnglish.kr@SD",
+    "logo": "https://i.imgur.com/5wLJzb0.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://www.ebse.co.kr/"
+  },
+  {
+    "name": "EBS kids (400p) [Not 24/7]",
+    "url": "https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBSKids.kr@SD",
+    "logo": "https://i.imgur.com/62oo8Bx.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://www.ebs.co.kr/kids"
+  },
+  {
+    "name": "EBS+ 1 (400p)",
+    "url": "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBSPlus1.kr@SD",
+    "logo": "https://i.imgur.com/aCeuhon.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://www.ebsi.co.kr/"
+  },
+  {
+    "name": "EBS+ 2 (400p)",
+    "url": "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
+    "tvg_id": "EBSPlus2.kr@SD",
+    "logo": "https://i.imgur.com/pllIMGi.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://primary.ebs.co.kr/main/primary"
+  },
+  {
+    "name": "FGTV (720p)",
+    "url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8",
+    "tvg_id": "FGTV.kr@SD",
+    "logo": "https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.fgtv.com/"
+  },
+  {
+    "name": "GCN24 Korean (720p)",
+    "url": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+    "tvg_id": "GCN.kr@SD",
+    "logo": "https://i.imgur.com/yzwtMOC.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.gcntv.org/"
+  },
+  {
+    "name": "Gongyoung Shopping (720p)",
+    "url": "https://etv.publichs.com/live5.stream/playlist.m3u8",
+    "tvg_id": "GongyoungHomeShopping.kr@SD",
+    "logo": "https://i.imgur.com/YL3rpd7.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.gongyoungshop.kr/"
+  },
+  {
+    "name": "GS My Shop (1080p)",
+    "url": "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8",
+    "tvg_id": "GSMyShop.kr@SD",
+    "logo": "https://i.imgur.com/ETPQwui.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.gsshop.com/shop/gsmyshop/index.gs"
+  },
+  {
+    "name": "GS Shop (1080p)",
+    "url": "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8",
+    "tvg_id": "GSShop.kr@SD",
+    "logo": "https://i.imgur.com/F7QDbEy.png",
+    "country": "KR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.gsshop.com/"
+  },
+  {
+    "name": "GugakTV 국악방송 (1080p)",
+    "url": "https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8",
+    "tvg_id": "GugakTV.kr@SD",
+    "logo": "https://i.imgur.com/Ey7Htm8.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.igbf.kr/"
+  },
+  {
+    "name": "Gugbang TV (1080p) [Not 24/7]",
+    "url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8",
+    "tvg_id": "GugbangTV.kr@SD",
+    "logo": "https://i.imgur.com/f1tz5fg.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.dema.mil.kr/web/main.do"
+  },
+  {
+    "name": "HLAO-DTV",
+    "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
+    "tvg_id": "HLAODTV.kr@SD",
+    "logo": "https://i.imgur.com/uR0gScb.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC Chungbuk Corporation",
+    "website": "http://www.mbccb.co.kr/rb/"
+  },
+  {
+    "name": "HLCG-DTV",
+    "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+    "tvg_id": "HLCGDTV.kr@SD",
+    "logo": "https://i.imgur.com/ABdmZMc.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "https://www.g1tv.co.kr/"
+  },
+  {
+    "name": "HLKJ-DTV",
+    "url": "https://media.jibs.co.kr/stream/1/play.m3u8",
+    "tvg_id": "HLKJDTV.kr@SD",
+    "logo": "https://i.imgur.com/iAz0Psw.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "https://www.jibs.co.kr/"
+  },
+  {
+    "name": "Home & Shopping (720p)",
+    "url": "https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8",
+    "tvg_id": "HomeShopping.kr@SD",
+    "logo": "https://i.imgur.com/IcexRXG.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://www.hnsmall.com/"
+  },
+  {
+    "name": "Hyundai Home Shopping (720p)",
+    "url": "https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8",
+    "tvg_id": "HyundaiHomeShopping.kr@SD",
+    "logo": "https://i.imgur.com/NJpECmq.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.hmall.com/"
+  },
+  {
+    "name": "Hyundai Home Shopping Plus (720p)",
+    "url": "https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8",
+    "tvg_id": "HyundaiHomeShoppingPlusShop.kr@SD",
+    "logo": "https://i.imgur.com/DoNOuZE.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.hmall.com/"
+  },
+  {
+    "name": "KCTV 광주 CH05 (720p) [Not 24/7]",
+    "url": "http://119.77.96.184:1935/chn05/chn05/playlist.m3u8",
+    "tvg_id": "KCTV.kr@SD",
+    "logo": "https://i.imgur.com/IHkZpaI.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kctv.co.kr/"
+  },
+  {
+    "name": "Korea TV (1080p)",
+    "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8",
+    "tvg_id": "KTV.kr@SD",
+    "logo": "https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Legislative",
+      "News"
+    ],
+    "website": "https://www.ktv.go.kr/"
+  },
+  {
+    "name": "Lotte Home Shopping (720p)",
+    "url": "https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8",
+    "tvg_id": "LotteHomeShopping.kr@SD",
+    "logo": "https://i.imgur.com/dJeNehc.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://www.lotteimall.com/"
+  },
+  {
+    "name": "Lotte OneTV (720p)",
+    "url": "https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8",
+    "tvg_id": "LotteOneTV.kr@SD",
+    "logo": "https://i.imgur.com/bXe7tYE.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://www.lotteimall.com/onetv.lotte"
+  },
+  {
+    "name": "MBC Andong (안동 MBC) (360p) [Not 24/7]",
+    "url": "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8",
+    "tvg_id": "HLAWDTV.kr@SD",
+    "logo": "https://i.imgur.com/nqRWpUu.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "https://andongmbc.co.kr/"
+  },
+  {
+    "name": "MBC Chuncheon (춘천 MBC) (480p) [Not 24/7]",
+    "url": "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8",
+    "tvg_id": "HLANDTV.kr@SD",
+    "logo": "https://i.imgur.com/lthyx2P.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "http://chmbc.co.kr/"
+  },
+  {
+    "name": "MBC Chungbuk (MBC 충북) (720p) [Not 24/7]",
+    "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
+    "tvg_id": "HLAODTV.kr@SD",
+    "logo": "https://i.imgur.com/uR0gScb.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC Chungbuk Corporation",
+    "website": "http://www.mbccb.co.kr/rb/"
+  },
+  {
+    "name": "MBC Daegu (대구 MBC) (480p) [Not 24/7]",
+    "url": "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8",
+    "tvg_id": "HLCTDTV.kr@SD",
+    "logo": "https://i.imgur.com/LlYQR8m.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "https://dgmbc.com/"
+  },
+  {
+    "name": "MBC Daejeon (대전 MBC) (720p) [Not 24/7]",
+    "url": "https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8",
+    "tvg_id": "HLCQDTV.kr@SD",
+    "logo": "https://i.imgur.com/HCbvAiM.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "https://tjmbc.co.kr/"
+  },
+  {
+    "name": "MBC Jeju (제주 MBC) (352p) [Not 24/7]",
+    "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
+    "tvg_id": "HLAJDTV.kr@SD",
+    "logo": "https://i.imgur.com/JM4rxGU.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "https://jejumbc.com/"
+  },
+  {
+    "name": "MBC Mokpo (목포 MBC) (720p) [Not 24/7]",
+    "url": "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8",
+    "tvg_id": "HLAMDTV.kr@SD",
+    "logo": "https://i.imgur.com/5oraHc0.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "https://mpmbc.co.kr/"
+  },
+  {
+    "name": "MBC Yeosu (여수 MBC) (1080p) [Not 24/7]",
+    "url": "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8",
+    "tvg_id": "HLATDTV.kr@SD",
+    "logo": "https://i.imgur.com/3VSuYsn.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MBC",
+    "website": "http://www.ysmbc.co.kr/"
+  },
+  {
+    "name": "NBS Korea Agricultural Broadcasting (720p)",
+    "url": "https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8",
+    "tvg_id": "NBS.kr@SD",
+    "logo": "https://i.imgur.com/pOSroOE.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.inbs.co.kr/main.do"
+  },
+  {
+    "name": "NHTV (720p)",
+    "url": "http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8",
+    "tvg_id": "NHTV.kr@SD",
+    "logo": "https://i.imgur.com/DfECkgB.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://nhtv.co.kr/"
+  },
+  {
+    "name": "OUN (1080p)",
+    "url": "https://live.knou.ac.kr/knou1/live1/playlist.m3u8",
+    "tvg_id": "OUN.kr@SD",
+    "logo": "https://i.imgur.com/7s6JtcU.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://oun.knou.ac.kr/"
+  },
+  {
+    "name": "RUTC TV (720p)",
+    "url": "http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8",
+    "tvg_id": "RUTCTV.kr@SD",
+    "logo": "https://i.ibb.co/yPDhKBp/rutc-logo.jpg",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://rutc.tv/"
+  },
+  {
+    "name": "SBS CJB (540p) [Not 24/7]",
+    "url": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
+    "tvg_id": "HLDRDTV.kr@SD",
+    "logo": "https://i.imgur.com/zVunmpQ.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "https://www.cjb.co.kr/"
+  },
+  {
+    "name": "SBS G1 (360p) [Not 24/7]",
+    "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
+    "tvg_id": "HLCGDTV.kr@SD",
+    "logo": "https://i.imgur.com/ABdmZMc.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "https://www.g1tv.co.kr/"
+  },
+  {
+    "name": "SBS JIBS (720p) [Not 24/7]",
+    "url": "http://123.140.197.22/stream/1/play.m3u8",
+    "tvg_id": "HLKJDTV.kr@SD",
+    "logo": "https://i.imgur.com/iAz0Psw.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "https://www.jibs.co.kr/"
+  },
+  {
+    "name": "SBS JTV (406p) [Not 24/7]",
+    "url": "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8",
+    "tvg_id": "HLDQDTV.kr@SD",
+    "logo": "https://i.imgur.com/byss0Ld.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "http://www.jtv.co.kr/"
+  },
+  {
+    "name": "SBS KBC (1080p) [Not 24/7]",
+    "url": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
+    "tvg_id": "HLDHDTV.kr@SD",
+    "logo": "https://i.imgur.com/Srsw4Mi.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "SBS",
+    "website": "http://www.ikbc.co.kr/"
+  },
+  {
+    "name": "Shinsegae Shopping TV (720p)",
+    "url": "https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8",
+    "tvg_id": "ShinsegaeTVShopping.kr@SD",
+    "logo": "https://i.imgur.com/Hq3yjqA.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://www.shinsegaetvshopping.com/"
+  },
+  {
+    "name": "Shopping NT (720p)",
+    "url": "https://live.shoppingntmall.com/live/10011.m3u8",
+    "tvg_id": "ShoppingNT.kr@SD",
+    "logo": "https://i.imgur.com/BgbJp5X.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.shoppingntmall.com/"
+  },
+  {
+    "name": "TBS Seoul (720p)",
+    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+    "tvg_id": "TBSTV.kr@SD",
+    "logo": "https://i.imgur.com/iOnWS6V.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "website": "http://tbs.seoul.kr/"
+  },
+  {
+    "name": "TV Chosun (720p)",
+    "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8",
+    "tvg_id": "TVChosun.kr@SD",
+    "logo": "https://i.imgur.com/62EwaCG.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvchosun.com/"
+  },
+  {
+    "name": "TV Chosun 2 (720p)",
+    "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
+    "tvg_id": "TVChosun2.kr@SD",
+    "logo": "https://i.imgur.com/Ev5JoBJ.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "website": "http://www.tvchosun2.com/"
+  },
+  {
+    "name": "W Shopping (720p)",
+    "url": "https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8",
+    "tvg_id": "WShopping.kr@SD",
+    "logo": "https://i.imgur.com/hfXjVJd.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://w-shopping.co.kr/"
+  },
+  {
+    "name": "WBC TV (1080p)",
+    "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
+    "tvg_id": "WBCTV.kr@SD",
+    "logo": "https://i.imgur.com/IkFev3L.png",
+    "country": "KR",
+    "languages": [
+      "Korean"
+    ],
+    "website": "http://www.iwbc.co.kr/"
+  }
+]

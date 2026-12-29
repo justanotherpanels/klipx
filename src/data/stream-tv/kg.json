@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Balastan",
+    "url": "https://stream.utrk.kg/tv/balastan/playlist.m3u8",
+    "tvg_id": "Balastan.kg@SD",
+    "logo": "https://i.imgur.com/D5ylCiX.png",
+    "country": "KG",
+    "languages": [
+      "Kirghiz",
+      "Russian"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.utrk.kg/kg/live/tv?channel=49"
+  },
+  {
+    "name": "Madaniyat",
+    "url": "https://stream.utrk.kg/tv/madanyat/playlist.m3u8",
+    "tvg_id": "Madaniyat.kg@SD",
+    "logo": "https://i.imgur.com/nMbzmos.png",
+    "country": "KG",
+    "languages": [
+      "Kirghiz",
+      "Russian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.utrk.kg/kg"
+  },
+  {
+    "name": "Manas TV",
+    "url": "http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0",
+    "tvg_id": "ManasTV.kg@SD",
+    "logo": "https://i.ibb.co/2Kvcj5Q/manas.jpg",
+    "country": "KG",
+    "languages": [
+      "Kirghiz",
+      "Turkish"
+    ],
+    "categories": [
+      "Education",
+      "Culture",
+      "Entertainment"
+    ],
+    "website": "http://mediamanas.kg/"
+  },
+  {
+    "name": "UTRK",
+    "url": "https://stream.utrk.kg/tv/utrk2026/playlist.m3u8",
+    "tvg_id": "UTRK.kg@SD",
+    "logo": "https://i.ibb.co/VJ7cPRH/Xp5clCA.png",
+    "country": "KG",
+    "languages": [
+      "Kirghiz",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.utrk.kg"
+  }
+]

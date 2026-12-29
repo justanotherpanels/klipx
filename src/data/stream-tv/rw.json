@@ -1,0 +1,138 @@
+[
+  {
+    "name": "BTN TV",
+    "url": "https://tv.btnrwanda.com:3973/live/btnv2live.m3u8",
+    "tvg_id": "BTNTV.rw@SD",
+    "logo": "https://i.imgur.com/WmaP8zP.png",
+    "country": "RW",
+    "languages": [
+      "Kinyarwanda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://btnrwanda.com/"
+  },
+  {
+    "name": "Isango TV (480p) [Not 24/7]",
+    "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+    "tvg_id": "IsangoTV.rw@SD",
+    "logo": "https://i.imgur.com/EfsHaMQ.png",
+    "country": "RW",
+    "languages": [
+      "Kinyarwanda"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.isangostar.rw/"
+  },
+  {
+    "name": "Isibo TV (720p)",
+    "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+    "tvg_id": "IsiboTV.rw@SD",
+    "logo": "https://i.imgur.com/bXhEeTC.png",
+    "country": "RW",
+    "languages": [
+      "Kinyarwanda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.isibomedia.com/"
+  },
+  {
+    "name": "KC2 (720p) [Not 24/7]",
+    "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+    "tvg_id": "KC2.rw@SD",
+    "logo": "https://i.imgur.com/PsYPzNc.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda",
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rba.co.rw/kc2"
+  },
+  {
+    "name": "KC2 (720p) [Not 24/7]",
+    "url": "https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8",
+    "tvg_id": "KC2.rw@SD",
+    "logo": "https://i.imgur.com/PsYPzNc.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda",
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rba.co.rw/kc2"
+  },
+  {
+    "name": "RTV Rwanda (480p) [Not 24/7]",
+    "url": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
+    "tvg_id": "RwandaTV.rw@SD",
+    "logo": "https://i.imgur.com/4nbGvxW.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda",
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rba.co.rw/tv"
+  },
+  {
+    "name": "RTV Rwanda (480p) [Not 24/7]",
+    "url": "https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8",
+    "tvg_id": "RwandaTV.rw@SD",
+    "logo": "https://i.imgur.com/4nbGvxW.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda",
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rba.co.rw/tv"
+  },
+  {
+    "name": "TV1 (480p)",
+    "url": "https://live.tv1.rw/index.m3u8",
+    "tvg_id": "TV1.rw@SD",
+    "logo": "https://i.imgur.com/nQNOHJx.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://prime.tv1.rw/"
+  },
+  {
+    "name": "TV10 (720p)",
+    "url": "https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8",
+    "tvg_id": "TV10.rw@SD",
+    "logo": "https://i.imgur.com/DeaWC1N.png",
+    "country": "RW",
+    "languages": [
+      "English",
+      "Kinyarwanda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.radiotv10.rw/"
+  }
+]

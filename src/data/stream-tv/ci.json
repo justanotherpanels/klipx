@@ -1,0 +1,142 @@
+[
+  {
+    "name": "7 Info",
+    "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+    "tvg_id": "7Info.ci@SD",
+    "logo": "https://i.imgur.com/jcl1nNR.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.7info.ci/"
+  },
+  {
+    "name": "7 Info (1080p)",
+    "url": "https://stream.7info.net/live/7info/index.m3u8",
+    "tvg_id": "7Info.ci@SD",
+    "logo": "https://i.imgur.com/jcl1nNR.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.7info.ci/"
+  },
+  {
+    "name": "Afroculture TV",
+    "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+    "tvg_id": "AfrocultureTV.ci@SD",
+    "logo": "https://i.imgur.com/bjaZ3kO.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://myafroculture.com/"
+  },
+  {
+    "name": "Benie TV (720p)",
+    "url": "https://tv.voozmedia.fun/benietv/index.m3u8",
+    "tvg_id": "BenieTV.ci@SD",
+    "logo": "https://i.imgur.com/7FXi05e.jpeg",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.benie.tv/"
+  },
+  {
+    "name": "Blacsktream tv (1080p) [Not 24/7]",
+    "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+    "tvg_id": "NTV.ci@SD",
+    "logo": "https://i.imgur.com/qqLXdHz.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.notretelevision.org/"
+  },
+  {
+    "name": "Champion TV",
+    "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+    "tvg_id": "ChampionTV.ci@SD",
+    "logo": "https://i.imgur.com/WjHSrHN.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.championtv.ci/"
+  },
+  {
+    "name": "Ivoire Channel (720p)",
+    "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+    "tvg_id": "IvoireChannel.ci@SD",
+    "logo": "https://i.imgur.com/gKbNqQv.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://ivoirechannel.ci/"
+  },
+  {
+    "name": "Miracle TV+ (720p)",
+    "url": "https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8",
+    "tvg_id": "MiracleTVPlus.ci@SD",
+    "logo": "https://i.imgur.com/AQ60OYO.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://miracle-tvplus.com/en/"
+  },
+  {
+    "name": "RTVC (720p)",
+    "url": "https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8",
+    "tvg_id": "RTVC.ci@SD",
+    "logo": "https://i.imgur.com/oXuSkHz.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://rtvc.ci/"
+  },
+  {
+    "name": "TV Al Bayane (1080p)",
+    "url": "https://api.albayane.ci/streams/tv/playlist.m3u8",
+    "tvg_id": "TVAlBayane.ci@SD",
+    "logo": "https://i.imgur.com/Xs9oEG8.png",
+    "country": "CI",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://albayane.ci/"
+  }
+]

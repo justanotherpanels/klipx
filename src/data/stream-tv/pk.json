@@ -1,0 +1,824 @@
+[
+  {
+    "name": "24 News HD",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+    "tvg_id": "24NewsHD.pk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.24newshd.tv/"
+  },
+  {
+    "name": "365 News",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8",
+    "tvg_id": "365News.pk@SD",
+    "logo": "https://i.imgur.com/8I6PWof.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://365news.pk/"
+  },
+  {
+    "name": "A Sports (720p)",
+    "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+    "tvg_id": "ASports.pk@SD",
+    "logo": "https://i.imgur.com/EVJuFRs.png",
+    "country": "PK",
+    "languages": [
+      "Urdu",
+      "English",
+      "Hindi"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://a-sports.tv/"
+  },
+  {
+    "name": "A-Plus TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
+    "tvg_id": "APlusTV.pk@SD",
+    "logo": "https://i.imgur.com/uu0UJme.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.a-plus.tv/"
+  },
+  {
+    "name": "ABN News (360p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8",
+    "tvg_id": "ABNNews.pk@SD",
+    "logo": "https://i.imgur.com/R7BThkR.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://abnnews.pk/abn-live/"
+  },
+  {
+    "name": "ARY News (480p)",
+    "url": "https://live.msnetworks.net/ary-news/master.m3u8",
+    "tvg_id": "ARYNews.pk@SD",
+    "logo": "https://i.imgur.com/R4KtTbJ.jpg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "ARY Digital Network",
+    "website": "http://www.arynews.tv/en/"
+  },
+  {
+    "name": "AVT Khyber (720p)",
+    "url": "https://live.msnetworks.net/avy-khyber/master.m3u8",
+    "tvg_id": "AVTKhyber.pk@SD",
+    "logo": "https://i.imgur.com/FqkABWT.png",
+    "country": "PK",
+    "languages": [
+      "Pashto"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.avtchannels.com/"
+  },
+  {
+    "name": "Bol Entertainment HD (720p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8",
+    "tvg_id": "BolEntertainment.pk@HD",
+    "logo": "https://i.imgur.com/eajSRFo.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.bolentertainment.com/"
+  },
+  {
+    "name": "Capital TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8",
+    "tvg_id": "CapitalTV.pk@SD",
+    "logo": "https://i.imgur.com/UxAE5O4.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://capitaldigital.pk/"
+  },
+  {
+    "name": "Cartoon Network",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+    "tvg_id": "CartoonNetwork.pk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "PK",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "network": "Cartoon Network",
+    "website": "http://www.cartoonnetwork.com.pk/"
+  },
+  {
+    "name": "Discover Pakistan (1080p)",
+    "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+    "tvg_id": "DiscoverPakistan.pk@SD",
+    "logo": "https://i.imgur.com/IJH47fJ.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://www.discoverpakistan.tv/"
+  },
+  {
+    "name": "Discover Pakistan (720p)",
+    "url": "https://live.msnetworks.net/discover-pk/master.m3u8",
+    "tvg_id": "DiscoverPakistan.pk@SD",
+    "logo": "https://i.imgur.com/IJH47fJ.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://www.discoverpakistan.tv/"
+  },
+  {
+    "name": "Dunya News (720p)",
+    "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
+    "tvg_id": "DunyaNews.pk@SD",
+    "logo": "https://i.imgur.com/1PbtW0y.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dunyanews.tv/live/"
+  },
+  {
+    "name": "Dunya News (INT Feed) (720p) [Not 24/7]",
+    "url": "https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+    "tvg_id": "DunyaNews.pk@SD",
+    "logo": "https://i.imgur.com/1PbtW0y.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dunyanews.tv/live/"
+  },
+  {
+    "name": "Dunya News (INT Feed) (720p) [Not 24/7]",
+    "url": "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+    "tvg_id": "DunyaNews.pk@SD",
+    "logo": "https://i.imgur.com/1PbtW0y.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dunyanews.tv/live/"
+  },
+  {
+    "name": "Dunya News (UK Feed) (720p) [Not 24/7]",
+    "url": "https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8",
+    "tvg_id": "DunyaNewsUK.uk@SD",
+    "logo": "https://i.imgur.com/dtrTfZC.png",
+    "country": "UK",
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dunyanews.tv/"
+  },
+  {
+    "name": "Express Entertainment (720p)",
+    "url": "https://live.msnetworks.net/express-ent/master.m3u8",
+    "tvg_id": "ExpressEntertainment.pk@SD",
+    "logo": "https://i.imgur.com/rgHbb8W.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.expressentertainment.tv/"
+  },
+  {
+    "name": "Falak TV (480p)",
+    "url": "https://falak.rst.ae/index.m3u8",
+    "tvg_id": "FalakTV.pk@SD",
+    "logo": "https://i.imgur.com/2TqlNsI.png",
+    "country": "PK",
+    "languages": [
+      "Panjabi",
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Fazal TV (1080p)",
+    "url": "http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8",
+    "tvg_id": "FazalTV.pk@SD",
+    "logo": "https://i.imgur.com/c0fvKia.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.fazal.tv/"
+  },
+  {
+    "name": "Geo News (720p)",
+    "url": "https://live.msnetworks.net/geo-news/master.m3u8",
+    "tvg_id": "GeoNews.pk@SD",
+    "logo": "https://i.imgur.com/Op4EsaB.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.geo.tv/"
+  },
+  {
+    "name": "Grace Network (720p)",
+    "url": "https://livecdn.live247stream.com/grace/tv/playlist.m3u8",
+    "tvg_id": "GraceNetwork.pk@SD",
+    "logo": "https://i.imgur.com/QSaZPJ4.png",
+    "country": "PK",
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://gracenetwork.global/"
+  },
+  {
+    "name": "Hum Sitaray (480p)",
+    "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8",
+    "tvg_id": "HumSitaray.pk@SD",
+    "logo": "https://i.imgur.com/D0A0eUJ.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.humsitaray.tv/"
+  },
+  {
+    "name": "Hum TV (720p)",
+    "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+    "tvg_id": "HumTV.pk@HD",
+    "logo": "https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.hum.tv/"
+  },
+  {
+    "name": "Hum TV SD",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8",
+    "tvg_id": "HumTV.pk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.hum.tv/"
+  },
+  {
+    "name": "Isaac TV (720p)",
+    "url": "https://livecdn.live247stream.com/isaac/tv/playlist.m3u8",
+    "tvg_id": "IsaacTV.pk@SD",
+    "logo": "https://i.imgur.com/RHDbsiO.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://isaactelevision.tv/Isaac%20Tv%20Pakistan/"
+  },
+  {
+    "name": "Jalwa TV",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
+    "tvg_id": "JalwaTV.pk@SD",
+    "logo": "https://i.imgur.com/HWb5Iat.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Apna Channel",
+    "website": "https://jalwa.tv/"
+  },
+  {
+    "name": "Jeremiah TV",
+    "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8",
+    "tvg_id": "JeremiahTV.pk@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://jeremiahtelevision.com/watch-live/"
+  },
+  {
+    "name": "Jeremiah TV (720p)",
+    "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8",
+    "tvg_id": "JeremiahTV.pk@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://jeremiahtelevision.com/watch-live/"
+  },
+  {
+    "name": "JooMusic (720p)",
+    "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+    "tvg_id": "JooMusic.pk@SD",
+    "logo": "https://i.imgur.com/KHuKQQL.png",
+    "country": "PK",
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.joomusic.info/"
+  },
+  {
+    "name": "Joshua TV (720p)",
+    "url": "https://livecdn.live247stream.com/joshua/tv/playlist.m3u8",
+    "tvg_id": "JoshuaTV.pk@SD",
+    "logo": "https://i.imgur.com/x9xPR2h.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.joshuatv.org/"
+  },
+  {
+    "name": "Kay2 HD (720p)",
+    "url": "https://live.msnetworks.net/kay-2/master.m3u8",
+    "tvg_id": "Kay2HD.pk@SD",
+    "logo": "https://i.imgur.com/CRKk0iP.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://kay2.tv/"
+  },
+  {
+    "name": "King TV (720p) [Not 24/7]",
+    "url": "https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8",
+    "tvg_id": "KingTV.pk@SD",
+    "logo": "https://i.imgur.com/dujrwRE.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.kingtelevision.tv/"
+  },
+  {
+    "name": "KTN News",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/151M/chunks.m3u8",
+    "tvg_id": "KTNNews.pk@SD",
+    "logo": "https://i.imgur.com/RtEzpPQ.png",
+    "country": "PK",
+    "languages": [
+      "Sindhi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ktnnews.tv/"
+  },
+  {
+    "name": "KTN News (360p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8",
+    "tvg_id": "KTNNews.pk@SD",
+    "logo": "https://i.imgur.com/RtEzpPQ.png",
+    "country": "PK",
+    "languages": [
+      "Sindhi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ktnnews.tv/"
+  },
+  {
+    "name": "Lahore News (720p) [Not 24/7]",
+    "url": "https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8",
+    "tvg_id": "LahoreNews.pk@SD",
+    "logo": "https://i.imgur.com/bQfQeEA.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://lahorenews.tv/"
+  },
+  {
+    "name": "M News (1080p)",
+    "url": "https://cdn.rabta.stream/M-News/index.m3u8",
+    "tvg_id": "MNews.pk@SD",
+    "logo": "https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://mnews.pk/live/"
+  },
+  {
+    "name": "M Sports",
+    "url": "https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.m3u8",
+    "tvg_id": "MSports.pk@SD",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://msports.pk/live/"
+  },
+  {
+    "name": "M Sports",
+    "url": "https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.ts.m3u8",
+    "tvg_id": "MSports.pk@SD",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://msports.pk/live/"
+  },
+  {
+    "name": "M Sports (1080p)",
+    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+    "tvg_id": "MSports.pk@SD",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://msports.pk/live/"
+  },
+  {
+    "name": "Madani Channel Bangla (1080p)",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+    "tvg_id": "MadaniChannelBangla.bd@SD",
+    "logo": "https://i.imgur.com/vIJTVia.png",
+    "country": "BD",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://madanichannelbangla.tv/"
+  },
+  {
+    "name": "Madani Channel English (720p)",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
+    "tvg_id": "MadaniChannelEnglish.pk@SD",
+    "logo": "https://i.imgur.com/Abi9j0A.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.madanichannel.tv/"
+  },
+  {
+    "name": "Madani Channel Urdu (720p)",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8",
+    "tvg_id": "MadaniChannelUrdu.pk@SD",
+    "logo": "https://i.imgur.com/MitLeCJ.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.madanichannel.tv/"
+  },
+  {
+    "name": "Masala TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
+    "tvg_id": "MasalaTV.pk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "https://www.masala.tv/"
+  },
+  {
+    "name": "Minimax (360p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8",
+    "tvg_id": "Minimax.pk@SD",
+    "logo": "https://i.imgur.com/TJvf8vd.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.bellsentertainment.com.pk/media/"
+  },
+  {
+    "name": "Neo News (1080p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8",
+    "tvg_id": "NeoNews.pk@SD",
+    "logo": "https://i.imgur.com/9mrbPRs.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.neonetwork.pk/"
+  },
+  {
+    "name": "News One (720p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8",
+    "tvg_id": "NewsOne.pk@SD",
+    "logo": "https://i.imgur.com/oURsOd9.jpeg",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newsone.tv/"
+  },
+  {
+    "name": "Paigham Television (576p)",
+    "url": "https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8",
+    "tvg_id": "PaighamTelevision.pk@SD",
+    "logo": "https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ]
+  },
+  {
+    "name": "Paighan TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8",
+    "tvg_id": "PaighanTV.pk@SD",
+    "logo": "https://i.imgur.com/zokC3gO.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Religious",
+      "Education"
+    ],
+    "website": "http://www.paigham.tv/"
+  },
+  {
+    "name": "PMI TV (720p) [Not 24/7]",
+    "url": "https://cdn.live247stream.com/pmi/tv/playlist.m3u8",
+    "tvg_id": "PMITV.pk@SD",
+    "logo": "https://i.imgur.com/SfyCwXj.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.pmitv.org/"
+  },
+  {
+    "name": "Praise TV (720p)",
+    "url": "https://livecdn.live247stream.com/praise/tv/playlist.m3u8",
+    "tvg_id": "PraiseTV.pk@SD",
+    "logo": "https://i.imgur.com/T9fIdLs.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "website": "https://praisetvpakistan.tv/"
+  },
+  {
+    "name": "Praise TV (720p)",
+    "url": "https://pixelsmedia.live/livepraisetv/index.m3u8",
+    "tvg_id": "PraiseTV.pk@SD",
+    "logo": "https://i.imgur.com/T9fIdLs.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "website": "https://praisetvpakistan.tv/"
+  },
+  {
+    "name": "PTV Global (720p)",
+    "url": "https://live.msnetworks.net/ptv-global/master.m3u8",
+    "tvg_id": "PTVGlobal.pk@SD",
+    "logo": "https://i.imgur.com/CWFI3wg.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Pakistan Television Corporation",
+    "website": "http://global.ptv.com.pk/"
+  },
+  {
+    "name": "PTV Home",
+    "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
+    "tvg_id": "PTVHome.pk@SD",
+    "logo": "https://i.imgur.com/O1Bavlz.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ]
+  },
+  {
+    "name": "PTV Home (720p)",
+    "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
+    "tvg_id": "PTVHome.pk@SD",
+    "logo": "https://i.imgur.com/O1Bavlz.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ]
+  },
+  {
+    "name": "PTV News (720p)",
+    "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
+    "tvg_id": "PTVNews.pk@SD",
+    "logo": "https://i.imgur.com/Fpn8VU7.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "PTV Sports (720p)",
+    "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+    "tvg_id": "PTVSports.pk@SD",
+    "logo": "https://i.imgur.com/CPm6GHA.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "PTV Sports Network"
+  },
+  {
+    "name": "Samaa TV (576p)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8",
+    "tvg_id": "SamaaTV.pk@SD",
+    "logo": "https://i.imgur.com/r3U4A1P.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "website": "https://www.samaa.tv/"
+  },
+  {
+    "name": "Such TV (1080p)",
+    "url": "https://video.primexsports.com/suchnews/live/playlist.m3u8",
+    "tvg_id": "SuchTV.pk@SD",
+    "logo": "https://i.imgur.com/yYMh3JJ.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Ten Sports Pakistan (720p)",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+    "tvg_id": "TenSportsPakistan.pk@SD",
+    "logo": "https://i.imgur.com/nnqpYNm.png",
+    "country": "PK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "Zindagi TV (576p) [Not 24/7]",
+    "url": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8",
+    "tvg_id": "ZindagiTV.pk@SD",
+    "logo": "https://i.imgur.com/XBHvR5J.png",
+    "country": "PK",
+    "languages": [
+      "Urdu"
+    ],
+    "website": "http://www.zindagitv.com/"
+  }
+]

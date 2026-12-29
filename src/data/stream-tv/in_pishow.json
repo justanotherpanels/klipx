@@ -1,0 +1,1289 @@
+[
+  {
+    "name": "10 TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/391/master.m3u8",
+    "tvg_id": "10TV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.10tv.in/"
+  },
+  {
+    "name": "4TV News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
+    "tvg_id": "4TVNews.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png",
+    "country": "IN",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.4tvhyd.com/"
+  },
+  {
+    "name": "99TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1211/master.m3u8",
+    "tvg_id": "99TV.in@SD",
+    "logo": "https://i.imgur.com/dZA4gel.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "9X Jhakaas (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/6/master.m3u8",
+    "tvg_id": "9XJhakaas.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/9xjhakaas.png",
+    "country": "IN",
+    "languages": [
+      "Marathi"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "9X Media",
+    "website": "https://www.9xjhakaas.in/"
+  },
+  {
+    "name": "ABN Andhra Jyoti (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/407/master.m3u8",
+    "tvg_id": "ABNAndhraJyoti.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.andhrajyothy.com/"
+  },
+  {
+    "name": "AKD Calcutta News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/237/master.m3u8",
+    "tvg_id": "AKDCalcuttaNews.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://calcuttanews.tv/"
+  },
+  {
+    "name": "Anjan TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/993/master.m3u8",
+    "tvg_id": "AnjanTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/anjan-transparent.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.anjan.tv/"
+  },
+  {
+    "name": "Aradana TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8",
+    "tvg_id": "AradanaTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ARADANA-TV-LOGO-transparent.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.aradanatv.com/"
+  },
+  {
+    "name": "Bansal News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1051/master.m3u8",
+    "tvg_id": "BansalNews.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://bansalnews.com/"
+  },
+  {
+    "name": "Bhakthi TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/397/master.m3u8",
+    "tvg_id": "BhakthiTV.in@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.bhakthitv.in/"
+  },
+  {
+    "name": "BIG TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1059/master.m3u8",
+    "tvg_id": "BIGTV.in@SD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4f/BiG_TV_%28Stacked%29.svg/revision/latest/scale-to-width-down/250?cb=20180316124023",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bigtvlive.com/"
+  },
+  {
+    "name": "BRK News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1037/master.m3u8",
+    "tvg_id": "BRKNews.in@SD",
+    "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Channel WIN (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/229/master.m3u8",
+    "tvg_id": "ChannelWIN.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHANNEL_WIN/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.channelwin.tv/"
+  },
+  {
+    "name": "Chithiram (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
+    "tvg_id": "Chithiram.in@SD",
+    "logo": "https://i.imgur.com/xv9cWSh.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Kalaignar TV"
+  },
+  {
+    "name": "CVR English (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/425/master.m3u8",
+    "tvg_id": "CVREnglish.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CVR_English.png",
+    "country": "IN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.cvrinfo.com/englishnews.html"
+  },
+  {
+    "name": "CVR Health (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/395/master.m3u8",
+    "tvg_id": "CVRHealth.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CVR_Health.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://www.cvrinfo.com/health.html"
+  },
+  {
+    "name": "CVR OM Spiritual (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/957/master.m3u8",
+    "tvg_id": "CVROMSpiritual.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CVR_OM_Spiritual.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.cvrinfo.com/omspiritual.html"
+  },
+  {
+    "name": "DD Bharati (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8",
+    "tvg_id": "DDBharati.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_BHARATI/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Bihar (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/35/master.m3u8",
+    "tvg_id": "DDBihar.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_BIHAR/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Chhattisgarh (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/15/master.m3u8",
+    "tvg_id": "DDChhattisgarh.in@SD",
+    "logo": "https://i.imgur.com/zBg6Iuv.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "http://ddraipur.gov.in/"
+  },
+  {
+    "name": "DD India (no logo) (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/23/master.m3u8",
+    "tvg_id": "DDIndia.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_INDIA_HD/images/LOGO_HD/LOGO_HD_image.png",
+    "country": "IN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Kisan (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/9/master.m3u8",
+    "tvg_id": "DDKisan.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_KISAN/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Education",
+      "Outdoor"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/dd-kisan-homepage/"
+  },
+  {
+    "name": "DD Madhya Pradesh (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/31/master.m3u8",
+    "tvg_id": "DDMadhyaPradesh.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_MP/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD National SD (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8",
+    "tvg_id": "DDNational.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NATIONAL/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/dd-national-homepage/"
+  },
+  {
+    "name": "DD Rajasthan (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/34/master.m3u8",
+    "tvg_id": "DDRajasthan.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_RAJASTHAN/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Saptagiri (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/22/master.m3u8",
+    "tvg_id": "DDSaptagiri.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SAPTAGIRI/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Sports (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/13/master.m3u8",
+    "tvg_id": "DDSports.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Doordarshan",
+    "website": "http://doordarshan.gov.in/ddsports"
+  },
+  {
+    "name": "DD Urdu (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/8/master.m3u8",
+    "tvg_id": "DDUrdu.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_URDU/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Urdu",
+      "Hindi",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "DD Uttar Pradesh (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/36/master.m3u8",
+    "tvg_id": "DDUttarPradesh.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_UP/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/dd-uttar-praesh-homepage/"
+  },
+  {
+    "name": "DD Uttarakhand (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/17/master.m3u8",
+    "tvg_id": "DDUttarakhand.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Uttarakhand-Logo_2000_X_1125_Transpharent.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan"
+  },
+  {
+    "name": "DD Yadagiri (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/21/master.m3u8",
+    "tvg_id": "DDYadagiri.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_YADAGIRI/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Doordarshan",
+    "website": "https://prasarbharati.gov.in/doordarshan/"
+  },
+  {
+    "name": "Dhoom Music (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8",
+    "tvg_id": "DhoomMusic.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Fakt Marathi (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/10002/master.m3u8",
+    "tvg_id": "FaktMarathi.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fakt%20Marathi.png",
+    "country": "IN",
+    "languages": [
+      "Marathi"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://faktmarathitv.com/"
+  },
+  {
+    "name": "Goldmines (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8",
+    "tvg_id": "Goldmines.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://goldmines.co.in/"
+  },
+  {
+    "name": "Goldmines Movies (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
+    "tvg_id": "GoldminesMovies.in@SD",
+    "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_Transparent_9b7db248-999e-4200-a459-6cc594650f3d.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://goldmines.co.in"
+  },
+  {
+    "name": "Gyandarshan (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
+    "tvg_id": "Gyandarshan.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://gd.ignouonline.ac.in/gyandarshan/"
+  },
+  {
+    "name": "Hi Dost! (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/224/master.m3u8",
+    "tvg_id": "HiDost.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Hi_Dost.png",
+    "country": "IN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Hindi Khabar (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1041/master.m3u8",
+    "tvg_id": "HindiKhabar.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6bdd3f535f27a46614325/images/LOGO/LOGO_GfMwYarJQ_257.webp",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://hindikhabar.com/"
+  },
+  {
+    "name": "Hindu Dharmam (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/959/master.m3u8",
+    "tvg_id": "HinduDharmam.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Hindu%20Dharmam.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.hindudharmam.in/"
+  },
+  {
+    "name": "HMTV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/280/master.m3u8",
+    "tvg_id": "HMTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/HM%20TV.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.hmtvlive.com/"
+  },
+  {
+    "name": "Hornbill TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1463/master.m3u8",
+    "tvg_id": "HornbillTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.hornbilltv.com/"
+  },
+  {
+    "name": "INews (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+    "tvg_id": "INews.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.inewslive.net/"
+  },
+  {
+    "name": "Jan TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/10004/master.m3u8",
+    "tvg_id": "JanTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JAN_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.jantv.in/"
+  },
+  {
+    "name": "Jeevan TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1467/master.m3u8",
+    "tvg_id": "JeevanTV.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png",
+    "country": "IN",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://jeevannewsonline.com/"
+  },
+  {
+    "name": "Jinvani Channel (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/989/master.m3u8",
+    "tvg_id": "JinvaniChannel.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jinvani%20Channel.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.jinvanichannel.com/"
+  },
+  {
+    "name": "Kairali News (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8",
+    "tvg_id": "KairaliNews.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_NEWS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.kairalinewsonline.com/"
+  },
+  {
+    "name": "Kairali We (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1530/master.m3u8",
+    "tvg_id": "KairaliWe.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.wetv.in/"
+  },
+  {
+    "name": "Kappa TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1123/master.m3u8",
+    "tvg_id": "KappaTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kappa%20TV.png",
+    "country": "IN",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://kappatv.co.in/"
+  },
+  {
+    "name": "Khushboo Bangla (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8",
+    "tvg_id": "KhushbooBangla.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Madhimugam TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1476/master.m3u8",
+    "tvg_id": "MadhimugamTV.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://madhimugam.com/"
+  },
+  {
+    "name": "Maha Movie (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/10007/master.m3u8",
+    "tvg_id": "MahaMovie.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Maha_Movies.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.mahamovie.in/"
+  },
+  {
+    "name": "Malai Murasu TV (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/1606/master.m3u8",
+    "tvg_id": "MalaiMurasuTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/MalaiMurasu%20Seithigal.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.malaimurasu.com/"
+  },
+  {
+    "name": "Manoranjan Grand (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8",
+    "tvg_id": "ManoranjanGrand.in@SD",
+    "logo": "https://i.imgur.com/qfMEz78.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.manoranjantv.com/ManoranjanGrand.aspx"
+  },
+  {
+    "name": "Manoranjan TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
+    "tvg_id": "ManoranjanTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MANORANJAN_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.manoranjantv.com/ManoranjanTv.aspx"
+  },
+  {
+    "name": "Media One (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1481/master.m3u8",
+    "tvg_id": "MediaOne.in@SD",
+    "logo": "https://i.postimg.cc/hvvjrVtR/Media_one.png",
+    "country": "IN",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.mediaoneonline.com/"
+  },
+  {
+    "name": "MK Six (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/1253/master.m3u8",
+    "tvg_id": "MKSix.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Music India (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/226/master.m3u8",
+    "tvg_id": "MusicIndia.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Music_India.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.musicindiatv.com/"
+  },
+  {
+    "name": "News 1st (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/268/master.m3u8",
+    "tvg_id": "News1st.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NewsFirst%20Kannada%20Logo_Transparent.png",
+    "country": "IN",
+    "languages": [
+      "Kannada"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://newsfirstlive.com/"
+  },
+  {
+    "name": "News Daily 24 (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/10009/master.m3u8",
+    "tvg_id": "NewsDaily24.in@SD",
+    "logo": "https://i.imgur.com/lT8rihP.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newsdaily24.in/"
+  },
+  {
+    "name": "News J (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/1279/master.m3u8",
+    "tvg_id": "NewsJ.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News%20J.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Mantaro Network Private Limited",
+    "website": "http://www.newsj.tv/"
+  },
+  {
+    "name": "News Live (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/10011/master.m3u8",
+    "tvg_id": "NewsLive.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Assamese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newslivetv.com/"
+  },
+  {
+    "name": "Nireekshana TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/965/master.m3u8",
+    "tvg_id": "NireekshanaTV.in@SD",
+    "logo": "https://i.imgur.com/nGJv6QR.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.nireekshana.tv/"
+  },
+  {
+    "name": "Orange Bangla TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1499/master.m3u8",
+    "tvg_id": "OrangeBanglaTV.in@SD",
+    "logo": "https://i.imgur.com/wjSaHj5.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Oscar Movies Bhojpuri (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/233/master.m3u8",
+    "tvg_id": "OscarMoviesBhojpuri.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Osar_Movies.png",
+    "country": "IN",
+    "languages": [
+      "Bhojpuri"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.oscarmoviesbhojpuri.tv/"
+  },
+  {
+    "name": "Peppers TV (751p)",
+    "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
+    "tvg_id": "PeppersTV.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://pepperstv.com/"
+  },
+  {
+    "name": "Polimer TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8",
+    "tvg_id": "PolimerTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20TV.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.polimertv.com/"
+  },
+  {
+    "name": "PTC Chakde (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
+    "tvg_id": "PTCChakde.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_CHAKDE/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Panjabi"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "PTC",
+    "website": "http://www.ptcnetwork.tv/ptc-chakde/"
+  },
+  {
+    "name": "PTC News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1502/master.m3u8",
+    "tvg_id": "PTCNews.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_NEWS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Panjabi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "PTC",
+    "website": "https://www.ptcnews.tv/"
+  },
+  {
+    "name": "Public Music (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/441/master.m3u8",
+    "tvg_id": "PublicMusic.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MUSIC/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Kannada"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Public TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/439/master.m3u8",
+    "tvg_id": "PublicTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Kannada"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://publictv.in/"
+  },
+  {
+    "name": "R Plus Gold (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1231/master.m3u8",
+    "tvg_id": "RPlusGold.in@SD",
+    "logo": "https://i.imgur.com/dpI7XPC.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "website": "https://rplus.in/"
+  },
+  {
+    "name": "Raj Musix Telugu (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1213/master.m3u8",
+    "tvg_id": "RajMusixTelugu.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Raj",
+    "website": "http://www.rajtvnet.in/"
+  },
+  {
+    "name": "Rupasi Bangla (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1039/master.m3u8",
+    "tvg_id": "RupasiBangla.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RUPOSHI_BANGLA_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.ruposhibangla.in/"
+  },
+  {
+    "name": "Saam TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/437/master.m3u8",
+    "tvg_id": "SaamTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAAM_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Marathi",
+      "Hindi"
+    ],
+    "website": "https://www.saamtv.com/"
+  },
+  {
+    "name": "Sangeet Bangla (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
+    "tvg_id": "SangeetBangla.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
+    "country": "IN",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.sangeetbangla.com/"
+  },
+  {
+    "name": "Sangeet Bhojpuri (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1293/master.m3u8",
+    "tvg_id": "SangeetBhojpuri.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Bhojpuri.png",
+    "country": "IN",
+    "languages": [
+      "Bhojpuri"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.sangeetbhojpuri.com/"
+  },
+  {
+    "name": "Sangeet Marathi (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/1229/master.m3u8",
+    "tvg_id": "SangeetMarathi.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Marathi"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.sangeetmarathi.com/"
+  },
+  {
+    "name": "Sankara TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1135/master.m3u8",
+    "tvg_id": "SankaraTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sri%20Sankara%20TV.png",
+    "country": "IN",
+    "languages": [
+      "Kannada",
+      "Tamil"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.srisankaratv.com/"
+  },
+  {
+    "name": "Santvani Channel (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/475/master.m3u8",
+    "tvg_id": "SantvaniChannel.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANTVANI/images/LOGO_HD/LOGO_HD_image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "website": "https://www.santvani.in/"
+  },
+  {
+    "name": "Shemaroo TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8",
+    "tvg_id": "ShemarooTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Shemaroo Entertainment",
+    "website": "https://www.shemarooent.com/STV/"
+  },
+  {
+    "name": "Studio One + (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/276/master.m3u8",
+    "tvg_id": "StudioOnePlus.in@SD",
+    "logo": "https://i.imgur.com/yOPB7JB.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Swadesh News (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/465/master.m3u8",
+    "tvg_id": "SwadeshNews.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.swadeshnews.in/"
+  },
+  {
+    "name": "Swaraj Express SMBC (720p) [Not 24/7]",
+    "url": "https://cdn.pishow.tv/ott/live/477/master.m3u8",
+    "tvg_id": "SwarajExpressSMBC.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Swaraj%20Express%20SMBC.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "T News (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/385/master.m3u8",
+    "tvg_id": "TNews.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_T_NEWS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tnews.media/"
+  },
+  {
+    "name": "Tehzeeb TV (720p)",
+    "url": "https://cdn.pishow.tv/ott/live/239/master.m3u8",
+    "tvg_id": "TehzeebTV.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TEHZEEB_TV.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "website": "https://www.tehzeebtv.in/"
+  },
+  {
+    "name": "Thanthi TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1612/master.m3u8",
+    "tvg_id": "ThanthiTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_THANTHI_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.thanthitv.com/home"
+  },
+  {
+    "name": "Total TV Haryana (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1522/master.m3u8",
+    "tvg_id": "TotalTVHaryana.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TOTAL_TV/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Hindi"
+    ],
+    "website": "http://totaltv.in/"
+  },
+  {
+    "name": "TV5 Kannada (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1526/master.m3u8",
+    "tvg_id": "TV5Kannada.in@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_Kannada.png",
+    "country": "IN",
+    "languages": [
+      "Kannada"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "TV5",
+    "website": "https://tv5kannada.com/"
+  },
+  {
+    "name": "V6 News (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/389/master.m3u8",
+    "tvg_id": "V6News.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_V6_NEWS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.v6velugu.com/"
+  },
+  {
+    "name": "Vanitha TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/393/master.m3u8",
+    "tvg_id": "VanithaTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/VANITHA-Logo--without-BG_2000_X_1125.png",
+    "country": "IN",
+    "languages": [
+      "Telugu"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Velicham TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/461/master.m3u8",
+    "tvg_id": "VelichamTV.in@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.velichamtv.org/"
+  },
+  {
+    "name": "Vendhar TV (576p)",
+    "url": "https://cdn.pishow.tv/ott/live/1271/master.m3u8",
+    "tvg_id": "VendharTV.in@SD",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vendhar-transparent.png",
+    "country": "IN",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.vendharmedia.in/"
+  }
+]

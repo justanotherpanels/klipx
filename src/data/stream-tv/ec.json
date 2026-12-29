@@ -1,0 +1,957 @@
+[
+  {
+    "name": "Asomavisión (614p)",
+    "url": "https://asomatv.cloud-ip.cc/livestream/stream.m3u8",
+    "tvg_id": "Asomavision.ec@SD",
+    "logo": "https://i.imgur.com/VqwyCV1.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.asomavision.com/"
+  },
+  {
+    "name": "Bacán Te Veo (360p)",
+    "url": "https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8",
+    "tvg_id": "BacanTeVeo.ec@SD",
+    "logo": "https://i.imgur.com/m1LK6rY.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://bacanteveo.com/"
+  },
+  {
+    "name": "Canal Sur (1080p)",
+    "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+    "tvg_id": "CanalSur.ec@SD",
+    "logo": "https://i.imgur.com/LMoIpU2.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.loja.gob.ec/contenido/canal-sur"
+  },
+  {
+    "name": "Ciracu TV (720p) [Not 24/7]",
+    "url": "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8",
+    "tvg_id": "CiracuTV.ec@SD",
+    "logo": "https://i.imgur.com/mkf2TJ6.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://ciracu.org/"
+  },
+  {
+    "name": "Ecotel TV (720p)",
+    "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+    "tvg_id": "EcotelTV.ec@SD",
+    "logo": "https://i.imgur.com/pVlZUSV.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ecotel.tv/"
+  },
+  {
+    "name": "Ecua Stereo Radio TV (720p)",
+    "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+    "tvg_id": "EcuaStereoRadioTV.ec@SD",
+    "logo": "https://i.imgur.com/tnFZY5O.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://ecuastereo.com/"
+  },
+  {
+    "name": "Ecuador TV (1080p)",
+    "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+    "tvg_id": "EcuadorTV.ec@SD",
+    "logo": "https://i.imgur.com/hj6EYwe.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ecuadortv.ec/"
+  },
+  {
+    "name": "Ecuador TV (720p)",
+    "url": "http://186.33.57.100:8000/play/a19h/index.m3u8",
+    "tvg_id": "EcuadorTV.ec@SD",
+    "logo": "https://i.imgur.com/hj6EYwe.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ecuadortv.ec/"
+  },
+  {
+    "name": "Ecuavisa (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2cl/index.m3u8",
+    "tvg_id": "Ecuavisa.ec@Quito",
+    "logo": "https://i.imgur.com/Hl5wowk.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ecuavisa.com/"
+  },
+  {
+    "name": "Ecuavisa Guayaquil (1080p) [Not 24/7]",
+    "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+    "tvg_id": "Ecuavisa.ec@Guayaquil",
+    "logo": "https://i.imgur.com/Hl5wowk.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ecuavisa.com/"
+  },
+  {
+    "name": "Ecuavisa Quito (1080p) [Not 24/7]",
+    "url": "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
+    "tvg_id": "Ecuavisa.ec@Quito",
+    "logo": "https://i.imgur.com/Hl5wowk.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ecuavisa.com/"
+  },
+  {
+    "name": "Educa TV (720p) [Not 24/7]",
+    "url": "https://avm.ecuamedia.net/educatv/live/playlist.m3u8",
+    "tvg_id": "EducaTV.ec@SD",
+    "logo": "https://i.imgur.com/nDRVsIc.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://educa.ec/"
+  },
+  {
+    "name": "El Canal del Futbol (576p)",
+    "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+    "tvg_id": "ElCanaldelFutbol.ec@SD",
+    "logo": "https://i.imgur.com/Wj5ZaJw.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.elcanaldelfutbol.com/"
+  },
+  {
+    "name": "El Sol Network TV",
+    "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+    "tvg_id": "ElSolNetworkTV.ec@SD",
+    "logo": "https://i.imgur.com/TIH3zlP.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://elsolnetworktv.com/"
+  },
+  {
+    "name": "Gamavision (1080p)",
+    "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
+    "tvg_id": "Gamavision.ec@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gamavision.com.ec/"
+  },
+  {
+    "name": "Gamavision (1080p)",
+    "url": "http://186.33.57.100:8000/play/a19i/index.m3u8",
+    "tvg_id": "Gamavision.ec@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gamavision.com.ec/"
+  },
+  {
+    "name": "Hechos Ecuador (1080p) [Not 24/7]",
+    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+    "tvg_id": "HechosEcuador.ec@SD",
+    "logo": "https://i.imgur.com/koMQZNX.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.hechosecuador.com/"
+  },
+  {
+    "name": "IeanJesus Ecuador (720p)",
+    "url": "https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8",
+    "tvg_id": "IeanJesusEcuador.ec@SD",
+    "logo": "https://i.imgur.com/TyckDSV.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://ieanjesus.org.ec/"
+  },
+  {
+    "name": "Infinita TV (1080p)",
+    "url": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+    "tvg_id": "InfinitaTV.ec@SD",
+    "logo": "https://i.imgur.com/1nHxdkR.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "La Perla Radio TV (720p) [Not 24/7]",
+    "url": "https://eu1.servers10.com:8081/8068/index.m3u8",
+    "tvg_id": "LaPerlaRadioTV.ec@SD",
+    "logo": "https://i.imgur.com/8wDMgmB.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radiolaperlatv.com/"
+  },
+  {
+    "name": "Latacunga TV (360p)",
+    "url": "https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8",
+    "tvg_id": "LatacungaTV.ec@SD",
+    "logo": "https://i.imgur.com/YjgYYH3.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.latacungatv.com/"
+  },
+  {
+    "name": "Majestad Television (720p)",
+    "url": "https://revo2.discovr.now/majestadtv.m3u8",
+    "tvg_id": "MajestadTelevision.ec@SD",
+    "logo": "https://i.imgur.com/d1GWRnm.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://majestadtv.ec/"
+  },
+  {
+    "name": "MakroDigital Television (1080p)",
+    "url": "https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8",
+    "tvg_id": "MakroDigitalTelevision.ec@SD",
+    "logo": "https://makrodigitaltelevision.com/logo.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "MakroDigital Television",
+    "website": "https://makrodigitaltelevision.com"
+  },
+  {
+    "name": "MakroDigital Television (720p)",
+    "url": "http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/playlist.m3u8",
+    "tvg_id": "MakroDigitalTelevision.ec@SD",
+    "logo": "https://makrodigitaltelevision.com/logo.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "MakroDigital Television",
+    "website": "https://makrodigitaltelevision.com"
+  },
+  {
+    "name": "Manavisión (480p)",
+    "url": "https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8",
+    "tvg_id": "Manavision.ec@SD",
+    "logo": "https://i.imgur.com/mZkW342.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.manavision.ec/"
+  },
+  {
+    "name": "Marca TV (1080p)",
+    "url": "http://200.7.219.221:8088/live/livetv/index.m3u8",
+    "tvg_id": "MarcaTV.ec@SD",
+    "logo": "https://i.imgur.com/ez1NxwJ.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://marcatv.ec/"
+  },
+  {
+    "name": "Maxivision Canal 8 (1080p)",
+    "url": "http://181.119.97.124:8080/play/a00w/index.m3u8",
+    "tvg_id": "MaxivisionCanal8.ec@SD",
+    "logo": "https://i.imgur.com/rlFAtnO.jpeg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Mel Radio TV (720p)",
+    "url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+    "tvg_id": "MelRadioTV.ec@SD",
+    "logo": "https://i.imgur.com/uu8Clh2.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://melradioytv.com/"
+  },
+  {
+    "name": "Metropoli Medios TV (720p)",
+    "url": "https://eu1.servers10.com:8081/8214/index.m3u8",
+    "tvg_id": "MetropoliMediosTV.ec@SD",
+    "logo": "https://i.imgur.com/yID5T2S.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://metropolimedios.net/"
+  },
+  {
+    "name": "Milenium Tvi (1080p)",
+    "url": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+    "tvg_id": "MileniumTvi.ec@SD",
+    "logo": "https://i.imgur.com/5aj9LXp.jpeg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mileniumtvi.com/"
+  },
+  {
+    "name": "Nortvision (720p)",
+    "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+    "tvg_id": "Nortvision.ec@SD",
+    "logo": "https://i.imgur.com/MLzcPgT.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://nortvision.tv/"
+  },
+  {
+    "name": "Oromar TV (720p)",
+    "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
+    "tvg_id": "OromarTV.ec@SD",
+    "logo": "https://oromartv.com/images/OTV400.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://oromartv.com/"
+  },
+  {
+    "name": "Oromar TV+ (720p)",
+    "url": "https://stream.oromar.tv/hls/camriva/index.m3u8",
+    "tvg_id": "OromarTVPlus.ec@SD",
+    "logo": "https://oromartv.com/images/OTV400.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://oromartv.com/"
+  },
+  {
+    "name": "Planeta Channel [Not 24/7]",
+    "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+    "tvg_id": "PlanetaChannel.ec@SD",
+    "logo": "https://i.imgur.com/XyBKaXI.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://planetaradiotv.com/"
+  },
+  {
+    "name": "Puruwa TV (1080p)",
+    "url": "https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8",
+    "tvg_id": "PuruwaTV.ec@SD",
+    "logo": "https://i.imgur.com/CYldC2R.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Alegria 98.5 FM",
+    "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+    "tvg_id": "RadioAlegria985FM.ec@SD",
+    "logo": "https://i.imgur.com/N00aS3x.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radioalegriafm.com/"
+  },
+  {
+    "name": "Radio America Estereo Guayaquil (360p)",
+    "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
+    "tvg_id": "RadioAmericaEstereoGuayaquil.ec@SD",
+    "logo": "https://i.imgur.com/gUqKymM.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.americaestereo.com/"
+  },
+  {
+    "name": "Radio America Estereo Ibarra (720p)",
+    "url": "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8",
+    "tvg_id": "RadioAmericaEstereoIbarra.ec@SD",
+    "logo": "https://i.imgur.com/gUqKymM.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.americaestereo.com/"
+  },
+  {
+    "name": "Radio America Estereo Quito (1080p)",
+    "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
+    "tvg_id": "RadioAmericaEstereoQuito.ec@SD",
+    "logo": "https://i.imgur.com/gUqKymM.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.americaestereo.com/"
+  },
+  {
+    "name": "Radio America Estereo Tulcan (614p)",
+    "url": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
+    "tvg_id": "RadioAmericaEstereoTulcan.ec@SD",
+    "logo": "https://i.imgur.com/gUqKymM.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.americaestereo.com/"
+  },
+  {
+    "name": "Radio Antena Uno Cuenca (360p)",
+    "url": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
+    "tvg_id": "RadioAntenaUnoCuenca.ec@SD",
+    "logo": "https://i.imgur.com/PCN6iZJ.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Antena Uno",
+    "website": "https://www.antenauno.com/"
+  },
+  {
+    "name": "Radio Bonita 106.7 FM La Mana (720p)",
+    "url": "https://cloudvideo.servers10.com:8081/8154/index.m3u8",
+    "tvg_id": "RadioBonita1067FMLaMana.ec@SD",
+    "logo": "https://i.imgur.com/IvZtqyz.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.bonitalamana.com/"
+  },
+  {
+    "name": "Radio Cuenca Estéreo (720p)",
+    "url": "https://eu1.servers10.com:8081/8074/index.m3u8",
+    "tvg_id": "RadioCuencaEstereo.ec@SD",
+    "logo": "https://i.imgur.com/qZzSOeU.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radiocuencaestereo.com/"
+  },
+  {
+    "name": "Radio Fantastica 98.9 FM Tulcan (1080p)",
+    "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
+    "tvg_id": "RadioFantastica989FMTulcan.ec@SD",
+    "logo": "https://i.imgur.com/mpcIbrH.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.radiofantasticatulcan.com"
+  },
+  {
+    "name": "Radio FM Mundo Quito (1080p)",
+    "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+    "tvg_id": "RadioFMMundoQuito.ec@SD",
+    "logo": "https://i.imgur.com/1nNnYQO.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fmmundo.com/fm-mundo-live/"
+  },
+  {
+    "name": "Radio La Nueva 97.7 FM Tulcan (1080p)",
+    "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
+    "tvg_id": "RadioLaNueva977FMTulcan.ec@SD",
+    "logo": "https://i.imgur.com/19FN4Lp.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.lanuevaradiotv.com/"
+  },
+  {
+    "name": "Radio Online EC (720p)",
+    "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+    "tvg_id": "RadioOnlineEC.ec@SD",
+    "logo": "https://i.imgur.com/mZUtvkW.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radioonline.ec/"
+  },
+  {
+    "name": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",
+    "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+    "tvg_id": "RadioPuntoRojo897FMGuayaquil.ec@SD",
+    "logo": "https://i.imgur.com/x98pulH.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.radiopuntorojo.com/"
+  },
+  {
+    "name": "Radio Rocafuerte TV (1080p)",
+    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+    "tvg_id": "RadioRocafuerteTV.ec@SD",
+    "logo": "https://i.imgur.com/GPoIN7H.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://rocafuerteenmarcha.com/"
+  },
+  {
+    "name": "Red TVE Ventanas (432p)",
+    "url": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
+    "tvg_id": "RedTVEVentanas.ec@SD",
+    "logo": "https://i.imgur.com/Pzf2ZAW.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "REY TV Canal 39 (720p)",
+    "url": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
+    "tvg_id": "REYTVCanal39.ec@HD",
+    "logo": "https://i.imgur.com/Vsa29Jx.jpeg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "RTRTV (1080p)",
+    "url": "https://tv3ecuador.site/hls/stream/index.m3u8",
+    "tvg_id": "RTRTV.ec@SD",
+    "logo": "https://i.imgur.com/dvP2yqB.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtrtv.ec/"
+  },
+  {
+    "name": "RTS (1080p)",
+    "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
+    "tvg_id": "RTS.ec@SD",
+    "logo": "https://i.imgur.com/PML8cJA.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.rts.com.ec/"
+  },
+  {
+    "name": "RTU (1080p)",
+    "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
+    "tvg_id": "RTU.ec@SD",
+    "logo": "https://i.imgur.com/1OWvMP4.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://canalrtu.tv/"
+  },
+  {
+    "name": "Sono Onda TV (720p)",
+    "url": "https://live.obslivestream.com/sonoondatv/index.m3u8",
+    "tvg_id": "SonoOndaTV.ec@SD",
+    "logo": "https://i.imgur.com/HWHeqWY.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://sonoonda.com/tv-online/"
+  },
+  {
+    "name": "TC Television",
+    "url": "http://177.234.218.66:8084/play/a089/index.m3u8",
+    "tvg_id": "TCTelevision.ec@SD",
+    "logo": "https://i.imgur.com/okK02EN.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tctelevision.com/"
+  },
+  {
+    "name": "TC Television (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+    "tvg_id": "TCTelevision.ec@SD",
+    "logo": "https://i.imgur.com/okK02EN.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tctelevision.com/"
+  },
+  {
+    "name": "TC Television (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2bn/index.m3u8",
+    "tvg_id": "TCTelevision.ec@SD",
+    "logo": "https://i.imgur.com/okK02EN.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tctelevision.com/"
+  },
+  {
+    "name": "Teleamazonas (1080p)",
+    "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
+    "tvg_id": "Teleamazonas.ec@Quito",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleamazonas.com/"
+  },
+  {
+    "name": "Telerama (240p) [Not 24/7]",
+    "url": "https://play.once.net.ec/telerama/live.tv/538.m3u8",
+    "tvg_id": "Telerama.ec@SD",
+    "logo": "https://i.imgur.com/whIRrjo.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telerama.ec/"
+  },
+  {
+    "name": "TV Color Canal 36 (720p)",
+    "url": "https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8",
+    "tvg_id": "TVColorCanal36.ec@SD",
+    "logo": "https://i.imgur.com/QJW6khK.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvcolorcanal36.com/"
+  },
+  {
+    "name": "TV Legislativa (1080p) [Not 24/7]",
+    "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+    "tvg_id": "TVLegislativa.ec@SD",
+    "logo": "https://i.imgur.com/9eeLsgg.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "http://tvl.asambleanacional.gob.ec/"
+  },
+  {
+    "name": "TV Universal Ecuador (720p)",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
+    "tvg_id": "TVUniversalEcuador.ec@SD",
+    "logo": "https://i.imgur.com/TIsk5zN.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.universal.org.ec/"
+  },
+  {
+    "name": "TVC (1080p)",
+    "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
+    "tvg_id": "TVC.ec@SD",
+    "logo": "https://i.imgur.com/zhdIwlm.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvc.com.ec/"
+  },
+  {
+    "name": "TvOro (1080p)",
+    "url": "http://45.187.0.19:9090/tvusa/index.m3u8",
+    "tvg_id": "TvOro.ec@SD",
+    "logo": "https://i.imgur.com/9d02qUU.jpeg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.orobla.net"
+  },
+  {
+    "name": "UCSG TV (1080p)",
+    "url": "https://webcato.laouy.win/canal/index.m3u8",
+    "tvg_id": "UCSGTV.ec@SD",
+    "logo": "https://i.imgur.com/ligysaM.jpg",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://catomedia.net/"
+  },
+  {
+    "name": "Unsion TV (1080p)",
+    "url": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
+    "tvg_id": "UnsionTV.ec@SD",
+    "logo": "https://i.imgur.com/HQGBqGU.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://unsion.tv/"
+  },
+  {
+    "name": "Wuan+",
+    "url": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8",
+    "tvg_id": "WuanPlus.ec@SD",
+    "logo": "https://i.imgur.com/pJNx1za.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://wuanplus.tv/"
+  },
+  {
+    "name": "Ñuka TV (720p) [Not 24/7]",
+    "url": "https://cloudvideo.servers10.com:8081/8118/index.m3u8",
+    "tvg_id": "NukaTV.ec@SD",
+    "logo": "https://i.imgur.com/4r2Ycju.png",
+    "country": "EC",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://nukatv.com/"
+  }
+]

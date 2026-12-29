@@ -1,0 +1,3048 @@
+[
+  {
+    "name": "A7 TV (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8",
+    "tvg_id": "A7TV.do@HD",
+    "logo": "https://a7tvjarabacoa.netlify.app/IMG_1968.PNG",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://a7tvjarabacoa.netlify.app/#inicio"
+  },
+  {
+    "name": "Ahora TV (1080p) [Not 24/7]",
+    "url": "https://stream.haislin.com/ahoratv/index.m3u8",
+    "tvg_id": "AhoraTV.do@SD",
+    "logo": "https://i.imgur.com/dyJyuXc.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ahoratv.com/"
+  },
+  {
+    "name": "AION TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
+    "tvg_id": "AIONTV.do@SD",
+    "logo": "https://i.imgur.com/DBvm7YS.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://aiontelevision.com/"
+  },
+  {
+    "name": "Alcarrizos TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
+    "tvg_id": "AlcarrizosTV.do@SD",
+    "logo": "https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://alcarrizostv.com/"
+  },
+  {
+    "name": "Alegre TV RD (720p) [Not 24/7]",
+    "url": "https://streamunoapp.com:3149/live/alegretvlive.m3u8",
+    "tvg_id": "AlegreTVRD.do@SD",
+    "logo": "https://i.imgur.com/O6USO8r.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.vivalivetv.com/channel/alegre-tv-rd"
+  },
+  {
+    "name": "Altanto TV (1080p) [Not 24/7]",
+    "url": "https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8",
+    "tvg_id": "AltantoTV.do@SD",
+    "logo": "https://i.imgur.com/KWvVLhc.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://altanto.com.do/"
+  },
+  {
+    "name": "Antena 21 (720p)",
+    "url": "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8",
+    "tvg_id": "Antena21.do@SD",
+    "logo": "https://i.imgur.com/QE0XWLh.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.antena7.com.do/"
+  },
+  {
+    "name": "Antena 21 HD (1080p)",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
+    "tvg_id": "Antena21.do@HD",
+    "logo": "https://i.imgur.com/QE0XWLh.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.antena7.com.do/"
+  },
+  {
+    "name": "Antena 7 (576p)",
+    "url": "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8",
+    "tvg_id": "Antena7.do@SD",
+    "logo": "https://i.imgur.com/zKWFgeQ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.antena7.com.do/"
+  },
+  {
+    "name": "Antena 7 HD (1080p)",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
+    "tvg_id": "Antena7.do@HD",
+    "logo": "https://i.imgur.com/zKWFgeQ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.antena7.com.do/"
+  },
+  {
+    "name": "Atabal TV (1080p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8",
+    "tvg_id": "AtabalTV.do@HD",
+    "logo": "https://imgur.com/QWR9SOH.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvdominicana.net/livetv/watch/atabaltv/51"
+  },
+  {
+    "name": "Bajo Techo TV (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "BajoTechoTV.do@SD",
+    "logo": "https://i.imgur.com/I2wRq88.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://bajotecho.tv/"
+  },
+  {
+    "name": "Bani Vision (720p) [Not 24/7]",
+    "url": "https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8",
+    "tvg_id": "BaniVision.do@HD",
+    "logo": "https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.banivision.com/"
+  },
+  {
+    "name": "Bebeto TV (1080p)",
+    "url": "https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8",
+    "tvg_id": "BebetoTV.do@SD",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://bebetohd.com/en-vivo/"
+  },
+  {
+    "name": "Bellavision (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Bellavision.do@SD",
+    "logo": "https://i.imgur.com/XqQ3kCs.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://bellavision8.com/"
+  },
+  {
+    "name": "Boca Chica TV (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/bocachicatv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "BocaChicaTV.do@SD",
+    "logo": "https://i.imgur.com/npiRBPC.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/boca-chica-tv/"
+  },
+  {
+    "name": "Bonao TV (720p) [Not 24/7]",
+    "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
+    "tvg_id": "BonaoTV.do@SD",
+    "logo": "https://i.imgur.com/en1vCZB.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bonaotv.com/"
+  },
+  {
+    "name": "Bonches Latinos TV (720p)",
+    "url": "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8",
+    "tvg_id": "BonchesLatinosTV.do@SD",
+    "logo": "https://i.imgur.com/Kp8x0NS.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://boncheslatinos.com/"
+  },
+  {
+    "name": "Boreal (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Boreal.do@SD",
+    "logo": "https://i.imgur.com/KSquHTG.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://borealtelevision.com/"
+  },
+  {
+    "name": "Camu TV (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8",
+    "tvg_id": "CamuTV.do@SD",
+    "logo": "https://i.imgur.com/3d8cLm9.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.camutv.net"
+  },
+  {
+    "name": "Cana TV Digital (720p) [Not 24/7]",
+    "url": "https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8",
+    "tvg_id": "CanaTVDigital.do@SD",
+    "logo": "https://i.imgur.com/k8jxt12.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canatvdigital.com/"
+  },
+  {
+    "name": "Canal 4 RD (1080p)",
+    "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+    "tvg_id": "Canal4RD.do@SD",
+    "logo": "https://i.imgur.com/3AqCAji.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CERTV",
+    "website": "https://rtvd.gob.do/"
+  },
+  {
+    "name": "Canal Catorce (1080p) [Not 24/7]",
+    "url": "https://stream.haislin.com/14tv/index.m3u8",
+    "tvg_id": "CanalCatorce.do@SD",
+    "logo": "https://i.imgur.com/iKLGBbA.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://14tv.live/"
+  },
+  {
+    "name": "Canal del Sol (1080p) [Not 24/7]",
+    "url": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
+    "tvg_id": "CanaldelSol.do@SD",
+    "logo": "https://i.imgur.com/gK0M1jB.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canaldelsol.com/"
+  },
+  {
+    "name": "Canal DTV (720p)",
+    "url": "https://s.emisoras.tv:8081/dtv/index.m3u8",
+    "tvg_id": "CanalDTV.do@SD",
+    "logo": "https://i.imgur.com/JO5yuNC.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominiodtv.blogspot.com/"
+  },
+  {
+    "name": "Canal Multivision (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8",
+    "tvg_id": "CanalMultivision.do@SD",
+    "logo": "https://i.imgur.com/puOrL7B.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalmultivision.com/"
+  },
+  {
+    "name": "Canalda 26 HD [Not 24/7]",
+    "url": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+    "tvg_id": "Canalda26HD.do@HD",
+    "logo": "https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canaldahd.com/"
+  },
+  {
+    "name": "Cananga TV (720p)",
+    "url": "https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8",
+    "tvg_id": "CanangaTV.do@SD",
+    "logo": "https://i.imgur.com/isXlMAh.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canangatv.com/"
+  },
+  {
+    "name": "Caoba TV Radio (720p) [Not 24/7]",
+    "url": "https://host.streamingnation.live:3940/live/caobatvlive.m3u8",
+    "tvg_id": "CaobaTVRadio.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://caobatvradio.com/"
+  },
+  {
+    "name": "Carivision (1080p) [Geo-blocked]",
+    "url": "https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8",
+    "tvg_id": "Carivision.do@SD",
+    "logo": "https://i.imgur.com/XjGb2UM.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://carivision.online/"
+  },
+  {
+    "name": "Cascara TV (720p)",
+    "url": "https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8",
+    "tvg_id": "CascaraTV.do@SD",
+    "logo": "https://i.imgur.com/DEUR7mB.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cascaratv.com/"
+  },
+  {
+    "name": "CDN (480p)",
+    "url": "http://187.245.231.226:8000/play/a0ss/index.m3u8",
+    "tvg_id": "CDN.do@SD",
+    "logo": "https://i.imgur.com/eQyjIgf.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cdn.com.do/"
+  },
+  {
+    "name": "CDN Deportes (720p)",
+    "url": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
+    "tvg_id": "CDNDeportes.do@SD",
+    "logo": "https://i.imgur.com/yU5LqTL.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://cdndeportes.com.do/"
+  },
+  {
+    "name": "CDN HD (1080p) [Geo-blocked]",
+    "url": "https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8",
+    "tvg_id": "CDN.do@HD",
+    "logo": "https://i.imgur.com/eQyjIgf.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cdn.com.do/"
+  },
+  {
+    "name": "Cenovision HD (720p)",
+    "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
+    "tvg_id": "CenovisionHD.do@HD",
+    "logo": "https://imgur.com/ShPaOvn.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cenovision.com/"
+  },
+  {
+    "name": "Chinola TV (1080p) [Not 24/7]",
+    "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
+    "tvg_id": "ChinolaTV.do@SD",
+    "logo": "https://i.imgur.com/ybud4dI.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Kids"
+    ]
+  },
+  {
+    "name": "Cielo TV (1080p)",
+    "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
+    "tvg_id": "CieloTV.do@SD",
+    "logo": "https://i.imgur.com/2PNw6BA.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://cielotv.do/"
+  },
+  {
+    "name": "Cinevision Canal 19 (1080p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
+    "tvg_id": "CinevisionCanal19.do@SD",
+    "logo": "https://i.imgur.com/mJN2XNm.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canal19.do/"
+  },
+  {
+    "name": "Citrico TV (480p) [Not 24/7]",
+    "url": "https://edge.essastream.com/citricotv/playlist.m3u8",
+    "tvg_id": "CitricoTV.do@SD",
+    "logo": "https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://citricotv.com/"
+  },
+  {
+    "name": "CNT Mas TV (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/cntmas/tracks-v1a1/mono.m3u8",
+    "tvg_id": "CNTMasTV.do@HD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/ctnmas/"
+  },
+  {
+    "name": "COCO TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/canalcocotv/playlist.m3u8",
+    "tvg_id": "COCOTV.do@SD",
+    "logo": "https://i.imgur.com/CnAc7jU.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.cocotvdigital.com/"
+  },
+  {
+    "name": "Codigo TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/codigotv/playlist.m3u8",
+    "tvg_id": "CodigoTV.do@HD",
+    "logo": "https://imgur.com/DbjywI3.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://codigotv.net/en-vivo/"
+  },
+  {
+    "name": "Colimdo TV (1080p)",
+    "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
+    "tvg_id": "ColimdoTV.do@SD",
+    "logo": "https://i.imgur.com/ZeUgLCa.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://colimdotv.com/"
+  },
+  {
+    "name": "ColimdoT TV (720p)",
+    "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
+    "tvg_id": "ColimdoTV.do@SD",
+    "logo": "https://i.imgur.com/ZeUgLCa.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://colimdotv.com/"
+  },
+  {
+    "name": "Colome TV (614p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8",
+    "tvg_id": "ColomeTV.do@HD",
+    "logo": "https://colometv.com/assets/images/logo.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://colometv.com/#/other/vivo"
+  },
+  {
+    "name": "Color Vision (720p) [Geo-blocked]",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "tvg_id": "ColorVision.do@SD",
+    "logo": "https://i.imgur.com/rkgWToA.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://colorvision.com.do/"
+  },
+  {
+    "name": "ConstanzaTV (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8",
+    "tvg_id": "ConstanzaTV.do@SD",
+    "logo": "https://i.imgur.com/4uV90gw.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.constanzatv.com/"
+  },
+  {
+    "name": "Cotubanama TV (1080p)",
+    "url": "https://host.streamingnation.live/p/3588/hybrid/play.m3u8",
+    "tvg_id": "CotubanamaTV.do@SD",
+    "logo": "https://i.imgur.com/D6gAezp.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cotubanamadigital.net/"
+  },
+  {
+    "name": "CromTV (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "CromTV.do@SD",
+    "logo": "https://i.imgur.com/jk1lkOV.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cromtv.com/"
+  },
+  {
+    "name": "CTT Canal 49 (1080p) [Not 24/7]",
+    "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
+    "tvg_id": "CTTCanal49.do@SD",
+    "logo": "https://i.imgur.com/jsi4qVb.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "CV Vision TV (288p) [Geo-blocked]",
+    "url": "https://eu1.servers10.com:8081/8128/index.m3u8",
+    "tvg_id": "CVVisionTV.do@SD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/ccviison-1.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ccvdigital.com/"
+  },
+  {
+    "name": "De Ultimo Minuto TV",
+    "url": "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8",
+    "tvg_id": "DeUltimoMinutoTV.do@SD",
+    "logo": "https://i.imgur.com/6ML2z17.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://deultimominuto.net/"
+  },
+  {
+    "name": "Delta TV Canal 50 (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8",
+    "tvg_id": "DeltaTVCanal50.do@SD",
+    "logo": "https://imgur.com/Z1K1tyl.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/delta-tv-canal-50/"
+  },
+  {
+    "name": "Digital Vision 63 (720p) [Geo-blocked]",
+    "url": "https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8",
+    "tvg_id": "DigitalVision63.do@SD",
+    "logo": "https://i.imgur.com/FQkLIMR.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Ecos Canal 57 (1080p)",
+    "url": "https://live.obitv.com.do/canal57.m3u8",
+    "tvg_id": "EcosCanal57.do@HD",
+    "logo": "https://imgur.com/ccFwraQ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rnn.com.do/ecos57-en-vivo/"
+  },
+  {
+    "name": "Ecovisión (720p)",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8",
+    "tvg_id": "Ecovision.do@SD",
+    "logo": "https://imgur.com/Y4ahiYu.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "http://grupomediosdelnorte.com/"
+  },
+  {
+    "name": "El Pituco TV (720p)",
+    "url": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
+    "tvg_id": "ElPitucoTV.do@HD",
+    "logo": "https://elpituco.com/wp-content/uploads/2021/04/ElPituco.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://elpituco.com/"
+  },
+  {
+    "name": "El PuertoTV (720p)",
+    "url": "https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8",
+    "tvg_id": "ElPuertoTV.do@SD",
+    "logo": "https://i.imgur.com/FnshExB.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://elpuerto.com.do/"
+  },
+  {
+    "name": "El Seis 6 (1080p) [Not 24/7]",
+    "url": "https://stream.elseis.do/canal6/live_1080.m3u8",
+    "tvg_id": "ElSeis6.do@SD",
+    "logo": "https://elseis.do/wp-content/uploads/2025/02/logo-el-seis-horizontal.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://elseis.do/"
+  },
+  {
+    "name": "Elias Pina TV (720p) [Not 24/7]",
+    "url": "https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8",
+    "tvg_id": "EliasPinaTV.do@SD",
+    "logo": "https://i.imgur.com/VqxSsZD.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://eliaspinatv.net/"
+  },
+  {
+    "name": "Enntivision (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/enntivision/playlist.m3u8",
+    "tvg_id": "Enntivision.do@SD",
+    "logo": "https://i.imgur.com/nePOFZW.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tonyconelpueblofm.com/enntivision"
+  },
+  {
+    "name": "entelevision (1080p) [Not 24/7]",
+    "url": "https://stream.haislin.com/entelevision/index.m3u8",
+    "tvg_id": "entelevision.do@SD",
+    "logo": "https://i.imgur.com/gVtLpMD.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://entelevision.com/"
+  },
+  {
+    "name": "Enterate RD (1080p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8",
+    "tvg_id": "EnterateRD.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/enterate-rd"
+  },
+  {
+    "name": "Entuno TV (1080p) [Not 24/7]",
+    "url": "https://soportedvb.click:3442/live/entunotvlive.m3u8",
+    "tvg_id": "EntunoTV.do@HD",
+    "logo": "https://imgur.com/U9OsybQ.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvdominicana.net/livetv/details/entuno-tv/50"
+  },
+  {
+    "name": "Extra 86 TV (720p) [Not 24/7]",
+    "url": "https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8",
+    "tvg_id": "Extra86TV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/extra-86"
+  },
+  {
+    "name": "Farovision (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8",
+    "tvg_id": "Farovision.do@SD",
+    "logo": "https://i.imgur.com/YtdOXWb.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://farovision.net/"
+  },
+  {
+    "name": "FRATA TV (1080p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
+    "tvg_id": "FRATATV.do@SD",
+    "logo": "https://i.imgur.com/VxeTREd.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://fratatv.com/en-vivo/"
+  },
+  {
+    "name": "Fuego TV [Not 24/7]",
+    "url": "https://streamunoapp.com:3553/live/cromtvlive.m3u8",
+    "tvg_id": "FuegoTV.do@SD",
+    "logo": "https://i.imgur.com/T9vWjeB.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://fuego40.com/"
+  },
+  {
+    "name": "Galaxia TV (360p)",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8",
+    "tvg_id": "GalaxiATeVe.do@SD",
+    "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://grupomediosdelnorte.com/"
+  },
+  {
+    "name": "GH Television (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8",
+    "tvg_id": "GHTelevision.do@SD",
+    "logo": "https://i.imgur.com/xhkiiO3.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ghtelevision.com/"
+  },
+  {
+    "name": "Gi Television (720p) [Not 24/7]",
+    "url": "https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8",
+    "tvg_id": "GiTelevision.do@SD",
+    "logo": "https://i.imgur.com/br9TNG8.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://gitelevision.com/"
+  },
+  {
+    "name": "Global TV (720p) [Not 24/7]",
+    "url": "https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8",
+    "tvg_id": "GlobalTV.do@SD",
+    "logo": "https://i.imgur.com/1rQaROm.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://globaltv.com.do/"
+  },
+  {
+    "name": "Guaymate TV (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8",
+    "tvg_id": "GuaymateTV.do@SD",
+    "logo": "https://i.imgur.com/PBgQi9a.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://guaymatetvdigital.blogspot.com/2022/04/guayumate-tv-digital.html"
+  },
+  {
+    "name": "Haina Vision (720p)",
+    "url": "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8",
+    "tvg_id": "HainaVision.do@SD",
+    "logo": "https://i.imgur.com/eoodUNJ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://hainavision.com/"
+  },
+  {
+    "name": "Hato Del Yaque TV (720p) [Not 24/7]",
+    "url": "https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8",
+    "tvg_id": "HatoDelYaqueTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/hato-del-yaque-tv"
+  },
+  {
+    "name": "Hermanas Mirabal TV (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/hmtv/index.m3u8",
+    "tvg_id": "HermanasMirabalTV.do@SD",
+    "logo": "https://i.imgur.com/cbKgcGh.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://hermanasmirabal.com/tv/"
+  },
+  {
+    "name": "Hilando Fino TV (1080p)",
+    "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
+    "tvg_id": "HilandoFinoTV.do@SD",
+    "logo": "https://i.imgur.com/E7ta6g8.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.hilandofinotv.com/"
+  },
+  {
+    "name": "HTV Live (1080p) [Not 24/7]",
+    "url": "https://stream1.28tv.online/HTVLiveCanal52/index.m3u8",
+    "tvg_id": "HTVLive.do@SD",
+    "logo": "https://i.imgur.com/0WBsAin.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://canalhtvlive.com/"
+  },
+  {
+    "name": "Imagen Universal TV",
+    "url": "https://imagenuniversaltv.net:3771/live/iutvlive.m3u8",
+    "tvg_id": "ImagenUniversalTV.do@SD",
+    "logo": "https://i.imgur.com/DP6HmDV.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://imagenuniversaltv.com/"
+  },
+  {
+    "name": "Informe TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "InformeTV.do@HD",
+    "logo": "https://imgur.com/TmJaXrO.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/informe-tv/"
+  },
+  {
+    "name": "JARABACOA TV (1080p) [Not 24/7]",
+    "url": "https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8",
+    "tvg_id": "JARABACOATV.do@HD",
+    "logo": "https://imgur.com/m9WCrlw.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://dominicanchannels.com/jarabacoatv/"
+  },
+  {
+    "name": "Jimani TV (360p) [Geo-blocked]",
+    "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
+    "tvg_id": "JimaniTV.do@SD",
+    "logo": "https://imgur.com/EPYHUSc.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/jimani-tv/"
+  },
+  {
+    "name": "JPD TV [Not 24/7]",
+    "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
+    "tvg_id": "JPDTV.do@HD",
+    "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://juanpabloduartetv.com/"
+  },
+  {
+    "name": "Junior Technologia TV (1080p) [Not 24/7]",
+    "url": "https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8",
+    "tvg_id": "JuniorTechnologiaTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/junior-technologia"
+  },
+  {
+    "name": "La Descarga TV [Geo-blocked]",
+    "url": "https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8",
+    "tvg_id": "LaDescargaTV.do@HD",
+    "logo": "https://ladescargatv.com/wp-content/uploads/2026/03/file_00000000863461f8844305726f78ecbd-1-Photoroom-2.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/la-descarga-tv"
+  },
+  {
+    "name": "La Hora TV (720p) [Not 24/7]",
+    "url": "https://edge.enhdtv.com/8206/index.m3u8",
+    "tvg_id": "LaHoraTV.do@HD",
+    "logo": "https://lahoratv.org/imagen/lahora.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lahoratv.org/"
+  },
+  {
+    "name": "La Reina TV (360p) [Geo-blocked]",
+    "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
+    "tvg_id": "LaReinaTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3386-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/la-reina-tv"
+  },
+  {
+    "name": "La Ruta TV",
+    "url": "https://streamunoapp.com:3983/live/larutatvlive.m3u8",
+    "tvg_id": "LaRutaTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/la-ruta-tv"
+  },
+  {
+    "name": "La Voz de Jesus HD (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8",
+    "tvg_id": "LaVozdeJesusHD.do@HD",
+    "logo": "https://gia.tv/streams/pstream/208429.png",
+    "country": "DO",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://gia.tv/watchssh101.php?pptv=208429"
+  },
+  {
+    "name": "La Voz de Maria (720p)",
+    "url": "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8",
+    "tvg_id": "LaVozdeMaria.do@SD",
+    "logo": "https://i.imgur.com/Zv8CxZX.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.lavozdemariatv.org/"
+  },
+  {
+    "name": "Laguna TV (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
+    "tvg_id": "LagunaTV.do@HD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/laguna-tv/"
+  },
+  {
+    "name": "Larivision TV (720p) [Not 24/7]",
+    "url": "https://live.larivision.net/livelan/live.m3u8",
+    "tvg_id": "LarivisionTV.do@HD",
+    "logo": "https://www.larivision.com/web/wp-content/uploads/2025/07/logow.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.larivision.com/"
+  },
+  {
+    "name": "Latina TV Internacional (720p)",
+    "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8",
+    "tvg_id": "LatinaTVInternacional.do@SD",
+    "logo": "https://i.imgur.com/UAfyeYT.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://latinatvinternacional.com/"
+  },
+  {
+    "name": "Lena TV (614p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8",
+    "tvg_id": "LenaTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3232-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/lena-radio-tv"
+  },
+  {
+    "name": "Linieros TV (480p) [Not 24/7]",
+    "url": "https://soportedvb.click:3017/live/linierostvlive.m3u8",
+    "tvg_id": "LinierosTV.do@SD",
+    "logo": "https://i.imgur.com/bLutjkf.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.linieros.com/"
+  },
+  {
+    "name": "Luna TV Canal 53 (1080p) [Not 24/7]",
+    "url": "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
+    "tvg_id": "LunaTVCanal53.do@SD",
+    "logo": "https://i.imgur.com/EvX5aqI.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lunatv.do/"
+  },
+  {
+    "name": "Luna TV Canal 53 (1080p) [Not 24/7]",
+    "url": "https://stream.lunatv.do/hls/prueba.m3u8",
+    "tvg_id": "LunaTVCanal53.do@SD",
+    "logo": "https://i.imgur.com/EvX5aqI.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lunatv.do/"
+  },
+  {
+    "name": "Luz Divina TV (1080p) [Not 24/7]",
+    "url": "https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8",
+    "tvg_id": "LuzDivinaTV.do@HD",
+    "logo": "https://imgur.com/BHZw3PK.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://dominicanchannels.com/luz-divina-tv/"
+  },
+  {
+    "name": "Maimon TV Canal 3 (720p) [Not 24/7]",
+    "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
+    "tvg_id": "MaimonTVCanal3.do@SD",
+    "logo": "https://i.imgur.com/twldaaC.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.maimontv.com/"
+  },
+  {
+    "name": "Makao TV (1080i)",
+    "url": "https://live.obslivestream.com/makaomux/index.m3u8",
+    "tvg_id": "MakaoTV.do@SD",
+    "logo": "https://i.imgur.com/asD5y7i.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://makaoradio.com/#makaotv"
+  },
+  {
+    "name": "Makao TV (360p)",
+    "url": "https://live.obslivestream.com/makaomux/tracks-v2a1/playlist.m3u8",
+    "tvg_id": "MakaoTV.do@SD",
+    "logo": "https://i.imgur.com/asD5y7i.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://makaoradio.com/#makaotv"
+  },
+  {
+    "name": "Makina TV (720p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
+    "tvg_id": "MakinaTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/makina-tv"
+  },
+  {
+    "name": "Manaclar Television (1080p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8",
+    "tvg_id": "ManaclarTelevision.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://manaclartelevision.com/transmision-en-vivo/"
+  },
+  {
+    "name": "Maniel TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/manieltv/manieltv/playlist.m3u8",
+    "tvg_id": "ManielTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4060-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://manieltv.com/"
+  },
+  {
+    "name": "Marka TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8",
+    "tvg_id": "MarkaTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/marka-tv"
+  },
+  {
+    "name": "Mega Cine TV (1080p)",
+    "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
+    "tvg_id": "MegaCineTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://dominicanchannels.com/mega-cine-tv/"
+  },
+  {
+    "name": "Megavision Canal 43 (480p) [Not 24/7]",
+    "url": "https://server2grupocam.com/megavision/MV/playlist.m3u8",
+    "tvg_id": "MegaVisionTV.do@SD",
+    "logo": "https://i.imgur.com/u5ECnZd.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.megavisiontvrd.com/"
+  },
+  {
+    "name": "Megavisión TV (480p)",
+    "url": "http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8",
+    "tvg_id": "MegaVisionTV.do@SD",
+    "logo": "https://i.imgur.com/u5ECnZd.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.megavisiontvrd.com/"
+  },
+  {
+    "name": "MI Turno TV",
+    "url": "https://video.udwn.net:19360/miturnotv/miturnotv.m3u8",
+    "tvg_id": "MITurnoTV.do@SD",
+    "logo": "https://imgur.com/uODDaEY.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://miturno.com.do/miturnotv/"
+  },
+  {
+    "name": "Miavision TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/miavisiontv/playlist.m3u8",
+    "tvg_id": "MiavisionTV.do@HD",
+    "logo": "https://imgur.com/Bbcrjvs.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/miavision"
+  },
+  {
+    "name": "Microvision 10 (720p) [Not 24/7]",
+    "url": "https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8",
+    "tvg_id": "Microvision10.do@SD",
+    "logo": "https://i.imgur.com/wMl1fNZ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://microvision.com.do/"
+  },
+  {
+    "name": "Mision ELTV (720p)",
+    "url": "https://rd.tvabierta.net/live/misioneltv.m3u8",
+    "tvg_id": "MisionELTV.do@SD",
+    "logo": "https://i.imgur.com/hwC1stN.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.misioneltv.com/"
+  },
+  {
+    "name": "Montecristi Digital 8 [Geo-blocked]",
+    "url": "https://soportedvb.click:3400/live/montecristitvlive.m3u8",
+    "tvg_id": "MontecristiDigital8.do@HD",
+    "logo": "https://imgur.com/ExoOHQI.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/montecristi-digital-8/"
+  },
+  {
+    "name": "Montones TV (720p)",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8",
+    "tvg_id": "MontonesTV.do@HD",
+    "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://montonestv.com/"
+  },
+  {
+    "name": "MorroTV (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/morrotv/playlist.m3u8",
+    "tvg_id": "MorroTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3759-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.morrodigital.com/"
+  },
+  {
+    "name": "Navarrete Television (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8",
+    "tvg_id": "NavarreteTelevision.do@HD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/navarrete.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/navarrete-television/"
+  },
+  {
+    "name": "Nexxo TV (1080p)",
+    "url": "https://5790d294af2dc.streamlock.net/Nexxo/Nexxo/playlist.m3u8",
+    "tvg_id": "NexxoTV.do@SD",
+    "logo": "https://i.imgur.com/2OpCxa6.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://nexxo.tv/"
+  },
+  {
+    "name": "Nitida TV (720p) [Not 24/7]",
+    "url": "https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8",
+    "tvg_id": "NitidaTV.do@SD",
+    "logo": "https://i.imgur.com/z9JkxcM.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://nitidafm.com/"
+  },
+  {
+    "name": "Noticias 16 (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/noticias16/playlist.m3u8",
+    "tvg_id": "Noticias16.do@SD",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://noticias16.com.do/en-vivo/"
+  },
+  {
+    "name": "Notisur TV (720p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8",
+    "tvg_id": "NotisurTV.do@HD",
+    "logo": "https://rdomint.com/images/station/300.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.notisurbani.com/index.php"
+  },
+  {
+    "name": "OEPM TV (720p)",
+    "url": "https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8",
+    "tvg_id": "OEPMTV.do@SD",
+    "logo": "https://i.imgur.com/QghtwMB.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://proinversiontv.com/"
+  },
+  {
+    "name": "Onda TV (720p)",
+    "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
+    "tvg_id": "OndaTV.do@SD",
+    "logo": "https://i.imgur.com/RUIyD9a.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cableondaoriental.com/onda-tv/"
+  },
+  {
+    "name": "ORBIT TV (1080p)",
+    "url": "https://edge.essastream.com/orbittv/index.m3u8",
+    "tvg_id": "ORBITTV.do@SD",
+    "logo": "https://i.imgur.com/lizQs3n.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://orbittv.net/"
+  },
+  {
+    "name": "ORBIT TV (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "ORBITTV.do@SD",
+    "logo": "https://i.imgur.com/lizQs3n.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://orbittv.net/"
+  },
+  {
+    "name": "OxiTV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
+    "tvg_id": "OxiTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3801-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/oxi-tv"
+  },
+  {
+    "name": "Palmar TV [Not 24/7]",
+    "url": "https://streamunoapp.com:3255/live/palmartvlive.m3u8",
+    "tvg_id": "PalmarTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/palmar-tv"
+  },
+  {
+    "name": "Portal Digital TV (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/portaldigital/index.m3u8",
+    "tvg_id": "PortalDigitalTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/portal-digital-tv"
+  },
+  {
+    "name": "Pronems TV (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8",
+    "tvg_id": "PronemsTV.do@SD",
+    "logo": "https://i.imgur.com/a9ORO1G.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.pronemstv.com/"
+  },
+  {
+    "name": "Punta Cana TV (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8",
+    "tvg_id": "PuntaCanaTV.do@SD",
+    "logo": "https://i.imgur.com/KF7fLTx.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.puntacanatvrd.com/"
+  },
+  {
+    "name": "Punto TV (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/puntotv/index.m3u8",
+    "tvg_id": "PuntoTV.do@SD",
+    "logo": "https://imgur.com/vfvN6ox.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/punto-tv-canal-40/"
+  },
+  {
+    "name": "R Television (720p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
+    "tvg_id": "RTelevision.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rteve.com/"
+  },
+  {
+    "name": "R&E TV (480p) [Not 24/7]",
+    "url": "https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8",
+    "tvg_id": "RETV.do@SD",
+    "logo": "https://i.imgur.com/HpKQYp3.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "RDN (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "RDN.do@SD",
+    "logo": "https://i.imgur.com/x02CGSW.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.rdn.com.do/"
+  },
+  {
+    "name": "Ready TV Canal 6 (720p) [Not 24/7]",
+    "url": "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8",
+    "tvg_id": "ReadyTVCanal6.do@SD",
+    "logo": "https://i.imgur.com/ZONPQhR.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Ready TV",
+    "website": "https://readytelevision.com/en-vivo/"
+  },
+  {
+    "name": "Reportero TV [Not 24/7]",
+    "url": "https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8",
+    "tvg_id": "ReporteroTV.do@HD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/Reportero-100x75-1.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/reportero-tv/"
+  },
+  {
+    "name": "Retro vision TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8",
+    "tvg_id": "RetrovisionTV.do@HD",
+    "logo": "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://retrovisionmia.com/"
+  },
+  {
+    "name": "RNN (720p) [Not 24/7]",
+    "url": "https://live.obitv.com.do/canal27.m3u8",
+    "tvg_id": "RNN.do@SD",
+    "logo": "https://i.imgur.com/12Z9qPw.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://rnn.com.do/"
+  },
+  {
+    "name": "RNN DOS (1080p)",
+    "url": "https://live.obitv.com.do/canal67.m3u8",
+    "tvg_id": "RNN.do@DOS",
+    "logo": "https://i.imgur.com/12Z9qPw.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://rnn.com.do/"
+  },
+  {
+    "name": "Rocavision TV [Not 24/7]",
+    "url": "https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8",
+    "tvg_id": "RocavisionTV.do@SD",
+    "logo": "https://imgur.com/FkHqqsi.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvdominicana.net/livetv/watch/roka-vision/48"
+  },
+  {
+    "name": "Romana TV Canal 42 (480p)",
+    "url": "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8",
+    "tvg_id": "RomanaTVCanal42.do@SD",
+    "logo": "https://i.imgur.com/EXnsmhx.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://romanatv42.com/"
+  },
+  {
+    "name": "San Isidro TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8",
+    "tvg_id": "SanIsidroTV.do@SD",
+    "logo": "https://i.imgur.com/pwmJrsm.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Santa Cruz TV (1080p) [Not 24/7]",
+    "url": "https://host.streamingnation.live/p/3345/hybrid/play.m3u8",
+    "tvg_id": "SantaCruzTV.do@HD",
+    "logo": "https://santacruztv8.com/assets/images/logo.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://santacruztv8.com/"
+  },
+  {
+    "name": "Santiago TV (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telemilenio/playlist.m3u8",
+    "tvg_id": "SantiagoTV.do@SD",
+    "logo": "https://i.imgur.com/10SUxGZ.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.santiagotv.net/"
+  },
+  {
+    "name": "Senal Digital TV [Not 24/7]",
+    "url": "https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8",
+    "tvg_id": "SenalDigitalTV.do@HD",
+    "logo": "https://imgur.com/KGqUu1X.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalesdominicanos.live/senal-digital-tv/"
+  },
+  {
+    "name": "Siembra TV (720p)",
+    "url": "https://streamunoapp.com:3809/live/siembratvlive.m3u8",
+    "tvg_id": "SiembraTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Simavision Canal 18 (1080p)",
+    "url": "https://stream1.28tv.online/Simavision/index.m3u8",
+    "tvg_id": "SimavisionCanal18.do@SD",
+    "logo": "https://i.imgur.com/io9o30K.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://simavision.tv/"
+  },
+  {
+    "name": "SiTV (1080p) [Not 24/7]",
+    "url": "http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8",
+    "tvg_id": "SiTV.do@SD",
+    "logo": "https://i.imgur.com/f8bDccF.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sitv.com.do/"
+  },
+  {
+    "name": "Super Canal (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8",
+    "tvg_id": "SuperCanal.do@SD",
+    "logo": "https://i.imgur.com/AZBamNi.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.supercanal.com/"
+  },
+  {
+    "name": "Super Digital TV (1080p) [Not 24/7]",
+    "url": "https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8",
+    "tvg_id": "SuperDigitalTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/super-digital-tv"
+  },
+  {
+    "name": "Super TV 55 (720p) [Geo-blocked]",
+    "url": "https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8",
+    "tvg_id": "SuperTV55.do@SD",
+    "logo": "https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.supertv55.tv/"
+  },
+  {
+    "name": "Super7FM",
+    "url": "https://stream.haislin.com/super7fm/index.m3u8",
+    "tvg_id": "Super7FM.do@SD",
+    "logo": "https://i.imgur.com/TJEqwZo.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://super7fm.com/"
+  },
+  {
+    "name": "Sur TV (720p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8",
+    "tvg_id": "SurTV.do@SD",
+    "logo": "https://i.imgur.com/oAyvK0N.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://empresasradiofonicas.com.do/canal-de-television/"
+  },
+  {
+    "name": "Taino Live TV (1080p) [Not 24/7]",
+    "url": "https://tainolivetv.com/hls/taino2026.m3u8",
+    "tvg_id": "TainoLiveTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4090-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/taino-tv-live"
+  },
+  {
+    "name": "Tarima TV (720p)",
+    "url": "http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8",
+    "tvg_id": "TarimaTV.do@HD",
+    "logo": "https://vercanalesdominicanos.com/wp-content/uploads/2026/03/tarima.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.tarima.tv/"
+  },
+  {
+    "name": "TDN Medios (720p) [Not 24/7]",
+    "url": "https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8",
+    "tvg_id": "TDNMedios.do@SD",
+    "logo": "https://i.imgur.com/C8dSJM7.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tdn.do/"
+  },
+  {
+    "name": "Tele Azul (720p) [Not 24/7]",
+    "url": "https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8",
+    "tvg_id": "TeleAzul.do@HD",
+    "logo": "https://i.imgur.com/MR127FE.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/teleazul/"
+  },
+  {
+    "name": "Tele Dajabon TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8",
+    "tvg_id": "TeleDajabonTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/tele-dajabon"
+  },
+  {
+    "name": "Tele Dominicana TV (720p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8",
+    "tvg_id": "TeleDominicanaTV.do@SD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/teledominicana.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://dominicanchannels.com/tele-dominicana/"
+  },
+  {
+    "name": "Tele Ola 44 (576i) [Not 24/7]",
+    "url": "https://teleola.ddns.net/hls/stream.m3u8",
+    "tvg_id": "TeleOla44.do@SD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/tele-ola-cnal-44/"
+  },
+  {
+    "name": "Tele Poder TV (720p) [Not 24/7]",
+    "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
+    "tvg_id": "TelePoderTV.do@HD",
+    "logo": "https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telepoder.online/"
+  },
+  {
+    "name": "Tele Proyecto TV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8",
+    "tvg_id": "TeleProyectoTV.do@HD",
+    "logo": "https://imgur.com/LmBxN5x.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/teleproyecto/"
+  },
+  {
+    "name": "TeleBendicion (720p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8",
+    "tvg_id": "TeleBendicion.do@SD",
+    "logo": "https://i.imgur.com/nh4sNVI.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.telebendicion.com.do/"
+  },
+  {
+    "name": "Telecanal 12 (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Telecanal12.do@SD",
+    "logo": "https://i.imgur.com/90cTK8S.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecanal12.net/"
+  },
+  {
+    "name": "Telecanal 28 (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Telecanal28.do@SD",
+    "logo": "https://i.imgur.com/hEJ6lZ9.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TeleCibaoHD (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "TeleCibaoHD.do@SD",
+    "logo": "https://i.imgur.com/IpInp05.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.telecibaohd.tv/"
+  },
+  {
+    "name": "Telecomercio TV (720p) [Not 24/7]",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8",
+    "tvg_id": "TelecomercioTV.do@SD",
+    "logo": "https://imgur.com/FtV5TCs.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/telecomercio/"
+  },
+  {
+    "name": "Telecontacto",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8",
+    "tvg_id": "Telecontacto.do@SD",
+    "logo": "https://i.imgur.com/TMvV9dF.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.telecontacto.tv/"
+  },
+  {
+    "name": "Teleimpacto (720p) [Not 24/7]",
+    "url": "https://vpss2003.streamprolive.com/hls/live.m3u8",
+    "tvg_id": "Teleimpacto.do@SD",
+    "logo": "https://i.imgur.com/dBEysOV.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleimpacto52.com/"
+  },
+  {
+    "name": "Telemax (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Telemax.do@SD",
+    "logo": "https://i.imgur.com/QvKmjvV.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://telemaxrd.com.do/"
+  },
+  {
+    "name": "Telemedios Canal 8 (720p) [Not 24/7]",
+    "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
+    "tvg_id": "TelemediosCanal8.do@SD",
+    "logo": "https://i.imgur.com/xhEAw7z.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telemedios.com.do/"
+  },
+  {
+    "name": "Telemetro TV [Not 24/7]",
+    "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
+    "tvg_id": "TelemetroTV.do@SD",
+    "logo": "https://imgur.com/Ck2NL0t.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/telemetro"
+  },
+  {
+    "name": "Telemicro HD (720p) [Geo-blocked]",
+    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+    "tvg_id": "Telemicro.do@HD",
+    "logo": "https://i.imgur.com/WhgySAk.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telemicro.com.do/"
+  },
+  {
+    "name": "Telemicro Internacional (720p)",
+    "url": "http://45.228.234.60:8880/play/a05f/index.m3u8",
+    "tvg_id": "TelemicroInternacional.do@SD",
+    "logo": "https://i.imgur.com/507tvMY.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://telemicro.com.do/"
+  },
+  {
+    "name": "Telenews TV (1080p)",
+    "url": "https://stream1.28tv.online/TeleNewsCanal40/index.m3u8",
+    "tvg_id": "TelenewsTV.do@SD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.vivalivetv.com/channel/telenews"
+  },
+  {
+    "name": "Telenord 10 (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8",
+    "tvg_id": "Telenord10.do@SD",
+    "logo": "https://i.imgur.com/1Ei0kB8.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telenord.com/canales/canal-10"
+  },
+  {
+    "name": "Telenord 12 (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8",
+    "tvg_id": "Telenord12.do@SD",
+    "logo": "https://i.imgur.com/o7EzEsV.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://telenord.com.do/index.php/canales/canal-12"
+  },
+  {
+    "name": "Telenord 8 (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8",
+    "tvg_id": "Telenord8.do@SD",
+    "logo": "https://i.imgur.com/1Ei0kB8.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://telenord.com.do/index.php/canales/canal-8"
+  },
+  {
+    "name": "Telenovisa43 (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Telenovisa43.do@SD",
+    "logo": "https://i.imgur.com/iHvf3bR.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General",
+      "Family"
+    ],
+    "website": "https://telenovisa43.com/"
+  },
+  {
+    "name": "TeleRadioNorte (720p)",
+    "url": "https://angelistic.live:3785/live/tvoficiallive.m3u8",
+    "tvg_id": "TeleRadioNorte.do@SD",
+    "logo": "https://i.imgur.com/s43eFy0.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleradionorte.com/"
+  },
+  {
+    "name": "Telesantodomingo (720p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8",
+    "tvg_id": "Telesantodomingo.do@SD",
+    "logo": "https://i.imgur.com/rI8c5UM.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telesantodomingo.com/index.html"
+  },
+  {
+    "name": "TELESIGLO (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8",
+    "tvg_id": "TELESIGLO.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2195-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/telesiglo"
+  },
+  {
+    "name": "Telesistema 11 (1080p) [Not 24/7]",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "tvg_id": "Telesistema11.do@SD",
+    "logo": "https://i.imgur.com/ZzeZKCu.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telesistema11.com.do/"
+  },
+  {
+    "name": "Teletur (720p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "Teletur.do@SD",
+    "logo": "https://i.imgur.com/Ig4gR93.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://dominicanchannels.com/teletur-tv/"
+  },
+  {
+    "name": "Teleunion (1080p)",
+    "url": "http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8",
+    "tvg_id": "Teleunion.do@SD",
+    "logo": "https://i.imgur.com/vTfxkjW.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://teleuniontvrd.com/"
+  },
+  {
+    "name": "Teleunion (480p) [Not 24/7]",
+    "url": "http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8",
+    "tvg_id": "Teleunion.do@SD",
+    "logo": "https://i.imgur.com/vTfxkjW.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://teleuniontvrd.com/"
+  },
+  {
+    "name": "Telever (1080p) [Not 24/7]",
+    "url": "https://soportedvb.click:3413/live/televerlive.m3u8",
+    "tvg_id": "Telever.do@SD",
+    "logo": "https://imgur.com/ejKctXc.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Televida (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
+    "tvg_id": "Televida.do@SD",
+    "logo": "https://i.imgur.com/S8Zdn41.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Television del Este (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8",
+    "tvg_id": "TelevisiondelEste.do@SD",
+    "logo": "https://i.imgur.com/mmjbcGr.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://televisiondeleste.net/"
+  },
+  {
+    "name": "Tenarenses TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/tenarensestvrd/playlist.m3u8",
+    "tvg_id": "TenarensesTV.do@SD",
+    "logo": "https://i.imgur.com/cPIgs0v.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tenarenses.com/tenarenses-tv-3/"
+  },
+  {
+    "name": "Tiguerito TV (720p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8",
+    "tvg_id": "TigueritoTV.do@HD",
+    "logo": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://www.tigueritos.com/"
+  },
+  {
+    "name": "TNI Canal51 (1080p) [Not 24/7]",
+    "url": "https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8",
+    "tvg_id": "TNICanal51.do@SD",
+    "logo": "https://i.imgur.com/jizId9Z.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tni51online.com/"
+  },
+  {
+    "name": "Tom And Jerry (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
+    "tvg_id": "TomAndJerry.do@HD",
+    "logo": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
+    "country": "DO",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://gia.tv/watchssh101.php?pptv=208314"
+  },
+  {
+    "name": "Tora Canal 69 (1080p)",
+    "url": "https://streamtv.wnetwork.app/latoratv.m3u8",
+    "tvg_id": "ToraCanal69.do@HD",
+    "logo": "https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://latoratv69.com.do/"
+  },
+  {
+    "name": "Turismo HD (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
+    "tvg_id": "TurismoHD.do@HD",
+    "logo": "https://gia.tv/streams/pptv/208343.jpg",
+    "country": "DO",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://gia.tv/watchssh101.php?psid=54"
+  },
+  {
+    "name": "Turismo RDTV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8",
+    "tvg_id": "TurismoRDTV.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://www.vivalivetv.com/channel/turismo-tv"
+  },
+  {
+    "name": "TV 10 San Juan (720p) [Not 24/7]",
+    "url": "https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8",
+    "tvg_id": "TV10SanJuan.do@SD",
+    "logo": "https://i.imgur.com/e2BXUdH.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tv10sanjuan.com.do/"
+  },
+  {
+    "name": "TV Canal Sur (720p) [Not 24/7]",
+    "url": "https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8",
+    "tvg_id": "TVCanalSur.do@SD",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvcanalsur.com.do/en-vivo/"
+  },
+  {
+    "name": "TV Cotui Canal 31 (1080p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
+    "tvg_id": "TVCotuiCanal31.do@SD",
+    "logo": "https://i.imgur.com/sMF7JDm.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tvcotuicanal31.com/"
+  },
+  {
+    "name": "TV Luz (480p)",
+    "url": "https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8",
+    "tvg_id": "TVLuz.do@SD",
+    "logo": "https://i.imgur.com/FZUQ2WP.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvluzrd.com/"
+  },
+  {
+    "name": "TV Montana Canal 10 (720p) [Not 24/7]",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8",
+    "tvg_id": "TVMontanaCanal10.do@SD",
+    "logo": "https://i.imgur.com/DHyRWc0.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvmontana.com/"
+  },
+  {
+    "name": "TV Plata (720p) [Geo-blocked]",
+    "url": "https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8",
+    "tvg_id": "TVPlata.do@SD",
+    "logo": "https://i.imgur.com/r3urUnn.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvplata.net/"
+  },
+  {
+    "name": "TV QUISQUEYA (720p)",
+    "url": "https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8",
+    "tvg_id": "TVQuisqueya.us@SD",
+    "logo": "https://i.imgur.com/G7X4LQI.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvquisqueya.com/"
+  },
+  {
+    "name": "TV Éxitos (720p)",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
+    "tvg_id": "TVExitos.do@SD",
+    "logo": "https://i.imgur.com/ahz7X7u.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://grupomediosdelnorte.com/"
+  },
+  {
+    "name": "TVN (1080p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8",
+    "tvg_id": "TVN.do@HD",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vivalivetv.com/channel/tvn"
+  },
+  {
+    "name": "TVN24 (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/vozzmedia/index.m3u8",
+    "tvg_id": "TVN24.do@SD",
+    "logo": "https://i.imgur.com/bu6bQMa.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tvn24.do/"
+  },
+  {
+    "name": "TVO (720p) [Not 24/7]",
+    "url": "https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8",
+    "tvg_id": "TVO.do@SD",
+    "logo": "https://i.imgur.com/MhloaFB.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvo.com.do/"
+  },
+  {
+    "name": "TVS (540p) [Not 24/7]",
+    "url": "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
+    "tvg_id": "TVS.do@SD",
+    "logo": "https://i.imgur.com/a2YX1oj.jpg",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Valle Nuevo TV",
+    "url": "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8",
+    "tvg_id": "ValleNuevoTV.do@SD",
+    "logo": "https://i.imgur.com/RvIkFxp.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://generacionesradio.com/"
+  },
+  {
+    "name": "Valle Nuevo TV (1080p)",
+    "url": "https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8",
+    "tvg_id": "ValleNuevoTV.do@SD",
+    "logo": "https://i.imgur.com/RvIkFxp.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://generacionesradio.com/"
+  },
+  {
+    "name": "Vallevision Canal 10 (720p) [Not 24/7]",
+    "url": "https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8",
+    "tvg_id": "Vallevision.do@SD",
+    "logo": "https://i.imgur.com/lNpgFAU.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://vallevision.com.do/"
+  },
+  {
+    "name": "Vega Teve (720p) [Not 24/7]",
+    "url": "https://cloud5.livescast.com:19360/canalvegateve/canalvegateve.m3u8",
+    "tvg_id": "VegaTeve.do@SD",
+    "logo": "https://i.imgur.com/jiyMOZx.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.vegateve.com/"
+  },
+  {
+    "name": "Vegavision Canal 18 (1080p) [Not 24/7]",
+    "url": "https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8",
+    "tvg_id": "VegavisionCanal18.do@SD",
+    "logo": "https://i.imgur.com/352jxnd.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Villa Altagracia TV (1080p)",
+    "url": "https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8",
+    "tvg_id": "VillaAltagraciaTV.do@SD",
+    "logo": "https://i.imgur.com/uQAeKKa.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://villaaltagraciatv.net/"
+  },
+  {
+    "name": "Vision NDV (720p) [Not 24/7]",
+    "url": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
+    "tvg_id": "VisionNDV.do@SD",
+    "logo": "https://i.imgur.com/4gj5NMa.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.visionndv.com/"
+  },
+  {
+    "name": "VTV Canal 32 (1080p)",
+    "url": "https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8",
+    "tvg_id": "VTVCanal32.do@SD",
+    "logo": "https://i.imgur.com/qjm4B0J.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://vtvcanal32.com.do/"
+  },
+  {
+    "name": "Xtra Tv (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/xtratv/index.m3u8",
+    "tvg_id": "XtraTv.do@HD",
+    "logo": "https://xtratvrd.com/logo512.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://xtratvrd.com/"
+  },
+  {
+    "name": "Xtremo Channel (720p) [Geo-blocked]",
+    "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8",
+    "tvg_id": "XtremoChannel.do@SD",
+    "logo": "https://i.imgur.com/bvPh0Uq.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.xtremochannel.com/"
+  },
+  {
+    "name": "Yunavision (720p) [Not 24/7]",
+    "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
+    "tvg_id": "Yunavision.do@SD",
+    "logo": "https://i.imgur.com/YjceEv5.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.yunavision.com/"
+  },
+  {
+    "name": "Zonavision TV (720p) [Not 24/7]",
+    "url": "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8",
+    "tvg_id": "ZonavisionTV.do@SD",
+    "logo": "https://imgur.com/B3PrrMH.png",
+    "country": "DO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dominicanchannels.com/zonavision/"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "ACCDN (1080p)",
+    "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "ACCDigitalNetwork.us@SD",
+    "logo": "https://i.imgur.com/V6Kaqha.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://theacc.com/watch/"
+  },
+  {
+    "name": "BeIN Sports XTRA (1080p)",
+    "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "beINSPORTSXTRA.us@SD",
+    "logo": "https://i.imgur.com/uJosqHh.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.beinsportsxtra.com/"
+  },
+  {
+    "name": "Gusto (1080p)",
+    "url": "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "GustoTV.ca@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698936bac4421ebc533684/images/logo_20231219_202519_56.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "https://gustotv.com/"
+  },
+  {
+    "name": "NBC Chicago News (1080p)",
+    "url": "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NBCU Telemundo Florida (1080p)",
+    "url": "https://nbcu-telemundoflorida-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NBCU Telemundo North East (1080p)",
+    "url": "https://nbcu-telemundonortheast-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NBCU Telemundo Texas (1080p)",
+    "url": "https://nbcu-telemundotexas-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NBCU Telemundo West (1080p)",
+    "url": "https://nbcu-telemundowest-firetv.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NHL Network (1080p)",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "NHLNetwork.us@SD",
+    "logo": "https://i.imgur.com/UNZ8bef.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.nhl.com/info/network"
+  },
+  {
+    "name": "Outside TV (1080p)",
+    "url": "https://outsidetv-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "OutsideTV.us@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988d3bac4421ebc533616/images/logo_20231219_220634_59.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "http://www.outsidetv.com/"
+  },
+  {
+    "name": "Pac 12 Insider (1080p)",
+    "url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "Pac12Insider.us@SD",
+    "logo": "https://i.imgur.com/736QREy.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://pac-12.com/"
+  },
+  {
+    "name": "SportsGrid (1080p)",
+    "url": "https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "SportsGrid.us@SD",
+    "logo": "https://i.imgur.com/ulGKX30.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.sportsgrid.com/live/"
+  },
+  {
+    "name": "TV Blossom (1080p)",
+    "url": "https://amg00437-amg00437c3-firetv-us-5409.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Vice TV (1080p)",
+    "url": "https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "VICETV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.vicetv.com/"
+  },
+  {
+    "name": "Waypoint TV (1080p)",
+    "url": "https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8",
+    "tvg_id": "WaypointTV.us@SD",
+    "logo": "https://i.imgur.com/9vvlJN9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://waypointtv.com/"
+  }
+]

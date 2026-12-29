@@ -1,0 +1,208 @@
+[
+  {
+    "name": "ARDB TV (1080p) [Not 24/7]",
+    "url": "https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8",
+    "tvg_id": "ARDBTV.kh@SD",
+    "logo": "https://i.imgur.com/yOncWla.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://ardbtv.ardb.com.kh/"
+  },
+  {
+    "name": "Bayon TV (720p)",
+    "url": "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
+    "tvg_id": "BayonTV.kh@SD",
+    "logo": "https://i.imgur.com/Gry2KEN.jpg",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://bayontv.com.kh/"
+  },
+  {
+    "name": "EAC News TV",
+    "url": "https://live.eac-news.com/LiveApp/streams/eacnews.m3u8",
+    "tvg_id": "EACNewsTV.kh@SD",
+    "logo": "https://i.imgur.com/EuYhS9Z.png",
+    "country": "KH",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://eacnews.asia/"
+  },
+  {
+    "name": "EBC General Education (720p) [Not 24/7]",
+    "url": "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8",
+    "tvg_id": "EBCGeneralEducation.kh@SD",
+    "logo": "https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://ebc.edu.kh/"
+  },
+  {
+    "name": "EBC Lifelong Learning (720p)",
+    "url": "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8",
+    "tvg_id": "EBCLifelongLearning.kh@SD",
+    "logo": "https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://ebc.edu.kh/"
+  },
+  {
+    "name": "Fresh News (720p)",
+    "url": "http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8",
+    "tvg_id": "FreshNews.kh@SD",
+    "logo": "https://i.imgur.com/bV6sawt.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://freshnewsasia.com/"
+  },
+  {
+    "name": "iTV HD",
+    "url": "https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8",
+    "tvg_id": "iTVHD.kh@SD",
+    "logo": "https://i.imgur.com/qIPvw8N.jpg",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "MSJ TV (1080p)",
+    "url": "https://live.msjtv.com/live/streams/playlist.m3u8",
+    "tvg_id": "MSJTV.kh@SD",
+    "logo": "https://i.imgur.com/TilslGU.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.msjtv.asia/"
+  },
+  {
+    "name": "Netlink TV (720p)",
+    "url": "https://netlink.netlinkbroadcaster.com/hls/test.m3u8"
+  },
+  {
+    "name": "One TV E-School Cambodia (1080p)",
+    "url": "http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8",
+    "tvg_id": "OneTVESchoolCambodia.kh@SD",
+    "logo": "https://i.imgur.com/wLzVdeT.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Education"
+    ]
+  },
+  {
+    "name": "Sangkem TV",
+    "url": "https://live.sangkemtv.com/memfs/sangkem.m3u8",
+    "tvg_id": "SangkemTV.kh@SD",
+    "logo": "https://i.imgur.com/728fAcC.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.sangkemtv.com/"
+  },
+  {
+    "name": "SEATV (1080p)",
+    "url": "https://seatv.netlinkbroadcaster.com/hls/test.m3u8",
+    "tvg_id": "SEATV.kh@SD",
+    "logo": "https://i.imgur.com/oZPorvg.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "website": "http://www.khmnow.com/"
+  },
+  {
+    "name": "TV5 Cambodia",
+    "url": "https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8",
+    "tvg_id": "TV5Cambodia.kh@SD",
+    "logo": "https://i.imgur.com/iMZLyoX.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "website": "https://www.tv5hd.com/"
+  },
+  {
+    "name": "TVK (720p)",
+    "url": "https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8",
+    "tvg_id": "TVK.kh@SD",
+    "logo": "https://i.imgur.com/5hPxjcl.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvk.gov.kh/"
+  },
+  {
+    "name": "TVK 2 (720p)",
+    "url": "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8",
+    "tvg_id": "TVK2.kh@SD",
+    "logo": "https://i.imgur.com/L36ptO2.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.tvk.gov.kh/"
+  },
+  {
+    "name": "WIKI TV (720p)",
+    "url": "https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8",
+    "tvg_id": "WikiTV.kh@SD",
+    "logo": "https://i.imgur.com/rnV0Ui1.png",
+    "country": "KH",
+    "languages": [
+      "Khmer"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://poscardigital.com/"
+  }
+]

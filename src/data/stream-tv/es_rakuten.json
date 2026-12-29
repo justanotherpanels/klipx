@@ -1,0 +1,214 @@
+[
+  {
+    "name": "BBC Drama (1080p)",
+    "url": "https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "BBCDrama.uk@Spain",
+    "logo": "https://i.imgur.com/HctHhLL.png",
+    "country": "UK",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://pluto.tv/en/live-tv/bbc-drama-es"
+  },
+  {
+    "name": "Beyblade en Español (1080p)",
+    "url": "https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8"
+  },
+  {
+    "name": "CGTN Spanish (1080p)",
+    "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
+    "tvg_id": "CGTNSpanish.cn@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",
+    "country": "CN",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://espanol.cgtn.com/"
+  },
+  {
+    "name": "Crímenes Reales (1080p)",
+    "url": "https://amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Grjngo Spain (720p)",
+    "url": "https://amogo-networx-grjngopelculasdeloeste-1-es.rakuten.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Ideas en 5 minutos (1080p)",
+    "url": "https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Lone Star (1080p)",
+    "url": "https://lonestar-rakuten.amagi.tv/playlist.m3u8",
+    "tvg_id": "LoneStar.us@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e3bac4421ebc533621/images/logo_20231219_215208_70.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.thelonestarchannel.com/"
+  },
+  {
+    "name": "Mr. Bean Anime Spain (1080p)",
+    "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8",
+    "tvg_id": "MrBeanAnimated.uk@ES",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+    "country": "UK",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ]
+  },
+  {
+    "name": "MyTime movie network Spain (1080p)",
+    "url": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
+    "tvg_id": "MyTimeMovieNetwork.es@SD",
+    "logo": "https://i.imgur.com/pw4NZK1.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://mytimemovienetwork.com/"
+  },
+  {
+    "name": "Nature Time (1080p)",
+    "url": "https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8",
+    "tvg_id": "NatureTime.ca@ES",
+    "logo": "https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png",
+    "country": "CA",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://naturetimetv.com/"
+  },
+  {
+    "name": "TOP Barça Spain (1080p)",
+    "url": "https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Travelxp Spain (720p)",
+    "url": "https://travelxp-travelxp-5-eu.rakuten.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Vevo Latino (1080p)",
+    "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "VevoLatino.us@SD",
+    "logo": "https://i.imgur.com/D7SwmuB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-latino"
+  },
+  {
+    "name": "Vevo Pop Spain (1080p)",
+    "url": "https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "Wonder (1080p)",
+    "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
+    "tvg_id": "Wonder.uk@SD",
+    "logo": "https://i.imgur.com/LquGNbh.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Science"
+    ],
+    "website": "https://www.littledotstudios.com/en-gb/channels"
+  },
+  {
+    "name": "Yu-Gi-Oh! en espanol (1080p)",
+    "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
+    "tvg_id": "YuGiOhenespanol.us@SD",
+    "logo": "https://i.imgur.com/VH8RiHg.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "website": "https://pluto.tv/en/live-tv/yu-gi-oh-en-espanol"
+  },
+  {
+    "name": "Zylo Cine Friki (1080p)",
+    "url": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+    "tvg_id": "CineFriki.es@SD",
+    "logo": "https://i.imgur.com/b3Ospym.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.cinefriki.es/"
+  },
+  {
+    "name": "Zylo Cine Friki (1080p)",
+    "url": "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8",
+    "tvg_id": "CineFriki.es@SD",
+    "logo": "https://i.imgur.com/b3Ospym.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.cinefriki.es/"
+  },
+  {
+    "name": "Zylo Cine Western (1080p)",
+    "url": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
+    "tvg_id": "CineWestern.es@SD",
+    "logo": "https://i.imgur.com/2UROzSc.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.cinewestern.es/"
+  },
+  {
+    "name": "Zylo Todo Novelas (1080p)",
+    "url": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
+    "tvg_id": "TodoNovelas.es@SD",
+    "logo": "https://i.imgur.com/NuYwGok.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "http://www.todonovelas.es/"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Kinoteatr (576p)",
+    "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+    "tvg_id": "Kinoteatr.uz@SD",
+    "logo": "https://i.imgur.com/emH1BgC.png",
+    "country": "UZ",
+    "languages": [
+      "Uzbek"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.mtrk.uz/uz/tv/kinoteatr/"
+  },
+  {
+    "name": "Navo (576p)",
+    "url": "http://185.121.1.163:8083/Navo/index.m3u8",
+    "tvg_id": "Navo.uz@SD",
+    "logo": "https://i.imgur.com/7dZ64y9.png",
+    "country": "UZ",
+    "languages": [
+      "Uzbek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mtrk.uz/uz/tv/navo/"
+  }
+]

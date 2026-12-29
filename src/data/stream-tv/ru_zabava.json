@@ -1,0 +1,487 @@
+[
+  {
+    "name": "2х2 (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8",
+    "tvg_id": "2x2.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://2x2tv.ru/"
+  },
+  {
+    "name": "Восток 24 (Владивосток) [Geo-blocked]",
+    "url": "http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8",
+    "tvg_id": "Vostok24.ru@SD",
+    "logo": "https://i.imgur.com/YEXDsMn.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Домашний (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8",
+    "tvg_id": "Domashniy.ru@SD",
+    "logo": "https://i.imgur.com/WaLwOyt.jpeg",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://domashniy.ru/"
+  },
+  {
+    "name": "Звезда (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8",
+    "tvg_id": "Zvezda.ru@SD",
+    "logo": "https://i.imgur.com/4PAcpfM.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvzvezda.ru/"
+  },
+  {
+    "name": "Карусель (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8",
+    "tvg_id": "Carousel.ru@SD",
+    "logo": "https://i.imgur.com/4wmnx1W.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.karusel-tv.ru/"
+  },
+  {
+    "name": "Кубань 24 [Geo-blocked]",
+    "url": "https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8",
+    "tvg_id": "Kuban24.ru@SD",
+    "logo": "https://i.imgur.com/atzrXcz.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://kuban24.tv/"
+  },
+  {
+    "name": "Культура (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8",
+    "tvg_id": "RussiaK.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "network": "VGTRK",
+    "website": "http://smotrim.ru/pick/kultura"
+  },
+  {
+    "name": "Лен ТВ 24 (540p) [Geo-blocked]",
+    "url": "https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8",
+    "tvg_id": "LenTV24.ru@SD",
+    "logo": "https://i.imgur.com/d02uxkB.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lentv24.ru/"
+  },
+  {
+    "name": "Мир (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8",
+    "tvg_id": "Mir.ru@SD",
+    "logo": "https://i.imgur.com/AqWaJT8.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mirtv.ru/"
+  },
+  {
+    "name": "Мир +7 (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8",
+    "tvg_id": "Mir.ru@Plus7",
+    "logo": "https://i.imgur.com/AqWaJT8.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mirtv.ru/"
+  },
+  {
+    "name": "Муз ТВ (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
+    "tvg_id": "MuzTV.ru@SD",
+    "logo": "https://i.imgur.com/BtqrHmz.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://muz-tv.ru/"
+  },
+  {
+    "name": "Новгородское областное телевидение [Geo-blocked]",
+    "url": "https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8",
+    "tvg_id": "NovgorOblTV.ru@HD",
+    "logo": "https://i.imgur.com/2JspHVY.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://novgorod-tv.ru/"
+  },
+  {
+    "name": "НТВ (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8",
+    "tvg_id": "NTV.ru@SD",
+    "logo": "https://i.imgur.com/9r1BKzK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТК 21 (Биробиджан) [Geo-blocked]",
+    "url": "https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8",
+    "tvg_id": "NTK21.ru@HD",
+    "logo": "https://i.imgur.com/W9s1flH.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://riabir.ru"
+  },
+  {
+    "name": "ОТР (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8",
+    "tvg_id": "OTR.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://otr-online.ru/"
+  },
+  {
+    "name": "Первый канал (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8",
+    "tvg_id": "ChannelOne.ru@SD",
+    "logo": "https://i.imgur.com/RUSX0rX.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.1tv.ru/"
+  },
+  {
+    "name": "Прима (1080p) [Geo-blocked]",
+    "url": "https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8",
+    "tvg_id": "Prima.ru@SD",
+    "logo": "https://i.imgur.com/33XGMch.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://www.prima-tv.ru/"
+  },
+  {
+    "name": "Пятница! (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8",
+    "tvg_id": "Friday.ru@SD",
+    "logo": "https://i.imgur.com/UfmlXxe.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://friday.ru/"
+  },
+  {
+    "name": "Пятый Канал (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8",
+    "tvg_id": "Channel5.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.5-tv.ru/"
+  },
+  {
+    "name": "РЕН ТВ (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8",
+    "tvg_id": "RENTV.ru@SD",
+    "logo": "https://i.imgur.com/0Tu5lte.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ren.tv/"
+  },
+  {
+    "name": "Россия 1 (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8",
+    "tvg_id": "Russia1.ru@SD",
+    "logo": "https://i.imgur.com/Osd2JHL.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "VGTRK",
+    "website": "https://russia.tv/"
+  },
+  {
+    "name": "Россия 24 (450p) [Geo-blocked]",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8",
+    "tvg_id": "Russia24.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "VGTRK",
+    "website": "http://vesti.ru/"
+  },
+  {
+    "name": "Россия К (450p) [Geo-blocked]",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8",
+    "tvg_id": "RussiaK.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "network": "VGTRK",
+    "website": "http://smotrim.ru/pick/kultura"
+  },
+  {
+    "name": "Санкт-Петербург HD",
+    "url": "https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8",
+    "tvg_id": "SanktPeterburg.ru@SD",
+    "logo": "https://i.imgur.com/9At4oG7.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://topspb.tv/"
+  },
+  {
+    "name": "Солнце (450p) [Geo-blocked]",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8",
+    "tvg_id": "Solnce.ru@SD",
+    "logo": "https://i.imgur.com/HCefxaK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "https://sun-tv.ru/"
+  },
+  {
+    "name": "Спас (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8",
+    "tvg_id": "Spas.ru@SD",
+    "logo": "https://i.imgur.com/yY39nMg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://spastv.ru/"
+  },
+  {
+    "name": "СТС (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8",
+    "tvg_id": "STS.ru@SD",
+    "logo": "https://i.imgur.com/ilUzAeb.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://ctc.ru/"
+  },
+  {
+    "name": "СТС Love (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8",
+    "tvg_id": "STSLove.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.ctclove.ru/"
+  },
+  {
+    "name": "Суббота! (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8",
+    "tvg_id": "Subbota.ru@SD",
+    "logo": "https://i.imgur.com/nsk8PpB.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://subbota.tv/"
+  },
+  {
+    "name": "ТВ Центр (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8",
+    "tvg_id": "TVCentr.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "http://www.tvc.ru/"
+  },
+  {
+    "name": "ТВ-3 (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8",
+    "tvg_id": "TV3.ru@SD",
+    "logo": "https://i.imgur.com/JLAvq8O.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tv3.ru/"
+  },
+  {
+    "name": "ТНТ (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8",
+    "tvg_id": "TNT.ru@SD",
+    "logo": "https://i.imgur.com/T4A6rEI.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://tnt-online.ru/"
+  },
+  {
+    "name": "ТНТ4 (450p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8",
+    "tvg_id": "TNT4.ru@SD",
+    "logo": "https://i.imgur.com/gBokU5i.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tnt4.ru/"
+  },
+  {
+    "name": "Че! (540p) [Geo-blocked]",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8",
+    "tvg_id": "Che.ru@SD",
+    "logo": "https://i.imgur.com/ZOcDGpB.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://chetv.ru/"
+  },
+  {
+    "name": "Ю (450p) [Geo-blocked]",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8",
+    "tvg_id": "U.ru@SD",
+    "logo": "https://i.imgur.com/KDZvt0Q.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.u-tv.ru/"
+  }
+]

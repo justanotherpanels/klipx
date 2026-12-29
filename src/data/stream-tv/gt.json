@@ -1,0 +1,398 @@
+[
+  {
+    "name": "Amigos TV Chiquimula (1080p)",
+    "url": "http://45.166.93.156:9999/play/a0j2/index.m3u8",
+    "tvg_id": "AmigosTVChiquimula.gt@SD",
+    "logo": "https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://amigostv.com.gt/"
+  },
+  {
+    "name": "Amigos TV Chiquimula (480p)",
+    "url": "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
+    "tvg_id": "AmigosTVChiquimula.gt@SD",
+    "logo": "https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://amigostv.com.gt/"
+  },
+  {
+    "name": "Canal 100 Chinique (1080p)",
+    "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
+    "tvg_id": "Canal100Chinique.gt@SD",
+    "logo": "https://i.imgur.com/ygNKJXx.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.playgt.net/c100chinique"
+  },
+  {
+    "name": "Canal 11 (720p)",
+    "url": "http://179.60.224.196:8000/play/a0dv/index.m3u8",
+    "tvg_id": "Canal11.gt@SD",
+    "logo": "https://i.imgur.com/nmlBLpI.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chapintv.com/"
+  },
+  {
+    "name": "Canal 13 Esquipulas (720p)",
+    "url": "https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8",
+    "tvg_id": "Canal13Esquipulas.gt@SD",
+    "logo": "https://i.imgur.com/INKZvlN.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiosdeguate.com/tv/canal-13-esquipulas"
+  },
+  {
+    "name": "Canal 3 (720p)",
+    "url": "http://181.119.177.253:8000/play/a03o/index.m3u8",
+    "tvg_id": "Canal3.gt@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chapintv.com/"
+  },
+  {
+    "name": "Canal 30 TV Bethel (720p) [Not 24/7]",
+    "url": "https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8",
+    "tvg_id": "Canal30TVBethel.gt@SD",
+    "logo": "https://i.imgur.com/PP4U1JL.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://canal30tvbethel.blogspot.com/"
+  },
+  {
+    "name": "Canal 7 (720p)",
+    "url": "http://181.119.177.253:8000/play/a03n/index.m3u8",
+    "tvg_id": "Canal7.gt@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Canal_7_Guatemala_2022.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chapintv.com/"
+  },
+  {
+    "name": "Canal 9 Congreso de la Republica (576i)",
+    "url": "http://200.115.96.61:9090/play/a0l2/index.m3u8",
+    "tvg_id": "Canal9CongresodelaRepublica.gt@SD",
+    "logo": "https://i.imgur.com/gvS8mNy.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.congreso.gob.gt/live_video"
+  },
+  {
+    "name": "Canal TV Radio Maya TGBA (480p)",
+    "url": "https://s.emisoras.tv:8081/radiomaya/index.m3u8",
+    "tvg_id": "CanalTVRadioMayaTGBA.gt@SD",
+    "logo": "https://i.imgur.com/kORStT1.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Radio Maya TGBA",
+    "website": "https://www.radiomayatgba.tv/"
+  },
+  {
+    "name": "Conectados con Dios",
+    "url": "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8",
+    "tvg_id": "ConectadosconDios.gt@SD",
+    "logo": "https://i.imgur.com/Drn8nql.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.conectadoscondiostv.com/"
+  },
+  {
+    "name": "Guatevision (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca066/index.m3u8",
+    "tvg_id": "Guatevision.gt@SD",
+    "logo": "https://i.imgur.com/mbmHPnO.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.guatevision.com/"
+  },
+  {
+    "name": "Guatevision (720p)",
+    "url": "https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8",
+    "tvg_id": "Guatevision.gt@SD",
+    "logo": "https://i.imgur.com/mbmHPnO.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.guatevision.com/"
+  },
+  {
+    "name": "Iglesia Del Camino (480p) [Not 24/7]",
+    "url": "http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8",
+    "tvg_id": "IglesiaDelCamino.gt@SD",
+    "logo": "https://i.imgur.com/vHfb3Z4.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://iglesiadelcaminogt.com/"
+  },
+  {
+    "name": "Júbilo TV (720p)",
+    "url": "http://173.249.60.54/hls/jubilotv.m3u8",
+    "tvg_id": "JubiloTV.gt@SD",
+    "logo": "https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "MAS TV",
+    "url": "https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8",
+    "tvg_id": "MASTV.gt@SD",
+    "logo": "https://i.imgur.com/3XuwlkQ.jpg",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mastv.gt/"
+  },
+  {
+    "name": "Maxivisión TV (720p)",
+    "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
+    "tvg_id": "MaxivisionTV.gt@SD",
+    "logo": "https://i.imgur.com/UC8WrEN.jpg",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Peniel Kids & Young (480p)",
+    "url": "https://s.emisoras.tv:8081/penielkids/index.m3u8",
+    "tvg_id": "PenielKY.gt@SD",
+    "logo": "https://i.imgur.com/YtPRKmS.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Canal Peniel",
+    "website": "https://www.playgt.net/penielky"
+  },
+  {
+    "name": "Peniel Musical (480p)",
+    "url": "https://s.emisoras.tv:8081/penielmusical/index.m3u8",
+    "tvg_id": "PenielMusical.gt@SD",
+    "logo": "https://i.imgur.com/IFQbGEf.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Canal Peniel",
+    "website": "https://www.playgt.net/penielmusical"
+  },
+  {
+    "name": "Peniel TV Biblia Abierta (480p)",
+    "url": "https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8",
+    "tvg_id": "PenielTVBibliaAbierta.gt@SD",
+    "logo": "https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Radio Coatan Canal 21",
+    "url": "https://s2.tvdatta.com:3112/hybrid/play.m3u8",
+    "tvg_id": "RadioCoatanCanal21.gt@SD",
+    "logo": "https://i.imgur.com/569xc5o.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiocoatan.com/"
+  },
+  {
+    "name": "Rhema TV (1080p)",
+    "url": "http://45.166.93.156:9999/play/a0ff/index.m3u8",
+    "tvg_id": "RhemaTV.gt@SD",
+    "logo": "https://i.imgur.com/5o821rT.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://rtv.live/"
+  },
+  {
+    "name": "Rhema TV (1080p)",
+    "url": "http://45.171.64.30:6060/play/a04k/index.m3u8",
+    "tvg_id": "RhemaTV.gt@SD",
+    "logo": "https://i.imgur.com/5o821rT.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://rtv.live/"
+  },
+  {
+    "name": "Rhema TV (720p)",
+    "url": "https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8",
+    "tvg_id": "RhemaTV.gt@SD",
+    "logo": "https://i.imgur.com/5o821rT.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://rtv.live/"
+  },
+  {
+    "name": "SIL TV (1080p)",
+    "url": "https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8",
+    "tvg_id": "SILTV.gt@SD",
+    "logo": "https://i.imgur.com/tWZXRVu.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://siltv.netlify.app/"
+  },
+  {
+    "name": "Telecosta (720p)",
+    "url": "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8",
+    "tvg_id": "Telecosta.gt@SD",
+    "logo": "https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.telecostaescuintla.com/"
+  },
+  {
+    "name": "TV Maya (480p)",
+    "url": "https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8",
+    "tvg_id": "TVMaya.gt@SD",
+    "logo": "https://i.imgur.com/BGFa4OO.png",
+    "country": "GT",
+    "languages": [
+      "Yucatec Maya"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.almg.org.gt/"
+  },
+  {
+    "name": "Vea Canal (720p)",
+    "url": "http://181.78.106.127:5000/play/ca090/index.m3u8",
+    "tvg_id": "VeaCanal.gt@SD",
+    "logo": "https://i.imgur.com/oPJlbNf.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.veacanal.tv/"
+  },
+  {
+    "name": "World TV Guatemala (720p)",
+    "url": "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8",
+    "tvg_id": "WorldTVGuatemala.gt@HD",
+    "logo": "https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  }
+]

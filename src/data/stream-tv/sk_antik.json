@@ -1,0 +1,709 @@
+[
+  {
+    "name": "Al Jazeera",
+    "url": "https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8",
+    "tvg_id": "AlJazeera.qa@Arabic",
+    "logo": "https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/500px-Aljazeera_eng.svg.png",
+    "country": "QA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.aljazeera.net/"
+  },
+  {
+    "name": "Al Jazeera English",
+    "url": "https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8",
+    "tvg_id": "AlJazeera.qa@English",
+    "logo": "https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/500px-Aljazeera_eng.svg.png",
+    "country": "QA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.aljazeera.net/"
+  },
+  {
+    "name": "Arirang TV HD",
+    "url": "https://dash3.antik.sk/live/test_arirang/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Armenia 1",
+    "url": "https://dash2.antik.sk/live/test_armenia/playlist.m3u8",
+    "tvg_id": "Armenia1.am@SD",
+    "logo": "https://i.imgur.com/HIwJ4lc.png",
+    "country": "AM",
+    "languages": [
+      "Armenian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.1tv.am/"
+  },
+  {
+    "name": "arte HD",
+    "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+    "tvg_id": "arte.de@HD",
+    "logo": "https://i.imgur.com/ecXMjNl.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.arte.tv/"
+  },
+  {
+    "name": "BBC News Europe",
+    "url": "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
+    "tvg_id": "BBCNews.uk@Europe",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.co.uk/tv/bbcnews"
+  },
+  {
+    "name": "CCTV-4 Europe",
+    "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+    "tvg_id": "CCTV4Europe.cn@SD",
+    "logo": "https://i.imgur.com/HGLFdfk.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv4europe/"
+  },
+  {
+    "name": "CGTN",
+    "url": "https://dash4.antik.sk/live/test_cgtn/playlist.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN Arabic",
+    "url": "https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",
+    "tvg_id": "CGTNArabic.cn@SD",
+    "logo": "https://i.imgur.com/AkFFrS7.png",
+    "country": "CN",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://arabic.cgtn.com/"
+  },
+  {
+    "name": "CGTN Documentary",
+    "url": "https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8",
+    "tvg_id": "CGTNDocumentary.cn@SD",
+    "logo": "https://i.imgur.com/JHv0WxM.png",
+    "country": "CN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/channel/documentary"
+  },
+  {
+    "name": "CGTN French",
+    "url": "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
+    "tvg_id": "CGTNFrench.cn@SD",
+    "logo": "https://i.imgur.com/BwhledK.png",
+    "country": "CN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://francais.cgtn.com/"
+  },
+  {
+    "name": "CGTN Russian",
+    "url": "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
+    "tvg_id": "CGTNRussian.cn@SD",
+    "logo": "https://i.imgur.com/nDWkCmL.png",
+    "country": "CN",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://russian.cgtn.com/"
+  },
+  {
+    "name": "CGTN Spanish",
+    "url": "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
+    "tvg_id": "CGTNSpanish.cn@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",
+    "country": "CN",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://espanol.cgtn.com/"
+  },
+  {
+    "name": "CT24",
+    "url": "https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8",
+    "tvg_id": "CT24.cz@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png",
+    "country": "CZ",
+    "languages": [
+      "Czech"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ct24.ceskatelevize.cz/"
+  },
+  {
+    "name": "English Club TV",
+    "url": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
+    "tvg_id": "EnglishClubTV.uk@SD",
+    "logo": "https://i.imgur.com/9FMvaRK.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://english-club.tv/"
+  },
+  {
+    "name": "Espreso TV",
+    "url": "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
+    "tvg_id": "EspresoTV.ua@SD",
+    "logo": "https://i.imgur.com/xNatV8K.png",
+    "country": "UA",
+    "languages": [
+      "Ukrainian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://espreso.tv/"
+  },
+  {
+    "name": "Euronews English HD",
+    "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8",
+    "tvg_id": "EuronewsEnglish.fr@HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698907bac4421ebc533647/images/logo_20231218_175557_70.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Euronews",
+    "website": "https://www.euronews.com/"
+  },
+  {
+    "name": "EWTN",
+    "url": "https://dash3.antik.sk/live/test_ewtn_tizen/playlist.m3u8",
+    "tvg_id": "EWTN.de@SD",
+    "logo": "https://i.imgur.com/NXeygNk.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "EWTN",
+    "website": "https://www.ewtn.de/"
+  },
+  {
+    "name": "France 24",
+    "url": "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
+    "tvg_id": "France24.fr@French",
+    "logo": "https://i.imgur.com/u8N6uoj.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.france24.com/"
+  },
+  {
+    "name": "France 24 English",
+    "url": "https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8",
+    "tvg_id": "France24.fr@English",
+    "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.france24.com/"
+  },
+  {
+    "name": "FREEDOM",
+    "url": "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
+    "tvg_id": "FREEDOM.ua@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png",
+    "country": "UA",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tvfreedom.io/"
+  },
+  {
+    "name": "hr-fernsehen HD",
+    "url": "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8",
+    "tvg_id": "hrfernsehen.de@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.hr-fernsehen.de/"
+  },
+  {
+    "name": "kabel eins",
+    "url": "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8",
+    "tvg_id": "kabeleins.de@SD",
+    "logo": "https://i.imgur.com/6pulSHZ.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.kabeleins.de/"
+  },
+  {
+    "name": "KiKA HD",
+    "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+    "tvg_id": "KiKA.de@HD",
+    "logo": "https://i.imgur.com/vZdNp5S.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.kika.de/"
+  },
+  {
+    "name": "MDR Fernsehen Thuringen",
+    "url": "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8",
+    "tvg_id": "MDRFernsehen.de@Thuringen",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.mdr.de/tv/"
+  },
+  {
+    "name": "NDR Fernsehen International",
+    "url": "https://dash3.antik.sk/live/test_ndr_tizen/playlist.m3u8",
+    "tvg_id": "NDRFernsehenInternational.de@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ndr.de/fernsehen/livestream/livestreaminternational100.html"
+  },
+  {
+    "name": "Newsmax TV",
+    "url": "https://dash3.antik.sk/live/test_newsmax_avc/playlist.m3u8",
+    "tvg_id": "NewsmaxTV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newsmaxtv.com/"
+  },
+  {
+    "name": "NZTV",
+    "url": "https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8",
+    "tvg_id": "NZTV.sk@SD",
+    "logo": "https://i.imgur.com/jGZlnzT.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nztv.eu/"
+  },
+  {
+    "name": "Polar TV",
+    "url": "https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8",
+    "tvg_id": "PolarTV.cz@SD",
+    "logo": "https://i.imgur.com/pTJHIX1.png",
+    "country": "CZ",
+    "languages": [
+      "Czech"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://polar.cz/"
+  },
+  {
+    "name": "ProSieben (1080p)",
+    "url": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8",
+    "tvg_id": "ProSieben.de@SD",
+    "logo": "https://i.imgur.com/zZOk3nh.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "website": "https://www.prosieben.de/"
+  },
+  {
+    "name": "Rai 1 (720p)",
+    "url": "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8",
+    "tvg_id": "Rai1.it@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",
+    "country": "IT",
+    "languages": [
+      "Italian"
+    ],
+    "website": "https://www.rai.it/rai1/"
+  },
+  {
+    "name": "Rai 3 (720p)",
+    "url": "https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8",
+    "tvg_id": "Rai3.it@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+    "country": "IT",
+    "languages": [
+      "Italian"
+    ],
+    "website": "https://www.rai.it/rai3/"
+  },
+  {
+    "name": "rbb Fernsehen",
+    "url": "https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8",
+    "tvg_id": "rbbFernsehen.de@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "website": "https://www.rbb-online.de/fernsehen/"
+  },
+  {
+    "name": "Regio TV",
+    "url": "https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8",
+    "tvg_id": "RegioTV.sk@SD",
+    "logo": "https://i.imgur.com/WlF6tlZ.png",
+    "country": "SK",
+    "languages": [
+      "Hungarian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.regio-tv.sk"
+  },
+  {
+    "name": "SAT.1 Gold (576p)",
+    "url": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+    "tvg_id": "SAT1Gold.de@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "website": "https://www.sat1gold.de/"
+  },
+  {
+    "name": "Silk Way",
+    "url": "https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8",
+    "tvg_id": "SilkWay.kz@SD",
+    "logo": "https://i.imgur.com/SJNDksF.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://silkwaytv.kz/en"
+  },
+  {
+    "name": "sixx",
+    "url": "https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8",
+    "tvg_id": "sixx.de@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "website": "http://www.sixx.de/"
+  },
+  {
+    "name": "TRT World HD",
+    "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
+    "tvg_id": "TRTWorld.tr@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+    "country": "TR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.trtworld.com/"
+  },
+  {
+    "name": "TV Central",
+    "url": "https://dash4.antik.sk/live/test_central/playlist.m3u8",
+    "tvg_id": "TVCentral.sk@SD",
+    "logo": "https://i.imgur.com/LqGT8o9.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://cetv.sk/"
+  },
+  {
+    "name": "TV LocAll",
+    "url": "https://dash3.antik.sk/live/test_locall/playlist.m3u8",
+    "tvg_id": "TVLocAll.sk@SD",
+    "logo": "https://i.imgur.com/xN1CJol.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "https://www.tvlocall.eu/"
+  },
+  {
+    "name": "TV Mistral",
+    "url": "https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8",
+    "tvg_id": "TVMistral.sk@SD",
+    "logo": "https://i.imgur.com/IOJ6rcb.jpeg",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvmistral.sk/"
+  },
+  {
+    "name": "TV Nitricka",
+    "url": "https://dash4.antik.sk/live/test_nitricka/playlist.m3u8",
+    "tvg_id": "TVNitricka.sk@SD",
+    "logo": "https://i.imgur.com/iwWyG1A.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvnitricka.sk"
+  },
+  {
+    "name": "TV SLO 1 HD",
+    "url": "https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8",
+    "tvg_id": "TVSLO1.si@HD",
+    "logo": "https://i.imgur.com/E3YmlxF.png",
+    "country": "SI",
+    "languages": [
+      "Slovenian"
+    ],
+    "website": "https://www.rtvslo.si/tv"
+  },
+  {
+    "name": "TV SLO 2 HD",
+    "url": "https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8",
+    "tvg_id": "TVSLO2.si@HD",
+    "logo": "https://i.imgur.com/OPlzjjv.png",
+    "country": "SI",
+    "languages": [
+      "Slovenian"
+    ],
+    "website": "https://www.rtvslo.si/tv"
+  },
+  {
+    "name": "TV8",
+    "url": "https://dash3.antik.sk/live/test_osem/playlist.m3u8",
+    "tvg_id": "TV8.sk@SD",
+    "logo": "https://i.imgur.com/Z7URrp1.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://tv8.sk/"
+  },
+  {
+    "name": "TV9",
+    "url": "https://dash4.antik.sk/live/test_tv9/playlist.m3u8",
+    "tvg_id": "TV9.sk@SD",
+    "logo": "https://i.imgur.com/Sco4x8t.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://www.tv9.sk/"
+  },
+  {
+    "name": "TVP Info",
+    "url": "https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8",
+    "tvg_id": "TVPInfo.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/28/TVP_info_%282024%29.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "https://www.tvp.info/"
+  },
+  {
+    "name": "TVP Polonia",
+    "url": "https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8",
+    "tvg_id": "TVPPolonia.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVP",
+    "website": "https://polonia.tvp.pl/"
+  },
+  {
+    "name": "TVP World",
+    "url": "https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8",
+    "tvg_id": "TVPWorld.pl@SD",
+    "logo": "https://i.imgur.com/lB4MgRI.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "TVP",
+    "website": "https://tvpworld.com/"
+  },
+  {
+    "name": "WDR Fernsehen",
+    "url": "https://dash3.antik.sk/live/test_wdr_tizen/playlist.m3u8",
+    "tvg_id": "WDRFernsehen.de@Koln",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+    "country": "DE",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www1.wdr.de/unternehmen/der-wdr/standorte/studios/bonn/studio-bonn-102.html"
+  },
+  {
+    "name": "Zapadoslovenska TV",
+    "url": "https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8",
+    "tvg_id": "ZapadoslovenskaTV.sk@SD",
+    "logo": "https://i.imgur.com/D72Y1IB.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://zstv.sk/"
+  },
+  {
+    "name": "Настоящее время",
+    "url": "https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8",
+    "tvg_id": "CurrentTimeTV.cz@SD",
+    "logo": "https://i.imgur.com/hKo8ApU.png",
+    "country": "CZ",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.currenttime.tv/"
+  }
+]

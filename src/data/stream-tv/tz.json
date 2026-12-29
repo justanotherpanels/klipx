@@ -1,0 +1,47 @@
+[
+  {
+    "name": "IBN TV (480p)",
+    "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+    "tvg_id": "IBNTV.tz@SD",
+    "logo": "https://i.imgur.com/hkV51ij.png",
+    "country": "TZ",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.ibn-tv.co.tz/"
+  },
+  {
+    "name": "IBN TV Africa (720p)",
+    "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+    "tvg_id": "IBNTVAfrica.tz@SD",
+    "logo": "https://i.imgur.com/eKy2ocd.png",
+    "country": "TZ",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.ibn-tv.co.tz/"
+  },
+  {
+    "name": "Mahaasin TV",
+    "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
+    "tvg_id": "MahaasinTV.tz@SD",
+    "logo": "https://i.imgur.com/wdfdKvC.png",
+    "country": "TZ",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.mahaasintv.co.tz/"
+  }
+]

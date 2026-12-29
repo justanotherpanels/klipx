@@ -1,0 +1,241 @@
+[
+  {
+    "name": "BOKTV (720p) [Not 24/7]",
+    "url": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
+    "tvg_id": "BOKTV.za@SD",
+    "logo": "https://i.imgur.com/mcNjuuO.png",
+    "country": "ZA",
+    "languages": [
+      "English",
+      "Afrikaans"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.bokradio.co.za/"
+  },
+  {
+    "name": "Faith Africa (1080p)",
+    "url": "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8",
+    "tvg_id": "FaithAfrica.za@SD",
+    "logo": "https://i.imgur.com/yAZE7aU.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://africa.myfaith.tv/"
+  },
+  {
+    "name": "Homebase TV (480p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8",
+    "tvg_id": "HomebaseTV.za@SD",
+    "logo": "https://i.imgur.com/MaLNfJG.png",
+    "country": "ZA",
+    "languages": [
+      "English",
+      "Afrikaans"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.homebasetv.org/"
+  },
+  {
+    "name": "Hope Channel Africa (1080p)",
+    "url": "https://jstre.am/live/jsl:i1onRBELcGV.m3u8",
+    "tvg_id": "HopeChannelAfrica.za@SD",
+    "logo": "https://i.imgur.com/SFacyYO.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.hopeafrica.tv/"
+  },
+  {
+    "name": "JustGospel TV (720p)",
+    "url": "https://tv.justgospelrtv.co.za/hls/stream.m3u8",
+    "tvg_id": "JustGospelTV.za@SD",
+    "logo": "https://tv.justgospelrtv.co.za/logo",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://justgospelrtv.co.za"
+  },
+  {
+    "name": "LN24SA (1080p)",
+    "url": "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8",
+    "tvg_id": "LN24SA.za@SD",
+    "logo": "https://i.imgur.com/Hg5YTwu.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ln24sa.com/"
+  },
+  {
+    "name": "LoveworldSAT",
+    "url": "https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/chunklist.m3u8",
+    "tvg_id": "LoveworldSAT.ng@SD",
+    "logo": "https://i.imgur.com/Fg65XCS.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.loveworldsat.org/"
+  },
+  {
+    "name": "LoveworldSAT (1080p)",
+    "url": "https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8",
+    "tvg_id": "LoveworldSAT.ng@SD",
+    "logo": "https://i.imgur.com/Fg65XCS.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.loveworldsat.org/"
+  },
+  {
+    "name": "NuView TV (360p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8",
+    "tvg_id": "NuViewTV.za@SD",
+    "logo": "https://i.imgur.com/dYRJ7F0.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://nuviewtv.co.za/"
+  },
+  {
+    "name": "ROV TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u8",
+    "tvg_id": "ROVTV.za@SD",
+    "logo": "https://i.imgur.com/sbeuEYY.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.rockofvictoryministries.org/"
+  },
+  {
+    "name": "SABC Lehae (1080p) [Geo-blocked]",
+    "url": "https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8",
+    "tvg_id": "SABCLehae.za@SD",
+    "logo": "https://i.imgur.com/YhdnZHH.png",
+    "country": "ZA",
+    "languages": [
+      "English",
+      "Zulu",
+      "Swati",
+      "South Ndebele",
+      "Xhosa",
+      "Tsonga",
+      "Venda",
+      "South African Sign Language"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://sabc-plus.com/"
+  },
+  {
+    "name": "SABC News (720p) [Geo-blocked]",
+    "url": "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8",
+    "tvg_id": "SABCNews.za@SD",
+    "logo": "https://i.imgur.com/liLta8j.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.sabc.co.za/"
+  },
+  {
+    "name": "W-Sport",
+    "url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+    "tvg_id": "WSport.za@SD",
+    "logo": "https://i.imgur.com/K4GDwMp.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.w-sport.com/"
+  },
+  {
+    "name": "WildEarth (1080p)",
+    "url": "https://wildearth-xumo.amagi.tv/master.m3u8",
+    "tvg_id": "WildEarth.za@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Wild_Earth.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor",
+      "Relax",
+      "Documentary",
+      "Education"
+    ],
+    "website": "https://wildearth.tv/"
+  },
+  {
+    "name": "WildEarth (1080p)",
+    "url": "https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8",
+    "tvg_id": "WildEarth.za@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Wild_Earth.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor",
+      "Relax",
+      "Documentary",
+      "Education"
+    ],
+    "website": "https://wildearth.tv/"
+  },
+  {
+    "name": "WildEarth (1080p)",
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
+    "tvg_id": "WildEarth.za@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Wild_Earth.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor",
+      "Relax",
+      "Documentary",
+      "Education"
+    ],
+    "website": "https://wildearth.tv/"
+  }
+]

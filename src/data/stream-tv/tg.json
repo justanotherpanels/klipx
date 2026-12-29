@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Chandel TV (720p)",
+    "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+    "tvg_id": "ChandelTV.tg@SD",
+    "logo": "https://i.imgur.com/jQO7dVE.png",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://chandeltv.tg/"
+  },
+  {
+    "name": "NW Economie (576p)",
+    "url": "https://hls.newworldtv.com/nw-economie/video/live.m3u8",
+    "tvg_id": "NWEconomie.tg@SD",
+    "logo": "https://i.imgur.com/OmlFQa8.png",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.newworldtv.com/"
+  },
+  {
+    "name": "NW Info 2 EN (576p)",
+    "url": "https://hls.newworldtv.com/nw-info-2/video/live.m3u8",
+    "tvg_id": "NWInfo2.tg@SD",
+    "logo": "https://i.imgur.com/0W4GqFD.png",
+    "country": "TG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newworldtv.com/"
+  },
+  {
+    "name": "NW Info FR (576p)",
+    "url": "https://hls.newworldtv.com/nw-info/video/live.m3u8",
+    "tvg_id": "NWInfo.tg@SD",
+    "logo": "https://i.imgur.com/UDEY91v.png",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newworldtv.com/"
+  },
+  {
+    "name": "NW Magazine (576p)",
+    "url": "https://hls.newworldtv.com/nw-magazine/video/live.m3u8",
+    "tvg_id": "NWMagazine.tg@SD",
+    "logo": "https://i.imgur.com/RZNJZYN.png",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.newworldtv.com/"
+  },
+  {
+    "name": "RT JVA (720p) [Not 24/7]",
+    "url": "https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8",
+    "tvg_id": "RTJVA.tg@SD",
+    "logo": "https://i.imgur.com/Ja3HVLB.jpg",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://rtjva.com/"
+  },
+  {
+    "name": "Television Espoir 47 (720p)",
+    "url": "https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8",
+    "tvg_id": "TelevisionEspoir47.tg@SD",
+    "logo": "https://i.imgur.com/utBh0xL.png",
+    "country": "TG",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://espoir47togo.tg/"
+  }
+]

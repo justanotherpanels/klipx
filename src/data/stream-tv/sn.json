@@ -1,0 +1,100 @@
+[
+  {
+    "name": "A2i Music (720p) [Not 24/7]",
+    "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+    "tvg_id": "A2iMusic.sn@SD",
+    "logo": "https://i.imgur.com/Fykhzxh.jpg",
+    "country": "SN",
+    "languages": [
+      "Wolof",
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.a2itv.net/"
+  },
+  {
+    "name": "A2i Religion (720p) [Not 24/7]",
+    "url": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
+    "tvg_id": "A2iReligion.sn@SD",
+    "logo": "https://i.imgur.com/54WrwyN.jpg",
+    "country": "SN",
+    "languages": [
+      "Wolof",
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.a2itv.net/"
+  },
+  {
+    "name": "Ahlou Sunnah TV",
+    "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
+    "tvg_id": "AhlouSunnahTV.sn@SD",
+    "logo": "https://sunnahmediagroupe.com/logo.webp",
+    "country": "SN",
+    "languages": [
+      "French",
+      "Wolof",
+      "Standard Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://sunnahmediagroupe.com"
+  },
+  {
+    "name": "Diaspora 24 [Geo-blocked]",
+    "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+    "tvg_id": "Diaspora24.sn@SD",
+    "logo": "https://i.imgur.com/4devfx1.png",
+    "country": "SN",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "GMS TV (1080p)",
+    "url": "https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8",
+    "tvg_id": "GMSTV.sn@SD",
+    "logo": "https://i.imgur.com/Ue02CIH.png",
+    "country": "SN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gms.sn/"
+  },
+  {
+    "name": "Louga TV (480p)",
+    "url": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
+    "tvg_id": "LougaTV.sn@SD",
+    "logo": "https://i.ibb.co/xXZ5kFy/unnamed.jpg",
+    "country": "SN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lougatv.net/"
+  },
+  {
+    "name": "Seneweb TV [Geo-blocked]",
+    "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+    "tvg_id": "SenewebTV.sn@SD",
+    "logo": "https://i.imgur.com/i9P2qjs.png",
+    "country": "SN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.seneweb.com/"
+  }
+]

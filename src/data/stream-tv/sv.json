@@ -1,0 +1,327 @@
+[
+  {
+    "name": "Agape TV (720p)",
+    "url": "https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8",
+    "tvg_id": "AgapeTV.sv@SD",
+    "logo": "https://i.imgur.com/DsGmrnc.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.agapetv8.com/"
+  },
+  {
+    "name": "Agape TV (720p) [Not 24/7]",
+    "url": "https://5fc584f3f19c9.streamlock.net/agape/videoagape/chunklist_w153454298.m3u8",
+    "tvg_id": "AgapeTV.sv@SD",
+    "logo": "https://i.imgur.com/DsGmrnc.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.agapetv8.com/"
+  },
+  {
+    "name": "Canal 10 (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1xa/index.m3u8",
+    "tvg_id": "Canal10.sv@SD",
+    "logo": "https://i.imgur.com/y2ppMnY.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://noticiero.sv/"
+  },
+  {
+    "name": "Canal 11 TuTV (349p)",
+    "url": "https://stream.giostreaming.app/canal11/canal11.m3u8",
+    "tvg_id": "Canal11TuTV.sv@SD",
+    "logo": "https://i.imgur.com/itqQEux.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canal11.com.sv/"
+  },
+  {
+    "name": "Canal 2 (576p)",
+    "url": "http://186.33.57.100:8000/play/a1xe/index.m3u8",
+    "tvg_id": "Canal2.sv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Canal_2_TCS.png/960px-Canal_2_TCS.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tcsgo.com/"
+  },
+  {
+    "name": "Canal 3 Impresionante (480p)",
+    "url": "https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8",
+    "tvg_id": "Canal3Impresionante.sv@SD",
+    "logo": "https://i.imgur.com/mdfiWG9.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal3impresionante.com/"
+  },
+  {
+    "name": "Canal 6 (576p)",
+    "url": "http://186.33.57.100:8000/play/a1x9/index.m3u8",
+    "tvg_id": "Canal6.sv@SD",
+    "logo": "https://i.imgur.com/M4muPLK.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tcsgo.com/"
+  },
+  {
+    "name": "El Camino TV (480p)",
+    "url": "https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8",
+    "tvg_id": "ElCaminoTV.sv@SD",
+    "logo": "https://i.imgur.com/ZSktjGB.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.iglesiadelcamino.org/tv/"
+  },
+  {
+    "name": "JFV TV (720p)",
+    "url": "https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8",
+    "tvg_id": "JFVTV.sv@SD",
+    "logo": "https://i.imgur.com/SrmI6nU.jpeg",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.radiojesucristofuentedevida.com/"
+  },
+  {
+    "name": "Josué TV (1080p)",
+    "url": "https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8",
+    "tvg_id": "JosueTV.sv@SD",
+    "logo": "https://i.imgur.com/LNWGe1D.jpg",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://iglesiajosue.org/es/"
+  },
+  {
+    "name": "Megavision Canal 19 (720p)",
+    "url": "http://45.167.1.138:8000/play/a02b",
+    "tvg_id": "MegavisionCanal19.sv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://megavision.com.sv/"
+  },
+  {
+    "name": "Megavisión Canal 19 (720p)",
+    "url": "https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8",
+    "tvg_id": "MegavisionCanal19.sv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://megavision.com.sv/"
+  },
+  {
+    "name": "Megavisión Canal 21 (720p)",
+    "url": "https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8",
+    "tvg_id": "MegavisionCanal21.sv@SD",
+    "logo": "https://i.imgur.com/HbdYU9k.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://megavision.com.sv/"
+  },
+  {
+    "name": "Quantum (1080p)",
+    "url": "https://cdn.kift.live/live/quantumtvla/index.m3u8",
+    "tvg_id": "Quantum.sv@HD",
+    "logo": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment",
+      "Animation",
+      "General",
+      "Series"
+    ],
+    "network": "Multistar Internacional",
+    "website": "https://tlmas.kift.live/quantum"
+  },
+  {
+    "name": "RTV Canal 57 (720p)",
+    "url": "https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8",
+    "tvg_id": "RTVCanal57.sv@SD",
+    "logo": "https://i.imgur.com/tnOGWqL.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtvcanal57.com/"
+  },
+  {
+    "name": "SolTV (720p)",
+    "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8",
+    "tvg_id": "SolTV.sv@SD",
+    "logo": "https://i.imgur.com/jaBxxpt.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiomorazan.net/"
+  },
+  {
+    "name": "TL+ (1080p)",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+    "tvg_id": "TLPlus.sv@HD",
+    "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Series",
+      "Entertainment"
+    ],
+    "network": "Multistar Internacional",
+    "website": "https://tlmas.kift.live/"
+  },
+  {
+    "name": "TL+ Santa Ana (1080p) [Not 24/7]",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
+    "tvg_id": "TLPlusSantaAna.sv@HD",
+    "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Entertainment",
+      "Family",
+      "Series",
+      "General"
+    ],
+    "network": "Multistar Internacional",
+    "website": "https://santaanatlmashd.blogspot.com/"
+  },
+  {
+    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+    "tvg_id": "TLPlusSantaAna.sv@HD",
+    "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation",
+      "Entertainment",
+      "Family",
+      "Series",
+      "General"
+    ],
+    "network": "Multistar Internacional",
+    "website": "https://santaanatlmashd.blogspot.com/"
+  },
+  {
+    "name": "TV CRET (1080p)",
+    "url": "https://radiocret.net:8082/hls/tvcret.m3u8",
+    "tvg_id": "TVCRET.sv@SD",
+    "logo": "https://i.imgur.com/ChonoKb.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://radiocret.net/"
+  },
+  {
+    "name": "TV Getsemaní (720p)",
+    "url": "https://serversv.com:8080/hls/tvgetsemani.m3u8",
+    "tvg_id": "TVGetsemani.sv@SD",
+    "logo": "https://i.imgur.com/C9SJCcE.jpg",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.radiogetsemani.net/"
+  },
+  {
+    "name": "TV León de Judá (720p)",
+    "url": "https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8",
+    "tvg_id": "TVLeondeJuda.sv@SD",
+    "logo": "https://i.imgur.com/ZUCppwi.png",
+    "country": "SV",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvleondejuda.com/"
+  }
+]

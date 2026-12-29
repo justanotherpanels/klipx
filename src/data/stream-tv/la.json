@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Brian TV (720p) [Not 24/7]",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8",
+    "tvg_id": "BrianTV.la@SD",
+    "logo": "https://i.imgur.com/zG1WNgU.jpg",
+    "country": "LA",
+    "languages": [
+      "Vietnamese"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Hmong Star TV (720p) [Not 24/7]",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
+    "tvg_id": "HmongStarTV.us@SD",
+    "logo": "https://i.imgur.com/dRsacao.png",
+    "country": "US",
+    "languages": [
+      "Hmong",
+      "Vietnamese"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.hmongstartv.com/"
+  },
+  {
+    "name": "ISTV (480p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8",
+    "tvg_id": "ISTV.la@SD",
+    "logo": "https://i.imgur.com/TGAKFcV.jpg",
+    "country": "LA",
+    "languages": [
+      "Vietnamese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Look Thoong TV (720p) [Not 24/7]",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8",
+    "tvg_id": "LookThoongTV.la@SD",
+    "logo": "https://i.imgur.com/eT7iE34.png",
+    "country": "LA",
+    "languages": [
+      "Lao"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "LS TV (480p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8",
+    "tvg_id": "LSTV.la@SD",
+    "logo": "https://i.imgur.com/fs3dQ6J.png",
+    "country": "LA",
+    "languages": [
+      "Lao"
+    ],
+    "categories": [
+      "Shop"
+    ]
+  },
+  {
+    "name": "NAT TV (1080p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
+    "tvg_id": "NATTV.us@SD",
+    "logo": "https://i.imgur.com/a7tNaD5.png",
+    "country": "US",
+    "languages": [
+      "Thai"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nattv.com/"
+  },
+  {
+    "name": "Oh Muang Lao TV (720p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8",
+    "tvg_id": "OhMuangLaoTV.la@SD",
+    "logo": "https://i.imgur.com/SdB3Vyr.jpg",
+    "country": "LA",
+    "languages": [
+      "Vietnamese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Vati Lao TV (720p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8",
+    "tvg_id": "VatiLao.la@SD",
+    "logo": "https://i.imgur.com/NwxXABV.png",
+    "country": "LA",
+    "languages": [
+      "Lao"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  }
+]

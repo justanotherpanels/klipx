@@ -1,0 +1,1625 @@
+[
+  {
+    "name": "ABC WWAY 3 (720p)",
+    "url": "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8",
+    "tvg_id": "ABC.us@WWAY",
+    "logo": "https://i.imgur.com/SkHxsJG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "Access Humboldt (1080p)",
+    "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8",
+    "tvg_id": "AccessHumboldt.us@SD",
+    "logo": "https://i.imgur.com/tJl43uM.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.accesshumboldt.net/watch"
+  },
+  {
+    "name": "AssyriaSat (720p) [Not 24/7]",
+    "url": "http://66.242.170.53/hls/live/temp/index.m3u8",
+    "tvg_id": "KBSV231.us@SD",
+    "logo": "https://i.imgur.com/6lklsyN.png",
+    "country": "US",
+    "languages": [
+      "Assyrian Neo-Aramaic",
+      "English"
+    ],
+    "categories": [
+      "General",
+      "Religious"
+    ],
+    "network": "Ethnic",
+    "website": "http://www.betnahrain.org/"
+  },
+  {
+    "name": "Atlanta Channel (720p)",
+    "url": "http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/playlist.m3u8",
+    "tvg_id": "AtlantaChannel.us@SD",
+    "logo": "https://i.imgur.com/MOGQAns.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://wthc.atlantachannel.tv/"
+  },
+  {
+    "name": "Atlanta's 57 WATC 57.1 (720p)",
+    "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
+    "tvg_id": "WATCDT571.us@HD",
+    "logo": "https://i.imgur.com/FhIRe7O.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "network": "Religious",
+    "website": "http://www.watc.tv/"
+  },
+  {
+    "name": "Atlanta's 57 WATC TOO 57.2 (720p)",
+    "url": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8",
+    "tvg_id": "WATCDT572.us@HD",
+    "logo": "https://i.imgur.com/RAfuLul.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "network": "Religious",
+    "website": "https://watc.tv/watc-57-2-stream/"
+  },
+  {
+    "name": "AuroraTV (Aurora CO) (720p)",
+    "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
+    "tvg_id": "AuroraTV.us@SD",
+    "logo": "https://i.imgur.com/g8Q1ASR.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.auroratv.org/"
+  },
+  {
+    "name": "Buena Park Television (360p)",
+    "url": "https://buenapark.cablecast.tv/live/stream-1/live.m3u8",
+    "tvg_id": "BPTV.us@SD",
+    "logo": "https://i.imgur.com/ObNBL7L.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.buenapark.com/city_departments/city_manager/cable_television/bptv_channel_3_99.php"
+  },
+  {
+    "name": "BUTV10 (Boston University) (1080p) [Not 24/7]",
+    "url": "https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8",
+    "tvg_id": "BUTV10.us@SD",
+    "logo": "https://i.imgur.com/Iv1Fe67.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://www.butv10.com/"
+  },
+  {
+    "name": "Carlsbad City TV Channel (Carlsbad CA) (720p)",
+    "url": "https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8",
+    "tvg_id": "CityTVCarlsbad.us@SD",
+    "logo": "https://i.imgur.com/G6h8efT.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.carlsbadca.gov/residents/communication/city-tv-channel"
+  },
+  {
+    "name": "CBS 9 Oklahoma City OK (KWTV-DT1) (720p) [Not 24/7]",
+    "url": "https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8",
+    "tvg_id": "CBS.us@KWTVDT",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/KWTV_9_logo_2010.svg/960px-KWTV_9_logo_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CBS Entertainment",
+    "website": "https://www.cbs.com/"
+  },
+  {
+    "name": "Champaign Government Television (CGTV) (Champaign IL) (720p)",
+    "url": "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8",
+    "tvg_id": "CGTV.us@SD",
+    "logo": "https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://champaignil.gov/city-managers-office/communications-division/cgtvvideos/"
+  },
+  {
+    "name": "Chino Hills City TV Channel 3/41 (360p)",
+    "url": "https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8",
+    "tvg_id": "CityTVChannel341.us@SD",
+    "logo": "https://i.imgur.com/L0vaDea.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.chinohills.org/62/Video-Streaming-Meetings"
+  },
+  {
+    "name": "City TV Capital City Connection (1080p) [Not 24/7]",
+    "url": "https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8",
+    "tvg_id": "CapitalCityConnectionMontgomery.us@SD",
+    "logo": "https://image.roku.com/developer_channels/prod/a2cb55884ff88035ebbbb32ef9c60a228314d0a2ac4c86722aff5ea1cb9abcd8.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.montgomeryal.gov/government/stay-informed/city-tv"
+  },
+  {
+    "name": "Concord TV (Concord CA) (720p)",
+    "url": "https://concordca.cablecast.tv/live/stream-2/live.m3u8",
+    "tvg_id": "ConcordTV.us@SD",
+    "logo": "https://i.imgur.com/1vh2a3H.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cityofconcord.org/623/Videos-TV"
+  },
+  {
+    "name": "CreaTV Bay Voice TV Channel 27 (San Jose CA) (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8",
+    "tvg_id": "CreaTVChannel27.us@SD",
+    "logo": "https://i.imgur.com/IYuv0RF.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.creatvsj.org/bay-voice-tv-channel-27"
+  },
+  {
+    "name": "CreaTV Classrooms Channel 28 (San Jose CA) (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8",
+    "tvg_id": "CreaTVChannel28.us@SD",
+    "logo": "https://i.imgur.com/rvQdzL1.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.creatvsj.org/classrooms-channel-28"
+  },
+  {
+    "name": "CreaTV Community Channel 15 (San Jose CA) (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8",
+    "tvg_id": "CreaTVChannel15.us@SD",
+    "logo": "https://i.imgur.com/Lwzio0H.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.creatvsj.org/community-channel-15"
+  },
+  {
+    "name": "CreaTV The Outlet Channel 30 (San Jose CA) (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8",
+    "tvg_id": "CreaTVChannel30.us@SD",
+    "logo": "https://i.imgur.com/O5GXlmE.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.creatvsj.org/outlet-channel-30"
+  },
+  {
+    "name": "Cruz TV (1080p)",
+    "url": "https://reflect-communitytv.cablecast.tv/live-4/live/stream-2/live.m3u8",
+    "tvg_id": "CruzTV.us@SD",
+    "logo": "https://i.imgur.com/qOO2SaH.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://communitytv.org/"
+  },
+  {
+    "name": "Cypress Public Access Channel 36 (Cypress CA) (360p)",
+    "url": "https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8",
+    "tvg_id": "CypressChannel36.us@SD",
+    "logo": "https://i.imgur.com/vOvoHBC.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.cypressca.org/government/watch-cypress-channel-36"
+  },
+  {
+    "name": "DC Council Channel (1080p)",
+    "url": "https://video.oct.dc.gov/out/u/15_12.m3u8",
+    "tvg_id": "DCC.us@SD",
+    "logo": "https://i.imgur.com/YBWbiWZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://video.oct.dc.gov/DCC/jw.html"
+  },
+  {
+    "name": "DC.gov Council Hearing Room 120 (Washington DC) (1080p)",
+    "url": "https://video.oct.dc.gov/out/u/97_12.m3u8",
+    "tvg_id": "DCCouncilHearingRoom120.us@SD",
+    "logo": "https://i.imgur.com/8fljC7g.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://video.oct.dc.gov/120/jw.html"
+  },
+  {
+    "name": "DC.gov DCC (Washington DC) (1080p)",
+    "url": "https://video.oct.dc.gov/out/u/DCC.m3u8",
+    "tvg_id": "DCC.us@SD",
+    "logo": "https://i.imgur.com/YBWbiWZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://video.oct.dc.gov/DCC/jw.html"
+  },
+  {
+    "name": "DC.gov DKN (Washington DC) (1080p)",
+    "url": "https://video.oct.dc.gov/out/u/DKN.m3u8",
+    "tvg_id": "DKN.us@SD",
+    "logo": "https://i.imgur.com/DIau0GB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://video.oct.dc.gov/DKN/jw.html"
+  },
+  {
+    "name": "District of Columbia Network (DCN) (1080p)",
+    "url": "https://video.oct.dc.gov/out/u/DCN.m3u8",
+    "tvg_id": "DistrictofColumbiaNetwork.us@SD",
+    "logo": "https://i.imgur.com/GGZ8BQ8.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://entertainment.dc.gov/page/district-columbia-network-dcn"
+  },
+  {
+    "name": "Fairfield Government Access Channel 26 (Fairfield CA) (720p) [Geo-blocked]",
+    "url": "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8",
+    "tvg_id": "CityofFairfieldChannel26.us@SD",
+    "logo": "https://i.imgur.com/fiqaiUe.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://204.17.179.200/CablecastPublicSite/?channel=1"
+  },
+  {
+    "name": "FC Public Media (Fort Collins CO) (1080p)",
+    "url": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8",
+    "tvg_id": "FCPublicMedia.us@SD",
+    "logo": "https://i.imgur.com/naLbZuo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.fcpublicmedia.org/"
+  },
+  {
+    "name": "FNX [Geo-blocked]",
+    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8",
+    "tvg_id": "FNX.us@KVCRDT",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/FNX_Web_Logo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://fnx.org/"
+  },
+  {
+    "name": "Fort Pierce Live Stream (Fort Pierce FL) (720p)",
+    "url": "https://edge-f.swagit.com/live/fortpiercefl/live-1-a/playlist.m3u8",
+    "tvg_id": "CityofFortPierce.us@SD",
+    "logo": "https://i.imgur.com/2ChoSsi.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.cityoffortpierce.com/356/Streaming-Video"
+  },
+  {
+    "name": "FOX 23 Cape Girardeau MO (KBSI-DT1) (720p) [Not 24/7]",
+    "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
+    "tvg_id": "Fox.us@KBSI",
+    "logo": "https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.fox.com/"
+  },
+  {
+    "name": "Fox 25 Boston (WFXT-TV) (1080p) [Geo-blocked]",
+    "url": "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8",
+    "tvg_id": "Fox.us@WFXT",
+    "logo": "https://i.imgur.com/2ZjwRof.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.fox.com/"
+  },
+  {
+    "name": "Fresno CMAC 1 Public Channel (720p)",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8",
+    "tvg_id": "CMAC1.us@SD",
+    "logo": "https://i.imgur.com/PYhdQy9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cmac.tv/public/"
+  },
+  {
+    "name": "Fresno CMAC 2 Education Channel (720p)",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+    "tvg_id": "CMAC2.us@SD",
+    "logo": "https://i.imgur.com/O0sYOED.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://cmac.tv/edu/"
+  },
+  {
+    "name": "Fresno CMAC 3 Government Channel (720p)",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8",
+    "tvg_id": "CMAC3.us@SD",
+    "logo": "https://i.imgur.com/ToZzguz.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://cmac.tv/gov/"
+  },
+  {
+    "name": "Geb Tv (KBPX LD5) (1080p)",
+    "url": "https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8",
+    "tvg_id": "GEBNetwork.us@KBPXLD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/GEB_logo_blue.png/960px-GEB_logo_blue.png",
+    "country": "US",
+    "languages": [
+      "Vietnamese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://geb.tv/"
+  },
+  {
+    "name": "Gilroy CMAP TV Channel 17 (720p)",
+    "url": "https://livestream.telvue.com/cmap1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "CMAPChannel17.us@SD",
+    "logo": "https://i.imgur.com/wlYUEYc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://cmaptv.com/"
+  },
+  {
+    "name": "Gilroy CMAP TV Channel 18 (720p)",
+    "url": "https://livestream.telvue.com/cmap3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "CMAPChannel18.us@SD",
+    "logo": "https://i.imgur.com/wlYUEYc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cmaptv.com/"
+  },
+  {
+    "name": "Gilroy CMAP TV Channel 19 (720p)",
+    "url": "https://livestream.telvue.com/cmap4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "CMAPChannel19.us@SD",
+    "logo": "https://i.imgur.com/wlYUEYc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://cmaptv.com/"
+  },
+  {
+    "name": "Gilroy CMAP TV Channel 20 (720p)",
+    "url": "https://livestream.telvue.com/cmap5/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "CMAPChannel20.us@SD",
+    "logo": "https://i.imgur.com/wlYUEYc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cmaptv.com/"
+  },
+  {
+    "name": "Glendale 11 AZ (360p)",
+    "url": "https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8",
+    "tvg_id": "Glendale11AZ.us@SD",
+    "logo": "https://i.imgur.com/jehiyV7.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.glendaleaz.com/your_government/connect/glendale_11"
+  },
+  {
+    "name": "God's Learning Channel (480p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8",
+    "tvg_id": "GodsLearningChannel.us@KPCBDT",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f3/God%27s_Learning_Channel_logo_2022.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.glc.us.com/"
+  },
+  {
+    "name": "Greensboro TV (Greensboro NC) (720p)",
+    "url": "https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8",
+    "tvg_id": "GreensboroTV.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.greensboro-nc.gov/departments/communications-marketing/greensboro-television-network-gtn"
+  },
+  {
+    "name": "Haddam Killingworth High School TV (HKTV) (1080p) [Geo-blocked]",
+    "url": "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8",
+    "tvg_id": "HKTV.us@SD",
+    "logo": "https://i.imgur.com/AYzdlMz.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://reflect-hktv.cablecast.tv/CablecastPublicSite/watch/1?channel=1"
+  },
+  {
+    "name": "HTV 1 Houston Television (720p)",
+    "url": "https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8",
+    "tvg_id": "HTV1HoustonTelevision.us@SD",
+    "logo": "https://i.imgur.com/zvj1boM.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.houstontx.gov/htv/"
+  },
+  {
+    "name": "HTV 2 Houston Television (720p)",
+    "url": "https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8",
+    "tvg_id": "HTV2HoustonTelevision.us@SD",
+    "logo": "https://i.imgur.com/zvj1boM.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.houstontx.gov/htv/"
+  },
+  {
+    "name": "Jacksonville Freedom Fountain Camera Live",
+    "url": "https://reflect-jacksonville.cablecast.tv/live-7/live/live.m3u8"
+  },
+  {
+    "name": "Jacksonville Onslow Government Television (G10TV) (Jacksonville NC) (1080p)",
+    "url": "https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8",
+    "tvg_id": "G10TV.us@SD",
+    "logo": "https://i.imgur.com/5VPgAxB.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://jacksonvillenc.gov/128/G10TV"
+  },
+  {
+    "name": "KBRI Brighton Channel 8 (Brighton CO) (720p)",
+    "url": "https://brightonco.cablecast.tv/live-4/live/live.m3u8",
+    "tvg_id": "KBRI8.us@SD",
+    "logo": "https://i.imgur.com/r8lLsyh.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.brightonco.gov/253/KBRI-Channel-8"
+  },
+  {
+    "name": "KCAT Public Media TV (1080p)",
+    "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
+    "tvg_id": "KCAT.us@SD",
+    "logo": "https://i.imgur.com/ZAypRkk.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.kcat.org/"
+  },
+  {
+    "name": "KidsFlix (1080p) [Not 24/7]",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
+    "tvg_id": "KidsFlix.us@SD",
+    "logo": "https://i.imgur.com/4Pn0ADQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids",
+      "Movies"
+    ],
+    "website": "https://www.kidsflix.com/"
+  },
+  {
+    "name": "KITV 4 Island News (720p)",
+    "url": "https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8",
+    "tvg_id": "ABC.us@KITV",
+    "logo": "https://i.imgur.com/pj0O5nu.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "KQSL Channel 8 (720p)",
+    "url": "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8",
+    "tvg_id": "TLN.ca@KQSL",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tln.ca/"
+  },
+  {
+    "name": "KSCE Vida Cristiana (360p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8",
+    "tvg_id": "RedADvenirTV.bo@KSCE",
+    "logo": "https://i.imgur.com/970zAEn.png",
+    "country": "BO",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://redadvenir.org/"
+  },
+  {
+    "name": "KTOO 360TV 3 (FNX) (1080p)",
+    "url": "https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8",
+    "tvg_id": "KTOO360TV.us@KTOOTV",
+    "logo": "https://i.imgur.com/ppn5oJy.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.ktoo.org/360TV/"
+  },
+  {
+    "name": "KVVB-TV 33 Victor Valley (1080p) [Not 24/7]",
+    "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+    "tvg_id": "YoutooAmerica.us@KVVBLD",
+    "logo": "https://i.imgur.com/IXC8PXf.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Leominster TV Educational (720p)",
+    "url": "https://livestream.telvue.com/leominster2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "LeominsterTVEducational.us@SD",
+    "logo": "https://i.imgur.com/Cy94oLl.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.leominster.tv/"
+  },
+  {
+    "name": "Leominster TV Government (720p)",
+    "url": "https://livestream.telvue.com/leominster3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "LeominsterTVGovernment.us@SD",
+    "logo": "https://i.imgur.com/aHkRDQw.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.leominster.tv/"
+  },
+  {
+    "name": "Leominster TV Public (720p) [Not 24/7]",
+    "url": "https://livestream.telvue.com/leominster1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "LeominsterTVPublic.us@SD",
+    "logo": "https://i.imgur.com/lTzoshf.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.leominster.tv/"
+  },
+  {
+    "name": "Life! Christian Broadcasting Network (360p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/playlist.m3u8",
+    "tvg_id": "KSCE381.us@HD",
+    "logo": "https://i.imgur.com/FioxUa3.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Religious",
+    "website": "https://lifechristian.tv/"
+  },
+  {
+    "name": "LIFE! End Times TV (360p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8",
+    "tvg_id": "KSCE383.us@HD",
+    "logo": "https://i.imgur.com/P0vZXU0.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Religious",
+    "website": "https://lifeendtimes.tv/"
+  },
+  {
+    "name": "Lompoc TAP TV Channel 23 (720p)",
+    "url": "https://livestream.telvue.com/lompoccmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "TAPTVChannel23.us@SD",
+    "logo": "https://i.imgur.com/5mhYHtD.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.cityoflompoc.com/government/departments/utilities/media-center/tap-tv"
+  },
+  {
+    "name": "Lompoc TAP TV Channel 24 (720p)",
+    "url": "https://livestream.telvue.com/lompoccmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "TAPTVChannel24.us@SD",
+    "logo": "https://i.imgur.com/5mhYHtD.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cityoflompoc.com/government/departments/utilities/media-center/tap-tv"
+  },
+  {
+    "name": "Lompoc TAP TV Channel 25 (720p)",
+    "url": "https://livestream.telvue.com/lompoccmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "TAPTVChannel25.us@SD",
+    "logo": "https://i.imgur.com/5mhYHtD.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cityoflompoc.com/government/departments/utilities/media-center/tap-tv"
+  },
+  {
+    "name": "Los Angeles Local Television Channel 36 (1080p)",
+    "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
+    "tvg_id": "LA36.us@SD",
+    "logo": "https://i.imgur.com/JxTzUEq.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://la36.org/"
+  },
+  {
+    "name": "Loveland TV (Loveland CO) (1080p)",
+    "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
+    "tvg_id": "CityofLovelandTV.us@SD",
+    "logo": "https://i.imgur.com/K9eCdXD.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://reflect-cityofloveland-co.cablecast.tv/CablecastPublicSite/watch/1?channel=1"
+  },
+  {
+    "name": "Miami Beach Tv (MBTV) (Miami Beach FL) (720p)",
+    "url": "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8",
+    "tvg_id": "MBTV.us@SD",
+    "logo": "https://i.imgur.com/LyqFr9E.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.miamibeachfl.gov/government/mbtv/"
+  },
+  {
+    "name": "Midpen Media Center Arts Issues and Lifestyles Channel 30 (720p)",
+    "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8",
+    "tvg_id": "MidpenMediaCenterChannel30.us@SD",
+    "logo": "https://i.imgur.com/RPJiolQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://midpenmedia.org/local-tv/"
+  },
+  {
+    "name": "Midpen Media Center Diversity and Culture Channel 75 (720p)",
+    "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8",
+    "tvg_id": "MidpenMediaCenterChannel75.us@SD",
+    "logo": "https://i.imgur.com/RPJiolQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://midpenmedia.org/local-tv/"
+  },
+  {
+    "name": "Midpen Media Center Government etc Channel 26 (720p)",
+    "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8",
+    "tvg_id": "MidpenMediaCenterChannel26.us@SD",
+    "logo": "https://i.imgur.com/aX1GkCD.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://midpenmedia.org/local-tv/"
+  },
+  {
+    "name": "Midpen Media Center Government etc Channel 29 (720p)",
+    "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8",
+    "tvg_id": "MidpenMediaCenterChannel29.us@SD",
+    "logo": "https://i.imgur.com/RPJiolQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://midpenmedia.org/local-tv/"
+  },
+  {
+    "name": "Midpen Media Center Youth Education and Sports Channel 28 (720p)",
+    "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8",
+    "tvg_id": "MidpenMediaCenterChannel28.us@SD",
+    "logo": "https://i.imgur.com/RPJiolQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://midpenmedia.org/local-tv/"
+  },
+  {
+    "name": "Mobile County Public Schools TV Network (MCPSS) (720p)",
+    "url": "https://5b200f5268ceb.streamlock.net/MCPSS/MCPSS247.smil/playlist.m3u8",
+    "tvg_id": "MCPSSTV.us@SD",
+    "logo": "https://i.imgur.com/qo5sk1g.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.mcpss.com/mcpsstv"
+  },
+  {
+    "name": "Monroe County Television MCTV (Monroe County FL) (1080p)",
+    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/monroe/live/ch1/video.m3u8",
+    "tvg_id": "MonroeCountyTV.us@SD",
+    "logo": "https://i.imgur.com/YJfzdSu.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://cloud.castus.tv/vod/monroe/video/60832c9dcf67bb7ac0c21791?page=HOME&type=live"
+  },
+  {
+    "name": "myTV San Antonio TX (KCWX-TV) (720p) [Not 24/7]",
+    "url": "http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8",
+    "tvg_id": "Roar.us@KCWX",
+    "logo": "https://iili.io/FxYNwOB.md.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Roar",
+    "website": "https://watchroar.com/"
+  },
+  {
+    "name": "NBC 10 Providence MA (1080p)",
+    "url": "https://pubads.g.doubleclick.net/ssai/event/kpannrCBQ5KwdV3Hag3Wog/master.m3u8",
+    "tvg_id": "NBC.us@WJAR",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png/960px-WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nbc.com/"
+  },
+  {
+    "name": "NOTV New Orleans TV (720p)",
+    "url": "http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8",
+    "tvg_id": "KNOVCD411.us@HD",
+    "logo": "https://i.imgur.com/D7Lzqyl.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "network": "Tourist Info",
+    "website": "https://knov.neworleanstv.tv/"
+  },
+  {
+    "name": "Orange Government Access TV (Orange CT) (720p)",
+    "url": "https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "OrangeGovernmentAccessTV.us@SD",
+    "logo": "https://i.imgur.com/hyPTfxA.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://videoplayer.telvue.com/player/BUJHRRxhCf0u3AtXMrx7Sx7CjdW8zUFT/stream/851?autostart=false&showtabssearch=true"
+  },
+  {
+    "name": "Pacific Coast TV HMB Coastside Channel 27 (720p)",
+    "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "PCTChannel27.us@SD",
+    "logo": "https://i.imgur.com/b0ufMkd.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://pacificcoast.tv/"
+  },
+  {
+    "name": "Pacific Coast TV MWSD Channel 26 (720p)",
+    "url": "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "PCTChannel26.us@SD",
+    "logo": "https://i.imgur.com/xJSya25.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://pacificcoast.tv/"
+  },
+  {
+    "name": "Palm Beaches TV (720p)",
+    "url": "https://live.feed.thepalmbeaches.tv/index.m3u8",
+    "tvg_id": "PalmBeachesTV.us@SD",
+    "logo": "https://i.imgur.com/kBol4Pf.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://www.thepalmbeaches.tv/"
+  },
+  {
+    "name": "Pasco TV (Pasco County FL) (480p)",
+    "url": "https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8",
+    "tvg_id": "PascoTV.us@SD",
+    "logo": "https://i.imgur.com/CM91sME.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://pascocountyfl.net/754/Watch-Live-Pasco-TV"
+  },
+  {
+    "name": "Rancho Cucamonga RCTV3 (Rancho Cucamonga CA) (480p)",
+    "url": "https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8",
+    "tvg_id": "RCTV3.us@SD",
+    "logo": "https://i.imgur.com/TvFKG35.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cityofrc.us/your-government/city-council-agendas"
+  },
+  {
+    "name": "Red Apple 21 (Fairfax County Public Schools) (480p) [Not 24/7]",
+    "url": "https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8",
+    "tvg_id": "RedApple21.us@SD",
+    "logo": "https://i.imgur.com/ICcQUCH.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ]
+  },
+  {
+    "name": "Rifle Community TV RCTV (Rifle CO) (720p)",
+    "url": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "RCTV.us@SD",
+    "logo": "https://i.imgur.com/DWwequ0.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.rifleco.org/CommunityAccessMultimedia"
+  },
+  {
+    "name": "Santa Maria Community Television Education Channel (720p)",
+    "url": "https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "SMCTVChannel24.us@SD",
+    "logo": "https://i.imgur.com/4Autljp.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.cityofsantamaria.org/city-government/departments/city-manager/santa-maria-community-television"
+  },
+  {
+    "name": "Santa Maria Community Television Government Channel (720p)",
+    "url": "https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "SMCTVChannel23.us@SD",
+    "logo": "https://i.imgur.com/J2SKPoY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.cityofsantamaria.org/city-government/departments/city-manager/santa-maria-community-television"
+  },
+  {
+    "name": "Santa Maria Community Television Public Access Channel (720p)",
+    "url": "https://livestream.telvue.com/santamariactv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "SMCTVChannel25.us@SD",
+    "logo": "https://i.imgur.com/5jBOsTc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.cityofsantamaria.org/city-government/departments/city-manager/santa-maria-community-television"
+  },
+  {
+    "name": "SC Currents (1080p)",
+    "url": "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8",
+    "tvg_id": "SCCurrents.us@SD",
+    "logo": "https://i.imgur.com/8FZsNyK.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://communitytv.org/"
+  },
+  {
+    "name": "SCVTV (Santa Clarita CA) (1080p)",
+    "url": "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8",
+    "tvg_id": "SCVTV.us@SD",
+    "logo": "https://i.imgur.com/qEsZbZz.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://scvtv.com/"
+  },
+  {
+    "name": "Sent TV Global Network Atlanta (SGTN-49) (720p)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-stgn/index.m3u8",
+    "tvg_id": "SGTN49.us@SD",
+    "logo": "https://i.imgur.com/4fbJRWW.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "SF Commons Channel 29 (San Francisco CA) (480p)",
+    "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
+    "tvg_id": "SFCommons29.us@SD",
+    "logo": "https://i.imgur.com/aVkJkgm.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://bavc.org/programs/sf-commons/"
+  },
+  {
+    "name": "SF Commons Channel 76 (San Francisco CA) (480p)",
+    "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
+    "tvg_id": "SFCommons76.us@SD",
+    "logo": "https://i.imgur.com/7L53Gju.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://bavc.org/programs/sf-commons/"
+  },
+  {
+    "name": "SLO County Channel 21 (360p)",
+    "url": "https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8",
+    "tvg_id": "SLOCountyChannel21.us@SD",
+    "logo": "https://i.imgur.com/CyQ472C.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://slo-span.org/channels/slo-county-channel-21"
+  },
+  {
+    "name": "Sound View Community Media Education (480p)",
+    "url": "https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "SoundViewCommunityMedia.us@SD",
+    "logo": "https://i.imgur.com/3gASzGc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://videoplayer.telvue.com/player/TZ8khYX7RlRx6tH0saPsaK0nFpap97BM/home?autostart=false&showtabssearch=true"
+  },
+  {
+    "name": "Sound View Community Media Government (480p)",
+    "url": "https://livestream.telvue.com/soundviewcmt3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+  },
+  {
+    "name": "Sound View Community Media Public (480p)",
+    "url": "https://livestream.telvue.com/soundviewcmt1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "SoundViewCommunityMedia.us@SD",
+    "logo": "https://i.imgur.com/3gASzGc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://videoplayer.telvue.com/player/TZ8khYX7RlRx6tH0saPsaK0nFpap97BM/home?autostart=false&showtabssearch=true"
+  },
+  {
+    "name": "Tampa Bay Communnity Network TBCN (Tampa Bay FL) (480p)",
+    "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
+    "tvg_id": "TBCN.us@SD",
+    "logo": "https://i.imgur.com/nNxl3F4.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://reflect-tampa-bay-community.cablecast.tv/CablecastPublicSite/watch/1?channel=1"
+  },
+  {
+    "name": "Temecula TV (Temecula CA) (1080p)",
+    "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+    "tvg_id": "TemeculaTV.us@SD",
+    "logo": "https://i.imgur.com/El16S4C.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://temeculaca.gov/tv"
+  },
+  {
+    "name": "Thornton Government Access Channel 17 (Thornton CO) (1080p)",
+    "url": "https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8",
+    "tvg_id": "Thornton8.us@SD",
+    "logo": "https://i.imgur.com/C013OWn.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://thornton.ompnetwork.org/"
+  },
+  {
+    "name": "Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (360p) [Geo-blocked]",
+    "url": "https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8",
+    "tvg_id": "CommunityTVChannel189.us@SD",
+    "logo": "https://i.imgur.com/jmkLR6L.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tacm.tv/communitytvnow.asp"
+  },
+  {
+    "name": "UCTV University of California (720p) [Not 24/7]",
+    "url": "https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8",
+    "tvg_id": "UCTV.us@SD",
+    "logo": "https://i.imgur.com/ehMz9T5.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ]
+  },
+  {
+    "name": "VTN Victory Television Network (720p)",
+    "url": "https://jk3lzkn4lw79-hls-live.5centscdn.com/VTN2/bcaafe9ad8d42834b08e762ac58596b8.sdp/playlist.m3u8",
+    "tvg_id": "KVTNDT251.us@HD",
+    "logo": "https://i.imgur.com/CjKQuEP.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "Religious",
+    "website": "http://www.vtntv.com/"
+  },
+  {
+    "name": "WCBI (Columbus MI) (720p)",
+    "url": "https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8",
+    "tvg_id": "CBS.us@WCBITV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/WCBITVDT.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CBS Entertainment",
+    "website": "https://www.cbs.com/"
+  },
+  {
+    "name": "WCCA 194 Worcester MA (WCCA-TV) (480p)",
+    "url": "https://worcester.vod.castus.tv/live/ch1.m3u8"
+  },
+  {
+    "name": "WDEF-TV News Chattanooga TN (720p)",
+    "url": "https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8",
+    "tvg_id": "CBS.us@WDEFTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/WDEF_2015.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CBS Entertainment",
+    "website": "https://www.cbs.com/"
+  },
+  {
+    "name": "White Plains Community Media (360p)",
+    "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8",
+    "tvg_id": "WhitePlainsCommunityMedia.us@SD",
+    "logo": "https://i.imgur.com/XGQfBbW.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Whittier CityTV (Whittier CA) (720p)",
+    "url": "https://whittier.cablecast.tv/live/stream-1/live.m3u8",
+    "tvg_id": "CityTVWhittier.us@SD",
+    "logo": "https://i.imgur.com/68n7ifH.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.cityofwhittier.org/government/city-manager/citytv-online-streaming"
+  },
+  {
+    "name": "WJXT News4JAX (Jacksonville FL) (720p)",
+    "url": "https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8",
+    "tvg_id": "PBS.us@WJXT",
+    "logo": "https://i.imgur.com/mrWo0P1.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.pbs.org/"
+  },
+  {
+    "name": "WLNG Radio (410p) [Not 24/7]",
+    "url": "http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8",
+    "tvg_id": "WLNGRadio.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "WMGT-TV News (Macon GA) (720p)",
+    "url": "https://townnews.g-mana.live/media/e6909128-cd42-4690-8340-4b8a49455666/main.m3u8",
+    "tvg_id": "NBC.us@WMGTTV",
+    "logo": "https://i.imgur.com/divkttQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nbc.com/"
+  },
+  {
+    "name": "World Harvest TV (360p)",
+    "url": "https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8",
+    "tvg_id": "WorldHarvestTV.us@SD",
+    "logo": "https://i.imgur.com/H2ETXiC.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://familybroadcastingcorporation.com/wht/"
+  },
+  {
+    "name": "WPS TV (360p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8",
+    "tvg_id": "WPSTV.us@SD",
+    "logo": "https://i.imgur.com/zwzmwse.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.usd259.org/Page/1254"
+  },
+  {
+    "name": "WTVQ ABC 36 News (Lexington KY) (720p)",
+    "url": "https://townnews.g-mana.live/media/14d1fd2c-0548-4803-80ad-6657831a7981/main.m3u8",
+    "tvg_id": "ABC.us@WTVQDT",
+    "logo": "https://i.imgur.com/XIoBeja.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "WXXV-TV News (Biloxi MS) (720p)",
+    "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
+    "tvg_id": "Fox.us@WXXVTV",
+    "logo": "https://i.imgur.com/2ZjwRof.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.fox.com/"
+  },
+  {
+    "name": "YouDotGov (1080p)",
+    "url": "https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8",
+    "tvg_id": "YouDotGov.us@SD",
+    "logo": "https://i.imgur.com/4Mc7baR.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://communitytv.org/"
+  },
+  {
+    "name": "Yuma AZ CH 72 (1080p)",
+    "url": "https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "YumaChannel72.us@SD",
+    "logo": "https://i.imgur.com/QsFBCWv.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://videoplayer.telvue.com/player/OXn5XvCPQqemD7cvXwSX1qzONyLLA3Uq/home"
+  },
+  {
+    "name": "Yuma AZ CH 73 (1080p)",
+    "url": "https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "tvg_id": "YumaChannel73.us@SD",
+    "logo": "https://i.imgur.com/QsFBCWv.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://videoplayer.telvue.com/player/OXn5XvCPQqemD7cvXwSX1qzONyLLA3Uq/home"
+  },
+  {
+    "name": "Yuma77",
+    "url": "https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8",
+    "tvg_id": "Yuma77.us@SD",
+    "logo": "https://i.imgur.com/KBriwwj.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.yumacountyaz.gov/government/live-streaming"
+  }
+]

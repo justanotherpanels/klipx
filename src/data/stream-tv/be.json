@@ -1,0 +1,367 @@
+[
+  {
+    "name": "ACTV (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+    "tvg_id": "ACTV.be@SD",
+    "logo": "https://files.catbox.moe/8v2y8m.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.antennecentre.tv/"
+  },
+  {
+    "name": "ATV (1080p)",
+    "url": "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8",
+    "tvg_id": "ATV.be@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://atv.be/"
+  },
+  {
+    "name": "BAM-TV (1080p)",
+    "url": "https://bamlive.tv/hls/bamtv.m3u8",
+    "tvg_id": "BAMTV.be@SD",
+    "logo": "https://i.imgur.com/9UmR6cs.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://bamlive.tv/"
+  },
+  {
+    "name": "Bouke (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8",
+    "tvg_id": "Bouke.be@SD",
+    "logo": "https://i.imgur.com/STLavel.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "BX1 (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8",
+    "tvg_id": "BX1.be@SD",
+    "logo": "https://i.imgur.com/0OkSa6c.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "BX1 (720p) [Not 24/7]",
+    "url": "https://59959724487e3.streamlock.net/stream/live/playlist.m3u8",
+    "tvg_id": "BX1.be@SD",
+    "logo": "https://i.imgur.com/0OkSa6c.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "EBS (1080p)",
+    "url": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
+    "tvg_id": "EbS.be@SD",
+    "logo": "https://i.imgur.com/DIIRPNN.png",
+    "country": "BE",
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Greek",
+      "Portuguese",
+      "Dutch",
+      "Danish",
+      "Finnish",
+      "Swedish",
+      "Czech",
+      "Estonian",
+      "Latvian",
+      "Lithuanian",
+      "Hungarian",
+      "Maltese",
+      "Polish",
+      "Slovak",
+      "Slovenian",
+      "Bulgarian",
+      "Romanian",
+      "Irish",
+      "Croatian",
+      "Ukrainian"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "network": "Europe by Satellite",
+    "website": "https://audiovisual.ec.europa.eu/"
+  },
+  {
+    "name": "EBS Plus (1080p)",
+    "url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
+    "tvg_id": "EbSPlus.be@SD",
+    "logo": "https://i.imgur.com/7V012zQ.png",
+    "country": "BE",
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Greek",
+      "Portuguese",
+      "Dutch",
+      "Danish",
+      "Finnish",
+      "Swedish",
+      "Czech",
+      "Estonian",
+      "Latvian",
+      "Lithuanian",
+      "Hungarian",
+      "Maltese",
+      "Polish",
+      "Slovak",
+      "Slovenian",
+      "Bulgarian",
+      "Romanian",
+      "Irish",
+      "Croatian",
+      "Macedonian",
+      "Serbian",
+      "Albanian",
+      "Bosnian"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "network": "Europe by Satellite",
+    "website": "https://audiovisual.ec.europa.eu/"
+  },
+  {
+    "name": "Klara (720p)",
+    "url": "https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8",
+    "tvg_id": "Klara.be@SD",
+    "logo": "https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://klara.be/"
+  },
+  {
+    "name": "La Une (1080p)",
+    "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+    "tvg_id": "LaUne.be@SD",
+    "logo": "https://i.imgur.com/jMwZp7z.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rtbf.be/tv/laune/"
+  },
+  {
+    "name": "MaTele (1080p) [Not 24/7]",
+    "url": "https://live.matele.be/hls/live.m3u8",
+    "tvg_id": "Matele.be@SD",
+    "logo": "https://i.imgur.com/rw72POr.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.matele.be/"
+  },
+  {
+    "name": "MNM (720p)",
+    "url": "https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.isml/.m3u8",
+    "tvg_id": "MNM.be@SD",
+    "logo": "https://i.imgur.com/L4cD18H.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Notele (576p) [Not 24/7]",
+    "url": "https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8",
+    "tvg_id": "Notele.be@SD",
+    "logo": "https://i.imgur.com/fGS55nR.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.notele.be/"
+  },
+  {
+    "name": "Radio 1 (720p)",
+    "url": "https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8",
+    "tvg_id": "Radio1.be@SD",
+    "logo": "https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radio1.be/"
+  },
+  {
+    "name": "Radio 2 (720p)",
+    "url": "https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8",
+    "tvg_id": "Radio2.be@SD",
+    "logo": "https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radio2.be/"
+  },
+  {
+    "name": "Sterk TV (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8",
+    "tvg_id": "SterkTV.be@SD",
+    "logo": "https://i.imgur.com/bIheNAI.png",
+    "country": "BE",
+    "languages": [
+      "Kurdish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://sterktv1.net/"
+  },
+  {
+    "name": "Sterk TV Kurdish (1080p)",
+    "url": "https://zindi.sterk.tv/live/sterk.m3u8",
+    "tvg_id": "SterkTV.be@SD",
+    "logo": "https://i.imgur.com/bIheNAI.png",
+    "country": "BE",
+    "languages": [
+      "Kurdish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://sterktv1.net/"
+  },
+  {
+    "name": "StuBru (1080p)",
+    "url": "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8",
+    "tvg_id": "StuBru.be@SD",
+    "logo": "https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://stubru.be/"
+  },
+  {
+    "name": "Tele MB (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+    "tvg_id": "TeleMB.be@SD",
+    "logo": "https://i.imgur.com/XAggjM4.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "website": "https://www.telemb.be/"
+  },
+  {
+    "name": "Telesambre (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+    "tvg_id": "Telesambre.be@SD",
+    "logo": "https://i.imgur.com/TuIAkA3.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "website": "https://www.telesambre.be/"
+  },
+  {
+    "name": "Tipik (1080p)",
+    "url": "http://41.205.93.154/TIPIK/index.m3u8",
+    "tvg_id": "Tipik.be@SD",
+    "logo": "https://i.imgur.com/LKLjnrp.png",
+    "country": "BE",
+    "languages": [
+      "French",
+      "Dutch"
+    ],
+    "website": "https://www.rtbf.be/tipik/"
+  },
+  {
+    "name": "Trends Z (1080p)",
+    "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8",
+    "tvg_id": "CanalZ.be@SD",
+    "logo": "https://i.imgur.com/qtiGLzZ.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "http://www.canalz.be/"
+  },
+  {
+    "name": "Trends Z (1080p)",
+    "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8",
+    "tvg_id": "KanaalZ.be@SD",
+    "logo": "https://i.imgur.com/YzgYJxM.png",
+    "country": "BE",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "http://www.kanaalz.be/"
+  },
+  {
+    "name": "TV Lux (504p)",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8",
+    "tvg_id": "TVLux.be@SD",
+    "logo": "https://i.imgur.com/ljbdWkC.png",
+    "country": "BE",
+    "languages": [
+      "French"
+    ],
+    "website": "https://www.tvlux.be/"
+  }
+]

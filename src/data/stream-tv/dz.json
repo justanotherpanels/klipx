@@ -1,0 +1,109 @@
+[
+  {
+    "name": "AL24 News",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+    "tvg_id": "AL24News.dz@SD",
+    "logo": "https://i.imgur.com/vyVEXYL.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://al24news.com/"
+  },
+  {
+    "name": "Amou Yazid TV (576p)",
+    "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8",
+    "tvg_id": "AmouYazidTV.dz@SD",
+    "logo": "https://i.imgur.com/L8UPGPC.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://tv.amouyazid.com/"
+  },
+  {
+    "name": "CNA (360p) [Not 24/7]",
+    "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+    "tvg_id": "CNA.dz@SD",
+    "logo": "https://i.imgur.com/Ki3ySUE.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://cna-sat.org/"
+  },
+  {
+    "name": "CNA (Chaîne Nord Africaine) (360p) [Not 24/7]",
+    "url": "https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8",
+    "tvg_id": "CNA.dz@SD",
+    "logo": "https://i.imgur.com/Ki3ySUE.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://cna-sat.org/"
+  },
+  {
+    "name": "Nile Drama (576p)",
+    "url": "http://185.9.2.18/chid_352/index.m3u8",
+    "tvg_id": "NileDrama.eg@SD",
+    "logo": "https://i.imgur.com/FasJFMM.png",
+    "country": "EG",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.niletc.tv/Channel/drama"
+  },
+  {
+    "name": "TV2",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",
+    "tvg_id": "TV2.dz@SD",
+    "logo": "https://i.imgur.com/VEb631f.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.entv.dz/"
+  },
+  {
+    "name": "TV2 (1080p)",
+    "url": "http://185.9.2.18/chid_347/index.m3u8",
+    "tvg_id": "TV2.dz@SD",
+    "logo": "https://i.imgur.com/VEb631f.png",
+    "country": "DZ",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.entv.dz/"
+  }
+]

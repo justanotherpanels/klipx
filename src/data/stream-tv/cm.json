@@ -1,0 +1,181 @@
+[
+  {
+    "name": "ACN TV (1080p)",
+    "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+    "tvg_id": "ACNTV.cm@SD",
+    "logo": "https://i.imgur.com/aZyKsyN.png",
+    "country": "CM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.acnlive.net/"
+  },
+  {
+    "name": "Allo Cine (1080p)",
+    "url": "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8",
+    "tvg_id": "AlloCine.cm@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
+    "country": "CM",
+    "languages": [
+      "fre",
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://dreamtv.cm/watch/2237b9ae-4109-4cfd-8246-838f5b85117f"
+  },
+  {
+    "name": "Balafon TV [Geo-blocked]",
+    "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+    "tvg_id": "BalafonTV.cm@SD",
+    "logo": "https://i.imgur.com/EqOzhYw.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://balafon.media/"
+  },
+  {
+    "name": "CAM 10 TV (720p)",
+    "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
+    "tvg_id": "CAM10TV.cm@SD",
+    "logo": "https://i.imgur.com/xspb9uY.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cam10tv.com/"
+  },
+  {
+    "name": "CRTV (1080p)",
+    "url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
+    "tvg_id": "CRTV.cm@SD",
+    "logo": "https://i.imgur.com/cQWNh3L.png",
+    "country": "CM",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.crtv.cm/"
+  },
+  {
+    "name": "CRTV News (1080p)",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8",
+    "tvg_id": "CRTVNews.cm@SD",
+    "logo": "https://i.imgur.com/5CshVf9.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.crtv.cm/"
+  },
+  {
+    "name": "CRTV Sports and Entertainment (360p)",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
+    "tvg_id": "CRTVSportsandEntertainment.cm@SD",
+    "logo": "https://i.imgur.com/DiIei9F.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.crtv.cm/"
+  },
+  {
+    "name": "Dream Channel (1080p)",
+    "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+    "tvg_id": "DreamChannel.cm@SD",
+    "logo": "https://i.ibb.co/2yCGTLP/download-65.jpg",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://webtv.dreamtv.cm/"
+  },
+  {
+    "name": "For You TV",
+    "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+    "tvg_id": "ForYouTV.cm@SD",
+    "logo": "https://i.imgur.com/1oMboXL.png",
+    "country": "CM",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://foryoumedia-africa.com/"
+  },
+  {
+    "name": "Laura Dave Media TV (720p)",
+    "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+    "tvg_id": "LauraDaveMediaTV.cm@SD",
+    "logo": "https://i.imgur.com/zzG1S2n.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lauradavemedia.com/"
+  },
+  {
+    "name": "My TV Channel (720p) [Not 24/7]",
+    "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+    "tvg_id": "MyTVChannel.cm@SD",
+    "logo": "https://i.imgur.com/vh2373L.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Play TV (720p) [Not 24/7]",
+    "url": "http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8",
+    "tvg_id": "PlayTV.cm@SD",
+    "logo": "https://i.imgur.com/1dmBqpf.png",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "PLEX TV (720p)",
+    "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+    "tvg_id": "PLEXTV.cm@SD",
+    "logo": "https://i.ibb.co/H4VktvG/Plex-TV-237.jpg",
+    "country": "CM",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  }
+]

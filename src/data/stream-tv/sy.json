@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Al-Souriya TV (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
+    "tvg_id": "AlSouriyaTV.sy@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Al-Souriya_TV_logo.svg",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "http://www.ortas.online//SyrianTV/"
+  },
+  {
+    "name": "Alalam News Channel Syria (1080p)",
+    "url": "http://live2.alalam.ir/alalam.m3u8",
+    "tvg_id": "AlalamNewsChannelSyria.sy@SD",
+    "logo": "https://i.imgur.com/WQKYPKD.png",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://alalamsyria.ir/"
+  },
+  {
+    "name": "Alikhbaria Syria (1080p)",
+    "url": "http://185.9.2.18/chid_423/index.m3u8",
+    "tvg_id": "AlikhbariaSyria.sy@SD",
+    "logo": "https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://alikhbaria.net/"
+  },
+  {
+    "name": "Althania (1080p)",
+    "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+    "tvg_id": "Althania.sy@SD",
+    "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.althania.tv/"
+  },
+  {
+    "name": "Halab Today TV (1080p)",
+    "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
+    "tvg_id": "HalabTodayTV.sy@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://halabtodaytv.net/"
+  },
+  {
+    "name": "Halab Today TV (1080p)",
+    "url": "https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8",
+    "tvg_id": "HalabTodayTV.sy@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://halabtodaytv.net/"
+  },
+  {
+    "name": "Prime (1080p)",
+    "url": "https://cdn.bestream.io/prime/prime.m3u8",
+    "tvg_id": "Prime.sy@HD",
+    "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General",
+      "Sports"
+    ],
+    "network": "Prime",
+    "website": "https://prime1tv.com/"
+  },
+  {
+    "name": "Rojava TV (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8",
+    "tvg_id": "RojavaTV.sy@SD",
+    "logo": "https://i.imgur.com/42noysO.png",
+    "country": "SY",
+    "languages": [
+      "Arabic",
+      "Kurdish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Ronahi TV (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8",
+    "tvg_id": "RonahiTV.sy@SD",
+    "logo": "https://i.imgur.com/JSvJpD8.png",
+    "country": "SY",
+    "languages": [
+      "Arabic",
+      "Kurdish"
+    ],
+    "website": "http://ronahi.tv/"
+  },
+  {
+    "name": "Syria TV (1080p)",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017",
+    "tvg_id": "SyriaTV.sy@SD",
+    "logo": "https://i.imgur.com/FjuVuXF.jpeg",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.syria.tv/"
+  },
+  {
+    "name": "Syria TV (1080p)",
+    "url": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
+    "tvg_id": "SyriaTV.sy@SD",
+    "logo": "https://i.imgur.com/FjuVuXF.jpeg",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.syria.tv/"
+  },
+  {
+    "name": "Syria TV (1080p)",
+    "url": "https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
+    "tvg_id": "SyriaTV.sy@SD",
+    "logo": "https://i.imgur.com/FjuVuXF.jpeg",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.syria.tv/"
+  },
+  {
+    "name": "Welat TV (1080i)",
+    "url": "https://stream.badinan.xyz/welat/tv/playlist.m3u8",
+    "tvg_id": "WelatTV.sy@HD",
+    "logo": "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4",
+    "country": "SY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.welattv.net/"
+  }
+]

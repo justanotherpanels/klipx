@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Al Masar TV (576p)",
+    "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+    "tvg_id": "AlMasarTV.ly@SD",
+    "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
+    "country": "LY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://almasartv.ly/"
+  },
+  {
+    "name": "Libya Al Wataniya (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
+    "tvg_id": "LibyaAlWataniya.ly@SD",
+    "logo": "https://i.imgur.com/KSUny9D.jpeg",
+    "country": "LY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.ltv.ly/"
+  },
+  {
+    "name": "Tanasuh TV (1080p)",
+    "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
+    "tvg_id": "TanasuhTV.ly@HD",
+    "logo": "https://i.imgur.com/iBAhM2v.png",
+    "country": "LY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tanasuh.tv/"
+  },
+  {
+    "name": "Wasat TV (1080p)",
+    "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
+    "tvg_id": "WasatTV.ly@SD",
+    "logo": "https://i.imgur.com/f9pL2NE.png",
+    "country": "LY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://wasat.tv/"
+  }
+]

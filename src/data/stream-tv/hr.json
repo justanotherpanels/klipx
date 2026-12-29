@@ -1,0 +1,167 @@
+[
+  {
+    "name": "CMC TV (1080p)",
+    "url": "https://stream.cmctv.hr:49998/cmc/live.m3u8",
+    "tvg_id": "CMCTV.hr@SD",
+    "logo": "https://i.imgur.com/FCb7Ag2.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://cmc.com.hr/"
+  },
+  {
+    "name": "Diadora TV (720p)",
+    "url": "https://diadoratv.stream/live/diadora/playlist.m3u8",
+    "tvg_id": "DiadoraTV.hr@SD",
+    "logo": "https://i.imgur.com/qZzsASl.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://diadora.tv/"
+  },
+  {
+    "name": "HRT 1 (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/hrt1.m3u8",
+    "tvg_id": "HRT1.hr@SD",
+    "logo": "https://i.imgur.com/lDSctzX.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.hrt.hr/"
+  },
+  {
+    "name": "HRT 2 (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/hrt2.m3u8",
+    "tvg_id": "HRT2.hr@SD",
+    "logo": "https://i.imgur.com/yyePcl1.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.hrt.hr/"
+  },
+  {
+    "name": "HRT 3 (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/hrt3.m3u8",
+    "tvg_id": "HRT3.hr@SD",
+    "logo": "https://i.imgur.com/4OrOJRx.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "Culture",
+      "Documentary"
+    ],
+    "website": "https://www.hrt.hr/"
+  },
+  {
+    "name": "Klape i Tambure TV (1080p)",
+    "url": "https://stream.cmctv.hr:49998/kit/live.m3u8",
+    "tvg_id": "KlapeiTambureTV.hr@SD",
+    "logo": "https://i.imgur.com/sKj3dgc.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://cmc.com.hr/klape-tambure-tv-info/"
+  },
+  {
+    "name": "Radio Televizija Banovina (1080p) [Not 24/7]",
+    "url": "https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=",
+    "tvg_id": "RadioTelevizijaBanovina.hr@SD",
+    "logo": "https://i.imgur.com/gCFgC5D.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ]
+  },
+  {
+    "name": "SBTV (1080p) [Not 24/7]",
+    "url": "https://live.leveex.hr/hls/live.m3u8",
+    "tvg_id": "SBTV.hr@SD",
+    "logo": "https://i.imgur.com/MIampxZ.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.sbtv.hr/"
+  },
+  {
+    "name": "Shift TV (1080p)",
+    "url": "https://hls.shift.tv/live/shifttv/playlist.m3u8",
+    "tvg_id": "ShiftTV.hr@SD",
+    "logo": "https://i.imgur.com/mudXVT8.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "website": "https://shift.tv/"
+  },
+  {
+    "name": "STV (720p)",
+    "url": "http://89.201.163.244:8080/hls/hdmi.m3u8",
+    "tvg_id": "STV.hr@SD",
+    "logo": "https://i.imgur.com/Z3yRl17.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://stv.hr/"
+  },
+  {
+    "name": "TV Jadran (720p) [Not 24/7]",
+    "url": "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8",
+    "tvg_id": "TVJadran.hr@SD",
+    "logo": "https://i.imgur.com/UWMHnOG.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tvjadran.hr/"
+  },
+  {
+    "name": "TV Nova (720p)",
+    "url": "https://stream.agatin.hr:3727/live/tvnovalive.m3u8",
+    "tvg_id": "TVNova.hr@SD",
+    "logo": "https://i.imgur.com/gFjJ7YB.png",
+    "country": "HR",
+    "languages": [
+      "Croatian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvnova.hr/"
+  }
+]

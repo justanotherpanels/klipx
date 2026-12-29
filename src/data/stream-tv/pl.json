@@ -1,0 +1,902 @@
+[
+  {
+    "name": "4 Fun Kids",
+    "url": "https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8",
+    "tvg_id": "4FunKids.pl@SD",
+    "logo": "https://i.imgur.com/2JO5Y8c.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://4fun.tv/kids"
+  },
+  {
+    "name": "4 Fun Kids (576i)",
+    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
+    "tvg_id": "4FunKids.pl@SD",
+    "logo": "https://i.imgur.com/2JO5Y8c.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://4fun.tv/kids"
+  },
+  {
+    "name": "4 Fun TV (288p) [Not 24/7]",
+    "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+    "tvg_id": "4FunTV.pl@SD",
+    "logo": "https://i.imgur.com/rI1wo2l.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://4fun.tv/"
+  },
+  {
+    "name": "ATM Rozrywka (1080p)",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8",
+    "tvg_id": "ATMRozrywka.pl@HD",
+    "logo": "https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
+  },
+  {
+    "name": "Bialogardzka Telewizja Kablowa (1080p)",
+    "url": "https://bsmbialogard.pl/live/index.m3u8",
+    "tvg_id": "BialogardzkaTelewizjaKablowa.pl@HD",
+    "logo": "https://btk.bsmbialogard.pl/sites/default/files/inline-images/logo%20header2%282%29.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://btk.bsmbialogard.pl/"
+  },
+  {
+    "name": "BTB (1080p)",
+    "url": "https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8",
+    "tvg_id": "BTB.pl@SD",
+    "logo": "https://btb.j00r.us/images/logo_BTB.webp",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://btb.j00r.us/"
+  },
+  {
+    "name": "BTB 2 (1080p)",
+    "url": "https://emisja.btb.j00r.us/iptv/session/2/live.m3u8",
+    "tvg_id": "BTB2.pl@SD",
+    "logo": "https://i.imgur.com/C5g0ejM.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "BTB 2 (1080p)",
+    "url": "https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8",
+    "tvg_id": "BTB2.pl@SD",
+    "logo": "https://i.imgur.com/C5g0ejM.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "BTB HD (720p)",
+    "url": "https://emisja.btb.j00r.us/iptv/session/1/live.m3u8",
+    "tvg_id": "BTB.pl@HD",
+    "logo": "https://btb.j00r.us/images/logo_BTB.webp",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://btb.j00r.us/"
+  },
+  {
+    "name": "Crime + Investigation Polsat (1080p)",
+    "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
+    "tvg_id": "CrimePlusInvestigationPolsat.pl@SD",
+    "logo": "https://i.imgur.com/kSZCvah.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "A+E Networks EMEA",
+    "website": "https://www.crimeinvestigation.pl/"
+  },
+  {
+    "name": "Disco Polo Music (1080p)",
+    "url": "http://185.227.34.179:8080/disco-polo-music/index.m3u8",
+    "tvg_id": "DiscoPoloMusic.pl@SD",
+    "logo": "https://i.imgur.com/ZZbuTv7.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.discopolomusic.pl/"
+  },
+  {
+    "name": "Disney Channel HD (1080p)",
+    "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+    "tvg_id": "DisneyChannel.pl@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://www.disney.pl/"
+  },
+  {
+    "name": "Disney Junior (576p)",
+    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
+    "tvg_id": "DisneyJunior.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://disneyjunior.disney.com/"
+  },
+  {
+    "name": "Disney XD (576p)",
+    "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+    "tvg_id": "DisneyXD.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://tv.disney.pl/"
+  },
+  {
+    "name": "Euronews (720p)",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+    "tvg_id": "Euronews.pl@FAST",
+    "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://pl.euronews.com/"
+  },
+  {
+    "name": "FILMBOX+ Comedy Romania",
+    "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8",
+    "tvg_id": "FILMBOXPlusComedy.pl@Romania",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Festival HD (1080p)",
+    "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
+    "tvg_id": "FILMBOXPlusFestival.pl@HD",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Festival HD (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8",
+    "tvg_id": "FILMBOXPlusFestival.pl@HD",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Hits Hungary",
+    "url": "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
+    "tvg_id": "FILMBOXPlusHits.pl@Hungary",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Hits Romania (576p)",
+    "url": "https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8",
+    "tvg_id": "FILMBOXPlusHits.pl@Romania",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+    "country": "PL",
+    "languages": [
+      "Romanian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Love & Crime Magyar",
+    "url": "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusLoveCrime.pl@Magyar",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+    "country": "PL",
+    "languages": [
+      "Hungarian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ Love & Crime Romania",
+    "url": "https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8",
+    "tvg_id": "FILMBOXPlusLoveCrime.pl@Romania",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ One Magyar",
+    "url": "http://88.212.7.14/live/filmbox_hungary/index.m3u8",
+    "tvg_id": "FILMBOXPlusOne.pl@Magyar",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+    "country": "PL",
+    "languages": [
+      "Hungarian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ One Romania (576p)",
+    "url": "https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8",
+    "tvg_id": "FILMBOXPlusOne.pl@Romania",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+    "country": "PL",
+    "languages": [
+      "Romanian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "HBO 2 (1080p)",
+    "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
+    "tvg_id": "HBO2.pl@SD",
+    "logo": "https://i.imgur.com/2e3muOJ.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "HBO Europe",
+    "website": "http://www.hbo.pl/HBO2.aspx"
+  },
+  {
+    "name": "HBO 3 (1080p)",
+    "url": "http://185.227.34.179:8080/hbo-3-hd/index.m3u8",
+    "tvg_id": "HBO3.pl@SD",
+    "logo": "https://i.imgur.com/3QIHh2V.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.hbo.pl/HBOComedy.aspx"
+  },
+  {
+    "name": "ITVN Europe",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362",
+    "tvg_id": "ITVNEurope.pl@SD",
+    "logo": "https://i.imgur.com/SotIgxZ.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.itvn.pl/"
+  },
+  {
+    "name": "ITVN Extra",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363",
+    "tvg_id": "ITVNExtra.pl@SD",
+    "logo": "https://i.imgur.com/OvvGzAR.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://itvnextra.pl/"
+  },
+  {
+    "name": "Music Box Polska Ukraine",
+    "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN",
+    "tvg_id": "MusicBoxPolska.pl@Ukraine",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://musicboxtv.pl/"
+  },
+  {
+    "name": "NewTV (1080p)",
+    "url": "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8",
+    "tvg_id": "NewTV.pl@SD",
+    "logo": "https://i.imgur.com/fH8rKs3.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.newtv.com.pl/"
+  },
+  {
+    "name": "NewTV (1080p)",
+    "url": "https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8",
+    "tvg_id": "NewTV.pl@SD",
+    "logo": "https://i.imgur.com/fH8rKs3.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.newtv.com.pl/"
+  },
+  {
+    "name": "Polsat Games HD (1080p)",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697",
+    "tvg_id": "PolsatGames.pl@HD",
+    "logo": "https://i.imgur.com/OSCrBvh.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "Polsat JimJam (576p)",
+    "url": "http://185.227.34.179:8080/jimjam/index.m3u8",
+    "tvg_id": "PolsatJimJam.pl@SD",
+    "logo": "https://i.imgur.com/GjppUlg.png",
+    "country": "PL",
+    "languages": [
+      "Polish",
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://www.pl.jimjam.tv/"
+  },
+  {
+    "name": "Polsat Viasat History (1080p)",
+    "url": "http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8",
+    "tvg_id": "PolsatViasatHistory.pl@SD",
+    "logo": "https://i.imgur.com/X16UGUf.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://viasathistory.pl/"
+  },
+  {
+    "name": "Puls 2 (1080p)",
+    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+    "tvg_id": "Puls2.pl@SD",
+    "logo": "https://i.imgur.com/EOnzPiZ.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "https://puls2.pl/"
+  },
+  {
+    "name": "Puls 2 HD (1080p)",
+    "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+    "tvg_id": "Puls2.pl@HD",
+    "logo": "https://i.imgur.com/EOnzPiZ.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "https://puls2.pl/"
+  },
+  {
+    "name": "RADIO CLUB DJ TV",
+    "url": "https://radioclubdj.pro/stream/tv.m3u8",
+    "tvg_id": "RADIOCLUBDJTV.pl@HD",
+    "logo": "https://radioclubdj.pro/studio/logo.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Radio Czwórka (1080p)",
+    "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
+    "tvg_id": "RadiowaCzworka.pl@SD",
+    "logo": "https://i.imgur.com/VAtxF7k.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.polskieradio.pl"
+  },
+  {
+    "name": "Red Carpet TV International (1080p)",
+    "url": "https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8",
+    "tvg_id": "RedCarpetTVInternational.pl@SD",
+    "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/a52f843a-9a9c-4d96-8f77-57f3ec96acb0-width200-quality90.jpeg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "Sfera TV (480p) [Not 24/7]",
+    "url": "https://stream.sferatv.pl/sferatvlive/live.m3u8",
+    "tvg_id": "SferaTV.pl@SD",
+    "logo": "https://i.imgur.com/aK7xfKi.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "Super Express TV (1080p)",
+    "url": "https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8",
+    "tvg_id": "SuperExpressTV.pl@FAST",
+    "logo": "https://i.imgur.com/HuIsALV.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "mediateka",
+    "website": "https://tv.se.mediateka.pl/"
+  },
+  {
+    "name": "TBN Polska (1080p)",
+    "url": "https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8",
+    "tvg_id": "TBNPolska.pl@SD",
+    "logo": "https://ocdn.eu/ptv2-images-transforms/1/4fPkrxsb2dvLW1pZ3JhdGVkL3Ribi1wb2xza2EucG5nkpUCZADCw5UCACjCww",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.tbnpolska.tv/"
+  },
+  {
+    "name": "Telewizja Biznesowa (1080p)",
+    "url": "https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8",
+    "tvg_id": "TelewizjaBiznesowa.pl@SD",
+    "logo": "https://i.imgur.com/XC7i7ZL.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://telewizjabiznesowa.pl/"
+  },
+  {
+    "name": "Telewizja Imperium (1080p)",
+    "url": "https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8",
+    "tvg_id": "TelewizjaImperium.pl@SD",
+    "logo": "https://i.ibb.co/k2jQkHq/Cropped-mperiumczarne-768x243-1-1.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://imperiummedia.pl/"
+  },
+  {
+    "name": "Telewizja iTTV (1080p)",
+    "url": "https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8",
+    "tvg_id": "TelewizjaiTTV.pl@SD",
+    "logo": "https://www.ittv.pl/media/images/ittv-logo.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "Telewizja Jaslo (720p)",
+    "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
+    "tvg_id": "TelewizjaJaslo.pl@SD",
+    "logo": "https://i.imgur.com/nV2jQQP.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvjaslo.pl/"
+  },
+  {
+    "name": "Telewizja Lubań (720p) [Not 24/7]",
+    "url": "http://stream.herissons.cloud/hls/tvluban.m3u8",
+    "tvg_id": "TelewizjaLuban.pl@SD",
+    "logo": "https://i.imgur.com/t2BGp0G.jpeg",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tvluban.pl/"
+  },
+  {
+    "name": "Telewizja Regionalna Zary",
+    "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
+    "tvg_id": "TelewizjaRegionalnaZary.pl@SD",
+    "logo": "https://i.imgur.com/FB9H8DO.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telewizjazary.pl/"
+  },
+  {
+    "name": "TTV (720p)",
+    "url": "http://91.226.96.110:5555/TTV/index.m3u8",
+    "tvg_id": "TTV.pl@SD",
+    "logo": "https://i.imgur.com/MrWB4Gc.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "http://ttv.pl/"
+  },
+  {
+    "name": "TV ASTA (720p)",
+    "url": "https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8",
+    "tvg_id": "TVASTA.pl@SD",
+    "logo": "https://i.imgur.com/5g7lq9N.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvasta.pl/"
+  },
+  {
+    "name": "TV Kujawy (576p) [Not 24/7]",
+    "url": "http://stream.tvkujawy.pl:8080/live/broadcast.m3u8",
+    "tvg_id": "TVKujawy.pl@SD",
+    "logo": "https://i.imgur.com/dGP7cIW.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "TV Puls (1080p)",
+    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
+    "tvg_id": "TVPuls.pl@SD",
+    "logo": "https://i.imgur.com/gXA7pai.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "https://tvpuls.pl/"
+  },
+  {
+    "name": "TV Regionalna Lubin (1080p)",
+    "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8",
+    "tvg_id": "TVRegionalnaLubin.pl@SD",
+    "logo": "https://i.imgur.com/2WVNt3f.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "TV Toruń (1080p) [Not 24/7]",
+    "url": "http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8",
+    "tvg_id": "TVTorun.pl@SD",
+    "logo": "https://i.imgur.com/ZJ0yDWI.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "TVK SMNT (1080p)",
+    "url": "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8",
+    "tvg_id": "TVKSMNT.pl@HD",
+    "logo": "https://i.ibb.co/XZ3m8kr1/logotvk.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvk.smnt.pl/"
+  },
+  {
+    "name": "TVK Stella (576p)",
+    "url": "https://stream.tvkstella.pl/stella/stella.m3u8",
+    "tvg_id": "TVKStella.pl@SD",
+    "logo": "https://www.tvkstella.pl/img/poster.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "General",
+      "News"
+    ],
+    "website": "https://tvkstella.pl"
+  },
+  {
+    "name": "TVN (720p)",
+    "url": "http://91.226.96.110:5555/tvn/index.m3u8",
+    "tvg_id": "TVN.pl@SD",
+    "logo": "https://i.imgur.com/PeUsth6.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "http://www.tvn.pl/"
+  },
+  {
+    "name": "TVN 7 (720p)",
+    "url": "http://91.226.96.110:5555/tvn7/index.m3u8",
+    "tvg_id": "TVN7.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVN",
+    "website": "https://www.tvn7.pl/"
+  },
+  {
+    "name": "TVN Fabula (720p)",
+    "url": "http://91.226.96.110:5555/tvnfabula/index.m3u8",
+    "tvg_id": "TVNFabula.pl@SD",
+    "logo": "https://ocdn.eu/ptv2-images-transforms/1/et0krxsb2dvLW1pZ3JhdGVkL3R2bi1mYWJ1bGEucG5nkpUCZADCw5UCACjCww",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "http://tvnfabula.pl/"
+  },
+  {
+    "name": "TVN Style (720p)",
+    "url": "http://91.226.96.110:5555/tvnstyle/index.m3u8",
+    "tvg_id": "TVNStyle.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvn_style.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVN",
+    "website": "http://www.tvnstyle.pl/"
+  },
+  {
+    "name": "TVN Turbo (720p)",
+    "url": "http://91.226.96.110:5555/tvnturbo/index.m3u8",
+    "tvg_id": "TVNTurbo.pl@SD",
+    "logo": "https://i.imgur.com/4qtR66S.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "network": "TVN",
+    "website": "http://www.tvnturbo.pl/"
+  },
+  {
+    "name": "TVN24 (720p)",
+    "url": "http://91.226.96.110:5555/tvn24/index.m3u8",
+    "tvg_id": "TVN24.pl@SD",
+    "logo": "https://i.imgur.com/zATBgL6.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVN",
+    "website": "https://www.tvn24.pl/"
+  },
+  {
+    "name": "TVP Polonia (576p)",
+    "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8",
+    "tvg_id": "TVPPolonia.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVP",
+    "website": "https://polonia.tvp.pl/"
+  },
+  {
+    "name": "TVP Rozrywka (576p)",
+    "url": "http://185.227.34.179:8080/tvp-rozrywka/index.m3u8",
+    "tvg_id": "TVPRozrywka.pl@SD",
+    "logo": "https://i.imgur.com/05Vx5px.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "https://tvprozrywka.tvp.pl/"
+  },
+  {
+    "name": "TVP Sport (720p)",
+    "url": "http://91.226.96.110:5555/tvpsport/index.m3u8",
+    "tvg_id": "TVPSport.pl@SD",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "TVP",
+    "website": "https://sport.tvp.pl/"
+  },
+  {
+    "name": "TVP1 (1080p)",
+    "url": "http://91.226.96.110:5555/tvp1/index.m3u8",
+    "tvg_id": "TVP1.pl@SD",
+    "logo": "https://i.imgur.com/ewpSjBs.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "network": "TVP",
+    "website": "https://tvp1.tvp.pl/"
+  },
+  {
+    "name": "Twoja.TV (1080p)",
+    "url": "https://stream.twoja.tv/ttv_hls/live.m3u8",
+    "tvg_id": "TwojaTV.pl@SD",
+    "logo": "https://i.ibb.co/vxntQD60/twojatv-hd-online.png",
+    "country": "PL",
+    "languages": [
+      "Polish",
+      "English"
+    ]
+  },
+  {
+    "name": "Twoja.TV (1080p)",
+    "url": "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8",
+    "tvg_id": "TwojaTV.pl@SD",
+    "logo": "https://i.ibb.co/vxntQD60/twojatv-hd-online.png",
+    "country": "PL",
+    "languages": [
+      "Polish",
+      "English"
+    ]
+  },
+  {
+    "name": "W Polsce PL (720p)",
+    "url": "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8",
+    "tvg_id": "WPolscePL.pl@SD",
+    "logo": "https://i.imgur.com/HQ8UyhL.png",
+    "country": "PL",
+    "languages": [
+      "Polish"
+    ],
+    "website": "http://wpolsce.pl/"
+  },
+  {
+    "name": "wedotv Auta (480p)",
+    "url": "https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8"
+  }
+]

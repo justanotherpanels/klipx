@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Caribbean Hot 7 TV (720p)",
+    "url": "https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8",
+    "tvg_id": "CaribbeanHot7TV.lc@SD",
+    "logo": "https://i.ibb.co/sjTS4xD/logo116x90-2.png",
+    "country": "LC",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caribbeanhottv.com/"
+  },
+  {
+    "name": "DBS TV",
+    "url": "https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8",
+    "tvg_id": "DBSTV.lc@SD",
+    "logo": "https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg",
+    "country": "LC",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://dbstvstlucia.com/"
+  }
+]

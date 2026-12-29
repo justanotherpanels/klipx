@@ -1,0 +1,307 @@
+[
+  {
+    "name": "12 канал (1080p)",
+    "url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
+    "tvg_id": "Channel12.ru@SD",
+    "logo": "https://i.imgur.com/OA9hm6e.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://12-kanal.ru/"
+  },
+  {
+    "name": "12 канал (1080p)",
+    "url": "https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8",
+    "tvg_id": "Channel12.ru@SD",
+    "logo": "https://i.imgur.com/OA9hm6e.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://12-kanal.ru/"
+  },
+  {
+    "name": "Arirang (576p)",
+    "url": "https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
+    "tvg_id": "ArirangTV.kr@World",
+    "logo": "https://i.imgur.com/5Aoithj.png",
+    "country": "KR",
+    "languages": [
+      "English",
+      "Korean",
+      "Spanish",
+      "Russian",
+      "Chinese",
+      "Arabic",
+      "Indonesian"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.arirang.com/"
+  },
+  {
+    "name": "Leomax 24 (1080p)",
+    "url": "https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
+    "tvg_id": "Leomax24.ru@SD",
+    "logo": "https://i.imgur.com/qU9ohQu.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.leomax.ru/"
+  },
+  {
+    "name": "Zvezda HD (1080p)",
+    "url": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
+    "tvg_id": "Zvezda.ru@HD",
+    "logo": "https://i.imgur.com/4PAcpfM.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvzvezda.ru/"
+  },
+  {
+    "name": "Zvezda Plus HD (1080p)",
+    "url": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8",
+    "tvg_id": "ZvezdaPlus.ru@HD",
+    "logo": "https://i.imgur.com/NNmjD9Z.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://tvzvezda.ru/sp/zvezda-plus/"
+  },
+  {
+    "name": "Архыз 24 (1080p)",
+    "url": "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
+    "tvg_id": "Arkhyz24.ru@SD",
+    "logo": "https://i.imgur.com/blAtdkJ.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://arkhyz24.ru/"
+  },
+  {
+    "name": "БСТ (Башкирское спутниковое телевидение) (576p)",
+    "url": "https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8",
+    "tvg_id": "BST.ru@SD",
+    "logo": "https://i.imgur.com/IDotHmQ.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://bash.news/bst/"
+  },
+  {
+    "name": "Дагестан (1080p)",
+    "url": "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
+    "tvg_id": "Dagestan.ru@SD",
+    "logo": "https://i.imgur.com/jumkRvc.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://www.rgvktv.ru/"
+  },
+  {
+    "name": "Ингушетия ТВ (1080p)",
+    "url": "https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8",
+    "tvg_id": "Ingushetia.ru@SD",
+    "logo": "https://i.imgur.com/Fw2Hkk4.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ingushetiya.tv/"
+  },
+  {
+    "name": "КРИК-ТВ (Екатеринбург) (1080p)",
+    "url": "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8",
+    "tvg_id": "KrikTV.ru@SD",
+    "logo": "https://i.imgur.com/rtuChZR.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.ricekb.ru/"
+  },
+  {
+    "name": "Курай (Уфа) (576p)",
+    "url": "https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8",
+    "tvg_id": "KurajTV.ru@SD",
+    "logo": "https://i.imgur.com/hZXBD9F.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://bash.news/kuraj"
+  },
+  {
+    "name": "Магнат ТВ (1080p)",
+    "url": "https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8",
+    "tvg_id": "Magnat.ru@SD",
+    "logo": "https://i.imgur.com/r485aZL.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://tvmagnat.tv/pryamoy-efir/"
+  },
+  {
+    "name": "Осетия Ирыстон (1080p)",
+    "url": "https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8",
+    "tvg_id": "OsetiyaIryston.ru@SD",
+    "logo": "https://i.imgur.com/N0Zn4zU.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://iryston.tv/"
+  },
+  {
+    "name": "Первый Ярославский (1080p)",
+    "url": "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8",
+    "tvg_id": "YaPervyy.ru@HD",
+    "logo": "https://yarreg.ru/gallery/news/2025/03/293241/3.jpeg",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://1yar.tv/"
+  },
+  {
+    "name": "Просвещение (540p) [Geo-blocked]",
+    "url": "https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8",
+    "tvg_id": "Prosveshchenie.ru@SD",
+    "logo": "https://i.imgur.com/uppFhhq.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "http://prosveshenie.tv/"
+  },
+  {
+    "name": "Радость моя (576p)",
+    "url": "https://radm.mediacdn.ru/cdn/radost/playlist.m3u8",
+    "tvg_id": "RadostMoya.ru@SD",
+    "logo": "https://i.imgur.com/B5FA62o.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://radostmoya.ru/"
+  },
+  {
+    "name": "Салям (Уфа) (576p)",
+    "url": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
+    "tvg_id": "Salyam.ru@SD",
+    "logo": "https://i.imgur.com/FfULLr1.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://bash.news/salyam"
+  },
+  {
+    "name": "Своё ТВ (Ставрополь) (1080p)",
+    "url": "https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8",
+    "tvg_id": "SvoyoTV.ru@SD",
+    "logo": "https://i.imgur.com/3cP2fmX.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://stv24.tv/"
+  },
+  {
+    "name": "Страна ФМ (720p)",
+    "url": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
+    "tvg_id": "StranaFM.ru@SD",
+    "logo": "https://i.imgur.com/WsPlKJJ.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://strana.fm/"
+  },
+  {
+    "name": "Тамыр (Уфа) (576p)",
+    "url": "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8",
+    "tvg_id": "Tamyr.ru@SD",
+    "logo": "https://i.imgur.com/Ia3acCB.png",
+    "country": "RU",
+    "languages": [
+      "Bashkir"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://bash.news/tamir"
+  },
+  {
+    "name": "ТНВ-Планета (Казань) (576p)",
+    "url": "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8",
+    "tvg_id": "TNVPlanet.ru@SD",
+    "logo": "https://i.imgur.com/ijA1zDw.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://tnv.ru/"
+  },
+  {
+    "name": "Шансон ТВ (512p)",
+    "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
+    "tvg_id": "ShansonTV.ru@SD",
+    "logo": "https://i.imgur.com/Fk4sd8t.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://shanson.tv/"
+  }
+]

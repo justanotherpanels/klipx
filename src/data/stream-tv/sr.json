@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Shalom TV (360p)",
+    "url": "https://media.streambrothers.com:1936/8400/8400/playlist.m3u8",
+    "tvg_id": "ShalomTV.sr@SD",
+    "logo": "https://i.imgur.com/lJ4MLHn.png",
+    "country": "SR",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://shalomsuriname.com/"
+  },
+  {
+    "name": "TBN TV (720p) [Not 24/7]",
+    "url": "https://live.suricloud.com/hls/tbntv/index.m3u8",
+    "tvg_id": "TrishulBroadcastingNetwork.sr@SD",
+    "logo": "https://i.imgur.com/Fhl1dtY.jpg",
+    "country": "SR",
+    "languages": [
+      "English",
+      "Dutch",
+      "Hindi"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://radiotrishul.com/"
+  }
+]

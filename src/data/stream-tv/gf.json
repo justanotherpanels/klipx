@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Télé Péyi (720p)",
+    "url": "https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8",
+    "tvg_id": "TelePeyi.gf@SD",
+    "logo": "https://i.imgur.com/LJ9sXaB.png",
+    "country": "GF",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.peyiguyane.com/"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Sahara 24 (1080p)",
+    "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
+    "tvg_id": "Sahara24.mr@HD",
+    "logo": "https://i.imgur.com/pnzWYwT.png",
+    "country": "MR",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://saharamedias.net/"
+  }
+]

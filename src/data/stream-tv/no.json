@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Canal Motor (720p)",
+    "url": "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+    "tvg_id": "CanalMotor.no@SD",
+    "logo": "https://i.imgur.com/nCAt3QN.png",
+    "country": "NO",
+    "languages": [
+      "English",
+      "Norwegian"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "website": "https://www.canalmotor.me/"
+  },
+  {
+    "name": "Canal Motor (720p)",
+    "url": "https://digicom.hls.iptvdc.com/motorstv/index.m3u8",
+    "tvg_id": "CanalMotor.no@SD",
+    "logo": "https://i.imgur.com/nCAt3QN.png",
+    "country": "NO",
+    "languages": [
+      "English",
+      "Norwegian"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "website": "https://www.canalmotor.me/"
+  },
+  {
+    "name": "NRK1 (720p)",
+    "url": "http://185.19.191.171:8090/NRK1/index.m3u8",
+    "tvg_id": "NRK1.no@SD",
+    "logo": "https://i.imgur.com/9tj8ds7.png",
+    "country": "NO",
+    "languages": [
+      "Norwegian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nrk.no/nrk1/"
+  },
+  {
+    "name": "TV Modum (720p)",
+    "url": "https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8",
+    "tvg_id": "TVModum.no@SD",
+    "logo": "https://i.imgur.com/kljua5X.png",
+    "country": "NO",
+    "languages": [
+      "Norwegian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvmodum.no/"
+  },
+  {
+    "name": "TV Østfold (1080p)",
+    "url": "https://streamnorge.com:8088/hls/tvo.m3u8",
+    "tvg_id": "TVOstfold.no@SD",
+    "logo": "https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png",
+    "country": "NO",
+    "languages": [
+      "Norwegian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvoplay.no/"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "SolTV (720p)",
+    "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+    "tvg_id": "SolTV.gq@SD",
+    "logo": "https://i.imgur.com/TJHk6Va.png",
+    "country": "GQ",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tv.solmediaeg.com/soltv/"
+  },
+  {
+    "name": "TVGE Internacional (720p)",
+    "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
+    "tvg_id": "TVGEInternacional.gq@SD",
+    "logo": "https://i.imgur.com/nwaiGER.png",
+    "country": "GQ",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvgelive.gq/"
+  }
+]

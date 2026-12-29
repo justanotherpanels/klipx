@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Al-Sahat TV (720p)",
+    "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
+    "tvg_id": "AlSahatTV.ye@SD",
+    "logo": "https://i.imgur.com/UVndAta.png",
+    "country": "YE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://alsahattv.com.ye/live.php"
+  },
+  {
+    "name": "Yemen Today TV (480p)",
+    "url": "https://video.yementdy.tv/hls/yementoday.m3u8",
+    "tvg_id": "YemenTodayTV.ye@SD",
+    "logo": "https://i.imgur.com/8TzcJu5.png",
+    "country": "YE",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "http://www.yementoday.tv/"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "name": "30A Darcizzle Offshore (720p)",
+    "url": "https://30a-tv.com/darcizzle.m3u8",
+    "tvg_id": "30ADarcizzleOffshore.us@SD",
+    "logo": "https://i.imgur.com/Q4l2uao.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://channelstore.roku.com/en-ca/details/1b2681ea44d80b53d4af1e7fa103eb2c/darcizzle-offshore"
+  },
+  {
+    "name": "30A Georgia Hollywood Review TV (720p)",
+    "url": "https://30a-tv.com/gh.m3u8",
+    "tvg_id": "30AGeorgiaHollywoodReview.us@SD",
+    "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "News"
+    ],
+    "website": "https://30a-tv.com/30a/georgia-hollywood-review-tv/"
+  },
+  {
+    "name": "30A Golf Kingdom (720p)",
+    "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
+    "tvg_id": "30AGolfKingdom.us@SD",
+    "logo": "https://i.imgur.com/Lv53nh4.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://30atelevision.com/title/golf-kingdom/"
+  },
+  {
+    "name": "30A Investment Pitch (720p)",
+    "url": "https://30a-tv.com/feeds/xodglobal/30atv.m3u8",
+    "tvg_id": "30AInvestmentPitch.us@SD",
+    "logo": "https://i.imgur.com/CKCtZo7.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://30a-tv.com/30a/investment-pitch-news/"
+  },
+  {
+    "name": "30A Investment Pitch (720p)",
+    "url": "https://www.30a-tv.com/InvPit.m3u8",
+    "tvg_id": "30AInvestmentPitch.us@SD",
+    "logo": "https://i.imgur.com/CKCtZo7.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://30a-tv.com/30a/investment-pitch-news/"
+  },
+  {
+    "name": "30A Lionel Nation TV",
+    "url": "https://30a-tv.com/ln.m3u8",
+    "tvg_id": "30ALionelNation.us@SD",
+    "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://30a-tv.com/30a/lionel-nation-tv/"
+  },
+  {
+    "name": "30A Loomered TV",
+    "url": "https://30a-tv.com/loomer.m3u8",
+    "tvg_id": "30ALoomeredTV.us@SD",
+    "logo": "https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Documentary"
+    ],
+    "website": "https://30a-tv.com/m3u8-channels/"
+  },
+  {
+    "name": "30A Luxe Life Discovered (720p)",
+    "url": "https://30a-tv.com/feeds/vidaa/luxelife.m3u8",
+    "tvg_id": "30ALuxeLifeDiscovered.us@SD",
+    "logo": "https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://30a-tv.com/m3u8-channels/"
+  },
+  {
+    "name": "30A Music (720p)",
+    "url": "https://30a-tv.com/music.m3u8",
+    "tvg_id": "30AMusic.us@SD",
+    "logo": "https://i.imgur.com/gNWg9tl.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://30a.com/music/"
+  },
+  {
+    "name": "30A Music Channel (720p)",
+    "url": "https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8",
+    "tvg_id": "30AMusic.us@SD",
+    "logo": "https://i.imgur.com/gNWg9tl.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://30a.com/music/"
+  },
+  {
+    "name": "30A Ridiculous TV (720p)",
+    "url": "https://30a-tv.com/feeds/720p/63.m3u8",
+    "tvg_id": "30ARidiculousTV.us@SD",
+    "logo": "https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://30a-tv.com/30a/funny-crazy-videos/"
+  },
+  {
+    "name": "30A Sidewalks (720p)",
+    "url": "https://30a-tv.com/sidewalks.m3u8",
+    "tvg_id": "30ASidewalks.us@SD",
+    "logo": "https://i.imgur.com/HSdwqZN.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://30a-tv.com/30a/sidewalks-on-30atv/"
+  },
+  {
+    "name": "30A Television Channel (720p)",
+    "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
+    "tvg_id": "30ATelevisionChannel.us@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://30a-tv.com/"
+  },
+  {
+    "name": "30A The Beach Show (720p)",
+    "url": "https://30a-tv.com/beachy.m3u8",
+    "tvg_id": "30ATheBeachShow.us@SD",
+    "logo": "https://i.imgur.com/0j5Aget.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://30a-tv.com/30a/the-beach-show/"
+  },
+  {
+    "name": "30A TV Classic Movies (720p)",
+    "url": "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8",
+    "tvg_id": "30ATVClassicMovies.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://30a-tv.com/m3u8-channels/"
+  },
+  {
+    "name": "30A We Love Cars (720p)",
+    "url": "https://30a-tv.com/feeds/vidaa/cars.m3u8",
+    "tvg_id": "30AWeLoveCars.us@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxroqfE_hvEApKMQx03sSYXPeEh4ClaF5QSa8XfRwJW_So3vfSN0CjqzxN30H-qEBswqU&usqp=CAU",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "website": "https://30a-tv.com/30a/we-love-cars/"
+  }
+]

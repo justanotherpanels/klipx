@@ -1,0 +1,267 @@
+[
+  {
+    "name": "CGNTV Japan (1080p)",
+    "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+    "tvg_id": "CGNTVJapan.jp@SD",
+    "logo": "https://i.imgur.com/5LNZeVq.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "CGN",
+    "website": "http://japan.cgntv.net/"
+  },
+  {
+    "name": "Gaki no Tsukai (English Subs) (720p)",
+    "url": "https://hamada.gaki-no-tsukai.stream/hls/test.m3u8"
+  },
+  {
+    "name": "GSTV (720p)",
+    "url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+    "tvg_id": "GSTV.jp@SD",
+    "logo": "https://i.imgur.com/ECnVG5I.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.gstv.jp/"
+  },
+  {
+    "name": "JOJG-DTV (1080p)",
+    "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8"
+  },
+  {
+    "name": "NHK General TV JOJG-DTV (1080i)",
+    "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+    "tvg_id": "NHKGeneralTV.jp@JOJGDTV",
+    "logo": "https://i.imgur.com/fAZ2BEZ.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nhk.or.jp/"
+  },
+  {
+    "name": "NHK World Premium (720p)",
+    "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
+    "tvg_id": "NHKWorldPremium.jp@SD",
+    "logo": "https://i.imgur.com/4ESi2La.png",
+    "country": "JP",
+    "languages": [
+      "English",
+      "Japanese",
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.nhkworldpremium.com/"
+  },
+  {
+    "name": "NHK World-Japan (1080p)",
+    "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan (1080p)",
+    "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan (576p)",
+    "url": "https://fta.ektv.in/live/417/master.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan (720p)",
+    "url": "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan (720p)",
+    "url": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan HD (1080p) [Geo-blocked]",
+    "url": "https://nhk.lls.pbs.org/index.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@HD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "NHK World-Japan HD (720p)",
+    "url": "http://170.83.16.50/NHK_WORLD/index.m3u8",
+    "tvg_id": "NHKWorldJapan.jp@HD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOS3oZsG3YZoxF4qvBSiwVII1KbfdMrMHMg&s",
+    "country": "JP",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Culture"
+    ],
+    "website": "https://www3.nhk.or.jp/nhkworld/"
+  },
+  {
+    "name": "QVC (1080p)",
+    "url": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+    "tvg_id": "QVC.jp@SD",
+    "logo": "https://i.imgur.com/6TWUVrh.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://qvc.jp/"
+  },
+  {
+    "name": "Sakuranbo TV (1080i)",
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+    "tvg_id": "SakuranboTV.jp@JOCYDTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "FNN/FNS",
+    "website": "https://www.sakuranbo.co.jp/"
+  },
+  {
+    "name": "Shop Channel (1080p) [Not 24/7]",
+    "url": "https://stream3.shopch.jp/HLS/master.m3u8",
+    "tvg_id": "ShopChannel.jp@SD",
+    "logo": "https://www.shopch.jp/com/images/common/logo_2021.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.shopch.jp/"
+  },
+  {
+    "name": "TV-U Yamagata (1080i)",
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+    "tvg_id": "TVUYamagata.jp@JOWIDTV",
+    "logo": "https://i.imgur.com/9yZe76d.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Japan News Network",
+    "website": "https://www.tuy.co.jp"
+  },
+  {
+    "name": "Weathernews (720p)",
+    "url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+    "tvg_id": "Weathernews.jp@SD",
+    "logo": "https://i.imgur.com/A8uRSTS.png",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "Weather"
+    ]
+  },
+  {
+    "name": "YTS Yamagata TV (1080i)",
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+    "tvg_id": "YTSYamagataTV.jp@JOYIDTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",
+    "country": "JP",
+    "languages": [
+      "Japanese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ANN/TV Asahi Network",
+    "website": "https://www.yts.co.jp/"
+  }
+]

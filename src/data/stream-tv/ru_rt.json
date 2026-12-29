@@ -1,0 +1,160 @@
+[
+  {
+    "name": "RT Arabic (1080p) [Geo-blocked]",
+    "url": "https://rt-arb.rttv.com/live/rtarab/playlist.m3u8",
+    "tvg_id": "RTArabic.ru@SD",
+    "logo": "https://i.imgur.com/G8vGrn1.png",
+    "country": "RU",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "RT",
+    "website": "https://arabic.rt.com/"
+  },
+  {
+    "name": "RT Arabic (1080p) [Geo-blocked]",
+    "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
+    "tvg_id": "RTArabic.ru@SD",
+    "logo": "https://i.imgur.com/G8vGrn1.png",
+    "country": "RU",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "RT",
+    "website": "https://arabic.rt.com/"
+  },
+  {
+    "name": "RT Documentary English (1080p) [Geo-blocked]",
+    "url": "https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8",
+    "tvg_id": "RTDocumentary.ru@English",
+    "logo": "https://i.imgur.com/aeu5zIC.png",
+    "country": "RU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://rtd.rt.com/"
+  },
+  {
+    "name": "RT Documentary English (1080p) [Geo-blocked]",
+    "url": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8",
+    "tvg_id": "RTDocumentary.ru@English",
+    "logo": "https://i.imgur.com/aeu5zIC.png",
+    "country": "RU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://rtd.rt.com/"
+  },
+  {
+    "name": "RT Documentary Russian (1080p)",
+    "url": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
+    "tvg_id": "RTDocumentary.ru@Russian",
+    "logo": "https://i.imgur.com/aeu5zIC.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://rtd.rt.com/"
+  },
+  {
+    "name": "RT en Español (1080p) [Geo-blocked]",
+    "url": "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
+    "tvg_id": "RTenEspanol.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
+    "country": "RU",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "RT",
+    "website": "https://actualidad.rt.com/"
+  },
+  {
+    "name": "RT en Español (1080p) [Geo-blocked]",
+    "url": "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
+    "tvg_id": "RTenEspanol.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
+    "country": "RU",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "RT",
+    "website": "https://actualidad.rt.com/"
+  },
+  {
+    "name": "RT France (1080p) [Geo-blocked]",
+    "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
+    "tvg_id": "RTFrance.fr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://francais.rt.com/"
+  },
+  {
+    "name": "RT France (1080p) [Geo-blocked]",
+    "url": "https://rt-fra.rttv.com/live/rtfrance/playlist.m3u8",
+    "tvg_id": "RTFrance.fr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://francais.rt.com/"
+  },
+  {
+    "name": "RT News (1080p) [Geo-blocked]",
+    "url": "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8",
+    "tvg_id": "RT.ru@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RT/images/LOGO_HD/image.png",
+    "country": "RU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.rt.com/"
+  },
+  {
+    "name": "RT News (1080p) [Not 24/7]",
+    "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8",
+    "tvg_id": "RT.ru@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RT/images/LOGO_HD/image.png",
+    "country": "RU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.rt.com/"
+  }
+]

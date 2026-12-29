@@ -1,0 +1,300 @@
+[
+  {
+    "name": "247 Box TV",
+    "url": "https://hls.247box.live/hls/stream.m3u8",
+    "tvg_id": "247BoxTV.ir@SD",
+    "logo": "https://i.imgur.com/t5AUthL.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://247box.live/"
+  },
+  {
+    "name": "AFN TV (720p)",
+    "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
+    "tvg_id": "AFNTV.ir@SD",
+    "logo": "https://i.imgur.com/LctanF8.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Al Wilayah (720p)",
+    "url": "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8",
+    "tvg_id": "AlWilayah.ir@SD",
+    "logo": "https://i.imgur.com/OI1HQv5.png",
+    "country": "IR",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Asil TV (576p)",
+    "url": "https://live.asil.tv/asiltv/index.m3u8",
+    "tvg_id": "AsilTV.ir@SD",
+    "logo": "https://i.imgur.com/gROQqFD.png",
+    "country": "IR",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "http://webtv.islamasil.net/"
+  },
+  {
+    "name": "Assirat TV (576p)",
+    "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8",
+    "tvg_id": "AssiratTV.ir@SD",
+    "logo": "https://i.imgur.com/ps4Gtj0.png",
+    "country": "IR",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.assirat.net/"
+  },
+  {
+    "name": "AVA Family (1080p)",
+    "url": "https://familyhls.avatv.live/hls/stream.m3u8",
+    "tvg_id": "AVAFamily.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://avafamily.avatv.live/"
+  },
+  {
+    "name": "iFilm 2",
+    "url": "https://live.presstv.co.uk/hls/ifilm2.m3u8",
+    "tvg_id": "iFilm2.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/c/ce/Ifilm2logo.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://fa2.ifilmtv.ir/"
+  },
+  {
+    "name": "iFilm Arabic",
+    "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
+    "tvg_id": "iFilmArabic.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+    "country": "IR",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.ifilmtv.ir/"
+  },
+  {
+    "name": "iFilm English",
+    "url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
+    "tvg_id": "iFilmEnglish.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+    "country": "IR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.ifilmtv.ir/"
+  },
+  {
+    "name": "iFilm Persian",
+    "url": "https://live.presstv.co.uk/hls/ifilmfa.m3u8",
+    "tvg_id": "iFilmPersian.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.ifilmtv.ir/"
+  },
+  {
+    "name": "Iran Jewish TV (720p)",
+    "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
+    "tvg_id": "IranJewishTV.ir@SD",
+    "logo": "https://i.ibb.co/JWXs7csN/en.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://iran620.com/"
+  },
+  {
+    "name": "IRINN (576p)",
+    "url": "http://185.9.2.18/chid_926/index.m3u8",
+    "tvg_id": "IRINN.ir@SD",
+    "logo": "https://i.imgur.com/8tzsC9h.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.irinn.ir/"
+  },
+  {
+    "name": "Mihan TV (1080p)",
+    "url": "https://iptv.mihantv.com/mihantv/playlist.m3u8",
+    "tvg_id": "MihanTV.ir@SD",
+    "logo": "https://i.imgur.com/XEMsM7w.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Mohabat TV (540p)",
+    "url": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
+    "tvg_id": "MohabatTV.ir@SD",
+    "logo": "https://i.imgur.com/Ig0SPev.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mohabat.tv/"
+  },
+  {
+    "name": "Mohabat TV (540p)",
+    "url": "https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
+    "tvg_id": "MohabatTV.ir@SD",
+    "logo": "https://i.imgur.com/Ig0SPev.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mohabat.tv/"
+  },
+  {
+    "name": "National Iranian Congress TV",
+    "url": "https://tv.iraniancongress.com/stream/tv.m3u8",
+    "tvg_id": "NationalIranianCongressTV.us@SD",
+    "logo": "https://iraniancongress.com/tv/logo.png",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "National Iranian Congress",
+    "website": "https://iraniancongress.com"
+  },
+  {
+    "name": "OXIR TV",
+    "url": "https://hls.oxir.live/hls/stream.m3u8",
+    "tvg_id": "OXIRTV.ir@SD",
+    "logo": "https://i.imgur.com/MGMhUDx.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://oxir.live/"
+  },
+  {
+    "name": "Payvand TV (720p) [Not 24/7]",
+    "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
+    "tvg_id": "PayvandTV.ir@SD",
+    "logo": "https://i.imgur.com/o2Ww77N.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Press TV",
+    "url": "https://live.presstv.co.uk/hls/presstv.m3u8",
+    "tvg_id": "PressTV.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png",
+    "country": "IR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.presstv.ir/"
+  },
+  {
+    "name": "Press TV French (1080p)",
+    "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+    "tvg_id": "PressTVFrench.ir@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png",
+    "country": "IR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://french.presstv.ir/"
+  },
+  {
+    "name": "TBN Nejat TV",
+    "url": "https://hls.nejat.live/hls/stream.m3u8",
+    "tvg_id": "TBNNejatTV.ir@SD",
+    "logo": "https://i.imgur.com/e4WffQA.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "website": "https://nejattv.org/"
+  },
+  {
+    "name": "YourTime TV (1080p)",
+    "url": "https://live.yourtime.tv/hls/stream.m3u8",
+    "tvg_id": "YourTimeTV.ir@SD",
+    "logo": "https://i.imgur.com/X38vWJ1.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.yourtime.tv/"
+  }
+]

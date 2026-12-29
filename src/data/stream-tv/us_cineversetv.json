@@ -1,0 +1,156 @@
+[
+  {
+    "name": "AsianCrush (1080p)",
+    "url": "https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8",
+    "tvg_id": "AsianCrush.us@SD",
+    "logo": "https://i.imgur.com/hW6z1RG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.asiancrush.com/"
+  },
+  {
+    "name": "California Music Channel (1080p)",
+    "url": "https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8",
+    "tvg_id": "CaliforniaMusicChannel.us@SD",
+    "logo": "https://i.imgur.com/L38mC6H.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://cmctv.com/"
+  },
+  {
+    "name": "Dove Channel (1080p)",
+    "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8",
+    "tvg_id": "DoveChannel.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.dovechannel.com/privacy-policy"
+  },
+  {
+    "name": "Entrepreneur TV (1080p) [Geo-blocked]",
+    "url": "https://cineverse-entrepreneurtv-entrepreneurtv-1-us.ono.wurl.tv/playlist.m3u8",
+    "tvg_id": "EntrepreneurTV.us@SD",
+    "logo": "https://i.imgur.com/isRfHYZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.entrepreneur.com/tv"
+  },
+  {
+    "name": "Judge Nosey (1080p)",
+    "url": "https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8",
+    "tvg_id": "JudgeNosey.us@US",
+    "logo": "https://i.imgur.com/S4r98AB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/judge-nosey"
+  },
+  {
+    "name": "Midnight Pulp (1080p)",
+    "url": "https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8",
+    "tvg_id": "MidnightPulp.us@SD",
+    "logo": "https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.midnightpulp.com/"
+  },
+  {
+    "name": "MyTime Movie Network (1080p)",
+    "url": "https://mytime-tcl.amagi.tv/playlist.m3u8",
+    "tvg_id": "MyTimeMovieNetworkEast.us@SD",
+    "logo": "https://i.imgur.com/HYgxPVQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://mytimemovienetwork.com/"
+  },
+  {
+    "name": "Nosey (1080p)",
+    "url": "https://amg00514-noseybaxterllc-nosey-cineverse-hvu5a.amagi.tv/playlist/amg00514-noseybaxterllc-nosey-cineverse/playlist.m3u8",
+    "tvg_id": "Nosey.us@US",
+    "logo": "https://images.crunchbase.com/image/upload/ekrujg3jauqksps6clsq",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/nosey"
+  },
+  {
+    "name": "QwestTV (1080p)",
+    "url": "https://amg00447-qwesttv-qwestjazz-cineverse-ve12d.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-cineverse/playlist.m3u8",
+    "tvg_id": "QwestTV.fr@SD",
+    "logo": "https://i.imgur.com/DjgNNHK.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.qwest.tv/"
+  },
+  {
+    "name": "RetroCrush (1080p)",
+    "url": "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8",
+    "tvg_id": "RetroCrush.us@SD",
+    "logo": "https://i.imgur.com/M40b4YI.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic",
+      "Animation"
+    ],
+    "website": "https://www.retrocrush.tv/"
+  },
+  {
+    "name": "The Archive (1080p)",
+    "url": "https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8",
+    "tvg_id": "TheArchive.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ]
+  }
+]

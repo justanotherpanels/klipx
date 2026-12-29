@@ -1,0 +1,90 @@
+[
+  {
+    "name": "1KZN TV (576p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
+    "tvg_id": "1KZNTV.za@SD",
+    "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "Family",
+      "General"
+    ],
+    "website": "http://www.1kzntv.co.za/"
+  },
+  {
+    "name": "Cape Town TV (576p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
+    "tvg_id": "CapeTownTV.za@SD",
+    "logo": "https://i.imgur.com/Y8FK1Kk.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.capetowntv.org/"
+  },
+  {
+    "name": "Faith Africa (576p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8",
+    "tvg_id": "FaithAfrica.za@SD",
+    "logo": "https://i.imgur.com/yAZE7aU.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://africa.myfaith.tv/"
+  },
+  {
+    "name": "Soweto TV (576p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
+    "tvg_id": "SowetoTV.za@SD",
+    "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "Family"
+    ],
+    "website": "https://www.sowetotv.co.za/"
+  },
+  {
+    "name": "Tshwane TV (576p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
+    "tvg_id": "TshwaneTV.za@SD",
+    "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/654a3ec660.png",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "Family",
+      "General"
+    ],
+    "website": "http://www.tshwane.tv/"
+  },
+  {
+    "name": "TV BRICS Africa (1080p)",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8",
+    "tvg_id": "TVBRICSAfrica.za@SD",
+    "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/666abcee75.jpeg",
+    "country": "ZA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ]
+  }
+]

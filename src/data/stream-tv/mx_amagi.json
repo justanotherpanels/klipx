@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Estrella Games (1080p)",
+    "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaGames.us@SD",
+    "logo": "https://i.imgur.com/Z52nEnH.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment",
+      "Family"
+    ],
+    "website": "https://estrellatv.com/live/estrella-games/"
+  },
+  {
+    "name": "Estrella News (1080p)",
+    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaNews.us@SD",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://estrellatv.com/live/estrella-news/"
+  },
+  {
+    "name": "Estrella TV (1080p)",
+    "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaTV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WMBC_logo.jpg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://estrellatv.com/"
+  }
+]

@@ -1,0 +1,990 @@
+[
+  {
+    "name": "3.16 Channel (1080p)",
+    "url": "https://316hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "316Channel.sa@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg",
+    "country": "SA",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://316tv.wns.live/"
+  },
+  {
+    "name": "Abdulmajeed Abdullah (1080p)",
+    "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+    "tvg_id": "AbdulmajeedAbdullah.sa@SD",
+    "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Aflam (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+    "tvg_id": "Aflam.sa@SD",
+    "logo": "https://i.imgur.com/cTLj7Yt.png",
+    "country": "SA",
+    "languages": [
+      "Egyptian Arabic",
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Al Alam Al Yawm",
+    "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
+    "tvg_id": "AlAlamAlYawm.sa@SD",
+    "logo": "https://i.imgur.com/aAGjAoW.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Al Arabiya Al Hadath (1080p) [Not 24/7]",
+    "url": "https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+    "tvg_id": "AlHadath.sa@SD",
+    "logo": "https://i.imgur.com/De4SEWE.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alhadath.net/"
+  },
+  {
+    "name": "Al Arabiya English (1080p)",
+    "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
+    "tvg_id": "AlArabiyaEnglish.sa@SD",
+    "logo": "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png",
+    "country": "SA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Al Ekhbariya (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+    "tvg_id": "AlEkhbariya.sa@SD",
+    "logo": "https://i.imgur.com/WcRlHQm.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alekhbariya.net/"
+  },
+  {
+    "name": "Al Ekhbariya (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8",
+    "tvg_id": "AlEkhbariya.sa@SD",
+    "logo": "https://i.imgur.com/WcRlHQm.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alekhbariya.net/"
+  },
+  {
+    "name": "Al Hadath (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+    "tvg_id": "AlHadath.sa@SD",
+    "logo": "https://i.imgur.com/De4SEWE.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alhadath.net/"
+  },
+  {
+    "name": "Al Hadath TV (1080p) [Not 24/7]",
+    "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+    "tvg_id": "AlHadath.sa@SD",
+    "logo": "https://i.imgur.com/De4SEWE.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alhadath.net/"
+  },
+  {
+    "name": "Al Quran Al Kareem TV (360p) [Not 24/7]",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+    "tvg_id": "AlQuranAlKareemTV.sa@SD",
+    "logo": "https://i.imgur.com/A2fJysM.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://makkahlive.net/tvquran.aspx"
+  },
+  {
+    "name": "Al Quran Al Kareem TV (720p)",
+    "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
+    "tvg_id": "AlQuranAlKareemTV.sa@SD",
+    "logo": "https://i.imgur.com/A2fJysM.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://makkahlive.net/tvquran.aspx"
+  },
+  {
+    "name": "Al Quran Al Kareem TV (720p)",
+    "url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8",
+    "tvg_id": "AlQuranAlKareemTV.sa@SD",
+    "logo": "https://i.imgur.com/A2fJysM.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://makkahlive.net/tvquran.aspx"
+  },
+  {
+    "name": "Al Resalah (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "AlResalah.sa@SD",
+    "logo": "https://i.imgur.com/7o4HgrP.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.alresalah.net/"
+  },
+  {
+    "name": "Al Riyadh Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+    "tvg_id": "AlRiyadhRadio.sa@SD",
+    "logo": "https://i.imgur.com/8PH1Lak.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "https://www.aloula.sa/en/live/riyadhradio"
+  },
+  {
+    "name": "Al Saudiya",
+    "url": "https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8",
+    "tvg_id": "AlSaudiya.sa@SD",
+    "logo": "https://i.imgur.com/GRQTndk.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Saudi TV",
+    "website": "https://saudiatv.sa/"
+  },
+  {
+    "name": "Al Saudiya (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+    "tvg_id": "AlSaudiya.sa@SD",
+    "logo": "https://i.imgur.com/GRQTndk.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Saudi TV",
+    "website": "https://saudiatv.sa/"
+  },
+  {
+    "name": "Al Saudiya (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8",
+    "tvg_id": "AlSaudiya.sa@SD",
+    "logo": "https://i.imgur.com/GRQTndk.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Saudi TV",
+    "website": "https://saudiatv.sa/"
+  },
+  {
+    "name": "Al Saudiya (720p)",
+    "url": "https://live.msnetworks.net/saudi-tv/master.m3u8",
+    "tvg_id": "AlSaudiya.sa@SD",
+    "logo": "https://i.imgur.com/GRQTndk.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Saudi TV",
+    "website": "https://saudiatv.sa/"
+  },
+  {
+    "name": "Al Saudiya Alaan (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
+    "tvg_id": "AlSaudiyaAlaan.sa@SD",
+    "logo": "https://i.imgur.com/sEOjApe.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "network": "Saudi TV",
+    "website": "https://www.aloula.sa/live/ksa-now"
+  },
+  {
+    "name": "Al Sunnah Al Nabawiyah TV (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+    "tvg_id": "AlSunnahAlNabawiyahTV.sa@SD",
+    "logo": "https://i.imgur.com/S6LcTJv.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.aloula.sa/en/live/sunnatvsa"
+  },
+  {
+    "name": "Al Sunnah Al Nabawiyah TV (720p)",
+    "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
+    "tvg_id": "AlSunnahAlNabawiyahTV.sa@SD",
+    "logo": "https://i.imgur.com/S6LcTJv.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.aloula.sa/en/live/sunnatvsa"
+  },
+  {
+    "name": "Al Sunnah Al Nabawiyah TV (720p)",
+    "url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8",
+    "tvg_id": "AlSunnahAlNabawiyahTV.sa@SD",
+    "logo": "https://i.imgur.com/S6LcTJv.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.aloula.sa/en/live/sunnatvsa"
+  },
+  {
+    "name": "Alkhuzama Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
+    "tvg_id": "AlkhuzamaRadio.sa@SD",
+    "logo": "https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "https://radioplus.sba.sa/en/live/7"
+  },
+  {
+    "name": "Asharq Discovery (1080p)",
+    "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+    "tvg_id": "AsharqDiscovery.sa@SD",
+    "logo": "https://i.imgur.com/Czxi7yk.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Documentary",
+      "Education"
+    ],
+    "website": "https://asharqdiscovery.com"
+  },
+  {
+    "name": "Asharq Documentary (1080p)",
+    "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+    "tvg_id": "AsharqDocumentary.sa@SD",
+    "logo": "https://i.imgur.com/v6VsFEt.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://now.asharq.com/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82%D9%8A%D8%A9"
+  },
+  {
+    "name": "Asharq News (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8",
+    "tvg_id": "AsharqNews.sa@SD",
+    "logo": "https://i.imgur.com/bqRC3sl.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Business",
+      "News"
+    ],
+    "website": "https://asharq.com/"
+  },
+  {
+    "name": "Asharq News (1080p)",
+    "url": "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8",
+    "tvg_id": "AsharqNews.sa@SD",
+    "logo": "https://i.imgur.com/bqRC3sl.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Business",
+      "News"
+    ],
+    "website": "https://asharq.com/"
+  },
+  {
+    "name": "Asharq News (1080p)",
+    "url": "https://live-news.asharq.com/asharq.m3u8",
+    "tvg_id": "AsharqNews.sa@SD",
+    "logo": "https://i.imgur.com/bqRC3sl.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Business",
+      "News"
+    ],
+    "website": "https://asharq.com/"
+  },
+  {
+    "name": "Atfal & Mawaheb TV (1080p)",
+    "url": "https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+    "tvg_id": "AtfalMawahebTV.sa@SD",
+    "logo": "https://i.imgur.com/Y2BqP9m.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://atfal1.com/"
+  },
+  {
+    "name": "Atfal & Mawaheb TV (1080p)",
+    "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+    "tvg_id": "AtfalMawahebTV.sa@SD",
+    "logo": "https://i.imgur.com/Y2BqP9m.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://atfal1.com/"
+  },
+  {
+    "name": "Bab Al Hara (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
+    "tvg_id": "BabAlHara.sa@SD",
+    "logo": "https://i.imgur.com/QtlnZbq.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Big Time Plus (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
+    "tvg_id": "BigTimePlus.sa@SD",
+    "logo": "https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Fairuz (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
+    "tvg_id": "Fairuz.sa@HD",
+    "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Iqraa Africa & Europe (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
+    "tvg_id": "IqraaAfricaEurope.sa@SD",
+    "logo": "https://i.imgur.com/nUlZvSe.png",
+    "country": "SA",
+    "languages": [
+      "French",
+      "English",
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://iqraa.com/"
+  },
+  {
+    "name": "Iqraa Arabic (1080p) [Not 24/7]",
+    "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
+    "tvg_id": "IqraaArabic.sa@SD",
+    "logo": "https://i.imgur.com/HPVsIa4.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://iqraa.com/"
+  },
+  {
+    "name": "Iqraa Quran (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+    "tvg_id": "IqraaQuran.sa@SD",
+    "logo": "https://i.imgur.com/HPVsIa4.png",
+    "country": "SA",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://iqraa.com/"
+  },
+  {
+    "name": "Jeddah Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
+    "tvg_id": "JeddahRadio.sa@SD",
+    "logo": "https://i.imgur.com/Q3d7G04.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "LBC (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "LBC.sa@SD",
+    "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rotana.net/en/channels?tz=-120/channels#/live/rotana-lbc"
+  },
+  {
+    "name": "LBC (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8",
+    "tvg_id": "LBC.sa@SD",
+    "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rotana.net/en/channels?tz=-120/channels#/live/rotana-lbc"
+  },
+  {
+    "name": "Majid Al Mohandis (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
+    "tvg_id": "MajidAlMohandis.sa@SD",
+    "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Makkah TV (576p)",
+    "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+    "tvg_id": "MakkahTV.sa@SD",
+    "logo": "https://i.imgur.com/PRPcOi0.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://makkahtv.tv/"
+  },
+  {
+    "name": "Maraya (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
+    "tvg_id": "Maraya.sa@HD",
+    "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "MBC Masr Drama (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+    "tvg_id": "MBCMasrDrama.sa@SD",
+    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.mbc.net/"
+  },
+  {
+    "name": "MBC Mood (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+    "tvg_id": "MBCMood.sa@HD",
+    "logo": "https://www.mbcmood.com/images/Logo.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid;MBC Mood",
+    "website": "https://www.mbcmood.com/"
+  },
+  {
+    "name": "MBC+ Drama (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+    "tvg_id": "MBCPlusDrama.sa@SD",
+    "logo": "https://i.imgur.com/lxWdjXG.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.mbc.net/channels/mbc-drama-plus"
+  },
+  {
+    "name": "Mohammed Abdo (1080p)",
+    "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
+    "tvg_id": "MohammedAbdo.sa@SD",
+    "logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Movies Action (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
+    "tvg_id": "MoviesAction.sa@SD",
+    "logo": "https://i.imgur.com/NIVhISa.png",
+    "country": "SA",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Movies Thriller (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
+    "tvg_id": "MoviesThriller.sa@SD",
+    "logo": "https://i.imgur.com/JWihdcl.png",
+    "country": "SA",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Nidae AlIslam Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
+    "tvg_id": "NidaeAlIslamRadio.sa@SD",
+    "logo": "https://i.imgur.com/laEk64E.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.aloula.sa/en/live/nidaalislam"
+  },
+  {
+    "name": "Panorama FM (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-panorama-fm/ea22f3856a1b772f793c43eb5d1c0636/index.m3u8",
+    "tvg_id": "PanoramaFM.sa@SD",
+    "logo": "https://i.imgur.com/JkDD3bK.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.mbc.net/ar/privacy-policy"
+  },
+  {
+    "name": "Panorama FM (1080p)",
+    "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8",
+    "tvg_id": "PanoramaFM.sa@SD",
+    "logo": "https://i.imgur.com/JkDD3bK.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.mbc.net/ar/privacy-policy"
+  },
+  {
+    "name": "Quran Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
+    "tvg_id": "HolyQuranRadio.sa@SD",
+    "logo": "https://i.imgur.com/ut0kr4x.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious",
+      "General"
+    ],
+    "network": "Saudi Broadcasting Authority (SBA)",
+    "website": "https://radioplus.sba.sa/ar/live/4"
+  },
+  {
+    "name": "Rabeh Saqer (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
+    "tvg_id": "RabehSaqer.sa@HD",
+    "logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Rashid AlMajed (1080p)",
+    "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
+    "tvg_id": "RashidAlMajed.sa@SD",
+    "logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Rotana Cinema KSA (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaCinemaKSA.sa@SD",
+    "logo": "https://i.imgur.com/pGgp38I.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.cinema.rotana.net/"
+  },
+  {
+    "name": "Rotana Cinema KSA (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+    "tvg_id": "RotanaCinemaKSA.sa@SD",
+    "logo": "https://i.imgur.com/pGgp38I.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.cinema.rotana.net/"
+  },
+  {
+    "name": "Rotana Classic (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaClassic.sa@SD",
+    "logo": "https://i.imgur.com/pMMUvkt.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Classic (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
+    "tvg_id": "RotanaClassic.sa@SD",
+    "logo": "https://i.imgur.com/pMMUvkt.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Clip (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaClip.sa@SD",
+    "logo": "https://i.imgur.com/nhREk0o.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Clip (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
+    "tvg_id": "RotanaClip.sa@SD",
+    "logo": "https://i.imgur.com/nhREk0o.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Comedy (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaComedy.sa@SD",
+    "logo": "https://i.imgur.com/IlT8U6S.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Drama (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaDrama.sa@SD",
+    "logo": "https://i.imgur.com/btnhPjZ.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Khalijia (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaKhalijia.sa@SD",
+    "logo": "https://i.imgur.com/6HMluzv.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Music (1080p) [Geo-blocked]",
+    "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "tvg_id": "RotanaMusic.sa@SD",
+    "logo": "https://i.imgur.com/2zFQbQi.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Rotana Music (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
+    "tvg_id": "RotanaMusic.sa@SD",
+    "logo": "https://i.imgur.com/2zFQbQi.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://rotana.net/"
+  },
+  {
+    "name": "Saudi Thaqafiya TV (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
+    "tvg_id": "SaudiThaqafiyaTV.sa@SD",
+    "logo": "https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg",
+    "country": "SA",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://thaqafiyatv.sa/"
+  },
+  {
+    "name": "Saudia Radio (1080p)",
+    "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
+    "tvg_id": "SaudiaRadio.sa@SD",
+    "logo": "https://i.imgur.com/CvrR7wW.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "SBC (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
+    "tvg_id": "SBC.sa@SD",
+    "logo": "https://i.imgur.com/9JSQglj.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sbctv.sba.sa/Home"
+  },
+  {
+    "name": "Tarab (1080p)",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
+    "tvg_id": "Tarab.sa@SD",
+    "logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Shahid"
+  },
+  {
+    "name": "Thikrayat TV (1080p) [Geo-blocked]",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8",
+    "tvg_id": "ThikrayatTV.sa@SD",
+    "logo": "https://i.imgur.com/AKa1X9d.png",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://www.aloula.sa/live/thikrayat-tv"
+  }
+]

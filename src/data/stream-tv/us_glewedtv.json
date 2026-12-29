@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Choppertown (720p)",
+    "url": "https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8",
+    "tvg_id": "Choppertown.us@SD",
+    "logo": "https://i.imgur.com/U6cu5Ms.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series",
+      "Auto"
+    ],
+    "website": "https://www.choppertown.com/"
+  },
+  {
+    "name": "Crime & Justice (1080p) [Geo-blocked]",
+    "url": "https://linear-474.frequency.stream/dist/glewedtv/474/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "DeFiance Media (1080p)",
+    "url": "https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8",
+    "tvg_id": "DeFianceMedia.pr@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698943bac4421ebc533695/images/logo_20231219_193005_68.png",
+    "country": "PR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://defiance.media/"
+  },
+  {
+    "name": "Estrella News (720p)",
+    "url": "https://estrellanews-glewed.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaNews.us@SD",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://estrellatv.com/live/estrella-news/"
+  },
+  {
+    "name": "Estrella TV (1080p)",
+    "url": "https://estrellatv-glewed.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaTV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WMBC_logo.jpg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://estrellatv.com/"
+  },
+  {
+    "name": "Property & Reno (1080p) [Geo-blocked]",
+    "url": "https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Pursuit UP (720p)",
+    "url": "https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8",
+    "tvg_id": "PursuitUP.us@SD",
+    "logo": "https://i.imgur.com/5Vzwqts.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://pursuituptv.com/"
+  },
+  {
+    "name": "Real Disaster Channel (1080p) [Geo-blocked]",
+    "url": "https://linear-475.frequency.stream/dist/glewedtv/475/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Trace Latina (1080p)",
+    "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8",
+    "tvg_id": "TraceLatina.fr@SD",
+    "logo": "https://i.imgur.com/CUVAi4u.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/television/trace-latina"
+  },
+  {
+    "name": "Trace Urban (1080p)",
+    "url": "https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8",
+    "tvg_id": "TraceUrban.fr@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "True History (720p)",
+    "url": "https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8",
+    "tvg_id": "TrueHistory.us@SD",
+    "logo": "https://i.imgur.com/1BHDGXx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/true-history"
+  }
+]

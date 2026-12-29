@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Best of Dance TV (1080p)",
+    "url": "https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8",
+    "tvg_id": "BestofDanceTV.ee@SD",
+    "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/"
+  },
+  {
+    "name": "CTV Dla Ciebie TV",
+    "url": "http://90.183.52.46:4000/play/a065/index.m3u8",
+    "tvg_id": "CTVDlaCiebieTV.ee@SD",
+    "logo": "https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",
+    "country": "EE",
+    "languages": [
+      "Ukrainian",
+      "Polish"
+    ],
+    "categories": [
+      "Series"
+    ]
+  },
+  {
+    "name": "DanceTV Algorhythm (1080p)",
+    "url": "https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8",
+    "tvg_id": "DanceTVAlgorhythm.ee@SD",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/tech-house/"
+  },
+  {
+    "name": "DanceTV Deep House District (1080p)",
+    "url": "https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8",
+    "tvg_id": "DanceTVDeepHouseDistrict.ee@SD",
+    "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/deep-house/"
+  },
+  {
+    "name": "DanceTV House Floor (1080p)",
+    "url": "https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8",
+    "tvg_id": "DanceTVHouseFloor.ee@SD",
+    "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/house/"
+  },
+  {
+    "name": "DanceTV Techno Warehouse (1080p)",
+    "url": "https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8",
+    "tvg_id": "DanceTVTechnoWarehouse.ee@SD",
+    "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/techno/"
+  },
+  {
+    "name": "ETV (720p)",
+    "url": "https://sb.err.ee/live/etv.m3u8",
+    "tvg_id": "ETV.ee@SD",
+    "logo": "https://i.imgur.com/5URjPgG.png",
+    "country": "EE",
+    "languages": [
+      "Estonian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://etv.err.ee/"
+  },
+  {
+    "name": "ETV+ (720p)",
+    "url": "https://sb.err.ee/live/etvpluss.m3u8",
+    "tvg_id": "ETVPlus.ee@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",
+    "country": "EE",
+    "languages": [
+      "Russian",
+      "Estonian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://etvpluss.err.ee/"
+  },
+  {
+    "name": "ETV2 (720p)",
+    "url": "https://sb.err.ee/live/etv2.m3u8",
+    "tvg_id": "ETV2.ee@SD",
+    "logo": "https://i.imgur.com/fUjGHDa.png",
+    "country": "EE",
+    "languages": [
+      "Estonian"
+    ],
+    "categories": [
+      "Kids",
+      "Culture"
+    ],
+    "website": "http://etv2.err.ee/"
+  },
+  {
+    "name": "Life TV (432p) [Not 24/7]",
+    "url": "http://lifetv.bitflip.ee/live/stream1_1/index.m3u8",
+    "tvg_id": "LifeTV.ee@SD",
+    "logo": "https://i.imgur.com/JhrTB82.png",
+    "country": "EE",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.lifetv.ee/"
+  },
+  {
+    "name": "Life TV (432p) [Not 24/7]",
+    "url": "https://lifetv.bitflip.ee/live/stream1.m3u8",
+    "tvg_id": "LifeTV.ee@SD",
+    "logo": "https://i.imgur.com/JhrTB82.png",
+    "country": "EE",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.lifetv.ee/"
+  },
+  {
+    "name": "OTV",
+    "url": "http://88.212.7.14/live/otv/playlist.m3u8",
+    "tvg_id": "OTV.ee@SD",
+    "logo": "https://web02.antik.sk/assets/img/channels/5c4e6aadc3255df82fedf3221570cdb5.svg",
+    "country": "EE",
+    "languages": [
+      "Russian",
+      "Ukrainian"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Riigikogu (720p)",
+    "url": "https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005",
+    "tvg_id": "Riigikogu.ee@SD",
+    "logo": "https://i.imgur.com/dJRGDt2.png",
+    "country": "EE",
+    "languages": [
+      "Estonian"
+    ]
+  },
+  {
+    "name": "TBN Baltia (1080p)",
+    "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
+    "tvg_id": "TBNBaltia.ee@SD",
+    "logo": "https://i.imgur.com/rKBaK56.png",
+    "country": "EE",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Vantage Base (720p)",
+    "url": "https://hls.lulzy.eu/vbase_1080/index.m3u8",
+    "tvg_id": "VantageBase.ee@SD",
+    "logo": "https://vantagetv.eu/vantage_base.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Classic (720p)",
+    "url": "https://hls.vantagetv.ee/vclassic_stream/index.m3u8",
+    "tvg_id": "VantageClassic.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_classic.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Classic (720p) [Geo-blocked]",
+    "url": "https://hls.lulzy.eu/vclassic_1080/index.m3u8",
+    "tvg_id": "VantageClassic.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_classic.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Dance (1080p) [Geo-blocked]",
+    "url": "https://hls.lulzy.eu/vdance_1080/index.m3u8",
+    "tvg_id": "VantageDance.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_dance.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Dance (720p)",
+    "url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
+    "tvg_id": "VantageDance.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_dance.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Music (1080p) [Geo-blocked]",
+    "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
+    "tvg_id": "VantageMusic.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_music.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Music (720p) [Geo-blocked]",
+    "url": "https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8",
+    "tvg_id": "VantageMusic.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_music.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Music UK (1080p) [Geo-blocked]",
+    "url": "https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8",
+    "tvg_id": "VantageMusic.ee@UK",
+    "logo": "https://vantagetv.ee/vantage_music.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Rock (720p) [Geo-blocked]",
+    "url": "https://hls.vantagetv.ee/vrock_stream/index.m3u8",
+    "tvg_id": "VantageRock.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_rock.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  },
+  {
+    "name": "Vantage Rock (720p) [Geo-blocked]",
+    "url": "https://hls.lulzy.eu/vrock_1080/index.m3u8",
+    "tvg_id": "VantageRock.ee@HD",
+    "logo": "https://vantagetv.ee/vantage_rock.png",
+    "country": "EE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Vantage Television",
+    "website": "https://vantagetv.ee"
+  }
+]

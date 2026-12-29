@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Benin TV Junior (720p)",
+    "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+    "tvg_id": "BeninTVJunior.bj@SD",
+    "logo": "https://i.imgur.com/bWxjtuJ.png",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://srtb.bj/directbenintvjuniors/"
+  },
+  {
+    "name": "Benin TV Junior (720p)",
+    "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+    "tvg_id": "BeninTVJunior.bj@SD",
+    "logo": "https://i.imgur.com/bWxjtuJ.png",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://srtb.bj/directbenintvjuniors/"
+  },
+  {
+    "name": "Bénin Web TV (720p)",
+    "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8",
+    "tvg_id": "BeninWebTV.bj@SD",
+    "logo": "https://i.imgur.com/CYy4n0N.png",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://beninwebtv.com/"
+  },
+  {
+    "name": "Daabaaru TV (1080p)",
+    "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+    "tvg_id": "DaabaaruTV.bj@SD",
+    "logo": "https://i.imgur.com/G4niWUp.png",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://daabaaru.bj/dtv/"
+  },
+  {
+    "name": "Digital Channel (480p)",
+    "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+    "tvg_id": "DigitalChannel.bj@SD",
+    "logo": "https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://digitalchannel.bj"
+  },
+  {
+    "name": "Eden TV (540p) [Not 24/7]",
+    "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
+    "tvg_id": "EdenTV.bj@SD",
+    "logo": "https://i.imgur.com/4ClnG0x.png",
+    "country": "BJ",
+    "languages": [
+      "French",
+      "Ayizo Gbe",
+      "Fon"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://benin-eden.tv/"
+  },
+  {
+    "name": "ICONE TV (1080p)",
+    "url": "https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8",
+    "tvg_id": "ICONETV.bj@SD",
+    "logo": "https://i.imgur.com/Aws11wj.jpeg",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://iconetv.bj/"
+  },
+  {
+    "name": "Le Nouveau Manager TV",
+    "url": "https://lnmlive.com/live/lnmtv.m3u8",
+    "tvg_id": "LeNouveauManagerTV.bj@SD",
+    "logo": "https://i.imgur.com/pEoOtEf.jpeg",
+    "country": "BJ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://lenouveaumanager.info/"
+  },
+  {
+    "name": "ORTB TV (1080i)",
+    "url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8",
+    "tvg_id": "ORTBTV.bj@SD",
+    "logo": "https://i.imgur.com/o6zAR88.png",
+    "country": "BJ",
+    "languages": [
+      "French",
+      "Fon",
+      "Gen",
+      "Gun",
+      "Baatonum",
+      "Fulah"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://srtb.bj/benintv/"
+  }
+]

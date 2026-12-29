@@ -1,0 +1,448 @@
+[
+  {
+    "name": "5Dias TV",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
+    "tvg_id": "5DiasTV.py@SD",
+    "logo": "https://i.imgur.com/AX25tmv.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://5dias.com.py/"
+  },
+  {
+    "name": "A24 Paraguay",
+    "url": "https://tv.mitvparaguay.com/hls?id=a24&type=hls",
+    "tvg_id": "A24Paraguay.py@SD",
+    "logo": "https://i.imgur.com/XWBmjBk.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.a24.com.py/"
+  },
+  {
+    "name": "A24 Paraguay (1080p)",
+    "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
+    "tvg_id": "A24Paraguay.py@SD",
+    "logo": "https://i.imgur.com/XWBmjBk.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.a24.com.py/"
+  },
+  {
+    "name": "ABC-TV Paraguay",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+    "tvg_id": "ABCTVParaguay.py@SD",
+    "logo": "https://i.imgur.com/OqfBMGy.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.abc.com.py/tv/"
+  },
+  {
+    "name": "America Paraguay",
+    "url": "https://tv.mitvparaguay.com/hls?id=americatv&type=hls",
+    "tvg_id": "AmericaParaguay.py@SD",
+    "logo": "https://i.imgur.com/0COKxet.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://americatv.com.py/"
+  },
+  {
+    "name": "America Paraguay (1080p)",
+    "url": "https://america-live.argosworkspace.com/america/index.m3u8",
+    "tvg_id": "AmericaParaguay.py@SD",
+    "logo": "https://i.imgur.com/0COKxet.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://americatv.com.py/"
+  },
+  {
+    "name": "CAD TV",
+    "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+    "tvg_id": "CADTV.py@SD",
+    "logo": "https://i.imgur.com/lafmmRa.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.concepcionaldia.com/"
+  },
+  {
+    "name": "Canal 5 TV Max (1080p)",
+    "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
+    "tvg_id": "Canal5TVMax.py@SD",
+    "logo": "https://i.imgur.com/6oihaDM.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvmaxsa.com.py/"
+  },
+  {
+    "name": "Canal Guapa (1080p)",
+    "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
+    "tvg_id": "CanalGuapa.py@SD",
+    "logo": "https://canalguapa.tv/guapa-isologo.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://canalguapa.tv/"
+  },
+  {
+    "name": "Canal Pro",
+    "url": "https://www.desde-paraguay.com/pro.m3u8",
+    "tvg_id": "CanalPro.py@SD",
+    "logo": "https://i.imgur.com/h7qelDq.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.canalpro.com.py/"
+  },
+  {
+    "name": "Gen",
+    "url": "https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945",
+    "tvg_id": "Gen.py@SD",
+    "logo": "https://i.imgur.com/vEMnZF4.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gen.com.py/"
+  },
+  {
+    "name": "Invasiva TV (720p)",
+    "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8",
+    "tvg_id": "InvasivaTV.py@SD",
+    "logo": "https://i.imgur.com/R9E6jEC.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://invasivamedia.com"
+  },
+  {
+    "name": "Los Angeles TV Radio",
+    "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
+    "tvg_id": "LosAngelesTVRadio.py@SD",
+    "logo": "https://i.imgur.com/CaNdkpJ.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://losangelestvradio.com/"
+  },
+  {
+    "name": "Mega TV (1080p)",
+    "url": "https://www.desde-paraguay.com/mega.m3u8",
+    "tvg_id": "MegaTV.py@SD",
+    "logo": "https://i.imgur.com/CaA7l86.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://megacadena.com.py/tv/"
+  },
+  {
+    "name": "Next HD (480p)",
+    "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
+    "tvg_id": "NextHD.py@SD",
+    "logo": "https://i.imgur.com/c2rF3SS.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies",
+      "Music"
+    ],
+    "website": "https://nexthdpy.blogspot.com/"
+  },
+  {
+    "name": "Paravision",
+    "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
+    "tvg_id": "Paravision.py@SD",
+    "logo": "https://i.imgur.com/yd9Dw2G.png",
+    "country": "PY",
+    "languages": [
+      "Spanish",
+      "Guarani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.paravision.com.py/"
+  },
+  {
+    "name": "Productiva TV (720p)",
+    "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+    "tvg_id": "ProductivaTV.py@SD",
+    "logo": "https://i.imgur.com/KXHK7UP.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://productiva.tv/"
+  },
+  {
+    "name": "Radio Colmenar 92.5 FM",
+    "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
+    "tvg_id": "RadioColmenar925FM.py@SD",
+    "logo": "https://i.imgur.com/LniNLO1.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radiocolmenar.com.py/"
+  },
+  {
+    "name": "Radio Guaira TV",
+    "url": "https://tvdatta.com:3991/live/guairatvlive.m3u8",
+    "tvg_id": "RadioGuairaTV.py@SD",
+    "logo": "https://i.imgur.com/kLanG1t.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.radioguaira.com/radio-guaira-tv/"
+  },
+  {
+    "name": "Senado TV (576p)",
+    "url": "https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1",
+    "tvg_id": "SenadoTV.py@SD",
+    "logo": "https://i.imgur.com/LzgODUS.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "http://www.senado.gov.py/index.php/menu-contenido/listado-de-categoria-contenido/198-sesion-en-vivo"
+  },
+  {
+    "name": "SNT",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8",
+    "tvg_id": "SNT.py@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.snt.com.py/"
+  },
+  {
+    "name": "Suceso TV (720p) [Not 24/7]",
+    "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
+    "tvg_id": "SucesoTV.py@SD",
+    "logo": "https://i.imgur.com/BwRNes1.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://radiosuceso.com/sucesotv/"
+  },
+  {
+    "name": "SUR TV Itapua",
+    "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
+    "tvg_id": "SURTVItapua.py@SD",
+    "logo": "https://i.imgur.com/ltJQvZd.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Telefuturo (1080p)",
+    "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+    "tvg_id": "Telefuturo.py@SD",
+    "logo": "https://i.imgur.com/6lVrFvb.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telefuturo.com.py/"
+  },
+  {
+    "name": "Trece",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+    "tvg_id": "Trece.py@SD",
+    "logo": "https://media.trece.com.py/sites/2/2025/09/logotrece_2025.webp",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.trece.com.py/"
+  },
+  {
+    "name": "Trece",
+    "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
+    "tvg_id": "Trece.py@SD",
+    "logo": "https://media.trece.com.py/sites/2/2025/09/logotrece_2025.webp",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.trece.com.py/"
+  },
+  {
+    "name": "Tropicalia 93.9 FM",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
+    "tvg_id": "Tropicalia939FM.py@SD",
+    "logo": "https://i.imgur.com/oMML5Ue.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.tropicalia.com.py/"
+  },
+  {
+    "name": "TV Camara",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
+    "tvg_id": "TVCamara.py@SD",
+    "logo": "https://i.imgur.com/8Jl0h8F.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "http://tv.diputados.gov.py/"
+  },
+  {
+    "name": "TV Camara (1080p)",
+    "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
+    "tvg_id": "TVCamara.py@SD",
+    "logo": "https://i.imgur.com/8Jl0h8F.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "http://tv.diputados.gov.py/"
+  },
+  {
+    "name": "TV Camara (1080p)",
+    "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
+    "tvg_id": "TVCamara.py@SD",
+    "logo": "https://i.imgur.com/8Jl0h8F.jpeg",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "http://tv.diputados.gov.py/"
+  },
+  {
+    "name": "Unicanal",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+    "tvg_id": "Unicanal.py@SD",
+    "logo": "https://nyc3.digitaloceanspaces.com/media-unicanal/2025/06/Unicanal-logo.webp",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.unicanal.com.py/"
+  },
+  {
+    "name": "Venus Media (1080p)",
+    "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+    "tvg_id": "VenusMedia.py@SD",
+    "logo": "https://i.imgur.com/XwmUbfp.png",
+    "country": "PY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.venus.com.py/"
+  }
+]

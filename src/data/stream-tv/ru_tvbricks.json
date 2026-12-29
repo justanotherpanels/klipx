@@ -1,0 +1,67 @@
+[
+  {
+    "name": "TV BRICS Chinese (1080p)",
+    "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
+    "tvg_id": "TVBRICSChinese.cn@SD",
+    "logo": "https://i.imgur.com/896132Z.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV BRICS English (1080p)",
+    "url": "https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8",
+    "tvg_id": "TVBRICSEnglish.in@SD",
+    "logo": "https://i.imgur.com/8rKNuS6.png",
+    "country": "IN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV BRICS Portuguese (1080p)",
+    "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+    "tvg_id": "TVBRICSPortuguese.br@SD",
+    "logo": "https://i.imgur.com/vLpm8tN.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV BRICS Russian (1080p)",
+    "url": "https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8",
+    "tvg_id": "TVBRICSRussian.ru@SD",
+    "logo": "https://i.imgur.com/vLpm8tN.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV BRICS Spanish (1080p)",
+    "url": "https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8",
+    "tvg_id": "TVBRICSSpanish.es@HD",
+    "logo": "https://i.imgur.com/vLpm8tN.png",
+    "country": "ES",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  }
+]

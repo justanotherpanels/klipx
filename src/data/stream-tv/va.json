@@ -1,0 +1,29 @@
+[
+  {
+    "name": "TV2000 (360p) [Not 24/7]",
+    "url": "http://mi1.wz.tv2000.it/tv2000_alfa.m3u8",
+    "tvg_id": "TV2000.it@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png",
+    "country": "IT",
+    "languages": [
+      "Italian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.tv2000.it/"
+  },
+  {
+    "name": "Vatican Media (720p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8",
+    "tvg_id": "VaticanMedia.va@SD",
+    "logo": "https://i.imgur.com/9cUUx8H.png",
+    "country": "VA",
+    "languages": [
+      "Italian",
+      "English",
+      "French"
+    ],
+    "website": "https://www.comunicazione.va/it/vatican-media.html"
+  }
+]

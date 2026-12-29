@@ -1,0 +1,154 @@
+[
+  {
+    "name": "DVB TV (720p) [Geo-blocked]",
+    "url": "https://live-stream.dvb.no/hls/stream_src/index.m3u8",
+    "tvg_id": "DVBTV.mm@SD",
+    "logo": "https://i.imgur.com/VdezHOv.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://burmese.dvb.no/"
+  },
+  {
+    "name": "FORTUNE TV (720p)",
+    "url": "http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8",
+    "tvg_id": "FortuneTV.mm@SD",
+    "logo": "https://i.imgur.com/MM5evnD.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Hluttaw S & D",
+    "url": "https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8",
+    "tvg_id": "HluttawSD.mm@SD",
+    "logo": "https://i.imgur.com/Gffq8ks.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "MRTV",
+    "url": "https://mrtvott.com/cache/MRTV-HD/master.m3u8",
+    "tvg_id": "MRTV.mm@SD",
+    "logo": "https://i.imgur.com/uyv7oJH.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mrtv.gov.mm/"
+  },
+  {
+    "name": "MRTV Entertainment",
+    "url": "https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8",
+    "tvg_id": "MRTVEntertainment.mm@SD",
+    "logo": "https://i.imgur.com/c9q6oT0.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://mrtv.gov.mm/"
+  },
+  {
+    "name": "MRTV Sports [Not 24/7]",
+    "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
+    "tvg_id": "MRTVSports.mm@SD",
+    "logo": "https://i.imgur.com/cFTR4kC.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://mrtv.gov.mm/"
+  },
+  {
+    "name": "MWD (720p) [Not 24/7]",
+    "url": "http://203.81.84.130/hls/mwd/index.m3u8",
+    "tvg_id": "MWD.mm@SD",
+    "logo": "https://i.imgur.com/zyTQG9F.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.myawady.net.mm/"
+  },
+  {
+    "name": "MWD Documentary [Geo-blocked]",
+    "url": "http://203.81.84.130/hls/mwd_document/index.m3u8",
+    "tvg_id": "MWDDocumentary.mm@SD",
+    "logo": "https://i.imgur.com/4XV7cjU.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "http://www.myawady.net.mm/"
+  },
+  {
+    "name": "MWD Movies [Not 24/7]",
+    "url": "http://203.81.84.130/hls/mwd_movie/index.m3u8",
+    "tvg_id": "MWDMovies.mm@SD",
+    "logo": "https://i.imgur.com/5KRsqeF.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.myawady.net.mm/"
+  },
+  {
+    "name": "MWD Variety (720p) [Not 24/7]",
+    "url": "http://203.81.84.130/hls/mwd_variety/index.m3u8",
+    "tvg_id": "MWDVariety.mm@SD",
+    "logo": "https://i.imgur.com/wb3Ku8X.png",
+    "country": "MM",
+    "languages": [
+      "Burmese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.myawady.net.mm/"
+  },
+  {
+    "name": "Myanmar International TV",
+    "url": "https://mrtvott.com/cache/MITV/master.m3u8",
+    "tvg_id": "MyanmarInternationalTV.mm@SD",
+    "logo": "https://i.imgur.com/ClmWqE5.png",
+    "country": "MM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.myanmaritv.com/"
+  }
+]

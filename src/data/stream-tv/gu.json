@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Star 101 FM (KNUT Guam) (720p) [Not 24/7]",
+    "url": "https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8",
+    "tvg_id": "Star101FM.gu@SD",
+    "logo": "https://star101.gu/images/fb_icon.jpg",
+    "country": "GU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://star101.gu/"
+  },
+  {
+    "name": "ThePOINT (1080p)",
+    "url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8",
+    "tvg_id": "ThePOINT.gu@SD",
+    "logo": "https://i.imgur.com/68I7TWw.png",
+    "country": "GU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://thepoint.gu/"
+  }
+]

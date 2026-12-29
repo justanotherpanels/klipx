@@ -1,0 +1,1212 @@
+[
+  {
+    "name": "Ando TV (1080p)",
+    "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+    "tvg_id": "AndoTV.cn@SD",
+    "logo": "https://i.imgur.com/EpTsFVu.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.qhtb.cn/"
+  },
+  {
+    "name": "Anhui TV (1080p)",
+    "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+    "tvg_id": "AnhuiTV.cn@SD",
+    "logo": "https://i.imgur.com/gDn101f.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://www.ahtv.cn/"
+  },
+  {
+    "name": "Anshun Comprehensive News Channel",
+    "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+    "tvg_id": "AnshunComprehensiveNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/anshun.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.gzastv.com/live/live.shtml"
+  },
+  {
+    "name": "BRTV Kaku Childrens Channel (1080p)",
+    "url": "http://221.120.140.115:8000/play/a01f",
+    "tvg_id": "BRTVKakuChildrensChannel.cn@SD",
+    "logo": "https://i.imgur.com/t8X4wPZ.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.brtn.cn/btv/"
+  },
+  {
+    "name": "CCTV-1",
+    "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+    "tvg_id": "CCTV1.cn@SD",
+    "logo": "https://i.imgur.com/TpA3cUl.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv1/"
+  },
+  {
+    "name": "CCTV-1 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+    "tvg_id": "CCTV1.cn@SD",
+    "logo": "https://i.imgur.com/TpA3cUl.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv1/"
+  },
+  {
+    "name": "CCTV-10 (576i)",
+    "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
+    "tvg_id": "CCTV10.cn@SD",
+    "logo": "https://i.imgur.com/sSSO7UD.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://tv.cctv.com/cctv10/"
+  },
+  {
+    "name": "CCTV-10 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+    "tvg_id": "CCTV10.cn@SD",
+    "logo": "https://i.imgur.com/sSSO7UD.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://tv.cctv.com/cctv10/"
+  },
+  {
+    "name": "CCTV-11 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+    "tvg_id": "CCTV11.cn@SD",
+    "logo": "https://i.imgur.com/CjOWx7L.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://tv.cctv.com/cctv11/"
+  },
+  {
+    "name": "CCTV-12 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+    "tvg_id": "CCTV12.cn@SD",
+    "logo": "https://i.imgur.com/3yTuiOM.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://tv.cctv.com/cctv12/"
+  },
+  {
+    "name": "CCTV-13 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+    "tvg_id": "CCTV13.cn@SD",
+    "logo": "https://i.imgur.com/6MTar6J.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://tv.cctv.com/cctv13/"
+  },
+  {
+    "name": "CCTV-14 (1080p)",
+    "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+    "tvg_id": "CCTV14.cn@HD",
+    "logo": "https://i.imgur.com/c5SXW7i.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://tv.cctv.com/cctv14/"
+  },
+  {
+    "name": "CCTV-15 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+    "tvg_id": "CCTV15.cn@SD",
+    "logo": "https://i.imgur.com/CCV0eRG.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "Indonesian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://tv.cctv.com/cctv15/"
+  },
+  {
+    "name": "CCTV-17 (1080p)",
+    "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+    "tvg_id": "CCTV17.cn@HD",
+    "logo": "https://i.imgur.com/jSQURxS.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Outdoor",
+      "Education"
+    ],
+    "website": "http://tv.cctv.com/cctv17/"
+  },
+  {
+    "name": "CCTV-2 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+    "tvg_id": "CCTV2.cn@SD",
+    "logo": "https://i.imgur.com/ILamhwU.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "http://tv.cctv.com/cctv2/"
+  },
+  {
+    "name": "CCTV-3 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+    "tvg_id": "CCTV3.cn@SD",
+    "logo": "https://i.imgur.com/iFlkIuw.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://tv.cctv.com/cctv3/"
+  },
+  {
+    "name": "CCTV-4 Asia (720p)",
+    "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+    "tvg_id": "CCTV4Asia.cn@SD",
+    "logo": "https://i.imgur.com/tWt4Wou.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv4asia/"
+  },
+  {
+    "name": "CCTV-4 Europe",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+    "tvg_id": "CCTV4Europe.cn@SD",
+    "logo": "https://i.imgur.com/HGLFdfk.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.cctv.com/cctv4europe/"
+  },
+  {
+    "name": "CCTV-5+ (1080p)",
+    "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
+    "tvg_id": "CCTV5Plus.cn@SD",
+    "logo": "https://i.imgur.com/OK8mdJV.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tv.cctv.com/cctv5plus/"
+  },
+  {
+    "name": "CCTV-6 (1080p)",
+    "url": "http://69.30.245.50/live/cctv6.m3u8",
+    "tvg_id": "CCTV6.cn@HD",
+    "logo": "https://i.imgur.com/rFiaef7.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://tv.cctv.com/cctv6/"
+  },
+  {
+    "name": "CCTV-6 (1080p)",
+    "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+    "tvg_id": "CCTV6.cn@HD",
+    "logo": "https://i.imgur.com/rFiaef7.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://tv.cctv.com/cctv6/"
+  },
+  {
+    "name": "CCTV-7 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+    "tvg_id": "CCTV7.cn@SD",
+    "logo": "https://i.imgur.com/CKcPMQC.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://tv.cctv.com/cctv7/"
+  },
+  {
+    "name": "CCTV-8 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+    "tvg_id": "CCTV8.cn@SD",
+    "logo": "https://i.imgur.com/GyHaZ8X.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://tv.cctv.com/cctv8/"
+  },
+  {
+    "name": "CCTV-8K (1080p)",
+    "url": "http://192.151.150.154/live/cctv8k.m3u8",
+    "tvg_id": "CCTV8K.cn@HD",
+    "logo": "https://i.imgur.com/fxVPMJF.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-9 (576i)",
+    "url": "https://xykt-fix.github.io/Y77.m3u8",
+    "tvg_id": "CCTV9.cn@SD",
+    "logo": "https://i.imgur.com/3tivvMm.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "http://tv.cctv.com/cctv9/"
+  },
+  {
+    "name": "CGTN (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN (1080p)",
+    "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN (720p)",
+    "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN (720p)",
+    "url": "https://0472.org/hls/cgtn.m3u8",
+    "tvg_id": "CGTN.cn@SD",
+    "logo": "https://i.imgur.com/dB1Vl92.png",
+    "country": "CN",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/tv"
+  },
+  {
+    "name": "CGTN Documentary (1080p)",
+    "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+    "tvg_id": "CGTNDocumentary.cn@SD",
+    "logo": "https://i.imgur.com/JHv0WxM.png",
+    "country": "CN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/channel/documentary"
+  },
+  {
+    "name": "CGTN Documentary (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
+    "tvg_id": "CGTNDocumentary.cn@SD",
+    "logo": "https://i.imgur.com/JHv0WxM.png",
+    "country": "CN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://www.cgtn.com/channel/documentary"
+  },
+  {
+    "name": "CGTN Spanish (576p)",
+    "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
+    "tvg_id": "CGTNSpanish.cn@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",
+    "country": "CN",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "China Global Television Network",
+    "website": "https://espanol.cgtn.com/"
+  },
+  {
+    "name": "Chaozhou Public Channel",
+    "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+    "tvg_id": "ChaozhouPublicChannel.cn@SD",
+    "logo": "https://i.imgur.com/8YIrgB7.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Chifeng Comprehensive News Chanel",
+    "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+    "tvg_id": "ChifengComprehensiveNewsChanel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",
+    "country": "CN",
+    "languages": [
+      "Mongolian",
+      "Ahom"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.cfrtv.cn/folder67/folder87/"
+  },
+  {
+    "name": "Chuxiong News Channel [Not 24/7]",
+    "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+    "tvg_id": "ChuxiongNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.cxtv.tv/fccommon/Home/detail?site_id=75&detail_type=7&cid=11"
+  },
+  {
+    "name": "CND Film Discovery Channel",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
+    "tvg_id": "CNDFilmDiscoveryChannel.cn@SD",
+    "logo": "https://i.imgur.com/2FJfPDx.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "http://www.cndfilm.com/"
+  },
+  {
+    "name": "Dongguan Comprehensive News Channel",
+    "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+    "tvg_id": "DongguanComprehensiveNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dgrtv.sun0769.com/index.php/online2/4"
+  },
+  {
+    "name": "Dongguan Comprehensive News Channel",
+    "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+    "tvg_id": "DongguanComprehensiveNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://dgrtv.sun0769.com/index.php/online2/4"
+  },
+  {
+    "name": "Dragon TV International",
+    "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
+    "tvg_id": "DragonTVInternational.cn@SD",
+    "logo": "https://i.imgur.com/WqM6xnF.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.smg.cn/"
+  },
+  {
+    "name": "Fujian Children's Channel",
+    "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+    "tvg_id": "FujianChildrensChannel.cn@SD",
+    "logo": "https://i.imgur.com/0lhiBNa.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "http://live.fjtv.net/sepd/"
+  },
+  {
+    "name": "Fujian Straits TV",
+    "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+    "tvg_id": "FujianStraitsTV.cn@SD",
+    "logo": "https://i.imgur.com/oNM7aiL.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.fjtv.net/"
+  },
+  {
+    "name": "Guangzhou TV",
+    "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+    "tvg_id": "GuangzhouTV.cn@SD",
+    "logo": "https://i.imgur.com/ff3KQXp.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.gztv.com/"
+  },
+  {
+    "name": "Guizhou TV (2160p)",
+    "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+    "tvg_id": "GuizhouTV.cn@SD",
+    "logo": "https://i.imgur.com/nkcKCdr.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gzstv.com/"
+  },
+  {
+    "name": "Harbin Comprehensive News Channel",
+    "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
+    "tvg_id": "HarbinComprehensiveNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.hrbtv.net/folder79/folder81/"
+  },
+  {
+    "name": "Harbin Lifestyle Channel",
+    "url": "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8",
+    "tvg_id": "HarbinLifestyleChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://www.hrbtv.net/folder79/folder85/"
+  },
+  {
+    "name": "Harbin Movie Channel",
+    "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
+    "tvg_id": "HarbinMovieChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.hrbtv.net/folder79/folder87/"
+  },
+  {
+    "name": "Hebei TV (540p)",
+    "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+    "tvg_id": "HebeiTV.cn@SD",
+    "logo": "https://i.imgur.com/Z5Ppzbi.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.hebtv.com.cn/"
+  },
+  {
+    "name": "Hunan Economy Channel",
+    "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+    "tvg_id": "HunanEconomyChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "HBS",
+    "website": "https://live.mgtv.com/?channelId=280"
+  },
+  {
+    "name": "Hunan Entertainment Channel",
+    "url": "http://192.151.150.154/live/hnyl.m3u8",
+    "tvg_id": "HunanEntertainmentChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "HBS",
+    "website": "https://live.mgtv.com/?channelId=344"
+  },
+  {
+    "name": "Hunan TV (2160p)",
+    "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+    "tvg_id": "HunanTV.cn@SD",
+    "logo": "https://parco-zh.github.io/demo/HNWS.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "https://www.mgtv.com/tv/"
+  },
+  {
+    "name": "Jiangsu Public & News Channel",
+    "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+    "tvg_id": "JiangsuPublicNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/jsgg.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://live.jstv.com/"
+  },
+  {
+    "name": "Jingmen Comprehensive News Channel",
+    "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+    "tvg_id": "JingmenComprehensiveNewsChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.jmtv.com.cn/folder48/folder50"
+  },
+  {
+    "name": "Kangba TV",
+    "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+    "tvg_id": "KangbaTV.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Lanzhou Comprehensive News Channel",
+    "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+    "tvg_id": "LanzhouComprehensiveNewsChannel.cn@SD",
+    "logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.lztv.tv/folder25/folder26/folder28/"
+  },
+  {
+    "name": "Lanzhou Culture & Tourism Channel",
+    "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+    "tvg_id": "LanzhouCultureTourismChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.lztv.tv/folder25/folder26/folder30/"
+  },
+  {
+    "name": "Nei Monggol TV (1080i) [Not 24/7]",
+    "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+    "tvg_id": "NeiMonggolTV.cn@SD",
+    "logo": "https://i.imgur.com/WeugJBE.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "Mongolian"
+    ],
+    "website": "http://www.nmtv.cn/"
+  },
+  {
+    "name": "Nei Monggol TV 2 Mongolian Culture Channel (1080i) [Not 24/7]",
+    "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+    "tvg_id": "NeiMonggolTV2MongolianCultureChannel.cn@SD",
+    "logo": "https://i.imgur.com/kpsjahG.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "Mongolian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://www.nmtv.cn/"
+  },
+  {
+    "name": "QTV-1",
+    "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
+    "tvg_id": "QTV1.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv1.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "QTV-2",
+    "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+    "tvg_id": "QTV2.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv2.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ]
+  },
+  {
+    "name": "QTV-3",
+    "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
+    "tvg_id": "QTV3.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv3.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "QTV-4",
+    "url": "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8",
+    "tvg_id": "QTV4.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv4.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "QTV-5",
+    "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+    "tvg_id": "QTV5.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv5.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "QTV-6",
+    "url": "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8",
+    "tvg_id": "QTV6.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/qdtv6.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle",
+      "Kids"
+    ]
+  },
+  {
+    "name": "Siping TV",
+    "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+    "tvg_id": "SipingTV.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/sptv1.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.jlntv.cn/newpc/wlt/dszb/folder3130/folder3136/"
+  },
+  {
+    "name": "VOA美国之音 (1080p)",
+    "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
+    "tvg_id": "VoATVChina.cn@SD",
+    "logo": "https://i.imgur.com/XCTZkoq.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://www.voachinese.com/"
+  },
+  {
+    "name": "Xiamen Star TV China",
+    "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
+    "tvg_id": "XiamenStarTVChina.cn@SD",
+    "logo": "https://i.imgur.com/vDwOXvz.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://www.xmtv.cn/"
+  },
+  {
+    "name": "Xinjiang TV 2",
+    "url": "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877",
+    "tvg_id": "XinjiangTV2.cn@SD",
+    "logo": "https://i.imgur.com/GXFLqxx.png",
+    "country": "CN",
+    "languages": [
+      "Uighur"
+    ]
+  },
+  {
+    "name": "Xinjiang TV 3",
+    "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1",
+    "tvg_id": "XinjiangTV3.cn@SD",
+    "logo": "https://i.imgur.com/l8S5qQB.png",
+    "country": "CN",
+    "languages": [
+      "Kazakh"
+    ]
+  },
+  {
+    "name": "Xinjiang TV 3",
+    "url": "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8",
+    "tvg_id": "XinjiangTV3.cn@SD",
+    "logo": "https://i.imgur.com/l8S5qQB.png",
+    "country": "CN",
+    "languages": [
+      "Kazakh"
+    ]
+  },
+  {
+    "name": "Xinjiang TV 3",
+    "url": "https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8",
+    "tvg_id": "XinjiangTV3.cn@SD",
+    "logo": "https://i.imgur.com/l8S5qQB.png",
+    "country": "CN",
+    "languages": [
+      "Kazakh"
+    ]
+  },
+  {
+    "name": "Xinjiang TV 8",
+    "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+    "tvg_id": "XinjiangTV8.cn@SD",
+    "logo": "https://i.imgur.com/JJw1Ndc.png",
+    "country": "CN",
+    "languages": [
+      "Kazakh"
+    ]
+  },
+  {
+    "name": "Xizang TV Chinese",
+    "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
+    "tvg_id": "XizangTVChinese.cn@SD",
+    "logo": "https://i.imgur.com/V0v3ST5.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://www.vtibet.com/ds/"
+  },
+  {
+    "name": "Xizang TV Tibetan",
+    "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
+    "tvg_id": "XizangTVTibetan.cn@SD",
+    "logo": "https://i.imgur.com/NtvfnVV.png",
+    "country": "CN",
+    "languages": [
+      "Tibetan"
+    ],
+    "website": "http://www.vtibet.com/ds/"
+  },
+  {
+    "name": "Xizang TV Tibetan (720p) [Not 24/7]",
+    "url": "http://php.jdshipin.com:8880/xztv.php?id=zy",
+    "tvg_id": "XizangTVTibetan.cn@SD",
+    "logo": "https://i.imgur.com/NtvfnVV.png",
+    "country": "CN",
+    "languages": [
+      "Tibetan"
+    ],
+    "website": "http://www.vtibet.com/ds/"
+  },
+  {
+    "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+    "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+    "tvg_id": "YanbianCineseComprehensiveChannel.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.yb983.com/ybtv2/index.html"
+  },
+  {
+    "name": "Zhejiang TV International",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+    "tvg_id": "ZhejiangInternationalChannel.cn@SD",
+    "logo": "https://i.imgur.com/XOL1Hph.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://www.zjstv.com/"
+  },
+  {
+    "name": "上虞1新闻综合 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8"
+  },
+  {
+    "name": "上虞3新商都 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
+  },
+  {
+    "name": "上虞經濟文化 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
+  },
+  {
+    "name": "之江纪录",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+  },
+  {
+    "name": "余姚姚江文化 (576p)",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8"
+  },
+  {
+    "name": "余姚新闻综合 (576p)",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
+  },
+  {
+    "name": "兴隆综合",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8"
+  },
+  {
+    "name": "农安新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8"
+  },
+  {
+    "name": "前郭综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/qg/sd/live.m3u8"
+  },
+  {
+    "name": "吉林市新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8"
+  },
+  {
+    "name": "四平新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8"
+  },
+  {
+    "name": "嵊州综合 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
+  },
+  {
+    "name": "延边新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8"
+  },
+  {
+    "name": "新昌休闲影视 (1080p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+  },
+  {
+    "name": "新昌新聞綜合 (1080p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
+  },
+  {
+    "name": "松原新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8"
+  },
+  {
+    "name": "武进新闻 (576p) [Not 24/7]",
+    "url": "https://live.wjyanghu.com/live/CH1.m3u8"
+  },
+  {
+    "name": "武进生活 (576p) [Not 24/7]",
+    "url": "https://live.wjyanghu.com/live/CH2.m3u8"
+  },
+  {
+    "name": "江津新闻综合 (480p)",
+    "url": "http://222.179.155.21:1935/ch1.m3u8"
+  },
+  {
+    "name": "江津经济生活 (480p)",
+    "url": "http://222.179.155.21:1935/ch0.m3u8"
+  },
+  {
+    "name": "浙江国际",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+  },
+  {
+    "name": "浙江教科",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+  },
+  {
+    "name": "浙江新闻",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+  },
+  {
+    "name": "浙江民生",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+  },
+  {
+    "name": "浙江经济",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+  },
+  {
+    "name": "浙江钱江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
+  },
+  {
+    "name": "白城新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+    "tvg_id": "BaichengTV.cn@SD",
+    "logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.jlntv.cn/newpc/wlt/dszb/folder3130/folder3140/"
+  },
+  {
+    "name": "白山新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/baishan1/sd/live.m3u8"
+  },
+  {
+    "name": "福州广播电视台新闻综合频道 (FZTV-1) (1080p)",
+    "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
+  },
+  {
+    "name": "福州广播电视台都市生活频道 (FZTV-3) (1080p)",
+    "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+  },
+  {
+    "name": "福州电视台少儿频道 (FZTV-少儿) (1080p)",
+    "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
+  },
+  {
+    "name": "荣昌综合 (404p) [Not 24/7]",
+    "url": "http://183.64.181.25:40023/rongchang01.m3u8"
+  },
+  {
+    "name": "萧山新闻综合 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+  },
+  {
+    "name": "蕭山生活頻道 (720p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+  },
+  {
+    "name": "辽源新闻综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8"
+  },
+  {
+    "name": "通化新闻 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/tonghua1/sd/live.m3u8"
+  },
+  {
+    "name": "长春综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/jlcc/sd/live.m3u8"
+  },
+  {
+    "name": "集安综合 [Geo-blocked]",
+    "url": "https://stream2.jlntv.cn/ja/sd/live.m3u8"
+  },
+  {
+    "name": "靖江新闻綜合 (480p) [Not 24/7]",
+    "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8"
+  },
+  {
+    "name": "餘姚姚江文化 (576p) [Not 24/7]",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+  },
+  {
+    "name": "鹤壁新闻综合 (480p) [Not 24/7]",
+    "url": "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8",
+    "tvg_id": "HebiNewsChannel.cn@SD",
+    "logo": "https://i.imgur.com/Osw5yRW.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ]
+  }
+]

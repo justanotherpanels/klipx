@@ -1,0 +1,2686 @@
+[
+  {
+    "name": "ANC Television (720p)",
+    "url": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
+    "tvg_id": "ANCTelevision.co@SD",
+    "logo": "https://i.imgur.com/xjTU14t.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://anctelevision.com/"
+  },
+  {
+    "name": "ATV Colombia",
+    "url": "https://movil.ejeserver.com/live/atvcol.m3u8",
+    "tvg_id": "ATVColombia.co@SD",
+    "logo": "https://i.imgur.com/C4KVCRp.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://atvcolombia.com/"
+  },
+  {
+    "name": "Avivamiento TV (1080p) [Not 24/7]",
+    "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+    "tvg_id": "AvivamientoTV.co@SD",
+    "logo": "https://i.imgur.com/ydoBp3b.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://avivamiento.com/"
+  },
+  {
+    "name": "Bendicion Channel (720p)",
+    "url": "https://s.emisoras.tv:8081/bendicionchannel/index.m3u8",
+    "tvg_id": "BendicionChannel.co@HD",
+    "logo": "https://i.imgur.com/yKzV7m7.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.bendicionchannel.com/"
+  },
+  {
+    "name": "Bethel Colombia (720p)",
+    "url": "http://138.121.15.230:9002/BETHEL/index.m3u8",
+    "tvg_id": "BethelColombia.co@SD",
+    "logo": "https://i.imgur.com/BYdMsLL.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://bethelcolombia.co/"
+  },
+  {
+    "name": "Blu Radio (720p)",
+    "url": "https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8",
+    "tvg_id": "BluRadio.co@SD",
+    "logo": "https://i.imgur.com/w2t8CGT.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bluradio.com/"
+  },
+  {
+    "name": "Buenisima Radio TV",
+    "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
+    "tvg_id": "BuenisimaRadioTV.co@SD",
+    "logo": "https://i.imgur.com/URKDlOZ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8"
+  },
+  {
+    "name": "BUM Televisión (720p) [Not 24/7]",
+    "url": "https://video.ejeserver.com/live/visiondorada.m3u8",
+    "tvg_id": "BUMTelevision.co@SD",
+    "logo": "https://i.imgur.com/I0eGYI0.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bumtelevision.com.co/"
+  },
+  {
+    "name": "BUM Televisión (720p) [Not 24/7]",
+    "url": "https://movil.ejeserver.com/live/visiondorada.m3u8",
+    "tvg_id": "BUMTelevision.co@SD",
+    "logo": "https://i.imgur.com/I0eGYI0.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bumtelevision.com.co/"
+  },
+  {
+    "name": "Cablenoticias (1080p)",
+    "url": "http://181.78.211.244:8005/play/a09u/index.m3u8",
+    "tvg_id": "Cablenoticias.co@SD",
+    "logo": "https://i.imgur.com/FfhOGR9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.cablenoticias.tv/"
+  },
+  {
+    "name": "Cablenoticias (1080p)",
+    "url": "http://186.33.57.100:8000/play/a27o/index.m3u8",
+    "tvg_id": "Cablenoticias.co@SD",
+    "logo": "https://i.imgur.com/FfhOGR9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.cablenoticias.tv/"
+  },
+  {
+    "name": "CaliTV (1080p)",
+    "url": "https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8",
+    "tvg_id": "CaliTV.co@SD",
+    "logo": "https://i.imgur.com/2312Luq.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalcalitv.com/"
+  },
+  {
+    "name": "Canal 1 (1080p)",
+    "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
+    "tvg_id": "Canal1.co@SD",
+    "logo": "https://i.imgur.com/YFywPLC.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal1.com.co/"
+  },
+  {
+    "name": "Canal 1 (576p)",
+    "url": "http://138.121.15.230:9002/CANAL-UNO/index.m3u8",
+    "tvg_id": "Canal1.co@SD",
+    "logo": "https://i.imgur.com/YFywPLC.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal1.com.co/"
+  },
+  {
+    "name": "Canal 1 (720p)",
+    "url": "http://38.134.250.110:8000/play/a014/index.m3u8",
+    "tvg_id": "Canal1.co@SD",
+    "logo": "https://i.imgur.com/YFywPLC.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal1.com.co/"
+  },
+  {
+    "name": "Canal 12 Valledupar (1080p)",
+    "url": "http://181.78.8.199:8000/play/a0e4/index.m3u8",
+    "tvg_id": "Canal12Valledupar.co@SD",
+    "logo": "https://i.imgur.com/2xqMZrE.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canal12valledupar.com/"
+  },
+  {
+    "name": "Canal 2 Alpavisión Neiva (720p) [Not 24/7]",
+    "url": "https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8",
+    "tvg_id": "Canal2AlpavisionNeiva.co@SD",
+    "logo": "https://i.imgur.com/Yv8XIGW.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://alpavision.com.co/canal-2-senal-en-vivo/"
+  },
+  {
+    "name": "Canal 55 Telemorisco TV (1080p)",
+    "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
+    "tvg_id": "Canal55TelemoriscoTV.co@SD",
+    "logo": "https://i.imgur.com/9BwZyhM.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://55telemoriscotv.com/"
+  },
+  {
+    "name": "Canal 8 Sincelejo (720p)",
+    "url": "http://181.78.21.38:8000/play/a0df/index.m3u8",
+    "tvg_id": "Canal8Sincelejo.co@SD",
+    "logo": "https://i.imgur.com/6lAA8lL.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal8sincelejo.com.co/"
+  },
+  {
+    "name": "Canal 8 TV+ (720p)",
+    "url": "https://video.ejeserver.com/live/canal8tv.m3u8",
+    "tvg_id": "Canal8TVPlus.co@SD",
+    "logo": "https://i.imgur.com/peOIG1F.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalocho.com.co/"
+  },
+  {
+    "name": "Canal 8 TV+ (720p)",
+    "url": "https://movil.ejeserver.com/live/canal8tv.m3u8",
+    "tvg_id": "Canal8TVPlus.co@SD",
+    "logo": "https://i.imgur.com/peOIG1F.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalocho.com.co/"
+  },
+  {
+    "name": "Canal Capital (1080p)",
+    "url": "http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8",
+    "tvg_id": "CanalCapital.co@SD",
+    "logo": "https://i.imgur.com/zAYtbYi.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalcapital.gov.co/"
+  },
+  {
+    "name": "Canal CHD",
+    "url": "https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8",
+    "tvg_id": "CanalCHD.co@SD",
+    "logo": "https://i.imgur.com/cNv1MPs.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalchd.com/"
+  },
+  {
+    "name": "Canal Cine Dios",
+    "url": "https://canal.mediaserver.com.co/live/cinedios.m3u8",
+    "tvg_id": "CanalCineDios.co@SD",
+    "logo": "https://i.imgur.com/S4xqZgV.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://mediaserver.com.co/canal-cine-dios/"
+  },
+  {
+    "name": "Canal Congreso (1080p)",
+    "url": "http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8",
+    "tvg_id": "CanalCongreso.co@SD",
+    "logo": "https://i.imgur.com/erJDwtY.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.senado.gov.co/"
+  },
+  {
+    "name": "Canal Dos Yopal (720p)",
+    "url": "http://131.221.41.94/hls/canal2.m3u8",
+    "tvg_id": "CanalDos.co@SD",
+    "logo": "https://i.imgur.com/BYsyNHZ.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.micanal2.tv/"
+  },
+  {
+    "name": "Canal Institucional (1080p)",
+    "url": "http://190.109.2.92:8000/play/a00z/index.m3u8",
+    "tvg_id": "CanalInstitucional.co@SD",
+    "logo": "https://i.imgur.com/hqfQVrU.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalinstitucional.tv/"
+  },
+  {
+    "name": "Canal Institucional (576p)",
+    "url": "http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8",
+    "tvg_id": "CanalInstitucional.co@SD",
+    "logo": "https://i.imgur.com/hqfQVrU.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalinstitucional.tv/"
+  },
+  {
+    "name": "Canal Institucional (720p)",
+    "url": "https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8",
+    "tvg_id": "CanalInstitucional.co@SD",
+    "logo": "https://i.imgur.com/hqfQVrU.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalinstitucional.tv/"
+  },
+  {
+    "name": "Canal Más Televisión (720p)",
+    "url": "https://video.ejeserver.com/live/teledoradahd.m3u8",
+    "tvg_id": "CanalMasTelevision.co@SD",
+    "logo": "https://i.imgur.com/ODMa27W.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canalmastelevision.com.co/"
+  },
+  {
+    "name": "Canal Más Televisión (720p)",
+    "url": "https://movil.ejeserver.com/live/teledoradahd.m3u8",
+    "tvg_id": "CanalMasTelevision.co@SD",
+    "logo": "https://i.imgur.com/ODMa27W.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canalmastelevision.com.co/"
+  },
+  {
+    "name": "Canal Oración Con Son (1080p)",
+    "url": "https://canal.mediaserver.com.co/live/oracionconson.m3u8",
+    "tvg_id": "CanalOracionConSon.co@SD",
+    "logo": "https://i.imgur.com/rfnFqU3.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://mediaserver.com.co/canal-oracion-con-son/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://138.121.15.230:9002/RCN/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://181.78.17.228:8081/RCN-HD/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://38.134.250.110:8000/play/a00i/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://190.60.46.228:8888/play/a04d/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://190.109.2.92:8000/play/a00w/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://181.205.130.194:4000/play/a0dl",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://200.59.191.177:8000/play/a004/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0sc",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal RCN (576p)",
+    "url": "http://186.33.57.100:8000/play/a2ns/index.m3u8",
+    "tvg_id": "CanalRCN.co@SD",
+    "logo": "https://i.imgur.com/5PhTaHp.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "Canal Telefamilia (360p) [Not 24/7]",
+    "url": "https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8",
+    "tvg_id": "CanalTelefamilia.co@SD",
+    "logo": "https://i.imgur.com/D1s1Q3k.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://canaltelefamilia.com/"
+  },
+  {
+    "name": "Canal TRO (1080p)",
+    "url": "http://181.78.211.244:8005/play/a08c/index.m3u8",
+    "tvg_id": "CanalTRO.co@SD",
+    "logo": "https://i.imgur.com/ZS5WTCd.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canaltro.com/"
+  },
+  {
+    "name": "Canal TV3 (720p) [Not 24/7]",
+    "url": "https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8",
+    "tvg_id": "CanalTV3.co@SD",
+    "logo": "https://i.imgur.com/pyeBDpg.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canaltv3.com/"
+  },
+  {
+    "name": "Canal Womtv (720p)",
+    "url": "https://live.amelbatv.co:81/womtvlive/index.m3u8",
+    "tvg_id": "CanalWomtv.co@SD",
+    "logo": "https://i.imgur.com/Nr4muMP.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.canalwomtv.com/"
+  },
+  {
+    "name": "Canica TV (240p)",
+    "url": "https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8",
+    "tvg_id": "CanicaTV.co@SD",
+    "logo": "https://i.imgur.com/RuQDwTt.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://canicatv.com/"
+  },
+  {
+    "name": "Caracol HD2 (1080p)",
+    "url": "http://181.78.14.26:4000/play/a00d/index.m3u8",
+    "tvg_id": "CaracolHD2.co@SD",
+    "logo": "https://i.imgur.com/Fww94l9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol HD2 (1080p)",
+    "url": "http://190.109.2.92:8000/play/a05u/index.m3u8",
+    "tvg_id": "CaracolHD2.co@SD",
+    "logo": "https://i.imgur.com/Fww94l9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol HD2 (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0uo",
+    "tvg_id": "CaracolHD2.co@SD",
+    "logo": "https://i.imgur.com/Fww94l9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol Internacional (1080p)",
+    "url": "http://45.5.117.57:8200/play/a0e9/index.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol Internacional (1080p)",
+    "url": "http://190.123.76.22:8002/play/a06j/index.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol Internacional (1080p)",
+    "url": "http://45.238.141.222:8000/play/a0oo/index.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol Internacional (1080p)",
+    "url": "https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol Internacional (576p)",
+    "url": "http://138.59.177.78:9999/play/a0a8/index.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol Internacional (720p)",
+    "url": "http://200.115.120.1:8000/play/ca067/index.m3u8",
+    "tvg_id": "CaracolInternacional.co@SD",
+    "logo": "https://i.imgur.com/h7LWbt5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://caracolinternacional.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://45.166.93.156:9999/play/a0f5/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://138.121.15.230:9002/CARACOL/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.17.228:8081/CARACOL-HD/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://45.188.229.33:8000/play/a0vh/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://45.226.205.96:48000/play/a0ad/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://45.188.229.33:8000/play/a1iq/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://167.250.223.26:9998/play/a05e/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://179.1.199.50:9000/play/a0a1/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://179.60.224.196:8000/play/a0hw/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.21.38:8000/play/a0b5/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.21.38:8000/play/a0cv/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.64.206:10000/play/a0w4/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.205.130.194:4000/play/a0dz",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.109.2.92:8000/play/a00q/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.60.46.228:8888/play/a04c/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.61.42.218:9000/play/a09n/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0sb",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://200.115.96.61:9090/play/a0jk/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://200.59.191.177:8000/play/a001/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.121.140.222:8081/CARACOL/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.8.199:8000/play/a0b0/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.8.199:8000/play/a0jz/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.205.130.194:4000/play/a0ck",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://168.228.44.241:9997/play/a03t/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://201.216.147.90:8729/play/a01v",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Caracol TV (576p)",
+    "url": "http://186.33.57.100:8000/play/a2nr/index.m3u8",
+    "tvg_id": "CaracolTV.co@SD",
+    "logo": "https://i.imgur.com/WbfdJbk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.caracoltv.com/"
+  },
+  {
+    "name": "Citytv Bogota (1080p)",
+    "url": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
+    "tvg_id": "CitytvBogota.co@SD",
+    "logo": "https://i.imgur.com/h7K9EW9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Citytv",
+    "website": "https://www.citytv.com.co/"
+  },
+  {
+    "name": "Claro Musica TV (1080p)",
+    "url": "http://45.171.64.30:6060/play/a010/index.m3u8",
+    "tvg_id": "ClaroMusicaTV.co@SD",
+    "logo": "https://i.imgur.com/vrSFUwv.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.claromusica.com/"
+  },
+  {
+    "name": "Claro Musica TV (1080p)",
+    "url": "http://45.171.64.30:6060/play/a010",
+    "tvg_id": "ClaroMusicaTV.co@SD",
+    "logo": "https://i.imgur.com/vrSFUwv.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.claromusica.com/"
+  },
+  {
+    "name": "CMB Television (1080p)",
+    "url": "https://cdn1.cmbcolombia.tv/bethesda/video.m3u8",
+    "tvg_id": "CMBTelevision.co@SD",
+    "logo": "https://i.imgur.com/akGKPsk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.cmbcolombia.tv/"
+  },
+  {
+    "name": "CMB Television (1080p)",
+    "url": "https://hls-m9hrfayq-livepush.akamaized.net/live_cdn/nsxlDfnVmUyEy/eme2QCj5oX02cY/index.m3u8",
+    "tvg_id": "CMBTelevision.co@SD",
+    "logo": "https://i.imgur.com/akGKPsk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.cmbcolombia.tv/"
+  },
+  {
+    "name": "CNC Bugavisión (720p)",
+    "url": "https://video.ejeserver.com/live/cncbuga.m3u8",
+    "tvg_id": "CNCBugavision.co@SD",
+    "logo": "https://i.imgur.com/zJAwnvd.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://bugavision.com/"
+  },
+  {
+    "name": "CNC Bugavisión (720p)",
+    "url": "https://movil.ejeserver.com/live/cncbuga.m3u8",
+    "tvg_id": "CNCBugavision.co@SD",
+    "logo": "https://i.imgur.com/zJAwnvd.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://bugavision.com/"
+  },
+  {
+    "name": "CNC Pereira (720p)",
+    "url": "https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8",
+    "tvg_id": "CNCPereira.co@SD",
+    "logo": "https://i.imgur.com/5vJ0aXH.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://www.canalcncpereira.com"
+  },
+  {
+    "name": "CNC Santander de Quilichao (480p)",
+    "url": "https://video.ejeserver.com/live/cncsantander.m3u8",
+    "tvg_id": "CNCSantanderdeQuilichao.co@SD",
+    "logo": "https://i.imgur.com/LNl2o9q.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://canalcnccali.com.co/"
+  },
+  {
+    "name": "CNC Santander de Quilichao (480p)",
+    "url": "https://movil.ejeserver.com/live/cncsantander.m3u8",
+    "tvg_id": "CNCSantanderdeQuilichao.co@SD",
+    "logo": "https://i.imgur.com/LNl2o9q.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://canalcnccali.com.co/"
+  },
+  {
+    "name": "CNC Tulua (1080p)",
+    "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
+    "tvg_id": "CNCTulua.co@SD",
+    "logo": "https://i.imgur.com/NCzpcqm.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "CNC",
+    "website": "https://cnctulua.tv/"
+  },
+  {
+    "name": "Cristovision (720p)",
+    "url": "https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8",
+    "tvg_id": "Cristovision.co@SD",
+    "logo": "https://i.imgur.com/XIhCUY9.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://cristovision.tv/"
+  },
+  {
+    "name": "Eduvision (1080p)",
+    "url": "https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8",
+    "tvg_id": "Eduvision.co@SD",
+    "logo": "https://i.imgur.com/ppBdqel.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://eduvision.com.co/"
+  },
+  {
+    "name": "El Mundo del Campo (1080p)",
+    "url": "http://181.78.21.38:8000/play/a040/index.m3u8",
+    "tvg_id": "ElMundodelCampo.co@SD",
+    "logo": "https://i.imgur.com/xG2apUG.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://elmundodelcampo.tv/"
+  },
+  {
+    "name": "El Mundo del Campo (720p)",
+    "url": "https://movil.ejeserver.com/live/elmundodelcampo.m3u8",
+    "tvg_id": "ElMundodelCampo.co@SD",
+    "logo": "https://i.imgur.com/xG2apUG.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://elmundodelcampo.tv/"
+  },
+  {
+    "name": "Frecuencia F TV (1080p)",
+    "url": "https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8",
+    "tvg_id": "FrecuenciaFTV.co@SD",
+    "logo": "https://i.imgur.com/Cw5k96N.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.frecuenciaf.com/canal"
+  },
+  {
+    "name": "Hogar TV (1080p)",
+    "url": "http://181.78.211.244:8005/play/a06w/index.m3u8",
+    "tvg_id": "HogarTV.co@SD",
+    "logo": "https://i.imgur.com/zqovMhf.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Lifestyle"
+    ]
+  },
+  {
+    "name": "Huila TV (1080p)",
+    "url": "https://server.asilivehd.com:3333/live/huilatvlive.m3u8",
+    "tvg_id": "HuilaTV.co@SD",
+    "logo": "https://i.imgur.com/hFlGHNZ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.huilatv.com/huila-play-video/"
+  },
+  {
+    "name": "La Morada Radio TV (720p)",
+    "url": "https://movil.ejeserver.com/live/lamoradatv.m3u8",
+    "tvg_id": "LaMoradaRadioTV.co@SD",
+    "logo": "https://i.imgur.com/E3wDEX5.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://lamoradaradiotv.com/"
+  },
+  {
+    "name": "MasMusica FM (720p)",
+    "url": "https://movil.ejeserver.com/live/masmusica.m3u8",
+    "tvg_id": "MasMusicaFM.co@SD",
+    "logo": "https://i.imgur.com/tCg7owd.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://masmusica.fm/"
+  },
+  {
+    "name": "MasMusica FM (720p)",
+    "url": "https://video.ejeserver.com/live/masmusica.m3u8",
+    "tvg_id": "MasMusicaFM.co@SD",
+    "logo": "https://i.imgur.com/tCg7owd.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://masmusica.fm/"
+  },
+  {
+    "name": "MCI Television (720p)",
+    "url": "https://co.ejeserver.com/live/mcitelevision.m3u8",
+    "tvg_id": "MCITelevision.co@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Family",
+      "General"
+    ],
+    "network": "MCI Radio",
+    "website": "https://canalmci.com.co/"
+  },
+  {
+    "name": "MCI Televisión (1080p)",
+    "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
+    "tvg_id": "MCITelevision.co@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Family",
+      "General"
+    ],
+    "network": "MCI Radio",
+    "website": "https://canalmci.com.co/"
+  },
+  {
+    "name": "Memorias del Corazon (1080p)",
+    "url": "http://190.60.41.52:25000/play/a051/index.m3u8",
+    "tvg_id": "MemoriasdelCorazon.co@SD",
+    "logo": "https://i.imgur.com/sVLDzzM.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-del-corazon/"
+  },
+  {
+    "name": "Memorias TV Classic (1080p)",
+    "url": "http://190.60.41.52:25000/play/a050/index.m3u8",
+    "tvg_id": "MemoriasTVClassic.co@SD",
+    "logo": "https://i.imgur.com/tLTQLnv.png",
+    "country": "CO",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-classic/"
+  },
+  {
+    "name": "Memorias TV Film (1080p)",
+    "url": "http://190.60.41.52:25000/play/a052/index.m3u8",
+    "tvg_id": "MemoriasTVFilm.co@SD",
+    "logo": "https://i.imgur.com/vNfjW6Y.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-film/"
+  },
+  {
+    "name": "Memorias TV Series (1080p)",
+    "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
+    "tvg_id": "MemoriasTVSeries.co@SD",
+    "logo": "https://i.imgur.com/ohCSMhY.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-series-2/"
+  },
+  {
+    "name": "Memorias TV Toons (1080p)",
+    "url": "http://190.60.41.52:25000/play/a054/index.m3u8",
+    "tvg_id": "MemoriasTVToons.co@SD",
+    "logo": "https://i.imgur.com/2fiiNCz.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-toons/"
+  },
+  {
+    "name": "Memorias TV Tropical (1080p)",
+    "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
+    "tvg_id": "MemoriasTVTropical.co@SD",
+    "logo": "https://i.imgur.com/Y9GFDcV.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Memorias TV",
+    "website": "https://memorias.tv/memorias-salsa/"
+  },
+  {
+    "name": "Momento24",
+    "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8",
+    "tvg_id": "Momento24.co@SD",
+    "logo": "https://i.imgur.com/kLy6w9e.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.hvmultiplay.co/phone/momento24.html"
+  },
+  {
+    "name": "Noticiero 90 Minutos (1080p)",
+    "url": "https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8",
+    "tvg_id": "Noticiero90Minutos.co@SD",
+    "logo": "https://i.imgur.com/ThaRRCN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://90minutos.co/"
+  },
+  {
+    "name": "NSTV (720p)",
+    "url": "http://138.186.23.7:22281/nstv/nstv/playlist.m3u8",
+    "tvg_id": "NSTV.co@SD",
+    "logo": "https://i.imgur.com/ES6xFAv.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "NTN24 (1080p)",
+    "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
+    "tvg_id": "NTN24.co@SD",
+    "logo": "https://i.imgur.com/UoKmSAP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ntn24.com/"
+  },
+  {
+    "name": "NTN24 (576p)",
+    "url": "http://186.33.57.100:8000/play/a227/index.m3u8",
+    "tvg_id": "NTN24.co@SD",
+    "logo": "https://i.imgur.com/UoKmSAP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ntn24.com/"
+  },
+  {
+    "name": "NTN24 (576p)",
+    "url": "http://181.78.8.199:8000/play/a0a6/index.m3u8",
+    "tvg_id": "NTN24.co@SD",
+    "logo": "https://i.imgur.com/UoKmSAP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ntn24.com/"
+  },
+  {
+    "name": "NTN24 (720p)",
+    "url": "http://181.224.200.5:2277/play/a026/index.m3u8",
+    "tvg_id": "NTN24.co@SD",
+    "logo": "https://i.imgur.com/UoKmSAP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.ntn24.com/"
+  },
+  {
+    "name": "Nuestra Tele Internacional (1080p)",
+    "url": "https://stream1.bitred.cl/nuestra-tele/index.m3u8",
+    "tvg_id": "NuestraTeleInternacional.co@SD",
+    "logo": "https://i.imgur.com/JoGQqmP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nuestrateleinternacional.com/"
+  },
+  {
+    "name": "Nuestra Tele Internacional (576p)",
+    "url": "http://181.78.8.199:8000/play/a0a8/index.m3u8",
+    "tvg_id": "NuestraTeleInternacional.co@SD",
+    "logo": "https://i.imgur.com/JoGQqmP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nuestrateleinternacional.com/"
+  },
+  {
+    "name": "Nuestra Tele Internacional (720p)",
+    "url": "http://170.238.200.199/nuestra-tele/index.m3u8",
+    "tvg_id": "NuestraTeleInternacional.co@SD",
+    "logo": "https://i.imgur.com/JoGQqmP.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nuestrateleinternacional.com/"
+  },
+  {
+    "name": "Oasis TV (720p) [Not 24/7]",
+    "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
+    "tvg_id": "OasisTV.co@SD",
+    "logo": "https://i.imgur.com/VKYzFpZ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://canaloasis.com/"
+  },
+  {
+    "name": "Parranda Vallenata (720p)",
+    "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
+    "tvg_id": "ParrandaVallenata.co@SD",
+    "logo": "https://i.imgur.com/BzBX7Qx.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.hvmultiplay.co/phone/parrandavallenata.html"
+  },
+  {
+    "name": "Radio La Kalle 96.9 FM Bogota (720p)",
+    "url": "https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8",
+    "tvg_id": "RadioLaKalle969FMBogota.co@SD",
+    "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://lakalle.bluradio.com/"
+  },
+  {
+    "name": "Radiola TV (1080p)",
+    "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
+    "tvg_id": "RadiolaTV.co@SD",
+    "logo": "https://i.imgur.com/3AXjotA.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.claromusica.com/"
+  },
+  {
+    "name": "Radionica (720p)",
+    "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
+    "tvg_id": "Radionica.co@SD",
+    "logo": "https://i.imgur.com/fMThEZ2.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.radionica.rocks/en-vivo/video"
+  },
+  {
+    "name": "Raizal TV (1080p)",
+    "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
+    "tvg_id": "RaizalTV.co@SD",
+    "logo": "https://i.imgur.com/qWNSxq8.png",
+    "country": "CO",
+    "languages": [
+      "English",
+      "Islander Creole English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://teleislas.gov.co/"
+  },
+  {
+    "name": "RCN HD2 (1080p)",
+    "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
+    "tvg_id": "RCNHD2.co@SD",
+    "logo": "https://i.imgur.com/SrMPTfc.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canalrcn.com/"
+  },
+  {
+    "name": "RCN Mas (1080p)",
+    "url": "http://45.226.205.96:48000/play/a0af/index.m3u8",
+    "tvg_id": "RCNMas.co@SD",
+    "logo": "https://i.imgur.com/MJzuRAN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcntotal.com/"
+  },
+  {
+    "name": "RCN Mas (1080p)",
+    "url": "http://45.224.96.220:18000/play/a098/index.m3u8",
+    "tvg_id": "RCNMas.co@SD",
+    "logo": "https://i.imgur.com/MJzuRAN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcntotal.com/"
+  },
+  {
+    "name": "RCN Mas (1080p)",
+    "url": "https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8",
+    "tvg_id": "RCNMas.co@SD",
+    "logo": "https://i.imgur.com/MJzuRAN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcntotal.com/"
+  },
+  {
+    "name": "RCN Novelas (1080p)",
+    "url": "https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (1080p)",
+    "url": "https://stream1.bitred.cl/rcn-novelas/index.m3u8",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (1080p)",
+    "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (480p)",
+    "url": "http://181.65.191.173:8069/play/a061",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (480p)",
+    "url": "http://45.171.64.30:8800/play/a01z",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (576p)",
+    "url": "http://181.78.8.199:8000/play/a0a7/index.m3u8",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "RCN Novelas (720p)",
+    "url": "http://170.238.200.199/rcn-novelas/index.m3u8",
+    "tvg_id": "RCNNovelas.co@SD",
+    "logo": "https://i.imgur.com/9wxdWNQ.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcnnovelas.com/"
+  },
+  {
+    "name": "Red+ (1080p)",
+    "url": "https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8",
+    "tvg_id": "RedPlus.co@SD",
+    "logo": "https://i.imgur.com/kuqkTMC.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General",
+      "Entertainment",
+      "News"
+    ],
+    "website": "https://redmas.com.co/"
+  },
+  {
+    "name": "Reyali (614p)",
+    "url": "https://eu1.servers10.com:8081/8090/index.m3u8",
+    "tvg_id": "Reyali.co@SD",
+    "logo": "https://i.imgur.com/YmFjnsF.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.reyali.com/"
+  },
+  {
+    "name": "Rumba TV (1080p)",
+    "url": "http://38.134.250.110:8000/play/a01p/index.m3u8",
+    "tvg_id": "RumbaTV.co@SD",
+    "logo": "https://i.imgur.com/WtVpWwI.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.canalrumbatv.com/"
+  },
+  {
+    "name": "Rumba TV (1080p)",
+    "url": "http://186.148.196.100:8000/play/a02h",
+    "tvg_id": "RumbaTV.co@SD",
+    "logo": "https://i.imgur.com/WtVpWwI.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.canalrumbatv.com/"
+  },
+  {
+    "name": "Rumba TV (720p)",
+    "url": "http://190.124.20.69/RumbaTV/index.m3u8",
+    "tvg_id": "RumbaTV.co@SD",
+    "logo": "https://i.imgur.com/WtVpWwI.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.canalrumbatv.com/"
+  },
+  {
+    "name": "Salsa Gorda Television (1080p)",
+    "url": "https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8",
+    "tvg_id": "SalsaGordaTelevision.co@SD",
+    "logo": "https://i.imgur.com/3IhYd7G.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://salsagordatelevision.blogspot.com/"
+  },
+  {
+    "name": "Salsa Latina FM (720p)",
+    "url": "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8",
+    "tvg_id": "SalsaLatinaFM.co@SD",
+    "logo": "https://i.imgur.com/uDJPCju.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://salsalatinafm.com/"
+  },
+  {
+    "name": "Santel TV",
+    "url": "https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8",
+    "tvg_id": "SantelTV.co@SD",
+    "logo": "https://i.imgur.com/jmJx0jo.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.santel.info/"
+  },
+  {
+    "name": "Satel Canal 4",
+    "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+    "tvg_id": "SatelCanal4.co@SD",
+    "logo": "https://i.imgur.com/DCBjzd6.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://satelcanal4.com/"
+  },
+  {
+    "name": "Senal Colombia (1080p)",
+    "url": "http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8",
+    "tvg_id": "SenalColombia.co@SD",
+    "logo": "https://i.imgur.com/Y9x16vl.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.senalcolombia.tv/"
+  },
+  {
+    "name": "Senal Colombia (720p)",
+    "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8",
+    "tvg_id": "SenalColombia.co@SD",
+    "logo": "https://i.imgur.com/Y9x16vl.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.senalcolombia.tv/"
+  },
+  {
+    "name": "Soona TV",
+    "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+    "tvg_id": "SoonaTV.co@SD",
+    "logo": "https://i.imgur.com/Pk8zzTL.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.conectandosoluciones.com/soonatv/"
+  },
+  {
+    "name": "Supermúsica TV (720p)",
+    "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8",
+    "tvg_id": "SupermusicaTV.co@SD",
+    "logo": "https://i.imgur.com/MiVs42N.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.hvmultiplay.co/phone/supermusica.html"
+  },
+  {
+    "name": "Suram TV (720p)",
+    "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
+    "tvg_id": "SuramTV.co@SD",
+    "logo": "https://i.imgur.com/2N9LCES.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.suram.com.co/"
+  },
+  {
+    "name": "TDI Colombia (1080p)",
+    "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+    "tvg_id": "TDIColombia.co@SD",
+    "logo": "https://i.imgur.com/svNeBNv.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tdicolombia.com.co/"
+  },
+  {
+    "name": "Tele Mocoa Canal 10 (720p)",
+    "url": "https://live.amelbatv.co:81/telemocoalive/index.m3u8",
+    "tvg_id": "TeleMocoaCanal10.co@SD",
+    "logo": "https://i.imgur.com/XHtpEfu.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telemocoacanal10.com/"
+  },
+  {
+    "name": "Tele San Jacinto (720p)",
+    "url": "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8",
+    "tvg_id": "TeleSanJacinto.co@SD",
+    "logo": "https://i.imgur.com/t8aT4eT.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.telesanjacinto.com/"
+  },
+  {
+    "name": "TeleAndes (720p)",
+    "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
+    "tvg_id": "TeleAndes.co@SD",
+    "logo": "https://i.imgur.com/0kZrwD3.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleandes.co/"
+  },
+  {
+    "name": "Teleantioquia (1080p)",
+    "url": "http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8",
+    "tvg_id": "Teleantioquia.co@SD",
+    "logo": "https://i.imgur.com/qCVZdar.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleantioquia.co/"
+  },
+  {
+    "name": "Teleantioquia (1080p)",
+    "url": "http://181.78.211.244:8005/play/a07y/index.m3u8",
+    "tvg_id": "Teleantioquia.co@SD",
+    "logo": "https://i.imgur.com/qCVZdar.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleantioquia.co/"
+  },
+  {
+    "name": "Teleantioquia (1080p)",
+    "url": "http://190.60.46.228:8888/play/a02r/index.m3u8",
+    "tvg_id": "Teleantioquia.co@SD",
+    "logo": "https://i.imgur.com/qCVZdar.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleantioquia.co/"
+  },
+  {
+    "name": "Teleantioquia (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca246/index.m3u8",
+    "tvg_id": "Teleantioquia.co@SD",
+    "logo": "https://i.imgur.com/qCVZdar.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleantioquia.co/"
+  },
+  {
+    "name": "Teleantioquia (720p)",
+    "url": "http://38.134.250.110:8000/play/a012/index.m3u8",
+    "tvg_id": "Teleantioquia.co@SD",
+    "logo": "https://i.imgur.com/qCVZdar.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleantioquia.co/"
+  },
+  {
+    "name": "Telecafe (1080p)",
+    "url": "http://138.121.15.230:9002/TELECAFE/index.m3u8",
+    "tvg_id": "Telecafe.co@SD",
+    "logo": "https://i.imgur.com/28XmS1J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecafe.gov.co/"
+  },
+  {
+    "name": "Telecafe (1080p)",
+    "url": "http://181.78.211.244:8005/play/a083/index.m3u8",
+    "tvg_id": "Telecafe.co@SD",
+    "logo": "https://i.imgur.com/28XmS1J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecafe.gov.co/"
+  },
+  {
+    "name": "Telecafe (1080p)",
+    "url": "http://190.60.46.228:8888/play/a02z/index.m3u8",
+    "tvg_id": "Telecafe.co@SD",
+    "logo": "https://i.imgur.com/28XmS1J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecafe.gov.co/"
+  },
+  {
+    "name": "Telecafe (1080p)",
+    "url": "http://181.78.16.156:18000/play/a0dt",
+    "tvg_id": "Telecafe.co@SD",
+    "logo": "https://i.imgur.com/28XmS1J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecafe.gov.co/"
+  },
+  {
+    "name": "Telecaribe (1080p)",
+    "url": "http://138.121.15.230:9002/TELECARIBE/index.m3u8",
+    "tvg_id": "Telecaribe.co@SD",
+    "logo": "https://i.imgur.com/E35cXHt.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecaribe.co/"
+  },
+  {
+    "name": "Telecaribe (720p)",
+    "url": "http://38.134.250.110:8000/play/a013/index.m3u8",
+    "tvg_id": "Telecaribe.co@SD",
+    "logo": "https://i.imgur.com/E35cXHt.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telecaribe.co/"
+  },
+  {
+    "name": "Teleislas (486p) [Not 24/7]",
+    "url": "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8",
+    "tvg_id": "Teleislas.co@SD",
+    "logo": "https://i.imgur.com/aKHGRyk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish",
+      "Islander Creole English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleislas.gov.co/"
+  },
+  {
+    "name": "Teleislas (576p)",
+    "url": "http://181.78.211.244:8005/play/a08d/index.m3u8",
+    "tvg_id": "Teleislas.co@SD",
+    "logo": "https://i.imgur.com/aKHGRyk.png",
+    "country": "CO",
+    "languages": [
+      "Spanish",
+      "Islander Creole English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleislas.gov.co/"
+  },
+  {
+    "name": "TeleNostalgia (1080p)",
+    "url": "http://181.78.211.244:8005/play/a06y/index.m3u8",
+    "tvg_id": "TeleNostalgia.co@SD",
+    "logo": "https://i.imgur.com/WZeMZNy.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "http://canaltelenostalgia.com/"
+  },
+  {
+    "name": "TeleNostalgia (1080p)",
+    "url": "http://38.134.250.110:8000/play/a01q/index.m3u8",
+    "tvg_id": "TeleNostalgia.co@SD",
+    "logo": "https://i.imgur.com/WZeMZNy.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "http://canaltelenostalgia.com/"
+  },
+  {
+    "name": "TeleNostalgia (720p)",
+    "url": "http://190.124.20.69/TeleNostalgia/index.m3u8",
+    "tvg_id": "TeleNostalgia.co@SD",
+    "logo": "https://i.imgur.com/WZeMZNy.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "http://canaltelenostalgia.com/"
+  },
+  {
+    "name": "Telepacifico (1080p)",
+    "url": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8",
+    "tvg_id": "Telepacifico.co@SD",
+    "logo": "https://i.imgur.com/39hy97J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telepacifico.com/"
+  },
+  {
+    "name": "Telepacifico (1080p) [Geo-blocked]",
+    "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8",
+    "tvg_id": "Telepacifico.co@SD",
+    "logo": "https://i.imgur.com/39hy97J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telepacifico.com/"
+  },
+  {
+    "name": "Telepacífico (1080p) [Geo-blocked]",
+    "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8",
+    "tvg_id": "Telepacifico.co@SD",
+    "logo": "https://i.imgur.com/39hy97J.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://telepacifico.com/"
+  },
+  {
+    "name": "TeveColombia (720p) [Not 24/7]",
+    "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
+    "tvg_id": "TeveColombia.co@SD",
+    "logo": "https://i.imgur.com/vPwiJTw.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tevecolombia.com/"
+  },
+  {
+    "name": "Trece (1080p)",
+    "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
+    "tvg_id": "Trece.co@SD",
+    "logo": "https://i.imgur.com/nEBsIlf.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canaltrece.com.co/"
+  },
+  {
+    "name": "Tu Universo TV (720p)",
+    "url": "https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8",
+    "tvg_id": "TuUniversoTV.co@SD",
+    "logo": "https://i.imgur.com/e6esjLZ.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tuuniversotv.net/"
+  },
+  {
+    "name": "TV Golfo Uraba",
+    "url": "https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8",
+    "tvg_id": "TVGolfoUraba.co@SD",
+    "logo": "https://i.imgur.com/Nd5axnS.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvgolfouraba.com"
+  },
+  {
+    "name": "TV Ipiales (720p)",
+    "url": "https://server.asilivehd.com/live/tvipiale.m3u8",
+    "tvg_id": "TVIpiales.co@SD",
+    "logo": "https://i.imgur.com/ONkLzdn.jpg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://diocesisdeipiales.org/"
+  },
+  {
+    "name": "TV3 La Plata (480p)",
+    "url": "https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8",
+    "tvg_id": "TV3LaPlata.co@SD",
+    "logo": "https://i.imgur.com/uRMq5HC.jpeg",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TVAgro (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1t8/index.m3u8",
+    "tvg_id": "TVAgro.co@SD",
+    "logo": "https://i.imgur.com/9nzY7Ch.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://tvagro.tv/"
+  },
+  {
+    "name": "TVAgro (720p)",
+    "url": "http://181.78.211.244:8005/play/a06z/index.m3u8",
+    "tvg_id": "TVAgro.co@SD",
+    "logo": "https://i.imgur.com/9nzY7Ch.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://tvagro.tv/"
+  },
+  {
+    "name": "TVGracia",
+    "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+    "tvg_id": "TVGracia.co@SD",
+    "logo": "https://i.imgur.com/tMl4ISO.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://tvgracia.com/"
+  },
+  {
+    "name": "TVN Global",
+    "url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
+    "tvg_id": "TVNGlobal.co@SD",
+    "logo": "https://i.imgur.com/1TcZUzH.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tvnglobal.tv/"
+  },
+  {
+    "name": "UMC TV (720p)",
+    "url": "https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8",
+    "tvg_id": "UMCTV.co@SD",
+    "logo": "https://i.imgur.com/YQUK4wO.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://unamiradaalcampo.com"
+  },
+  {
+    "name": "Win Sports (1080p)",
+    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
+    "tvg_id": "WinSports.co@SD",
+    "logo": "https://i.imgur.com/DuSSrHV.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.winsports.co/"
+  },
+  {
+    "name": "Win+ Futbol (1080p)",
+    "url": "http://190.61.42.218:9000/play/a01s/index.m3u8",
+    "tvg_id": "WinPlusFutbol.co@SD",
+    "logo": "https://i.imgur.com/0UN87vB.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://winplay.co/"
+  },
+  {
+    "name": "Zoom",
+    "url": "http://181.78.79.131:8000/play/a0sg",
+    "tvg_id": "Zoom.co@SD",
+    "logo": "https://i.imgur.com/euy5zp6.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.zoomcanal.com.co/"
+  },
+  {
+    "name": "Zoom (1080p)",
+    "url": "http://138.121.15.230:9002/ZOOM/index.m3u8",
+    "tvg_id": "Zoom.co@SD",
+    "logo": "https://i.imgur.com/euy5zp6.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.zoomcanal.com.co/"
+  }
+]

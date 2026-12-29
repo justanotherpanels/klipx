@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Altyn Asyr (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
+    "tvg_id": "AltynAsyr.tm@SD",
+    "logo": "https://i.imgur.com/D7RBtZ2.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Altyn Asyr (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch001.m3u8",
+    "tvg_id": "AltynAsyr.tm@SD",
+    "logo": "https://i.imgur.com/D7RBtZ2.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Arkadag TV (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch000.m3u8",
+    "tvg_id": "ArkadagTV.tm@SD",
+    "logo": "https://i.imgur.com/JdEb4Ug.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Arkadag TV (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch000.m3u8",
+    "tvg_id": "ArkadagTV.tm@SD",
+    "logo": "https://i.imgur.com/JdEb4Ug.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Aşgabat (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch006.m3u8",
+    "tvg_id": "Asgabat.tm@SD",
+    "logo": "https://i.imgur.com/EzjR1vo.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Aşgabat (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch006.m3u8",
+    "tvg_id": "Asgabat.tm@SD",
+    "logo": "https://i.imgur.com/EzjR1vo.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Miras (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch003.m3u8",
+    "tvg_id": "Miras.tm@SD",
+    "logo": "https://i.imgur.com/pWbJzr9.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Miras (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch003.m3u8",
+    "tvg_id": "Miras.tm@SD",
+    "logo": "https://i.imgur.com/pWbJzr9.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmen Owazy (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch005.m3u8",
+    "tvg_id": "TurkmenOwazy.tm@SD",
+    "logo": "https://i.imgur.com/Ap7l2jC.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmen Owazy (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
+    "tvg_id": "TurkmenOwazy.tm@SD",
+    "logo": "https://i.imgur.com/Ap7l2jC.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmenistan (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
+    "tvg_id": "Turkmenistan.tm@SD",
+    "logo": "https://i.imgur.com/iBBpBx4.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen",
+      "Russian",
+      "English",
+      "French",
+      "Mandarin Chinese",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmenistan (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch007.m3u8",
+    "tvg_id": "Turkmenistan.tm@SD",
+    "logo": "https://i.imgur.com/iBBpBx4.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen",
+      "Russian",
+      "English",
+      "French",
+      "Mandarin Chinese",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmenistan Sport (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch004.m3u8",
+    "tvg_id": "TurkmenistanSport.tm@SD",
+    "logo": "https://i.imgur.com/n6vITLu.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Türkmenistan Sport (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch004.m3u8",
+    "tvg_id": "TurkmenistanSport.tm@SD",
+    "logo": "https://i.imgur.com/n6vITLu.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Ýaşlyk (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch002.m3u8",
+    "tvg_id": "Yaslyk.tm@SD",
+    "logo": "https://i.imgur.com/QVWBNGM.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  },
+  {
+    "name": "Ýaşlyk (406p) [Not 24/7]",
+    "url": "https://alpha.tv.online.tm/hls/ch002.m3u8",
+    "tvg_id": "Yaslyk.tm@SD",
+    "logo": "https://i.imgur.com/QVWBNGM.png",
+    "country": "TM",
+    "languages": [
+      "Turkmen"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://turkmentv.gov.tm/"
+  }
+]

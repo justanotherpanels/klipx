@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Al Alamiya 2",
+    "url": "http://82.212.74.98:8000/live/7815.m3u8",
+    "tvg_id": "AlAlamiya2.sd@SD",
+    "logo": "https://i.imgur.com/5FrE3Nv.png",
+    "country": "SD",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Education"
+    ]
+  },
+  {
+    "name": "Alzarga TV (1080p)",
+    "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
+    "tvg_id": "AlzargaTV.sd@SD",
+    "logo": "https://i.imgur.com/aMxID9Q.png",
+    "country": "SD",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://alzargatv.com/"
+  },
+  {
+    "name": "Dabanga TV (1080p)",
+    "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+    "tvg_id": "DabangaTV.sd@SD",
+    "logo": "https://i.imgur.com/BH1N6TA.png",
+    "country": "SD",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News",
+      "Education"
+    ],
+    "website": "https://www.dabangasudan.org/"
+  },
+  {
+    "name": "Sudan TV (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+    "tvg_id": "SudanTV.sd@SD",
+    "logo": "https://i.imgur.com/XUPAYAA.png",
+    "country": "SD",
+    "languages": [
+      "Arabic"
+    ]
+  }
+]

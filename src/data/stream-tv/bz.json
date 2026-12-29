@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Guadalupe Media (1080p)",
+    "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+    "tvg_id": "GuadalupeMedia.bz@SD",
+    "logo": "https://i.imgur.com/EfaOwRE.png",
+    "country": "BZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.guadalupemedia.com/"
+  },
+  {
+    "name": "Guadalupe Media (720p)",
+    "url": "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8",
+    "tvg_id": "GuadalupeMedia.bz@SD",
+    "logo": "https://i.imgur.com/EfaOwRE.png",
+    "country": "BZ",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.guadalupemedia.com/"
+  }
+]

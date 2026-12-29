@@ -1,0 +1,231 @@
+[
+  {
+    "name": "CBS News 24/7 (720p)",
+    "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
+    "tvg_id": "CBSNews247.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.cbsnews.com/"
+  },
+  {
+    "name": "CBS News 24/7 (720p)",
+    "url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8",
+    "tvg_id": "CBSNews247.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.cbsnews.com/"
+  },
+  {
+    "name": "CBS News Baltimore (720p)",
+    "url": "https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8",
+    "tvg_id": "CBSNewsBaltimore.us@SD",
+    "logo": "https://i.imgur.com/jy3UfCe.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-baltimore"
+  },
+  {
+    "name": "CBS News Bay Area (720p)",
+    "url": "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8",
+    "tvg_id": "CBSNewsBayArea.us@SD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-bay-area"
+  },
+  {
+    "name": "CBS News Boston (720p)",
+    "url": "https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8",
+    "tvg_id": "CBSNewsBoston.us@SD",
+    "logo": "https://i.imgur.com/9un7R3N.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-boston"
+  },
+  {
+    "name": "CBS News Boston (720p)",
+    "url": "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8",
+    "tvg_id": "CBSNewsBoston.us@SD",
+    "logo": "https://i.imgur.com/9un7R3N.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-boston"
+  },
+  {
+    "name": "CBS News Colorado (720p)",
+    "url": "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8",
+    "tvg_id": "CBSNewsColorado.us@SD",
+    "logo": "https://i.imgur.com/2oyYwBw.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.pluto.tv/en/live-tv/cbs-news-colorado/details"
+  },
+  {
+    "name": "CBS News Detroit (720p)",
+    "url": "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8",
+    "tvg_id": "CBSNewsDetroit.us@SD",
+    "logo": "https://i.imgur.com/cMels2Y.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.cbsnews.com/detroit/live/"
+  },
+  {
+    "name": "CBS News Los Angeles (720p)",
+    "url": "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8",
+    "tvg_id": "CBSNewsLosAngeles.us@SD",
+    "logo": "https://i.imgur.com/klULxMV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-los-angeles-2"
+  },
+  {
+    "name": "CBS News Miami (720p)",
+    "url": "https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8",
+    "tvg_id": "CBSNewsMiami.us@SD",
+    "logo": "https://i.imgur.com/DExbVa9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-miami"
+  },
+  {
+    "name": "CBS News Miami (720p)",
+    "url": "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8",
+    "tvg_id": "CBSNewsMiami.us@SD",
+    "logo": "https://i.imgur.com/DExbVa9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-miami"
+  },
+  {
+    "name": "CBS News Minnesota (720p)",
+    "url": "https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8",
+    "tvg_id": "CBSNewsMinnesota.us@SD",
+    "logo": "https://i.imgur.com/ubxwfMY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-minnesota"
+  },
+  {
+    "name": "CBS News New York (720p)",
+    "url": "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8",
+    "tvg_id": "CBSNewsNewYork.us@SD",
+    "logo": "https://i.imgur.com/bpc4v0u.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-new-york-2"
+  },
+  {
+    "name": "CBS News Sacramento (720p)",
+    "url": "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8",
+    "tvg_id": "CBSNewsSacramento.us@SD",
+    "logo": "https://i.imgur.com/0e1kSGX.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-sacramento"
+  },
+  {
+    "name": "CBS News Texas (720p)",
+    "url": "https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8"
+  },
+  {
+    "name": "Entertainment Tonight (1080p)",
+    "url": "https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8",
+    "tvg_id": "EntertainmentTonight.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Entertainment"
+    ],
+    "website": "https://www.etonline.com/contact"
+  }
+]

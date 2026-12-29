@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Canal 10 (480p)",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8",
+    "tvg_id": "Canal10.ni@SD",
+    "logo": "https://i.imgur.com/ztp781b.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.canal10.com.ni/"
+  },
+  {
+    "name": "CooTel Nicaragua (1080p)",
+    "url": "http://138.117.4.70:8075/channel9/playlist.m3u8"
+  },
+  {
+    "name": "Escúchame Radio TV (720p) [Not 24/7]",
+    "url": "https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8",
+    "tvg_id": "EscuchameRadioTV.ni@SD",
+    "logo": "https://i.imgur.com/gt6UvG8.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://escuchameradio.com/"
+  },
+  {
+    "name": "MegaBox (720p) [Not 24/7]",
+    "url": "https://hdbox.chunklistv.com/live?stream=megabox",
+    "tvg_id": "MegaBox.ni@SD",
+    "logo": "https://i.imgur.com/JqaW7Ei.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://megaboxmusica.com/"
+  },
+  {
+    "name": "Nica+ (720p) [Not 24/7]",
+    "url": "https://cdn.kift.live/live/nica/index.m3u8",
+    "tvg_id": "NicaPlus.ni@HD",
+    "logo": "https://tlmas.kift.live/assets/imgs/assets_multistar/nicamas.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Multistar Internacional",
+    "website": "https://tlmas.kift.live/nicamas/inicio/"
+  },
+  {
+    "name": "Olam Metro TV (720p)",
+    "url": "https://netzerstreaming.com:4433/hls/olammetro/index.m3u8",
+    "tvg_id": "OlamMetroTV.ni@SD",
+    "logo": "https://i.imgur.com/dDZnyUA.jpeg",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://olammetro.com/"
+  },
+  {
+    "name": "TN8 (1080p)",
+    "url": "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
+    "tvg_id": "TN8.ni@SD",
+    "logo": "https://i.imgur.com/m0Zdxiz.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tn8.ni/"
+  },
+  {
+    "name": "TV45-3ABN Nicaragua (720p) [Not 24/7]",
+    "url": "https://hdbox.chunklistv.com/live?stream=3abn-nicaragua",
+    "tvg_id": "TV45.ni@SD",
+    "logo": "https://i.imgur.com/sI0msrn.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://tv45nicaragua.com/"
+  },
+  {
+    "name": "TVONE Nicaragua (720p) [Not 24/7]",
+    "url": "https://hdbox.chunklistv.com/live?stream=tvone",
+    "tvg_id": "TVONENicaragua.ni@SD",
+    "logo": "https://i.imgur.com/FNk6rdz.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://tvonenicaragua.com/"
+  },
+  {
+    "name": "WTV Canal 20 (720p)",
+    "url": "https://cloudvideo.servers10.com:8081/8130/index.m3u8",
+    "tvg_id": "WTVCanal20.ni@SD",
+    "logo": "https://i.imgur.com/nb81xeU.png",
+    "country": "NI",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://wtvnicaragua.com/"
+  }
+]

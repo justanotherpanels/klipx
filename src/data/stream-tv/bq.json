@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Bonaire.tv (1080p)",
+    "url": "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8",
+    "tvg_id": "Bonairetv.bq@SD",
+    "logo": "https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png",
+    "country": "BQ",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://bonaire.tv/"
+  },
+  {
+    "name": "Bonaire.tv (1080p) [Not 24/7]",
+    "url": "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
+    "tvg_id": "Bonairetv.bq@SD",
+    "logo": "https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png",
+    "country": "BQ",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://bonaire.tv/"
+  },
+  {
+    "name": "Energia TV (720p) [Not 24/7]",
+    "url": "https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8",
+    "tvg_id": "EnergiaTV.bq@SD",
+    "logo": "https://i.imgur.com/GVKjI5c.jpeg",
+    "country": "BQ",
+    "languages": [
+      "Papiamento",
+      "Dutch",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://energiabonaire.com/"
+  },
+  {
+    "name": "Live99FM (1080p)",
+    "url": "https://media.streambrothers.com:1936/8014/8014/playlist.m3u8",
+    "tvg_id": "Live99FM.bq@SD",
+    "logo": "https://i.imgur.com/U43UrQT.png",
+    "country": "BQ",
+    "languages": [
+      "Papiamento",
+      "Dutch",
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "NosTV Bonaire 2",
+    "url": "https://stream2.nostvbonaire.com/hls/0/stream.m3u8",
+    "tvg_id": "NosTVBonaire2.bq@SD",
+    "logo": "https://i.imgur.com/9pQdGw1.png",
+    "country": "BQ",
+    "languages": [
+      "Papiamento",
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.nostvbonaire.com/"
+  }
+]

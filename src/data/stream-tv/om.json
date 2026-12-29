@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Alistiqama TV (576p)",
+    "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+    "tvg_id": "AlistiqamaTV.om@SD",
+    "logo": "https://i.imgur.com/2FPtYZr.png",
+    "country": "OM",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.istiqama.tv/"
+  },
+  {
+    "name": "Oman Althakafia (1080p)",
+    "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
+    "tvg_id": "OmanTVCultural.om@SD",
+    "logo": "https://i.imgur.com/b38wNPK.png",
+    "country": "OM",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://part.gov.om/part/"
+  },
+  {
+    "name": "Oman Mubashir (1080p)",
+    "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
+    "tvg_id": "OmanTVMubashir.om@SD",
+    "logo": "https://i.imgur.com/UkQTR5b.png",
+    "country": "OM",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://part.gov.om/part/"
+  },
+  {
+    "name": "Oman Sports TV (1080p) [Not 24/7]",
+    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+    "tvg_id": "OmanSportsTV.om@SD",
+    "logo": "https://i.imgur.com/1omi7p8.png",
+    "country": "OM",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://part.gov.om/omantvsport/"
+  },
+  {
+    "name": "Oman TV (1080p)",
+    "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+    "tvg_id": "OmanTV.om@SD",
+    "logo": "https://i.imgur.com/rBftT9x.png",
+    "country": "OM",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://part.gov.om/part/"
+  },
+  {
+    "name": "Oman TV (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8",
+    "tvg_id": "OmanTV.om@SD",
+    "logo": "https://i.imgur.com/rBftT9x.png",
+    "country": "OM",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://part.gov.om/part/"
+  }
+]

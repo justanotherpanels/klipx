@@ -1,0 +1,16 @@
+[
+  {
+    "name": "SportsGrid (1080p)",
+    "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
+    "tvg_id": "SportsGrid.us@SD",
+    "logo": "https://i.imgur.com/ulGKX30.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.sportsgrid.com/live/"
+  }
+]

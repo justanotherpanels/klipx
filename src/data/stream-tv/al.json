@@ -1,0 +1,212 @@
+[
+  {
+    "name": "A2 CNN (1080p)",
+    "url": "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
+    "tvg_id": "A2CNN.al@SD",
+    "logo": "https://i.imgur.com/TgO3Lzi.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://a2news.com/"
+  },
+  {
+    "name": "AlbKanale Music TV (1080p)",
+    "url": "https://albportal.net/albkanalemusic.m3u8",
+    "tvg_id": "AlbKanaleMusicTV.al@HD",
+    "logo": "https://i.imgur.com/JdKxscs.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://albportal.net/"
+  },
+  {
+    "name": "AlbKanale Music TV (1080p)",
+    "url": "https://secured.albportal.net:2083/AlbKanaleMusicTv/index.m3u8",
+    "tvg_id": "AlbKanaleMusicTV.al@HD",
+    "logo": "https://i.imgur.com/JdKxscs.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://albportal.net/"
+  },
+  {
+    "name": "CNA",
+    "url": "https://live1.mediadesk.al/cnatv.php",
+    "tvg_id": "CNA.al@SD",
+    "logo": "https://codeit.al/wp-content/uploads/2020/08/cna.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.cna.al/"
+  },
+  {
+    "name": "CNA (1080p)",
+    "url": "https://live1.mediadesk.al/cnatvlive.m3u8",
+    "tvg_id": "CNA.al@SD",
+    "logo": "https://codeit.al/wp-content/uploads/2020/08/cna.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.cna.al/"
+  },
+  {
+    "name": "Fieri Tv (1080p)",
+    "url": "https://live.fieritv.com/hls/fieritv/index.m3u8",
+    "tvg_id": "FieriTv.al@HD",
+    "logo": "https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.fieritv.com"
+  },
+  {
+    "name": "News 24 (392p) [Not 24/7]",
+    "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
+    "tvg_id": "News24.al@SD",
+    "logo": "https://i.imgur.com/eG33jue.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://balkanweb.com/"
+  },
+  {
+    "name": "News 24 Albania (392p)",
+    "url": "http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8",
+    "tvg_id": "News24.al@SD",
+    "logo": "https://i.imgur.com/eG33jue.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://balkanweb.com/"
+  },
+  {
+    "name": "ntv (720p)",
+    "url": "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8",
+    "tvg_id": "ntv.al@SD",
+    "logo": "https://i.imgur.com/gtZLzxq.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ntv.al/"
+  },
+  {
+    "name": "Ora News (720p)",
+    "url": "https://live1.mediadesk.al/oranews.m3u8",
+    "tvg_id": "OraNews.al@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.oranews.tv/"
+  },
+  {
+    "name": "Syri (720p)",
+    "url": "https://stream.syritv.al/live/syritv/playlist.m3u8",
+    "tvg_id": "Syri.al@SD",
+    "logo": "https://i.imgur.com/EEHyKdL.jpeg",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.syri.net/"
+  },
+  {
+    "name": "Tropoja Televizion (1080p)",
+    "url": "https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8",
+    "tvg_id": "TropojaTelevizion.al@SD",
+    "logo": "https://i.imgur.com/D3hNOVS.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tropoja.tv/"
+  },
+  {
+    "name": "TV Johaniter (720p)",
+    "url": "https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8",
+    "tvg_id": "TVJohaniter.al@SD",
+    "logo": "https://i.imgur.com/Zo9lJgP.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvjohaniter.com/"
+  },
+  {
+    "name": "Vizion Plus (1080p)",
+    "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8",
+    "tvg_id": "VizionPlus.al@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.vizionplus.tv/"
+  },
+  {
+    "name": "Zjarr TV (360p)",
+    "url": "https://zjarr.future.al/hls/playlist.m3u8",
+    "tvg_id": "ZjarrTV.al@SD",
+    "logo": "https://i.imgur.com/hNuWZWe.png",
+    "country": "AL",
+    "languages": [
+      "Albanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://zjarr.tv/"
+  }
+]

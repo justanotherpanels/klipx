@@ -1,0 +1,40 @@
+[
+  {
+    "name": "RTB (360p) [Not 24/7]",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+    "tvg_id": "RTB.bf@SD",
+    "logo": "https://i.imgur.com/BFfLV0y.png",
+    "country": "BF",
+    "languages": [
+      "French"
+    ],
+    "website": "https://www.rtb.bf/"
+  },
+  {
+    "name": "RTB 3 (720p)",
+    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+    "tvg_id": "RTB3.bf@SD",
+    "logo": "https://i.imgur.com/OFZm8ic.png",
+    "country": "BF",
+    "languages": [
+      "Mossi",
+      "Dyula",
+      "Fulah",
+      "Gourmanchéma",
+      "Northern Dagara",
+      "Bisa",
+      "Lobi",
+      "Buamu",
+      "Lyélé",
+      "Konabéré",
+      "Matya Samo",
+      "Maya Samo",
+      "Southern Samo",
+      "Marka"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.rtb.bf/"
+  }
+]

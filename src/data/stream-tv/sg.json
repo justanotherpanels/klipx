@@ -1,0 +1,234 @@
+[
+  {
+    "name": "AXN Asia (720p)",
+    "url": "https://live.msnetworks.net/axn/master.m3u8",
+    "tvg_id": "AXNAsia.sg@Singapore",
+    "logo": "https://freem3u.xyz/static/images/global/axn.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "website": "https://www.axn-asia.com/"
+  },
+  {
+    "name": "Cartoon Network Asia (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+    "tvg_id": "CartoonNetworkAsia.sg@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "network": "Cartoon Network",
+    "website": "http://www.cartoonnetworkasia.com/"
+  },
+  {
+    "name": "Cartoonito Asia (720p)",
+    "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
+    "tvg_id": "CartoonitoAsia.sg@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ]
+  },
+  {
+    "name": "Channel 8 (720p)",
+    "url": "https://cdn.qd.je/163189/ch8",
+    "tvg_id": "Channel8.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mediacorp_Channel_8_2023.svg/960px-Mediacorp_Channel_8_2023.svg.png",
+    "country": "SG",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv.mewatch.sg/zh/channel8"
+  },
+  {
+    "name": "Channel U (720p)",
+    "url": "https://cdn.qd.je/163189/chu",
+    "tvg_id": "ChannelU.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mediacorp_Channel_U_2023.svg/960px-Mediacorp_Channel_U_2023.svg.png",
+    "country": "SG",
+    "languages": [
+      "Chinese",
+      "Korean",
+      "Thai",
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://tv.mewatch.sg/zh/channelu"
+  },
+  {
+    "name": "Cinemax Asia HD (1080p)",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd",
+    "tvg_id": "CinemaxAsia.sg@HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cinemax_Asia.png/960px-Cinemax_Asia.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "HBO Asia",
+    "website": "http://www.cinemaxasia.com/"
+  },
+  {
+    "name": "CNA (1080p) [Geo-blocked]",
+    "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+    "tvg_id": "CNA.sg@SD",
+    "logo": "https://i.imgur.com/awIDugE.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.channelnewsasia.com/"
+  },
+  {
+    "name": "CNA International (576p)",
+    "url": "https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8",
+    "tvg_id": "CNAInternational.sg@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Channel_News_Asia_International.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CNA",
+    "website": "https://www.channelnewsasia.com/international"
+  },
+  {
+    "name": "CNA Originals (1080p)",
+    "url": "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "CNAOriginals.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.channelnewsasia.com/"
+  },
+  {
+    "name": "CNA Originals (1080p)",
+    "url": "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "CNAOriginals.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.channelnewsasia.com/"
+  },
+  {
+    "name": "Crime + Investigation Asia HD (720p) [Geo-blocked]",
+    "url": "https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8",
+    "tvg_id": "CrimePlusInvestigationAsia.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.citvasia.com/"
+  },
+  {
+    "name": "HBO Asia HD (1080p)",
+    "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd",
+    "tvg_id": "HBOAsia.sg@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "HBO Asia",
+    "website": "http://hboasia.com/HBO/"
+  },
+  {
+    "name": "KCM (1080p)",
+    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+    "tvg_id": "KCM.sg@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Entertainment"
+    ],
+    "website": "https://kcglobalmedia.com/about-us-1"
+  },
+  {
+    "name": "KCM (1080p) [Geo-blocked]",
+    "url": "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8",
+    "tvg_id": "KCM.sg@India",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Entertainment"
+    ],
+    "website": "https://kcglobalmedia.com/about-us-1"
+  },
+  {
+    "name": "Zee TV Asia Pacific (720p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8",
+    "tvg_id": "ZeeTVAsiaPacific.sg@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Zee_TV_Logo_2025.svg/960px-Zee_TV_Logo_2025.svg.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.zeetelevisionasia.com/"
+  },
+  {
+    "name": "ZooMoo (720p)",
+    "url": "https://streaming.onnethn.com/ZooMoo/index.m3u8",
+    "tvg_id": "ZooMoo.sg@SD",
+    "logo": "https://i.imgur.com/ciTJrnl.png",
+    "country": "SG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.zoomoo.tv/"
+  }
+]

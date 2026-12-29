@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Delfi TV (1080p)",
+    "url": "https://s1.dcdn.lt/live/televizija/playlist.m3u8",
+    "tvg_id": "DelfiTV.lt@SD",
+    "logo": "https://i.imgur.com/IFoHP5M.png",
+    "country": "LT",
+    "languages": [
+      "Estonian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.delfi.lt/video/puslapis/tv"
+  },
+  {
+    "name": "Lietuvos Rytas TV (1080p)",
+    "url": "https://live.lietuvosryto.tv/live/hls/eteris.m3u8",
+    "tvg_id": "LietuvosRytasTV.lt@SD",
+    "logo": "https://i.imgur.com/5wpxVI0.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://tv.lrytas.lt/"
+  },
+  {
+    "name": "LRT Klasika (1080p)",
+    "url": "https://stream-live.lrt.lt/klasika/master.m3u8",
+    "tvg_id": "LRTKlasika.lt@SD",
+    "logo": "https://i.imgur.com/Fa8Vhu0.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.lrt.lt/"
+  },
+  {
+    "name": "LRT Lituanica (1080p) [Geo-blocked]",
+    "url": "https://stream-live.lrt.lt/lituanica/master.m3u8",
+    "tvg_id": "LRTLituanica.lt@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/960px-LRT_Lituanica_Logo_2022.svg.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.lrt.lt/televizija/"
+  },
+  {
+    "name": "LRT Opus (1080p)",
+    "url": "https://stream-live.lrt.lt/opus/master.m3u8",
+    "tvg_id": "LRTOpus.lt@SD",
+    "logo": "https://i.imgur.com/oLuZTMH.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.lrt.lt/"
+  },
+  {
+    "name": "LRT Radijas (1080p)",
+    "url": "https://stream-live.lrt.lt/radijas/master.m3u8",
+    "tvg_id": "LRTRadijas.lt@SD",
+    "logo": "https://i.imgur.com/gYoaqju.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.lrt.lt/"
+  },
+  {
+    "name": "M-1 (480p)",
+    "url": "https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8",
+    "tvg_id": "M1.lt@SD",
+    "logo": "https://i.ibb.co/gb4NmNHT/M1-2025.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.m-1.fm/"
+  },
+  {
+    "name": "Power Hit Radio (576p)",
+    "url": "https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8",
+    "tvg_id": "PowerHitRadio.lt@SD",
+    "logo": "https://i.imgur.com/GOlQbfC.png",
+    "country": "LT",
+    "languages": [
+      "Lithuanian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://powerhitradio.tv3.lt/"
+  }
+]

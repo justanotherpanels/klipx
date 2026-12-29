@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Capital TV (1080p)",
+    "url": "https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8",
+    "tvg_id": "CapitalTVHD.np@SD",
+    "logo": "https://i.imgur.com/hb4bq1t.png",
+    "country": "NP",
+    "languages": [
+      "Nepali"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.capitaltvhd.com/"
+  },
+  {
+    "name": "Capital TV HD HD",
+    "url": "https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8",
+    "tvg_id": "CapitalTVHD.np@HD",
+    "logo": "https://i.imgur.com/hb4bq1t.png",
+    "country": "NP",
+    "languages": [
+      "Nepali",
+      "Maithili"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.capitaltvhd.com/"
+  },
+  {
+    "name": "Divya Darshan TV (720p)",
+    "url": "http://live.divyadarshantv.com/hls/stream.m3u8",
+    "tvg_id": "DivyaDarshanTV.np@SD",
+    "logo": "https://i.imgur.com/EwDQ12F.png",
+    "country": "NP",
+    "languages": [
+      "Nepali"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://divyadarshantv.com/"
+  },
+  {
+    "name": "Divya Darshan TV HD (1080p)",
+    "url": "https://live.divyadarshantv.com/hls/0/stream.m3u8",
+    "tvg_id": "DivyaDarshanTV.np@HD",
+    "logo": "https://i.imgur.com/EwDQ12F.png",
+    "country": "NP",
+    "languages": [
+      "Nepali",
+      "Maithili"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://divyadarshantv.com/"
+  },
+  {
+    "name": "Mithila Nepal TV (1080p)",
+    "url": "http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=",
+    "tvg_id": "MithilaNepalTV.np@SD",
+    "logo": "https://i.ibb.co/CWn3fH9/1689333550464.jpg",
+    "country": "NP",
+    "languages": [
+      "Nepali"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://mtvnepal.tv/"
+  },
+  {
+    "name": "NH BollyFlix",
+    "url": "https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8"
+  },
+  {
+    "name": "NH BollyRaga",
+    "url": "https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/f935ee75-bf1b-4bf6-a30c-1f096a0083c5/0.m3u8"
+  },
+  {
+    "name": "Ray TV HD",
+    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8",
+    "tvg_id": "RayTVHD.np@HD",
+    "logo": "https://i.imgur.com/QIkgiEn.png",
+    "country": "NP",
+    "languages": [
+      "Nepali",
+      "Maithili"
+    ],
+    "categories": [
+      "Entertainment",
+      "General"
+    ],
+    "website": "https://www.raynewsdaily.com/"
+  },
+  {
+    "name": "Ray TV HD (576p)",
+    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8",
+    "tvg_id": "RayTVHD.np@SD",
+    "logo": "https://i.imgur.com/QIkgiEn.png",
+    "country": "NP",
+    "languages": [
+      "Nepali",
+      "Maithili"
+    ],
+    "categories": [
+      "Entertainment",
+      "General"
+    ],
+    "website": "https://www.raynewsdaily.com/"
+  },
+  {
+    "name": "TV Today Janakpur",
+    "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8",
+    "tvg_id": "TVTodayJanakpur.np@SD",
+    "logo": "https://i.imgur.com/5fZF69m.png",
+    "country": "NP",
+    "languages": [
+      "Nepali",
+      "English",
+      "Maithili"
+    ],
+    "categories": [
+      "Entertainment",
+      "General"
+    ],
+    "website": "https://ejanakpurtoday.com/tv-today/"
+  }
+]

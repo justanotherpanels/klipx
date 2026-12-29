@@ -1,0 +1,250 @@
+[
+  {
+    "name": "APA TV (1080p)",
+    "url": "http://stream.apa.tv/apastream/index.m3u8"
+  },
+  {
+    "name": "ARB 24",
+    "url": "https://operativmm.az/tvs/arb24/stream/index.m3u8",
+    "tvg_id": "ARB24.az@SD",
+    "logo": "https://i.imgur.com/mtvIFyq.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://arb24.az/"
+  },
+  {
+    "name": "Ayaz TV",
+    "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8",
+    "tvg_id": "AyazTV.az@SD",
+    "logo": "https://www.ayaztv.com/storage/assets/site_logo.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ayaztv.com/tv"
+  },
+  {
+    "name": "Ayaz TV",
+    "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8",
+    "tvg_id": "AyazTV.az@SD",
+    "logo": "https://www.ayaztv.com/storage/assets/site_logo.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ayaztv.com/tv"
+  },
+  {
+    "name": "Ayaz TV (1080p)",
+    "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
+    "tvg_id": "AyazTV.az@SD",
+    "logo": "https://www.ayaztv.com/storage/assets/site_logo.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ayaztv.com/tv"
+  },
+  {
+    "name": "Az TV (720p)",
+    "url": "https://operativmm.az/tvs/az/stream9/index.m3u8",
+    "tvg_id": "AzTV.az@SD",
+    "logo": "https://i.imgur.com/snBMMeH.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.aztv.az/"
+  },
+  {
+    "name": "Azad TV HD",
+    "url": "https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8",
+    "tvg_id": "AzadTV.az@HD",
+    "logo": "https://i.imgur.com/rDYSoRL.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.atv.az/"
+  },
+  {
+    "name": "Azstar TV (1080p)",
+    "url": "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
+  },
+  {
+    "name": "Baku TV",
+    "url": "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8",
+    "tvg_id": "BakuTV.az@SD",
+    "logo": "https://i.imgur.com/r4FzxSg.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://baku.tv/"
+  },
+  {
+    "name": "Baku TV (1080p)",
+    "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
+    "tvg_id": "BakuTV.az@SD",
+    "logo": "https://i.imgur.com/r4FzxSg.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://baku.tv/"
+  },
+  {
+    "name": "Balacan TV",
+    "url": "https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8"
+  },
+  {
+    "name": "EL TV [Not 24/7]",
+    "url": "https://live.eltv.az/live/eltv/playlist.m3u8",
+    "tvg_id": "ELTV.az@SD",
+    "logo": "https://i.imgur.com/tTlokZ2.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "FTV",
+    "url": "https://stream.ftv.az/live/ftv.m3u8"
+  },
+  {
+    "name": "GunAZ TV",
+    "url": "https://tv.gunaz.tv/hls/live.m3u8"
+  },
+  {
+    "name": "Kanal 65 Music",
+    "url": "https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8"
+  },
+  {
+    "name": "Kanal S",
+    "url": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
+    "tvg_id": "KanalS.az@SD",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kanal-s.az/canli-izl%C9%99.html"
+  },
+  {
+    "name": "Kapaz TV [Geo-blocked]",
+    "url": "http://85.132.78.122:8050/hls/stream/index.m3u8",
+    "tvg_id": "KapazTV.az@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.azernews.az/tags/43134/"
+  },
+  {
+    "name": "Music Azerbaijan (720p)",
+    "url": "https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8"
+  },
+  {
+    "name": "Now Music AZ",
+    "url": "https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8"
+  },
+  {
+    "name": "Shirvan TV",
+    "url": "https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8"
+  },
+  {
+    "name": "Show Plus TV",
+    "url": "https://rtmp.showplus.tv/hls/myshow.m3u8",
+    "tvg_id": "ShowPlusTV.az@SD",
+    "logo": "https://i.imgur.com/Je2DGSG.jpg",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://showplus.az/"
+  },
+  {
+    "name": "Son Umid TV (720p)",
+    "url": "https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8"
+  },
+  {
+    "name": "Space TV (1080p)",
+    "url": "https://operativmm.az/tvs/space/stream8/index.m3u8",
+    "tvg_id": "SpaceTV.az@SD",
+    "logo": "https://i.imgur.com/ufvVQJH.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://spacetv.az/"
+  },
+  {
+    "name": "Ulduz Music AZ",
+    "url": "https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8"
+  },
+  {
+    "name": "Vilayet TV",
+    "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8",
+    "tvg_id": "VilayetTV.az@SD",
+    "logo": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
+    "country": "AZ",
+    "languages": [
+      "Azerbaijani",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://vilayet.tv/"
+  },
+  {
+    "name": "Vostok TV [Geo-blocked]",
+    "url": "http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8"
+  },
+  {
+    "name": "Zahra TV (720p)",
+    "url": "https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8"
+  }
+]

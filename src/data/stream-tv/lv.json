@@ -1,0 +1,69 @@
+[
+  {
+    "name": "LTV1 (1080p)",
+    "url": "https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8",
+    "tvg_id": "LTV1.lv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/LTV1_%282022%29.svg/960px-LTV1_%282022%29.svg.png",
+    "country": "LV",
+    "languages": [
+      "Latvian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://replay.lsm.lv/lv/tiesraide/ltv1"
+  },
+  {
+    "name": "LTV7 (1080p)",
+    "url": "http://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8",
+    "tvg_id": "LTV7.lv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/LTV7_Logo_2021.svg/960px-LTV7_Logo_2021.svg.png",
+    "country": "LV",
+    "languages": [
+      "Latvian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://ltv.lsm.lv/lv/ltv7/"
+  },
+  {
+    "name": "LTV7 (1080p)",
+    "url": "https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8",
+    "tvg_id": "LTV7.lv@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/LTV7_Logo_2021.svg/960px-LTV7_Logo_2021.svg.png",
+    "country": "LV",
+    "languages": [
+      "Latvian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://ltv.lsm.lv/lv/ltv7/"
+  },
+  {
+    "name": "Radio SWH TV (1080p)",
+    "url": "https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8",
+    "tvg_id": "RadioSWHTV.lv@SD",
+    "logo": "https://i.imgur.com/cFrNsXn.png",
+    "country": "LV",
+    "languages": [
+      "Latvian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://play.radioswh.lv/"
+  },
+  {
+    "name": "Re TV (1080p)",
+    "url": "https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8",
+    "tvg_id": "ReTV.lv@SD",
+    "logo": "https://i.imgur.com/Z3cre5Xm.png",
+    "country": "LV",
+    "languages": [
+      "Latvian"
+    ],
+    "website": "https://www.retv.lv/"
+  }
+]

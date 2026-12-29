@@ -1,0 +1,701 @@
+[
+  {
+    "name": "Ajman TV (1080p)",
+    "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+    "tvg_id": "AjmanTV.ae@SD",
+    "logo": "https://i.imgur.com/hVNIwgE.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ajmantv.com/"
+  },
+  {
+    "name": "Al Arabiya (1080p)",
+    "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+    "tvg_id": "Alarabiya.ae@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669896cbac4421ebc5336c5/images/logo_20240610_195041_59.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alarabiya.net/"
+  },
+  {
+    "name": "Al Arabiya Business (1080p)",
+    "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+    "tvg_id": "AlArabiyaBusiness.ae@SD",
+    "logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.alarabiya.net/aswaq"
+  },
+  {
+    "name": "Al Arabiya Programs (1280p)",
+    "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+    "tvg_id": "AlArabiyaPrograms.ae@SD",
+    "logo": "https://i.imgur.com/Hoc3cfO.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Documentary",
+      "News"
+    ],
+    "network": "Al Arabiya",
+    "website": "https://www.alarabiya.net/programs"
+  },
+  {
+    "name": "Al Qamar TV (1080p)",
+    "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+    "tvg_id": "AlQamarTV.ae@SD",
+    "logo": "https://i.imgur.com/zkBT0C8.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Al Shallal TV (1080p)",
+    "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+    "tvg_id": "AlShallalTV.ae@SD",
+    "logo": "https://i.imgur.com/otAHLRo.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.alshallalchannel.com/"
+  },
+  {
+    "name": "Al Sharqiya Min Kabla (1080p)",
+    "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+    "tvg_id": "AlSharqiyaMinKabla.ae@SD",
+    "logo": "https://i.imgur.com/WGX5SCx.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Al Wousta TV (1080p)",
+    "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+    "tvg_id": "AlWoustaTV.ae@SD",
+    "logo": "https://i.imgur.com/zgMqQPQ.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sba.net.ae/ar/tv/channel/38"
+  },
+  {
+    "name": "Al Yaum TV (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+    "tvg_id": "AlYaumTV.ae@SD",
+    "logo": "https://i.imgur.com/rBixF3P.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Alarabiya",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_arabiya/live.livx/playlist.m3u8",
+    "tvg_id": "Alarabiya.ae@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669896cbac4421ebc5336c5/images/logo_20240610_195041_59.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alarabiya.net/"
+  },
+  {
+    "name": "Alarabiya (1080p)",
+    "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
+    "tvg_id": "Alarabiya.ae@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669896cbac4421ebc5336c5/images/logo_20240610_195041_59.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alarabiya.net/"
+  },
+  {
+    "name": "Alarabiya (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8",
+    "tvg_id": "Alarabiya.ae@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669896cbac4421ebc5336c5/images/logo_20240610_195041_59.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alarabiya.net/"
+  },
+  {
+    "name": "Cartoon Network Arabic",
+    "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
+    "tvg_id": "CartoonNetworkArabic.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "network": "Cartoon Network",
+    "website": "https://www.cartoonnetworkarabic.com/"
+  },
+  {
+    "name": "CNBC Arabiya (1080p)",
+    "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
+    "tvg_id": "CNBCArabiya.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.cnbcarabia.com/"
+  },
+  {
+    "name": "MBC 1 (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+    "tvg_id": "MBC1.ae@SD",
+    "logo": "https://i.imgur.com/CiA3plN.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.mbc.net/mbc1"
+  },
+  {
+    "name": "MBC 2 (1080p)",
+    "url": "http://185.9.2.18/chid_375/index.m3u8",
+    "tvg_id": "MBC2.ae@SD",
+    "logo": "https://i.imgur.com/n9mSHuP.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.mbc.net/channels/mbc2"
+  },
+  {
+    "name": "MBC 3 (1080p)",
+    "url": "http://185.9.2.18/chid_376/index.m3u8",
+    "tvg_id": "MBC3.ae@SD",
+    "logo": "https://i.imgur.com/PVt8OPN.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://mbc3.mbc.net/"
+  },
+  {
+    "name": "MBC 4 (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+    "tvg_id": "MBC4.ae@SD",
+    "logo": "https://i.imgur.com/BcXASJp.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.mbc.net/mbc4"
+  },
+  {
+    "name": "MBC 5 (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+    "tvg_id": "MBC5.ae@SD",
+    "logo": "https://i.imgur.com/fRWaDyF.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.mbc.net/channels/mbc5"
+  },
+  {
+    "name": "MBC Action (1080p)",
+    "url": "http://185.9.2.18/chid_378/index.m3u8",
+    "tvg_id": "MBCAction.ae@SD",
+    "logo": "https://i.imgur.com/OWZAghw.png",
+    "country": "AE",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.mbc.net/en/mbc-action.html"
+  },
+  {
+    "name": "MBC Bollywood (1080p) [Geo-blocked]",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+    "tvg_id": "MBCBollywood.ae@SD",
+    "logo": "https://i.imgur.com/TTAGFHG.png",
+    "country": "AE",
+    "languages": [
+      "English",
+      "Hindi",
+      "Arabic"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://mbc.net/bollywood"
+  },
+  {
+    "name": "MBC Drama (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+    "tvg_id": "MBCDrama.ae@SD",
+    "logo": "https://i.imgur.com/g5PWnqp.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.mbc.net/channels/mbc-drama"
+  },
+  {
+    "name": "MBC FM (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8",
+    "tvg_id": "MBCFM.ae@SD",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "country": "AE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.mbc.net/en/corporate/channels/mbcfm.html"
+  },
+  {
+    "name": "MBC FM (1080p)",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8",
+    "tvg_id": "MBCFM.ae@SD",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "country": "AE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.mbc.net/en/corporate/channels/mbcfm.html"
+  },
+  {
+    "name": "MBC Persia (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+    "tvg_id": "MBCPersia.ae@SD",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "country": "AE",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.mbc.net/en/corporate/channels/mbc-persia.html"
+  },
+  {
+    "name": "MBC Persia (720p)",
+    "url": "https://hls.mbcpersia.live/hls/stream.m3u8",
+    "tvg_id": "MBCPersia.ae@SD",
+    "logo": "https://i.imgur.com/4FXiyjn.png",
+    "country": "AE",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.mbc.net/en/corporate/channels/mbc-persia.html"
+  },
+  {
+    "name": "Nick Jr. Arabia (1080p)",
+    "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+    "tvg_id": "NickJrArabia.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Nickelodeon",
+    "website": "http://www.nickelodeonarabia.com/"
+  },
+  {
+    "name": "Nickelodeon Arabia (1080i)",
+    "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+    "tvg_id": "NickelodeonArabia.ae@SD",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Nickelodeon",
+    "website": "http://www.nickelodeonarabia.com/"
+  },
+  {
+    "name": "Nicktoons Arabia (1080i)",
+    "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+    "tvg_id": "NicktoonsArabia.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Nickelodeon",
+    "website": "http://www.nickelodeonarabia.com/"
+  },
+  {
+    "name": "Nour TV",
+    "url": "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8",
+    "tvg_id": "NourTV.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",
+    "country": "AE",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://nourtv.net/"
+  },
+  {
+    "name": "NTV UAE HD (720p)",
+    "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8",
+    "tvg_id": "NTVUAEHD.ae@SD",
+    "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+    "country": "AE",
+    "languages": [
+      "Malayalam"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.ntvuae.tv/"
+  },
+  {
+    "name": "Peace TV Bangla (1080p)",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+    "tvg_id": "PeaceTVBangla.ae@SD",
+    "logo": "https://i.imgur.com/1ztVXUi.png",
+    "country": "AE",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://peacetv.tv/"
+  },
+  {
+    "name": "Peace TV Chinese (1080p)",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8",
+    "tvg_id": "PeaceTVChinese.ae@SD",
+    "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",
+    "country": "AE",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://peacetv.tv/"
+  },
+  {
+    "name": "Peace TV English (1080p)",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8",
+    "tvg_id": "PeaceTVEnglish.ae@SD",
+    "logo": "https://i.imgur.com/rjgCM2B.png",
+    "country": "AE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://peacetv.tv/"
+  },
+  {
+    "name": "Peace TV Urdu (1080p)",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8",
+    "tvg_id": "PeaceTVUrdu.ae@SD",
+    "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",
+    "country": "AE",
+    "languages": [
+      "Urdu"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://peacetv.tv/"
+  },
+  {
+    "name": "Pulse95 Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+    "tvg_id": "Pulse95Radio.ae@SD",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
+    "country": "AE",
+    "languages": [
+      "Arabic",
+      "English"
+    ]
+  },
+  {
+    "name": "Sharjah 2 (1080p)",
+    "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
+    "tvg_id": "Sharjah2.ae@SD",
+    "logo": "https://i.imgur.com/Wd3Xvd1.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Sharjah Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+    "tvg_id": "SharjahRadio.ae@SD",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/fc/07/fullhd_fb3f953fb01b1ea69482560690383ce2836f4134.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Sharjah Radio Quran (1080p)",
+    "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+    "tvg_id": "SharjahRadioQuran.ae@SD",
+    "logo": "https://i.imgur.com/MxZlOvc.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Sharjah TV (1080p)",
+    "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+    "tvg_id": "SharjahTV.ae@SD",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/bd/e5/fullhd_e2d4b08eb269edbf134b01459cc79b9802f63b8b.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://sba.net.ae/ar/tv/channel/34"
+  },
+  {
+    "name": "Sharjah TV (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8",
+    "tvg_id": "SharjahTV.ae@SD",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/bd/e5/fullhd_e2d4b08eb269edbf134b01459cc79b9802f63b8b.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://sba.net.ae/ar/tv/channel/34"
+  },
+  {
+    "name": "Sky News Arabia (1080p)",
+    "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+    "tvg_id": "SkyNewsArabia.ae@HD",
+    "logo": "https://i.imgur.com/SvjU4h6.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.skynewsarabia.com/"
+  },
+  {
+    "name": "Sky News Arabia (1080p) [Not 24/7]",
+    "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+    "tvg_id": "SkyNewsArabia.ae@SD",
+    "logo": "https://i.imgur.com/SvjU4h6.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.skynewsarabia.com/"
+  },
+  {
+    "name": "Sky News Arabia (720p) [Not 24/7]",
+    "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+    "tvg_id": "SkyNewsArabia.ae@SD",
+    "logo": "https://i.imgur.com/SvjU4h6.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.skynewsarabia.com/"
+  },
+  {
+    "name": "Sky News Arabia (Portrait) (1280p) [Not 24/7]",
+    "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
+    "tvg_id": "SkyNewsArabiaVertical.ae@SD",
+    "logo": "https://i.imgur.com/FjtzQQs.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.skynewsarabia.com/"
+  },
+  {
+    "name": "Sky News Arabia Vertical (1080p)",
+    "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+    "tvg_id": "SkyNewsArabiaVertical.ae@HD",
+    "logo": "https://i.imgur.com/FjtzQQs.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.skynewsarabia.com/"
+  },
+  {
+    "name": "Spacetoon Arabic (576p)",
+    "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+    "tvg_id": "SpacetoonArabic.ae@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "website": "http://www.spacetoon.com/"
+  },
+  {
+    "name": "Star World Middle East (720p)",
+    "url": "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+    "tvg_id": "StarWorldMiddleEast.ae@SD",
+    "logo": "https://i.imgur.com/TD8d1eQ.png",
+    "country": "AE",
+    "languages": [
+      "English"
+    ],
+    "website": "http://foxarabia.tv/"
+  },
+  {
+    "name": "Watar Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
+    "tvg_id": "WatarRadio.ae@SD",
+    "logo": "https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Zee Alwan (1080p)",
+    "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+    "tvg_id": "ZeeAlwan.ae@SD",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "country": "AE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Series",
+      "Entertainment"
+    ],
+    "network": "ZEE",
+    "website": "https://www.zeealwan.com/"
+  }
+]

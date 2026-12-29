@@ -1,0 +1,220 @@
+[
+  {
+    "name": "Alerth Alnabawi Channel (576p)",
+    "url": "http://82.212.74.2:8000/live/7307.m3u8",
+    "tvg_id": "AlerthAlnabawiChannel.jo@SD",
+    "logo": "https://i.imgur.com/iYibJxK.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Alhaqeqa Aldawlia (1080p) [Not 24/7]",
+    "url": "https://ghaasiflu.online/alhqeqa/index.m3u8",
+    "tvg_id": "AlhaqeqaAldawlia.jo@SD",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.factjo.com/Pages.aspx?id=6"
+  },
+  {
+    "name": "Altaghier TV (1080p)",
+    "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+    "tvg_id": "AltaghierTV.jo@SD",
+    "logo": "https://i.imgur.com/YTyCBvB.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://altaghier.tv/"
+  },
+  {
+    "name": "Amman TV (720p)",
+    "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
+    "tvg_id": "AmmanTV.jo@SD",
+    "logo": "https://i.imgur.com/5l7kw0b.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ammantv.net/"
+  },
+  {
+    "name": "Amman TV (720p)",
+    "url": "https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8",
+    "tvg_id": "AmmanTV.jo@SD",
+    "logo": "https://i.imgur.com/5l7kw0b.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ammantv.net/"
+  },
+  {
+    "name": "Jordan Archive (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
+    "tvg_id": "JordanArchive.jo@SD",
+    "logo": "https://i.imgur.com/8UrCl4k.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Jordan Comedy (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
+    "tvg_id": "JordanComedy.jo@SD",
+    "logo": "https://i.imgur.com/DuwwoO2.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "Jordan Drama (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
+    "tvg_id": "JordanDrama.jo@SD",
+    "logo": "https://i.imgur.com/gvIAEsJ.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Jordan Kitchen (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+    "tvg_id": "JordanKitchen.jo@SD",
+    "logo": "https://i.imgur.com/B45qcQX.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Cooking"
+    ]
+  },
+  {
+    "name": "Jordan Satellite Channel (1080p)",
+    "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
+    "tvg_id": "JordanTV.jo@SD",
+    "logo": "https://www.jrtv.gov.jo/static/media/jrtv-logo-3.c1d0dd22.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.jrtv.gov.jo/"
+  },
+  {
+    "name": "Jordan Songs (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+    "tvg_id": "JordanSongs.jo@SD",
+    "logo": "https://i.imgur.com/1DE7Gmw.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Jordan Sport (1080p) [Geo-blocked]",
+    "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+    "tvg_id": "JordanSport.jo@SD",
+    "logo": "https://i.imgur.com/2EmrZPQ.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "Jordan Tourism (1080p)",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
+    "tvg_id": "JordanTourism.jo@SD",
+    "logo": "https://i.imgur.com/gpeIoU9.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Kaifa TV (576p)",
+    "url": "http://82.212.74.2:8000/live/7311.m3u8",
+    "tvg_id": "KaifaTV.jo@SD",
+    "logo": "https://i.imgur.com/zGGeSQg.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.kaifatv.com/"
+  },
+  {
+    "name": "Radio Fann Jordan Studio (1080p) [Not 24/7]",
+    "url": "http://45.63.116.205/hls2/stream1.m3u8",
+    "tvg_id": "RadioFannJordanStudio.jo@SD",
+    "logo": "https://cdn-profiles.tunein.com/s142626/images/logod.jpg",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Radio Yaqeen Jordan City View (1080p) [Not 24/7]",
+    "url": "http://45.63.116.205/hls4/stream1.m3u8",
+    "tvg_id": "RadioYaqeenJordanCityView.jo@SD",
+    "logo": "https://i.imgur.com/wHOQU0R.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
+    "url": "http://45.63.116.205/hls/stream1.m3u8",
+    "tvg_id": "RotanaRadioJordanStudio.jo@SD",
+    "logo": "https://i.imgur.com/xGDjlp5.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
+    "url": "http://45.63.116.205/hls3/stream1.m3u8",
+    "tvg_id": "RotanaTarabJordanCityView.jo@SD",
+    "logo": "https://i.imgur.com/NjgOBts.png",
+    "country": "JO",
+    "languages": [
+      "Arabic"
+    ]
+  }
+]

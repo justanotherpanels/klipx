@@ -1,0 +1,2971 @@
+[
+  {
+    "name": "00s Replay",
+    "url": "https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8",
+    "tvg_id": "00sReplay.us@SD",
+    "logo": "https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/00s-replay/details"
+  },
+  {
+    "name": "48 Hours (720p)",
+    "url": "https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8",
+    "tvg_id": "48Hours.us@US",
+    "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "CBS News",
+    "website": "https://www.cbsnews.com/live/48-hours/"
+  },
+  {
+    "name": "50 Cent Action (720p)",
+    "url": "https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8",
+    "tvg_id": "50CentAction.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "website": "https://50centaction.com/"
+  },
+  {
+    "name": "60 Minutes",
+    "url": "https://jmp2.uk/plu-66b646f9cd0d3100086af83c.m3u8"
+  },
+  {
+    "name": "70s Cinema",
+    "url": "https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8",
+    "tvg_id": "70sCinema.us@SD",
+    "logo": "https://i.imgur.com/mgXeEE4.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/70s-cinema"
+  },
+  {
+    "name": "80s Rewind",
+    "url": "https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8",
+    "tvg_id": "80sRewind.us@SD",
+    "logo": "https://i.imgur.com/nkEeYfI.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/it/live-tv/80s-rewind"
+  },
+  {
+    "name": "90's Kids",
+    "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8",
+    "tvg_id": "90sKids.us@SD",
+    "logo": "https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoSVG_1756971210545.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/90s-kids-tv/details"
+  },
+  {
+    "name": "90s Kids TV 2",
+    "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8",
+    "tvg_id": "90sKidsTV2.us@SD",
+    "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/90s-kids-tv-2/details"
+  },
+  {
+    "name": "90s Throwback",
+    "url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8",
+    "tvg_id": "90sThrowback.us@SD",
+    "logo": "https://i.imgur.com/KoGko6M.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/it/live-tv/90s-throwback"
+  },
+  {
+    "name": "ABC News Live (720p)",
+    "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+    "tvg_id": "ABCNewsLive.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "ABC",
+    "website": "https://abcnews.go.com/Live"
+  },
+  {
+    "name": "Acapulco Shore",
+    "url": "https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8",
+    "tvg_id": "AcapulcoShore.us@US",
+    "logo": "https://images.pluto.tv/channels/64dab1f835425100080e1e7b/colorLogoSVG_1751300667403.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/acapulco-shore-ptv1/details"
+  },
+  {
+    "name": "All Reality WE tv (720p)",
+    "url": "https://jmp2.uk/plu-5e82530945600e0007ca076c.m3u8",
+    "tvg_id": "AllRealitybyWEtv.us@SD",
+    "logo": "https://i.imgur.com/HZTz5HJ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "We TV",
+    "website": "https://pluto.tv/en/live-tv/all-reality-by-we-tv"
+  },
+  {
+    "name": "ALLBLK Gems",
+    "url": "https://jmp2.uk/plu-6793ea255225b515b4ba91a7.m3u8",
+    "tvg_id": "ALLBLKGems.us@SD",
+    "logo": "https://i.imgur.com/gnkepQJ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://allblk.tv/"
+  },
+  {
+    "name": "Always Funny",
+    "url": "https://jmp2.uk/plu-69eaa34817801c84fca05d94.m3u8"
+  },
+  {
+    "name": "America's Funniest Home Videos",
+    "url": "https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8"
+  },
+  {
+    "name": "America's Next Top Model",
+    "url": "https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8",
+    "tvg_id": "AmericasNextTopModel.us@SD",
+    "logo": "https://images.pluto.tv/channels/68679fc6bb46d0bdd38ac9a4/colorLogoSVG_1756466394757.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/americas-next-top-model-ptv2/details"
+  },
+  {
+    "name": "America's Test Kitchen (720p)",
+    "url": "https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8",
+    "tvg_id": "AmericasTestKitchen.us@SD",
+    "logo": "https://i.imgur.com/prMkTsZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "https://www.americastestkitchen.com/"
+  },
+  {
+    "name": "America's Voice News (720p)",
+    "url": "https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8",
+    "tvg_id": "RealAmericasVoice.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://americasvoice.news/"
+  },
+  {
+    "name": "American Crimes (720p)",
+    "url": "https://jmp2.uk/plu-65492fc7056b9700088560b5.m3u8"
+  },
+  {
+    "name": "Ancient Aliens (720p)",
+    "url": "https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8"
+  },
+  {
+    "name": "ANIME x HIDIVE",
+    "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8",
+    "tvg_id": "AnimexHIDIVE.us@SD",
+    "logo": "https://i.imgur.com/v0BlxCa.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "website": "https://welcome.hidive.com/"
+  },
+  {
+    "name": "Antiques Road Trip",
+    "url": "https://jmp2.uk/plu-615b8ec39e878900073f419a.m3u8",
+    "tvg_id": "AntiquesRoadTrip.us@SD",
+    "logo": "https://i.imgur.com/kkm7VqV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/antiques-road-trip"
+  },
+  {
+    "name": "Antiques Roadshow UK (720p)",
+    "url": "https://jmp2.uk/plu-5ce44810b421747ae467b7cd.m3u8",
+    "tvg_id": "AntiquesRoadshowUK.us@SD",
+    "logo": "https://i.imgur.com/rKWLv48.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/antiques-roadshow-uk"
+  },
+  {
+    "name": "AWSN (720p)",
+    "url": "https://jmp2.uk/plu-682e43b21295f98347710917.m3u8"
+  },
+  {
+    "name": "Baby Shark TV",
+    "url": "https://jmp2.uk/plu-60faffc3fbbc120007fc4376.m3u8",
+    "tvg_id": "BabySharkTV.us@SD",
+    "logo": "https://i.imgur.com/SbBKr8L.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/baby-shark-tv"
+  },
+  {
+    "name": "Bad Girls Club (720p)",
+    "url": "https://jmp2.uk/plu-654932fa4d6d8f00084c4723.m3u8"
+  },
+  {
+    "name": "Bar Rescue",
+    "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8",
+    "tvg_id": "BarRescue.us@SD",
+    "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/bar-rescue"
+  },
+  {
+    "name": "Battlestar Galactica",
+    "url": "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8",
+    "tvg_id": "BattlestarGalactica.us@SD",
+    "logo": "https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoSVG_1776982986391.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/battlestar-galactica/details"
+  },
+  {
+    "name": "BBC News North America (720p)",
+    "url": "https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8",
+    "tvg_id": "BBCNews.uk@NorthAmerica",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.co.uk/tv/bbcnews"
+  },
+  {
+    "name": "Bellator MMA",
+    "url": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8",
+    "tvg_id": "BellatorMMA.us@SD",
+    "logo": "https://i.imgur.com/VBKoLHk.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/bellator-mma"
+  },
+  {
+    "name": "BET Cinema",
+    "url": "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8",
+    "tvg_id": "BETCinema.us@SD",
+    "logo": "https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoSVG_1759338288304.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-cinema/details"
+  },
+  {
+    "name": "BET Classics",
+    "url": "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8",
+    "tvg_id": "BETClassicsPlutoTV.us@SD",
+    "logo": "https://images.pluto.tv/channels/60f85644a9493e0007a1f035/colorLogoSVG_1759339657340.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-classics/details"
+  },
+  {
+    "name": "BET Comedy Movies",
+    "url": "https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8",
+    "tvg_id": "BETComedyMovies.us@SD",
+    "logo": "https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoSVG_1759246622732.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-comedy-movies/details"
+  },
+  {
+    "name": "BET Throwbacks",
+    "url": "https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8",
+    "tvg_id": "BETThrowbacks.us@SD",
+    "logo": "https://images.pluto.tv/channels/61326275b3c86a00078e4833/colorLogoSVG_1759340008909.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-throwbacks/details"
+  },
+  {
+    "name": "BET Visionaries",
+    "url": "https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8",
+    "tvg_id": "BETVisionaries.us@SD",
+    "logo": "https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoSVG_1759338807502.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-visionaries/details"
+  },
+  {
+    "name": "BET x Tyler Perry Comedy (720p)",
+    "url": "https://jmp2.uk/plu-666b265722acab000885c6aa.m3u8"
+  },
+  {
+    "name": "BET x Tyler Perry Drama (720p)",
+    "url": "https://jmp2.uk/plu-666b38a5efa2a10008b15b3a.m3u8"
+  },
+  {
+    "name": "Beverly Hills 90210",
+    "url": "https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8",
+    "tvg_id": "BeverlyHills90210.us@SD",
+    "logo": "https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/90210/details"
+  },
+  {
+    "name": "Beyond the Gates",
+    "url": "https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8",
+    "tvg_id": "BeyondtheGates.us@SD",
+    "logo": "https://images.pluto.tv/channels/687ff00ff6bc08130f16ab81/colorLogoSVG_1755074187129.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/beyond-the-gates/details"
+  },
+  {
+    "name": "Big Brother",
+    "url": "https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8",
+    "tvg_id": "BigBrother.us@SD",
+    "logo": "https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/big-brother/details"
+  },
+  {
+    "name": "Black Ink Crew",
+    "url": "https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8",
+    "tvg_id": "BlackInkCrew.us@SD",
+    "logo": "https://i.imgur.com/QnuIVB6.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/black-ink-crew"
+  },
+  {
+    "name": "Blaze Live (720p)",
+    "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8",
+    "tvg_id": "BlazeLive.us@SD",
+    "logo": "https://i.imgur.com/GwxneSQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/blaze-live"
+  },
+  {
+    "name": "Blue Bloods",
+    "url": "https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8",
+    "tvg_id": "BlueBloods.us@SD",
+    "logo": "https://images.pluto.tv/channels/61b3b8c645b45d0007a9bb8d/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/blue-bloods-ptv1/details"
+  },
+  {
+    "name": "Boruto: Naruto Next Generations",
+    "url": "https://jmp2.uk/plu-696997049889f8db34c936c2.m3u8"
+  },
+  {
+    "name": "CBS News 24/7 (720p)",
+    "url": "https://jmp2.uk/plu-5a6b92f6e22a617379789618.m3u8",
+    "tvg_id": "CBSNews247.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.cbsnews.com/"
+  },
+  {
+    "name": "CBS News Baltimore (720p)",
+    "url": "https://jmp2.uk/plu-60f75919718aed0007250d7a.m3u8",
+    "tvg_id": "CBSNewsBaltimore.us@SD",
+    "logo": "https://i.imgur.com/jy3UfCe.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-baltimore"
+  },
+  {
+    "name": "CBS News Boston (720p)",
+    "url": "https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8",
+    "tvg_id": "CBSNewsBoston.us@SD",
+    "logo": "https://i.imgur.com/9un7R3N.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-boston"
+  },
+  {
+    "name": "CBS News Los Angeles (720p)",
+    "url": "https://jmp2.uk/plu-5dc481cda1d430000948a1b4.m3u8",
+    "tvg_id": "CBSNewsLosAngeles.us@SD",
+    "logo": "https://i.imgur.com/klULxMV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-los-angeles-2"
+  },
+  {
+    "name": "CBS News Miami (720p)",
+    "url": "https://jmp2.uk/plu-60fb299b79498900070b29e0.m3u8",
+    "tvg_id": "CBSNewsMiami.us@SD",
+    "logo": "https://i.imgur.com/DExbVa9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-miami"
+  },
+  {
+    "name": "CBS News Minnesota (720p)",
+    "url": "https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8",
+    "tvg_id": "CBSNewsMinnesota.us@SD",
+    "logo": "https://i.imgur.com/ubxwfMY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-minnesota"
+  },
+  {
+    "name": "CBS News New York (720p)",
+    "url": "https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8",
+    "tvg_id": "CBSNewsNewYork.us@SD",
+    "logo": "https://i.imgur.com/bpc4v0u.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-new-york-2"
+  },
+  {
+    "name": "CBS News Philadelphia (720p)",
+    "url": "https://jmp2.uk/plu-5eb1b05ea168cc000767ba67.m3u8"
+  },
+  {
+    "name": "CBS News Pittsburgh (720p)",
+    "url": "https://jmp2.uk/plu-5eb1b17aa5277e00083f6521.m3u8",
+    "tvg_id": "CBSNewsPittsburgh.us@SD",
+    "logo": "https://i.imgur.com/Un9IrUh.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-pittsburgh"
+  },
+  {
+    "name": "CBS News Sacramento (720p)",
+    "url": "https://jmp2.uk/plu-60cb6df2b2ad610008cd5bea.m3u8",
+    "tvg_id": "CBSNewsSacramento.us@SD",
+    "logo": "https://i.imgur.com/0e1kSGX.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://pluto.tv/en/live-tv/cbs-news-sacramento"
+  },
+  {
+    "name": "CBS Sports HQ (720p)",
+    "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
+    "tvg_id": "CBSSportsHQ.us@SD",
+    "logo": "https://i.imgur.com/q8BENJg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "CBS Sports",
+    "website": "https://pluto.tv/en/live-tv/cbs-sports-hq"
+  },
+  {
+    "name": "Cheaters",
+    "url": "https://jmp2.uk/plu-627d355aa95efd00077afcc7.m3u8"
+  },
+  {
+    "name": "Cine adrenalina",
+    "url": "https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8",
+    "tvg_id": "CineAdrenalina.us@SD",
+    "logo": "https://i.imgur.com/njCKaMv.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/cine-adrenalina"
+  },
+  {
+    "name": "Cine aventura",
+    "url": "https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8",
+    "tvg_id": "Cineaventura.us@SD",
+    "logo": "https://images.pluto.tv/channels/60fb2f47c133270007327375/colorLogoSVG_1757954277341.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/cine-aventura/details"
+  },
+  {
+    "name": "Cine en español",
+    "url": "https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8",
+    "tvg_id": "Cineenespanol.us@SD",
+    "logo": "https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/cine-en-espanol/details"
+  },
+  {
+    "name": "Cine Premiere",
+    "url": "https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8",
+    "tvg_id": "CinePremiere.us@SD",
+    "logo": "https://i.imgur.com/PdhWTO6.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/cine-premiere"
+  },
+  {
+    "name": "Classic Movie Westerns",
+    "url": "https://jmp2.uk/plu-61f33318210549000806a530.m3u8",
+    "tvg_id": "ClassicMovieWesterns.us@SD",
+    "logo": "https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/classic-movie-westerns-ptv1/details"
+  },
+  {
+    "name": "Classic Movies Channel",
+    "url": "https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8",
+    "tvg_id": "ClassicMoviesChannel.us@SD",
+    "logo": "https://i.imgur.com/pQJxov2.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/classic-movies-channel"
+  },
+  {
+    "name": "Classic TV Comedy",
+    "url": "https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8",
+    "tvg_id": "ClassicTVComedy.us@SD",
+    "logo": "https://i.imgur.com/wg5I5Fb.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/classic-tv-comedy"
+  },
+  {
+    "name": "Classic TV Drama",
+    "url": "https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8",
+    "tvg_id": "ClassicTVDrama.us@SD",
+    "logo": "https://i.imgur.com/XHQxv0x.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/classic-tv-drama-ptv1"
+  },
+  {
+    "name": "Classic TV: Families",
+    "url": "https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8",
+    "tvg_id": "ClassicTVFamilies.us@US",
+    "logo": "https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/classic-tv-families"
+  },
+  {
+    "name": "CMT Equal Play (720p)",
+    "url": "https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8",
+    "tvg_id": "CMTEqualPlay.us@SD",
+    "logo": "https://i.imgur.com/9ysjkkL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/cmt-equal-play"
+  },
+  {
+    "name": "CNN HEADLINES",
+    "url": "https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8"
+  },
+  {
+    "name": "CNN Noticias",
+    "url": "https://jmp2.uk/plu-673248f9030a2c0008033af8.m3u8"
+  },
+  {
+    "name": "CNN Originals",
+    "url": "https://jmp2.uk/plu-66e0b4536ad04d0008fff4b2.m3u8"
+  },
+  {
+    "name": "Cold Case Files by A&E",
+    "url": "https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8"
+  },
+  {
+    "name": "Comedy Central en español",
+    "url": "https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8",
+    "tvg_id": "ComedyCentralenEspanol.us@SD",
+    "logo": "https://i.imgur.com/6xTD3G8.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/comedy-central-en-espanol"
+  },
+  {
+    "name": "Comedy Central Pluto TV",
+    "url": "https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8",
+    "tvg_id": "ComedyCentralPlutoTV.us@US",
+    "logo": "https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/comedy-central-pluto-tv-ptv1"
+  },
+  {
+    "name": "Court TV (720p)",
+    "url": "https://jmp2.uk/plu-5dae0b4841a7d0000938ddbd.m3u8",
+    "tvg_id": "CourtTV.us@SD",
+    "logo": "https://i.imgur.com/qkfe3o9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Scripps Networks",
+    "website": "https://www.courttv.com/"
+  },
+  {
+    "name": "Criminal Minds",
+    "url": "https://jmp2.uk/plu-65653817c917a5000844bc30.m3u8"
+  },
+  {
+    "name": "Crunchyroll (720p)",
+    "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
+    "tvg_id": "Crunchyroll.us@SD",
+    "logo": "https://i.imgur.com/2FlIQUO.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "jap"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "website": "https://www.crunchyroll.com/"
+  },
+  {
+    "name": "Crímenes imperfectos",
+    "url": "https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8",
+    "tvg_id": "CrimenesImperfectos.us@SD",
+    "logo": "https://i.imgur.com/kzUrWR5.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/crimenes-imperfectos"
+  },
+  {
+    "name": "CSI",
+    "url": "https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8",
+    "tvg_id": "CSI.us@SD",
+    "logo": "https://i.imgur.com/xLLNEfA.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/csi"
+  },
+  {
+    "name": "CSI en Español",
+    "url": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8",
+    "tvg_id": "CSIenespanol.us@SD",
+    "logo": "https://i.imgur.com/ifarQil.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/csi-en-espanol"
+  },
+  {
+    "name": "CSI: Miami",
+    "url": "https://jmp2.uk/plu-62f54c11b3af68000702c304.m3u8",
+    "tvg_id": "CSIMiami.us@SD",
+    "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/csi-miami-ptv2/details"
+  },
+  {
+    "name": "CSI: Miami en español",
+    "url": "https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8",
+    "tvg_id": "CSIMiamienespanol.us@SD",
+    "logo": "https://images.pluto.tv/channels/632b5950b515b000079e6b81/colorLogoSVG_1731837336720.svg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/csi-miami-en-espanol/details"
+  },
+  {
+    "name": "CSI: NY",
+    "url": "https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8",
+    "tvg_id": "CSINY.us@SD",
+    "logo": "https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoSVG_1731835846625.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/csi-ny/details"
+  },
+  {
+    "name": "CSI: NY en español",
+    "url": "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8",
+    "tvg_id": "CSINYenespanol.us@SD",
+    "logo": "https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoSVG_1731835717496.svg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/csi-ny-en-espanol/details"
+  },
+  {
+    "name": "Dateline 24/7 (720p)",
+    "url": "https://jmp2.uk/plu-637413d8531e0c0007442d6d.m3u8",
+    "tvg_id": "Dateline247.us@SD",
+    "logo": "https://i.imgur.com/8mAJuut.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "NBC",
+    "website": "https://www.nbcnews.com/dateline"
+  },
+  {
+    "name": "Dating Disasters",
+    "url": "https://jmp2.uk/plu-651f239d9c7aeb0008286823.m3u8",
+    "tvg_id": "DatingDisasters.us@SD",
+    "logo": "https://images.pluto.tv/channels/651f239d9c7aeb0008286823/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/dating-disasters/details"
+  },
+  {
+    "name": "DCC: Making the Team",
+    "url": "https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8",
+    "tvg_id": "DCCMakingtheTeam.us@SD",
+    "logo": "https://images.pluto.tv/channels/5d40855b3fb0855028c99b6f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/dallas-cowboys-cheerleaders/details"
+  },
+  {
+    "name": "Deal or No Deal",
+    "url": "https://jmp2.uk/plu-5e9debf8c881310007d7bde1.m3u8",
+    "tvg_id": "DealorNoDeal.us@SD",
+    "logo": "https://i.imgur.com/lZvNXA1.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/deal-or-no-deal"
+  },
+  {
+    "name": "Delicious Eats by Food Network (720p)",
+    "url": "https://jmp2.uk/plu-68bb16ba3efb41cd971f3ce6.m3u8"
+  },
+  {
+    "name": "Doctor Who Classic (720p)",
+    "url": "https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8",
+    "tvg_id": "DoctorWhoClassic.us@US",
+    "logo": "https://i.imgur.com/JIqJQQM.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/doctor-who-classic-de"
+  },
+  {
+    "name": "Dog the Bounty Hunter",
+    "url": "https://jmp2.uk/plu-5bee1a7359ee03633e780238.m3u8",
+    "tvg_id": "DogtheBountyHunter.us@US",
+    "logo": "https://i.imgur.com/lMICupK.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/dog-the-bounty-hunter"
+  },
+  {
+    "name": "Dog Whisperer with Cesar Millan (720p)",
+    "url": "https://jmp2.uk/plu-664fd48894d5580008e45e7c.m3u8"
+  },
+  {
+    "name": "Dynasty",
+    "url": "https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8",
+    "tvg_id": "Dynasty.us@SD",
+    "logo": "https://images.pluto.tv/channels/62e919ca865c590007ecd0bd/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/dynasty/details"
+  },
+  {
+    "name": "El Reino Infantil",
+    "url": "https://jmp2.uk/plu-66fedd65d7de140008dccd66.m3u8",
+    "tvg_id": "PlutoTVElReinoInfantil.us@SD",
+    "logo": "https://i.imgur.com/u7DOoBK.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "network": "Pluto TV"
+  },
+  {
+    "name": "El Rey Rebel (720p)",
+    "url": "https://jmp2.uk/plu-691d1200c2185a44642f5e7c.m3u8"
+  },
+  {
+    "name": "Estrella News (720p)",
+    "url": "https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8",
+    "tvg_id": "EstrellaNews.us@SD",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://estrellatv.com/live/estrella-news/"
+  },
+  {
+    "name": "ET (720p)",
+    "url": "https://jmp2.uk/plu-5dc0c78281eddb0009a02d5e.m3u8",
+    "tvg_id": "EntertainmentTonight.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News",
+      "Entertainment"
+    ],
+    "website": "https://www.etonline.com/contact"
+  },
+  {
+    "name": "FailArmy",
+    "url": "https://jmp2.uk/plu-554158e864526b29254ff105.m3u8",
+    "tvg_id": "FailArmy.us@US",
+    "logo": "https://i.imgur.com/VIpQJxL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://www.failarmy.com/pages/streaming"
+  },
+  {
+    "name": "Family Feud (720p)",
+    "url": "https://jmp2.uk/plu-672e4d915534bb0008c50168.m3u8"
+  },
+  {
+    "name": "Family Feud Classic (720p)",
+    "url": "https://jmp2.uk/plu-643f03b9d8436e0008edf021.m3u8"
+  },
+  {
+    "name": "Family Ties",
+    "url": "https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8",
+    "tvg_id": "FamilyTies.us@SD",
+    "logo": "https://i.imgur.com/WJEkKCb.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/family-ties"
+  },
+  {
+    "name": "Feel Good Drama",
+    "url": "https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8",
+    "tvg_id": "FeelGoodDrama.us@SD",
+    "logo": "https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/feel-good-drama/details"
+  },
+  {
+    "name": "Flicks of Fury",
+    "url": "https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8",
+    "tvg_id": "FlicksofFury.us@SD",
+    "logo": "https://i.imgur.com/rtL5L81.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/flicks-of-fury"
+  },
+  {
+    "name": "Forever Kids",
+    "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8",
+    "tvg_id": "ForeverKids.us@SD",
+    "logo": "https://i.imgur.com/deeQqYZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/forever-kids"
+  },
+  {
+    "name": "FOX LOCAL Los Angeles",
+    "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8"
+  },
+  {
+    "name": "Garfield and Friends",
+    "url": "https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8",
+    "tvg_id": "GarfieldandFriends.us@US",
+    "logo": "https://i.imgur.com/evzfe9C.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/garfield-and-friends"
+  },
+  {
+    "name": "Golazo Network (720p)",
+    "url": "https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8",
+    "tvg_id": "CBSSportsGolazoNetwork.us@SD",
+    "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoSVG_1731837367104.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "CBS Sports",
+    "website": "https://www.cbssports.com/promotions/cbs-sports-golazo-network-how-to-watch-live-stream-a-24-hour-streaming-soccer-channel-online/"
+  },
+  {
+    "name": "GolfPass (720p)",
+    "url": "https://jmp2.uk/plu-65493029ab052400089e9d2f.m3u8"
+  },
+  {
+    "name": "Gunsmoke",
+    "url": "https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8",
+    "tvg_id": "Gunsmoke.us@SD",
+    "logo": "https://images.pluto.tv/channels/62e916affb29c60007211c8a/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/gunsmoke"
+  },
+  {
+    "name": "Hallmark Movies & More (720p)",
+    "url": "https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8",
+    "tvg_id": "HallmarkMoviesMore.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Happy Days",
+    "url": "https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8",
+    "tvg_id": "HappyDays.us@SD",
+    "logo": "https://images.pluto.tv/channels/62e917b5e354cf0007b97a67/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/happy-days-ptv1"
+  },
+  {
+    "name": "Heartland",
+    "url": "https://jmp2.uk/plu-61f07513227feb00073ee6bc.m3u8",
+    "tvg_id": "Heartland.us@Web",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.getafteritmedia.com/heartland"
+  },
+  {
+    "name": "Hit Sitcoms (720p)",
+    "url": "https://jmp2.uk/plu-66e0b4a3f0f17500085cc268.m3u8"
+  },
+  {
+    "name": "Hogan's Heroes",
+    "url": "https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8",
+    "tvg_id": "HogansHeroes.us@SD",
+    "logo": "https://images.pluto.tv/channels/68939e206727ec919bb39061/colorLogoSVG_1757523506525.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/hogans-heroes/details"
+  },
+  {
+    "name": "Home Cooking by Food Network",
+    "url": "https://jmp2.uk/plu-68bb16916523408b14bac7f8.m3u8"
+  },
+  {
+    "name": "HSN (720p)",
+    "url": "https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8",
+    "tvg_id": "HSN.us@East",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/5/59/HSN_HD_2009.png/revision/latest/scale-to-width-down/250?cb=20230826190812",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.hsn.com/"
+  },
+  {
+    "name": "I Love Lucy",
+    "url": "https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8",
+    "tvg_id": "ILoveLucy.us@SD",
+    "logo": "https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy",
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/i-love-lucy-ptv1/details"
+  },
+  {
+    "name": "iCarly TV",
+    "url": "https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8",
+    "tvg_id": "iCarly.us@SD",
+    "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/icarly-tv/details"
+  },
+  {
+    "name": "Inuyasha",
+    "url": "https://jmp2.uk/plu-67c63b90a20c0399a381b816.m3u8"
+  },
+  {
+    "name": "ION (720p)",
+    "url": "https://jmp2.uk/plu-65453f30085df200085883d8.m3u8"
+  },
+  {
+    "name": "Jersey Shore",
+    "url": "https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8",
+    "tvg_id": "JerseyShore.us@SD",
+    "logo": "https://i.imgur.com/SssCaj1.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/jersey-shore"
+  },
+  {
+    "name": "Judge Nosey",
+    "url": "https://jmp2.uk/plu-5e9decb953e157000752321c.m3u8",
+    "tvg_id": "JudgeNosey.us@US",
+    "logo": "https://i.imgur.com/S4r98AB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/judge-nosey"
+  },
+  {
+    "name": "Kartoon Channel! (720p)",
+    "url": "https://jmp2.uk/plu-60fb040d4795a6000762fe8f.m3u8",
+    "tvg_id": "KartoonChannel.us@SD",
+    "logo": "https://i.imgur.com/1luzP3T.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/kartoon-channel"
+  },
+  {
+    "name": "KIRO Seattle (720p)",
+    "url": "https://jmp2.uk/plu-632b619c8d2a6c0007ff534e.m3u8"
+  },
+  {
+    "name": "La Familia del Barrio",
+    "url": "https://jmp2.uk/plu-668c566d08d5490008075948.m3u8"
+  },
+  {
+    "name": "Law & Order (720p)",
+    "url": "https://jmp2.uk/plu-68758038552299d2b08162e3.m3u8"
+  },
+  {
+    "name": "Lifetime Movie Favorites (720p)",
+    "url": "https://jmp2.uk/plu-63335b193583440007c859fb.m3u8"
+  },
+  {
+    "name": "Matched Married Meet by Lifetime (720p)",
+    "url": "https://jmp2.uk/plu-6887a86be3703b7d42b3eca3.m3u8"
+  },
+  {
+    "name": "Million Dollar Listing Vault (720p)",
+    "url": "https://jmp2.uk/plu-6549322e53fc97000838febc.m3u8"
+  },
+  {
+    "name": "Mission Impossible",
+    "url": "https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8",
+    "tvg_id": "MissionImpossible.us@SD",
+    "logo": "https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mission-impossible"
+  },
+  {
+    "name": "Mister Rogers' Neighborhood",
+    "url": "https://jmp2.uk/plu-65e23f340d4561000821540d.m3u8"
+  },
+  {
+    "name": "MLB (720p)",
+    "url": "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8",
+    "tvg_id": "MLB.us@SD",
+    "logo": "https://i.imgur.com/ym3su2J.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mlb"
+  },
+  {
+    "name": "Monster Jam",
+    "url": "https://jmp2.uk/plu-65c69b683ba51e00084534a3.m3u8",
+    "tvg_id": "MonsterJam.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports",
+      "Outdoor"
+    ],
+    "website": "https://www.monsterjam.com/en-us/streaming/"
+  },
+  {
+    "name": "More TV Drama",
+    "url": "https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8",
+    "tvg_id": "MoreTVDrama.us@SD",
+    "logo": "https://i.imgur.com/Tw3rTxP.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/more-tv-drama"
+  },
+  {
+    "name": "More TV Sitcoms",
+    "url": "https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8",
+    "tvg_id": "MoreTVSitcoms.us@SD",
+    "logo": "https://i.imgur.com/4mbhOEo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/more-tv-sitcoms"
+  },
+  {
+    "name": "MST3K",
+    "url": "https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8",
+    "tvg_id": "MST3K.us@US",
+    "logo": "https://i.imgur.com/2LSdcga.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mst3k"
+  },
+  {
+    "name": "MTV Biggest Pop (1080p)",
+    "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
+    "tvg_id": "MTVBiggestPop.us@US",
+    "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-biggest-pop"
+  },
+  {
+    "name": "MTV Pluto TV",
+    "url": "https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8",
+    "tvg_id": "MTVPlutoTV.us@US",
+    "logo": "https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoSVG_1759263028928.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-pluto-tv"
+  },
+  {
+    "name": "MTV Spankin' New (1080p)",
+    "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8",
+    "tvg_id": "MTVSpankinNew.us@US",
+    "logo": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-spankin-new"
+  },
+  {
+    "name": "Murder She Wrote (720p)",
+    "url": "https://jmp2.uk/plu-6549337183595c000815ad05.m3u8"
+  },
+  {
+    "name": "MythBusters",
+    "url": "https://jmp2.uk/plu-66e0b4866ad04d0008fff4d8.m3u8",
+    "tvg_id": "Mythbusters.us@UK",
+    "logo": "https://i.imgur.com/wzzjvcH.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mythbusters-gb"
+  },
+  {
+    "name": "Más adrenalina",
+    "url": "https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8",
+    "tvg_id": "Masadrenalina.us@SD",
+    "logo": "https://images.pluto.tv/channels/687fea9a4fa995eff284a1c8/colorLogoSVG_1755150176683.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mas-adrenalina/details"
+  },
+  {
+    "name": "Naruto",
+    "url": "https://jmp2.uk/plu-5da0c85bd2c9c10009370984.m3u8",
+    "tvg_id": "Naruto.us@US",
+    "logo": "https://i.imgur.com/M8X3Kvc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/naruto"
+  },
+  {
+    "name": "Nash Bridges",
+    "url": "https://jmp2.uk/plu-6675c742ca74680008566b88.m3u8",
+    "tvg_id": "NashBridges.us@SD",
+    "logo": "https://images.pluto.tv/channels/666021cccb3ea10008406866/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://lionsgatechannels.com/channel/nash-bridges"
+  },
+  {
+    "name": "Naturescape (720p)",
+    "url": "https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8",
+    "tvg_id": "StingrayNaturescape.ca@SD",
+    "logo": "https://i.imgur.com/882kd90.png",
+    "country": "CA",
+    "languages": [
+      "English",
+      "Turkish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.stingray.com/stingray-naturescape"
+  },
+  {
+    "name": "NBC Los Angeles News (720p)",
+    "url": "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8"
+  },
+  {
+    "name": "NBC Sports NOW (720p)",
+    "url": "https://jmp2.uk/plu-6549306c83595c000815a696.m3u8",
+    "tvg_id": "NBCSportsNOW.us@SD",
+    "logo": "https://i.imgur.com/EzNf2Yx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "NBC",
+    "website": "https://www.nbcsports.com/now"
+  },
+  {
+    "name": "Newsmax2 (720p)",
+    "url": "https://jmp2.uk/plu-55b179af994403942f3061d6.m3u8",
+    "tvg_id": "Newsmax2.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.newsmaxtv.com/n2"
+  },
+  {
+    "name": "NFL Channel (720p)",
+    "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
+    "tvg_id": "NFLChannel.us@SD",
+    "logo": "https://i.imgur.com/mPGtwAP.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/nfl-channel"
+  },
+  {
+    "name": "Nick Jr. Pluto TV (720p)",
+    "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
+    "tvg_id": "NickJrPlutoTV.us@US",
+    "logo": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Nickelodeon",
+    "website": "https://pluto.tv/en/live-tv/nick-jr-pluto-tv-ptv1"
+  },
+  {
+    "name": "Nickelodeon Pluto TV (720p)",
+    "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
+    "tvg_id": "NickelodeonPlutoTV.us@SD",
+    "logo": "https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation",
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nick-pluto-tv/details"
+  },
+  {
+    "name": "No Reservations (720p)",
+    "url": "https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8"
+  },
+  {
+    "name": "Nosey",
+    "url": "https://jmp2.uk/plu-5aec96ec5126c2157123c657.m3u8",
+    "tvg_id": "Nosey.us@US",
+    "logo": "https://images.crunchbase.com/image/upload/ekrujg3jauqksps6clsq",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/nosey"
+  },
+  {
+    "name": "OAN Plus (720p)",
+    "url": "https://jmp2.uk/plu-5e7cf6c7b156d500078c5f44.m3u8",
+    "tvg_id": "OANPlus.us@SD",
+    "logo": "https://www.oan.plus/wp-content/uploads/2022/12/vlcsnap-2022-12-13-13h43m12s054.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.oan.plus/"
+  },
+  {
+    "name": "One Piece",
+    "url": "https://jmp2.uk/plu-5f7790b3ed0c88000720b241.m3u8",
+    "tvg_id": "OnePiece.us@US",
+    "logo": "https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png",
+    "country": "US",
+    "languages": [
+      "jap"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/one-piece"
+  },
+  {
+    "name": "OuterSphere",
+    "url": "https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8",
+    "tvg_id": "OuterSphere.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "website": "https://lionsgatechannels.com/outer-sphere"
+  },
+  {
+    "name": "Oxygen True Crime Archives (720p)",
+    "url": "https://jmp2.uk/plu-654930a8346f420008d3b0b8.m3u8"
+  },
+  {
+    "name": "Paramount Movie Channel",
+    "url": "https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8",
+    "tvg_id": "ParamountMovieChannel.us@SD",
+    "logo": "https://i.imgur.com/sj5h9bl.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/paramount-movie-channel"
+  },
+  {
+    "name": "PBS Antiques Roadshow (720p)",
+    "url": "https://jmp2.uk/plu-636c2b3c55d2e700074105c4.m3u8",
+    "tvg_id": "PBSAntiquesRoadshow.us@SD",
+    "logo": "https://i.imgur.com/U9CYaok.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/pbs-antiques-roadshow"
+  },
+  {
+    "name": "Peppa Pig",
+    "url": "https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8",
+    "tvg_id": "PeppaPig.us@SD",
+    "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoSVG_1730825749550.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/peppapig/details"
+  },
+  {
+    "name": "PGA TOUR",
+    "url": "https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8",
+    "tvg_id": "PGATour.us@SD",
+    "logo": "https://i.imgur.com/J0TY9dG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pga-tour"
+  },
+  {
+    "name": "Pickers & Pawn",
+    "url": "https://jmp2.uk/plu-6565413e4261ca0008215320.m3u8"
+  },
+  {
+    "name": "Pluto TV Action",
+    "url": "https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8",
+    "tvg_id": "PlutoTVAction.us@US",
+    "logo": "https://i.imgur.com/tDapGal.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://www.pluto.tv/en/live-tv/pluto-tv-action"
+  },
+  {
+    "name": "Pluto TV Adventure",
+    "url": "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8",
+    "tvg_id": "PlutoTVAdventure.us@US",
+    "logo": "https://images.pluto.tv/channels/653bdb0fbdf3cf00089cc395/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "Series",
+      "Outdoor"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-adventure-ca/details"
+  },
+  {
+    "name": "Pluto TV Anime",
+    "url": "https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8",
+    "tvg_id": "PlutoTVAnime.us@US",
+    "logo": "https://images.pluto.tv/channels/62a2e8d8a1c8650007e95bac/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "jap"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-anime-1/details"
+  },
+  {
+    "name": "Pluto TV Anime Movies",
+    "url": "https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8",
+    "tvg_id": "PlutoTVAnimeMovies.us@SD",
+    "logo": "https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "English",
+      "jap"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-anime-movies/details"
+  },
+  {
+    "name": "Pluto TV Competition",
+    "url": "https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8",
+    "tvg_id": "PlutoTVCompetition.us@SD",
+    "logo": "https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-competition/details"
+  },
+  {
+    "name": "Pluto TV Crime Drama",
+    "url": "https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8",
+    "tvg_id": "PlutoTVCrimeDrama.us@SD",
+    "logo": "https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-crime-drama"
+  },
+  {
+    "name": "Pluto TV Cult Films",
+    "url": "https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8",
+    "tvg_id": "PlutoTVCultFilms.us@US",
+    "logo": "https://i.imgur.com/xoaIAus.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-cult-films"
+  },
+  {
+    "name": "Pluto TV Drama",
+    "url": "https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8",
+    "tvg_id": "PlutoTVDrama.us@US",
+    "logo": "https://i.imgur.com/PvhbHTZ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-drama"
+  },
+  {
+    "name": "Pluto TV Fantastic",
+    "url": "https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8",
+    "tvg_id": "PlutoTVFantastic.us@SD",
+    "logo": "https://i.imgur.com/MCu7YTA.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-fantastic"
+  },
+  {
+    "name": "Pluto TV Franchise Favorites",
+    "url": "https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8",
+    "tvg_id": "PlutoTVFranchiseFavorites.us@SD",
+    "logo": "https://images.pluto.tv/channels/68fbf8101d26140175db8b58/colorLogoSVG_1762383686332.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-franchise-favorites/details"
+  },
+  {
+    "name": "Pluto TV Game Shows",
+    "url": "https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8",
+    "tvg_id": "PlutoTVGameShows.us@SD",
+    "logo": "https://i.imgur.com/JXZEg2e.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-game-shows"
+  },
+  {
+    "name": "Pluto TV History",
+    "url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
+    "tvg_id": "PlutoTVHistory.us@US",
+    "logo": "https://i.imgur.com/XkQD5kM.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-history"
+  },
+  {
+    "name": "Pluto TV Hometown Drama",
+    "url": "https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8",
+    "tvg_id": "PlutoTVHometownDrama.us@SD",
+    "logo": "https://images.pluto.tv/channels/69d6c7befde57cd5ba0160c3/colorLogoSVG_1777488284970.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-hometown-drama/details"
+  },
+  {
+    "name": "Pluto TV Icons",
+    "url": "https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8",
+    "tvg_id": "PlutoTVIcons.us@SD",
+    "logo": "https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-icons/details"
+  },
+  {
+    "name": "Pluto TV Lives",
+    "url": "https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8",
+    "tvg_id": "PlutoTVLives.us@US",
+    "logo": "https://i.imgur.com/laupYwG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-lives"
+  },
+  {
+    "name": "Pluto TV Paranormal",
+    "url": "https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8",
+    "tvg_id": "PlutoTVParanormal.us@US",
+    "logo": "https://images.pluto.tv/channels/62e92a58f3e4290007290c96/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-paranormal"
+  },
+  {
+    "name": "Pluto TV Pride",
+    "url": "https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8",
+    "tvg_id": "PlutoTVReality.us@US",
+    "logo": "https://images.pluto.tv/channels/67922858b83355184c699699/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-reality"
+  },
+  {
+    "name": "Pluto TV Reaction",
+    "url": "https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8",
+    "tvg_id": "PlutoTVReaction.us@SD",
+    "logo": "https://i.imgur.com/H9k3OXN.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-reaction"
+  },
+  {
+    "name": "Pluto TV Reality",
+    "url": "https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8",
+    "tvg_id": "PlutoTVReality.us@US",
+    "logo": "https://images.pluto.tv/channels/67922858b83355184c699699/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-reality"
+  },
+  {
+    "name": "Pluto TV Romance",
+    "url": "https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8",
+    "tvg_id": "PlutoTVRomance.us@US",
+    "logo": "https://i.imgur.com/GJBxfyf.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-romance"
+  },
+  {
+    "name": "Pluto TV Spotlight",
+    "url": "https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8",
+    "tvg_id": "PlutoTVSpotlight.us@SD",
+    "logo": "https://i.imgur.com/UmuJkVB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-spotlight"
+  },
+  {
+    "name": "Pluto TV Staff Picks",
+    "url": "https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8",
+    "tvg_id": "PlutoTVStaffPicks.us@SD",
+    "logo": "https://i.imgur.com/JzwO8IO.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-staff-picks"
+  },
+  {
+    "name": "PokerGO",
+    "url": "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8",
+    "tvg_id": "PokerGo.us@US",
+    "logo": "https://i.imgur.com/1603HED.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pokergo"
+  },
+  {
+    "name": "Pokémon",
+    "url": "https://jmp2.uk/plu-6675c7868768aa0008d7f1c7.m3u8"
+  },
+  {
+    "name": "Pokémon en español",
+    "url": "https://jmp2.uk/plu-69e6be40fde57cd5ba562b29.m3u8"
+  },
+  {
+    "name": "Real Disaster Channel",
+    "url": "https://jmp2.uk/plu-64d2b6bf9b414d0008187d83.m3u8"
+  },
+  {
+    "name": "Real Housewives Vault",
+    "url": "https://jmp2.uk/plu-6549316d2c1d330008631496.m3u8"
+  },
+  {
+    "name": "Ridiculousness",
+    "url": "https://jmp2.uk/plu-6996296087742204bff43147.m3u8",
+    "tvg_id": "Ridiculousness.us@SD",
+    "logo": "https://images.pluto.tv/channels/6996296087742204bff43147/colorLogoSVG_1772650134049.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/ridiculousness/details"
+  },
+  {
+    "name": "Rustic Retreats",
+    "url": "https://jmp2.uk/plu-6565430c9d5ac4000822f508.m3u8"
+  },
+  {
+    "name": "Ryan and Friends",
+    "url": "https://jmp2.uk/plu-5fb584b7613a31000789de5a.m3u8",
+    "tvg_id": "RyanandFriends.us@SD",
+    "logo": "https://i.imgur.com/jcIprmt.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/ryan-and-friends"
+  },
+  {
+    "name": "Sitcom Legends",
+    "url": "https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8",
+    "tvg_id": "SitcomLegends.us@SD",
+    "logo": "https://images.pluto.tv/channels/633354b63df9700007f6a1b7/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/sitcom-legends/details"
+  },
+  {
+    "name": "Spike Pluto TV",
+    "url": "https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8",
+    "tvg_id": "SpikePlutoTV.us@SD",
+    "logo": "https://i.imgur.com/woY8Ecb.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/spike"
+  },
+  {
+    "name": "Star Trek",
+    "url": "https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8",
+    "tvg_id": "StarTrek.us@US",
+    "logo": "https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/colorLogoSVG_1753988613576.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/star-trek-1/details"
+  },
+  {
+    "name": "Star Trek: Voyager",
+    "url": "https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8",
+    "tvg_id": "StarTrekVoyager.us@SD",
+    "logo": "https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoSVG_1758310288116.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/star-trek-voyager/details"
+  },
+  {
+    "name": "Stargate",
+    "url": "https://jmp2.uk/plu-620bfa7df72827000703ddb1.m3u8"
+  },
+  {
+    "name": "Stingray DJAZZ",
+    "url": "https://jmp2.uk/plu-696689d13b9ce349c9be3a18.m3u8",
+    "tvg_id": "StingrayDJAZZ.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://djazz.stingray.com/"
+  },
+  {
+    "name": "Strawberry Shortcake and Friends",
+    "url": "https://jmp2.uk/plu-667f393836a2f90008fd17c0.m3u8"
+  },
+  {
+    "name": "Supernatural Drama",
+    "url": "https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8",
+    "tvg_id": "SupernaturalDrama.us@SD",
+    "logo": "https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/supernatural-drama/details"
+  },
+  {
+    "name": "Teen Mom",
+    "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8",
+    "tvg_id": "TeenMom.us@SD",
+    "logo": "https://i.imgur.com/8o3ClCV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/teen-mom"
+  },
+  {
+    "name": "Telemundo telenovelas clásicas",
+    "url": "https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8",
+    "tvg_id": "TelemundoTelenovelasClasicas.us@SD",
+    "logo": "https://i.imgur.com/9bPcYIN.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/telemundo-telenovelas-clasicas-ptv1"
+  },
+  {
+    "name": "TennisChannel 2 (720p)",
+    "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+    "tvg_id": "TennisChannel.us@Plus2",
+    "logo": "https://i.imgur.com/tsljAnY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.tennischannel.app/"
+  },
+  {
+    "name": "The Addams Family",
+    "url": "https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8",
+    "tvg_id": "TheAddamsFamily.us@SD",
+    "logo": "https://i.imgur.com/Bl8X7EW.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-addams-family"
+  },
+  {
+    "name": "The Amazing Race",
+    "url": "https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8",
+    "tvg_id": "TheAmazingRace.us@SD",
+    "logo": "https://i.imgur.com/5yzPhRo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-amazing-race"
+  },
+  {
+    "name": "The Bob Ross Channel",
+    "url": "https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8",
+    "tvg_id": "TheBobRossChannel.us@SD",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-bob-ross-channel"
+  },
+  {
+    "name": "The Challenge",
+    "url": "https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8",
+    "tvg_id": "TheChallenge.us@SD",
+    "logo": "https://images.pluto.tv/channels/64f8a22a3efb510008245df0/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-challenge"
+  },
+  {
+    "name": "The New Detectives",
+    "url": "https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8",
+    "tvg_id": "TheNewDetectives.us@US",
+    "logo": "https://images.pluto.tv/channels/62bdabbc5611f2000761ca30/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-new-detectives"
+  },
+  {
+    "name": "The Price Is Right",
+    "url": "https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8",
+    "tvg_id": "ThePriceIsRight.us@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/57/ThePriceisRight20072022.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://pluto.tv/live-tv/the-price-is-right-ca/details"
+  },
+  {
+    "name": "The Price Is Right: The Barker Era (720p)",
+    "url": "https://jmp2.uk/plu-5f7791b8372da90007fd45e6.m3u8",
+    "tvg_id": "ThePriceIsRightTheBarkerEra.us@SD",
+    "logo": "https://i.imgur.com/LuE8Wl4.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-price-is-right-the-barker-era"
+  },
+  {
+    "name": "The Rifleman",
+    "url": "https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8",
+    "tvg_id": "TheRifleman.us@SD",
+    "logo": "https://i.imgur.com/60YejJs.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-rifleman"
+  },
+  {
+    "name": "The Twilight Zone",
+    "url": "https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8",
+    "tvg_id": "PlutoTVTheTwilightZone.us@SD",
+    "logo": "https://i.imgur.com/FiIRQAR.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/the-twilight-zone-ptv/details"
+  },
+  {
+    "name": "The Walking Dead en español (720p)",
+    "url": "https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8",
+    "tvg_id": "TheWalkingDeadenEspanol.us@SD",
+    "logo": "https://i.imgur.com/h17lAxc.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://pluto.tv/en/live-tv/the-walking-dead-en-espanol"
+  },
+  {
+    "name": "The Wild Wild West",
+    "url": "https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8",
+    "tvg_id": "TheWildWildWest.us@SD",
+    "logo": "https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/wild-wild-west/details"
+  },
+  {
+    "name": "Three's Company",
+    "url": "https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8",
+    "tvg_id": "ThreesCompany.us@SD",
+    "logo": "https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/threes-company"
+  },
+  {
+    "name": "Tony Robbins Network (720p)",
+    "url": "https://jmp2.uk/plu-68757effdf333e336be1e49f.m3u8"
+  },
+  {
+    "name": "Top Gear (720p)",
+    "url": "https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8",
+    "tvg_id": "TopGear.uk@SD",
+    "logo": "https://i.imgur.com/S6Su6QH.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment",
+      "Auto"
+    ],
+    "website": "https://www.topgear.com/"
+  },
+  {
+    "name": "Top Rank Classics",
+    "url": "https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8"
+  },
+  {
+    "name": "TOTALLY TURTLES",
+    "url": "https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8",
+    "tvg_id": "TotallyTurtles.us@US",
+    "logo": "https://images.pluto.tv/channels/62e95265c9fd030007268fb9/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/totally-turtles"
+  },
+  {
+    "name": "Tough Jobs",
+    "url": "https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8",
+    "tvg_id": "ToughJobs.us@SD",
+    "logo": "https://images.pluto.tv/channels/65c69bf23ef47d0008583967/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/tough-jobs/details"
+  },
+  {
+    "name": "TV Land Drama",
+    "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8",
+    "tvg_id": "TVLandDrama.us@SD",
+    "logo": "https://i.imgur.com/y1rXIAS.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/tv-land-drama"
+  },
+  {
+    "name": "UEFA Champions League (720p)",
+    "url": "https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8"
+  },
+  {
+    "name": "UFC",
+    "url": "https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8"
+  },
+  {
+    "name": "Universal Action (720p)",
+    "url": "https://jmp2.uk/plu-654933e253fc970008390114.m3u8"
+  },
+  {
+    "name": "Universal Crime (720p)",
+    "url": "https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8",
+    "tvg_id": "UniversalCrime.us@East",
+    "logo": "https://i.imgur.com/OwSlGMu.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.universalplus.com/"
+  },
+  {
+    "name": "UnXplained Zone",
+    "url": "https://jmp2.uk/plu-656538f8954b020008d389db.m3u8"
+  },
+  {
+    "name": "Vevo '70s",
+    "url": "https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8",
+    "tvg_id": "Vevo70s.us@SD",
+    "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-70s"
+  },
+  {
+    "name": "Vevo '80s",
+    "url": "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8",
+    "tvg_id": "Vevo80s.us@SD",
+    "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-80s"
+  },
+  {
+    "name": "Vevo Country",
+    "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
+    "tvg_id": "VevoCountry.us@SD",
+    "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-country"
+  },
+  {
+    "name": "Vevo Pop",
+    "url": "https://jmp2.uk/plu-5d93b635b43dd1a399b39eee.m3u8",
+    "tvg_id": "VevoPop.us@SD",
+    "logo": "https://i.imgur.com/dZHktKR.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-pop"
+  },
+  {
+    "name": "Vevo Regional Mexicano",
+    "url": "https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8"
+  },
+  {
+    "name": "Vevo Rock",
+    "url": "https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8"
+  },
+  {
+    "name": "Vevo True School Hip-Hop",
+    "url": "https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8",
+    "tvg_id": "VevoTrueSchoolHipHop.us@SD",
+    "logo": "https://i.imgur.com/owUXUih.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/vevo-true-school-hip-hop"
+  },
+  {
+    "name": "Vevo Íconos Latinos",
+    "url": "https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8"
+  },
+  {
+    "name": "Vidas Extremas",
+    "url": "https://jmp2.uk/plu-673249afc7626f0008c7205d.m3u8"
+  },
+  {
+    "name": "Warner Bros. TV Say Yes to the Dress (720p)",
+    "url": "https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8"
+  },
+  {
+    "name": "Warner Bros. TV Sweet Escapes",
+    "url": "https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8"
+  },
+  {
+    "name": "WeatherNation Los Angeles",
+    "url": "https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8"
+  },
+  {
+    "name": "Western TV",
+    "url": "https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8",
+    "tvg_id": "WesternTV.us@SD",
+    "logo": "https://i.imgur.com/nNy9oTx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/western-tv"
+  },
+  {
+    "name": "Wicked Tuna (720p)",
+    "url": "https://jmp2.uk/plu-686c2677ed17cf4c900a496d.m3u8"
+  },
+  {
+    "name": "Wild 'N Out",
+    "url": "https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8",
+    "tvg_id": "WildNOut.us@SD",
+    "logo": "https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Wild%20N%20Out_190x190.png?raw=true",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/wild-n-out"
+  },
+  {
+    "name": "Women's Sports Network (720p)",
+    "url": "https://jmp2.uk/plu-686d8dd294a028da3ac59566.m3u8",
+    "tvg_id": "WomensSportsNetwork.us@SD",
+    "logo": "https://i.imgur.com/rhIwUcQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/womens-sports-network"
+  },
+  {
+    "name": "World of Love Island (720p)",
+    "url": "https://jmp2.uk/plu-69699b6d23ea437206f4a036.m3u8"
+  },
+  {
+    "name": "World Poker Tour",
+    "url": "https://jmp2.uk/plu-5616f9c0ada51f8004c4b091.m3u8",
+    "tvg_id": "WorldPokerTour.us@US",
+    "logo": "https://i.imgur.com/98kLMjj.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.worldpokertour.tv/watch/channel/live/live/hFz9XetVSqRy-pluto"
+  },
+  {
+    "name": "Xtreme Outdoor by HISTORY",
+    "url": "https://jmp2.uk/plu-6000a6f4c3f8550008fc9b91.m3u8"
+  },
+  {
+    "name": "Yo! MTV (1080p)",
+    "url": "https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8",
+    "tvg_id": "YoMTV.us@SD",
+    "logo": "https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yo-mtv"
+  },
+  {
+    "name": "Yu-Gi-Oh!",
+    "url": "https://jmp2.uk/plu-5f4ec10ed9636f00089b8c89.m3u8",
+    "tvg_id": "YuGiOh.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yu-gi-oh-ptv1"
+  },
+  {
+    "name": "ZenLIFE by Stingray",
+    "url": "https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8",
+    "tvg_id": "ZenLIFEbyStingray.ca@HD",
+    "logo": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Relax"
+    ],
+    "website": "https://stingray.com/consumer/products/zen-life/"
+  }
+]

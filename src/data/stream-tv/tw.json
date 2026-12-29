@@ -1,0 +1,113 @@
+[
+  {
+    "name": "Beautiful Life TV (720p)",
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+    "tvg_id": "BeautifulLifeTV.tw@SD",
+    "logo": "https://i.imgur.com/hkwcBM9.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.bltv.tv/"
+  },
+  {
+    "name": "CGNTV Chinese (1080p)",
+    "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+    "tvg_id": "CGNTVChinese.tw@SD",
+    "logo": "https://i.imgur.com/bPoPAbR.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "network": "CGN",
+    "website": "http://chinese.cgntv.net/"
+  },
+  {
+    "name": "Dali TV (大立電視台) (720p)",
+    "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
+    "tvg_id": "DaliTV.tw@SD",
+    "logo": "https://i.imgur.com/pFIMLsA.png",
+    "country": "TW",
+    "languages": [
+      "Min Nan Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "GOOD TV CH1 綜合台 (720p) [Not 24/7]",
+    "url": "https://live.streamingfast.net/osmflivech1.m3u8",
+    "tvg_id": "GoodTV.tw@SD",
+    "logo": "https://i.imgur.com/k28Kc3o.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.goodtv.tv/"
+  },
+  {
+    "name": "GOOD TV CH2 真理台 (720p)",
+    "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+    "tvg_id": "Good2.tw@SD",
+    "logo": "https://i.imgur.com/YxFRoft.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.goodtv.tv/"
+  },
+  {
+    "name": "Taiwan Indigenous TV (720p)",
+    "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+    "tvg_id": "TaiwanIndigenousTV.tw@SD",
+    "logo": "https://i.imgur.com/QqIdVqz.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TVBS Asia (1080p)",
+    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+    "tvg_id": "TVBSAsia.tw@SD",
+    "logo": "https://i.imgur.com/4S1rkhm.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "TVBS",
+    "website": "https://www.tvbs.com.tw/ours/en/tvbsasia"
+  },
+  {
+    "name": "唯心電視 (480p)",
+    "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
+    "tvg_id": "WXTV.tw@SD",
+    "logo": "https://i.imgur.com/s8tiTeb.png",
+    "country": "TW",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  }
+]

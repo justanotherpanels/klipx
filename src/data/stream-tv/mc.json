@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Monaco Info (1080p)",
+    "url": "https://webtv.monacoinfo.com/live/prod/index.m3u8",
+    "tvg_id": "MonacoInfo.mc@SD",
+    "logo": "https://i.imgur.com/dIrKYH7.png",
+    "country": "MC",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://monacoinfo.com/"
+  },
+  {
+    "name": "Superyacht TV (1080p)",
+    "url": "https://sy.wns.live/hls/stream.m3u8",
+    "tvg_id": "SuperyachtTV.mc@SD",
+    "logo": "https://i.imgur.com/cgjgjE1.png",
+    "country": "MC",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://superyacht.tv/"
+  },
+  {
+    "name": "TV Monaco (1080p)",
+    "url": "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8",
+    "tvg_id": "TVMonaco.mc@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png",
+    "country": "MC",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvmonaco.com"
+  }
+]

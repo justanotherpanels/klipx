@@ -4,6 +4,7 @@ import AdPlacements from '../../components/AdPlacements.astro';
 import AdModal from '../../components/AdModal.astro';
 import { prisma } from '../../lib/prisma';
 import { cachedQuery } from '../../lib/catalog-cache';
+import { getStreamTvJsonChannels } from '../../lib/stream-tv-json';
 import { getLocale, useTranslator } from '../../i18n/server';
 
 const locale = getLocale(Astro);
@@ -12,6 +13,31 @@ const t = useTranslator(locale);
 const slug = Astro.url.searchParams.get('slug') ?? '';
 
 const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first'}`, 30_000, async () => {
+  if (slug.startsWith('json-')) {
+    const jsonChannels = getStreamTvJsonChannels();
+    const matched = jsonChannels.find((c) => c.slug === slug) ?? null;
+    const similar = matched
+      ? jsonChannels
+          .filter((c) => c.slug !== matched.slug && c.category_tv?.name === matched.category_tv?.name)
+          .slice(0, 6)
+      : [];
+    return {
+      channel: matched
+        ? {
+            id: 0,
+            slug: matched.slug,
+            name: matched.name,
+            cover: matched.cover,
+            url_stream: matched.url_stream,
+            id_category_tv: 0,
+            category_tv: matched.category_tv ? { id: 0, name: matched.category_tv.name } : null,
+            country: matched.country,
+          }
+        : null,
+      similarChannels: similar,
+    };
+  }
+
   const channel = slug
     ? await prisma.live_tv.findUnique({
         where: { slug },

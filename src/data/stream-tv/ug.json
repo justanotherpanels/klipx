@@ -1,0 +1,255 @@
+[
+  {
+    "name": "Alpha Digital (480p)",
+    "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "tvg_id": "AlphaDigital.ug@SD",
+    "logo": "https://i.imgur.com/sLt242H.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://imc.ug/"
+  },
+  {
+    "name": "Ark TV (1080p) [Not 24/7]",
+    "url": "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8",
+    "tvg_id": "ArkTV.ug@SD",
+    "logo": "https://i.imgur.com/yCHNZXD.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.holycityentebbe.org/"
+  },
+  {
+    "name": "BBS TV",
+    "url": "https://bbstv.ug/hls/ch01/index.m3u8",
+    "tvg_id": "BBSTV.ug@SD",
+    "logo": "https://i.imgur.com/Hub1AXv.png",
+    "country": "UG",
+    "languages": [
+      "Ganda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bbstv.ug/"
+  },
+  {
+    "name": "BTV (480p)",
+    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "tvg_id": "BTV.ug@SD",
+    "logo": "https://i.imgur.com/rcHZ1al.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://imc.ug/"
+  },
+  {
+    "name": "Bukedde TV 1 (576p)",
+    "url": "https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8",
+    "tvg_id": "BukeddeTV1.ug@SD",
+    "logo": "https://i.imgur.com/HFq5QlJ.png",
+    "country": "UG",
+    "languages": [
+      "Ganda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bukedde.co.ug/"
+  },
+  {
+    "name": "Bukedde TV 2 (576p) [Not 24/7]",
+    "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+    "tvg_id": "BukeddeTV2.ug@SD",
+    "logo": "https://i.imgur.com/ukwPZeY.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bukedde.co.ug/"
+  },
+  {
+    "name": "Doxa TV (1080p)",
+    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8",
+    "tvg_id": "DoxaTV.ug@SD",
+    "logo": "https://i.imgur.com/Lo3PJPA.png",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.imc.ug/"
+  },
+  {
+    "name": "Dream TV (480p)",
+    "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "tvg_id": "DreamTV.ug@SD",
+    "logo": "https://i.imgur.com/XRUDhqQ.png",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.imc.ug/"
+  },
+  {
+    "name": "FORT TV (480p)",
+    "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+    "tvg_id": "FORTTV.ug@SD",
+    "logo": "https://i.ibb.co/4KN5zW9/fort-tv-logo-GENE.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://fort-tv.com/"
+  },
+  {
+    "name": "Glorious Times TV (1080p)",
+    "url": "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8",
+    "tvg_id": "GloriousTimesTV.ug@SD",
+    "logo": "https://i.imgur.com/F3sH2Zt.jpeg",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://kakandeministries.org/about-us/glorious-times-tv/"
+  },
+  {
+    "name": "KBS TV (1080p) [Geo-blocked]",
+    "url": "https://kbstv.co.ug/live/abr/master.m3u8",
+    "tvg_id": "KBSTV.ug@SD",
+    "logo": "https://i.imgur.com/yOBbuCg.png",
+    "country": "UG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.kbstv.co.ug/"
+  },
+  {
+    "name": "KRC TV",
+    "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+    "tvg_id": "KRCTV.ug@SD",
+    "logo": "https://i.imgur.com/8c9Uqks.jpeg",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://krcfm.com/"
+  },
+  {
+    "name": "KTV (1080p)",
+    "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+    "tvg_id": "KTV.ug@SD",
+    "logo": "https://i.imgur.com/IA8Srft.jpg",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://kingdommediaug.com/"
+  },
+  {
+    "name": "Tayari West TV (1080p)",
+    "url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
+    "tvg_id": "TayariWestTV.ug@SD",
+    "logo": "https://i.imgur.com/tbnOtUZ.jpeg",
+    "country": "UG",
+    "languages": [
+      "Ganda",
+      "Chiga"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Tooro TV (1080p)",
+    "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
+    "tvg_id": "TooroTV.ug@SD",
+    "logo": "https://i.imgur.com/2bwPHgZ.png",
+    "country": "UG",
+    "languages": [
+      "English",
+      "Ganda",
+      "Tooro"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://toorotv.com/"
+  },
+  {
+    "name": "TV West (720p)",
+    "url": "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
+    "tvg_id": "TVWest.ug@SD",
+    "logo": "https://i.imgur.com/EiJzkIz.png",
+    "country": "UG",
+    "languages": [
+      "Nyankole",
+      "Chiga",
+      "Nyoro",
+      "Tooro"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvwest.co.ug/"
+  },
+  {
+    "name": "Wan Luo TV (576p)",
+    "url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+    "tvg_id": "WanLuoTV.ug@SD",
+    "logo": "https://i.imgur.com/4PUUp3E.png",
+    "country": "UG",
+    "languages": [
+      "Acoli",
+      "Lango (Uganda)",
+      "Adhola",
+      "Alur",
+      "Kumam",
+      "Dholuo"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.newvision.co.ug/tv/11"
+  }
+]

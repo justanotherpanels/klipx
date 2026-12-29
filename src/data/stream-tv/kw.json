@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Ch4Teen (1080i)",
+    "url": "https://ch14.tv/live/ch4teen1/playlist.m3u8"
+  },
+  {
+    "name": "Ch4Teen (1080p)",
+    "url": "https://ch14.tv/live/ch4teenclip/playlist.m3u8"
+  },
+  {
+    "name": "Ch4Teen Documentary (1080p)",
+    "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
+    "tvg_id": "Ch4TeenDocumentary.kw@SD",
+    "logo": "https://i.imgur.com/pHpFGeg.png",
+    "country": "KW",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.twitch.tv/ch4teendoc"
+  },
+  {
+    "name": "KTV 1 (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+    "tvg_id": "KTV1.kw@SD",
+    "logo": "https://i.imgur.com/kG0d8Ay.png",
+    "country": "KW",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://media.gov.kw/"
+  },
+  {
+    "name": "KTV News (360p)",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8",
+    "tvg_id": "KTVNews.kw@SD",
+    "logo": "https://i.imgur.com/erZ0Ol1.png",
+    "country": "KW",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://media.gov.kw/"
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "name": "Afra Film",
+    "url": "https://afrafhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "AfraFilm.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Arax TV",
+    "url": "https://araxhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "AraxTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ]
+  },
+  {
+    "name": "Arko TV",
+    "url": "https://arkhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ArkoTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ]
+  },
+  {
+    "name": "AVA Series",
+    "url": "https://avaserieshls.wns.live/hls/stream.m3u8",
+    "tvg_id": "AVASeries.ir@SD",
+    "logo": "https://i.imgur.com/8AfAfZE.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "http://avaseries.wns.live/"
+  },
+  {
+    "name": "Cafe Film",
+    "url": "https://cafefhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "CafeFilm.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Classic TV",
+    "url": "https://clshls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ClassicTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Classic"
+    ]
+  },
+  {
+    "name": "Dej TV",
+    "url": "https://rdejhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "DejTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ]
+  },
+  {
+    "name": "FX TV 2",
+    "url": "https://toonixhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "FX2.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://fxtv2.wns.live/"
+  },
+  {
+    "name": "Gold Star",
+    "url": "https://moviethls.wns.live/hls/stream.m3u8",
+    "tvg_id": "GoldStar.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Grand Cinema",
+    "url": "https://gcinemahls.wns.live/hls/stream.m3u8",
+    "tvg_id": "GrandCinema.tr@SD",
+    "country": "TR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://grandcinema.wns.live/"
+  },
+  {
+    "name": "icnet 1",
+    "url": "https://icnet1hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ICnet1.ca@SD",
+    "logo": "https://i.imgur.com/aeS4Sjv.png",
+    "country": "CA",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://icnet.tv/"
+  },
+  {
+    "name": "icnet 2",
+    "url": "https://icnet2hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ICnet2.ca@SD",
+    "logo": "https://i.imgur.com/Ke5xn4E.png",
+    "country": "CA",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://icnet.tv/"
+  },
+  {
+    "name": "icnet 3",
+    "url": "https://ic3hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "icnet3.ca@SD",
+    "country": "CA",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://icnet.tv/"
+  },
+  {
+    "name": "Kalemeh TV",
+    "url": "https://klmhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "KalemehTV.uk@SD",
+    "logo": "https://i.imgur.com/RsKKULI.png",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://kalemeh.tv/"
+  },
+  {
+    "name": "Kanal Jadid",
+    "url": "https://kjhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "KanalJadid.uk@SD",
+    "logo": "https://i.imgur.com/7oGGgfD.png",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://kanaljadid.com/"
+  },
+  {
+    "name": "Komala TV",
+    "url": "https://komhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "KomalaTV.se@SD",
+    "logo": "https://i.imgur.com/D6KBLB8.png",
+    "country": "SE",
+    "languages": [
+      "Kurdish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://tvkomala.com/"
+  },
+  {
+    "name": "Kurd Channel",
+    "url": "https://kurdchhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "KurdChannel.iq@SD",
+    "logo": "https://i.imgur.com/xPwzad9.png",
+    "country": "IQ",
+    "languages": [
+      "Kurdish"
+    ]
+  },
+  {
+    "name": "Meta Film TV",
+    "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "MetaFilmTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://metafilm.wns.live/"
+  },
+  {
+    "name": "Mohabat TV",
+    "url": "https://mohabathls.wns.live/hls/stream.m3u8",
+    "tvg_id": "MohabatTV.us@SD",
+    "logo": "https://i.imgur.com/tucTC1O.jpg",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mohabat.tv/"
+  },
+  {
+    "name": "MTC TV",
+    "url": "https://mtchls.wns.live/hls/stream.m3u8",
+    "tvg_id": "MTC.us@SD",
+    "logo": "https://i.imgur.com/JxoAR4j.png",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "website": "https://mtc.wns.live/"
+  },
+  {
+    "name": "Omide Iran",
+    "url": "https://oitnhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "OmideIranTV.us@SD",
+    "logo": "https://i.imgur.com/CeMf68L.png",
+    "country": "US",
+    "languages": [
+      "Persian",
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.oitn.com/"
+  },
+  {
+    "name": "Pars TV",
+    "url": "https://parshls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ParsTV.us@SD",
+    "logo": "https://i.imgur.com/RQ5DzEE.png",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://parstv.tv/"
+  },
+  {
+    "name": "PMC (1080p)",
+    "url": "https://pmchls.wns.live/hls/stream.m3u8",
+    "tvg_id": "PMC.ae@SD",
+    "logo": "https://i.imgur.com/AbrHI7K.png",
+    "country": "AE",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.pmc.tv/"
+  },
+  {
+    "name": "PMC Royale (1080p)",
+    "url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+    "tvg_id": "PMCRoyale.ae@SD",
+    "country": "AE",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.pmc.tv/"
+  },
+  {
+    "name": "Sat7 Pars",
+    "url": "https://sat7phls.wns.live/hls/stream.m3u8",
+    "tvg_id": "Sat7Pars.cy@SD",
+    "logo": "https://i.imgur.com/VTLQeul.png",
+    "country": "CY",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.sat7pars.com/"
+  },
+  {
+    "name": "Setareh TV",
+    "url": "https://setarehhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "SetarehTV.uk@SD",
+    "logo": "https://www.setareh.tv/images/logo/logo.webp",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "website": "https://www.setareh.tv/"
+  },
+  {
+    "name": "Shabakeh 7",
+    "url": "https://sh7hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "Shabakeh7.us@SD",
+    "logo": "https://i.imgur.com/oHmh5Jb.png",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.shabakeh7.tv/"
+  },
+  {
+    "name": "SL 1",
+    "url": "https://slonehls.wns.live/hls/stream.m3u8",
+    "tvg_id": "SL1.ir@SD",
+    "logo": "https://i.imgur.com/n9cuM2W.jpg",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "SL 2",
+    "url": "https://sltwohls.wns.live/hls/stream.m3u8",
+    "tvg_id": "SL2.ir@SD",
+    "logo": "https://i.imgur.com/BVuUx5R.jpg",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "T2 TV",
+    "url": "https://t2hls.wns.live/hls/stream.m3u8",
+    "tvg_id": "T2TV.ir@SD",
+    "logo": "https://i.imgur.com/Wu8MBb7.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "TV ITN",
+    "url": "https://itnhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "TVITN.ir@SD",
+    "logo": "https://i.imgur.com/U4sKHWy.png",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://tvitn.com/"
+  },
+  {
+    "name": "VOA Persian",
+    "url": "https://voaphls.wns.live/hls/stream.m3u8",
+    "tvg_id": "VoATVPersian.us@SD",
+    "logo": "https://i.imgur.com/TmqComb.png",
+    "country": "US",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ir.voanews.com/"
+  },
+  {
+    "name": "Zed TV",
+    "url": "https://zedhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "ZedTV.ir@SD",
+    "country": "IR",
+    "languages": [
+      "Persian"
+    ],
+    "website": "https://zed-tv.com/"
+  }
+]

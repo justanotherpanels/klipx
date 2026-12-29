@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Hiru TV (360p) [Not 24/7]",
+    "url": "https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8",
+    "tvg_id": "HiruTV.lk@SD",
+    "logo": "https://i.imgur.com/M66UqPB.png",
+    "country": "LK",
+    "languages": [
+      "Sinhala"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.hirutv.lk/"
+  },
+  {
+    "name": "Imai TV (576i)",
+    "url": "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8",
+    "tvg_id": "ImaiTV.lk@SD",
+    "logo": "https://i.imgur.com/9tODclu.png",
+    "country": "LK",
+    "languages": [
+      "Tamil"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://imaitv.com/"
+  },
+  {
+    "name": "Jaya TV (1080p)",
+    "url": "https://live.jayatv.lk/hls/stream.m3u8",
+    "tvg_id": "JayaTV.lk@SD",
+    "logo": "https://i.imgur.com/J8NA1i9.jpeg",
+    "country": "LK",
+    "languages": [
+      "Sinhala"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.jayatv.lk/"
+  },
+  {
+    "name": "Rupavahini (720p)",
+    "url": "https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8",
+    "tvg_id": "Rupavahini.lk@SD",
+    "logo": "https://i.imgur.com/vgHTfR0.png",
+    "country": "LK",
+    "languages": [
+      "Sinhala"
+    ],
+    "website": "http://www.rupavahini.lk/"
+  },
+  {
+    "name": "Shakthi TV (576p)",
+    "url": "https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8",
+    "tvg_id": "ShakthiTV.lk@SD",
+    "logo": "https://i.imgur.com/RX6IwK8.png",
+    "country": "LK",
+    "languages": [
+      "Tamil"
+    ],
+    "network": "MTV Channel",
+    "website": "https://shakthitv.lk/"
+  },
+  {
+    "name": "Siyatha TV (576p)",
+    "url": "https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8",
+    "tvg_id": "SiyathaTV.lk@SD",
+    "logo": "https://i.imgur.com/9Zc8G7i.png",
+    "country": "LK",
+    "languages": [
+      "Sinhala"
+    ],
+    "network": "VOA",
+    "website": "http://siyathatv.lk/"
+  },
+  {
+    "name": "Talent TV (480p)",
+    "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
+    "tvg_id": "TalentTV.lk@HD",
+    "logo": "https://talenttv.lk/logo-footer.png",
+    "country": "LK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://talenttv.lk/"
+  },
+  {
+    "name": "Talent TV (720p)",
+    "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8",
+    "tvg_id": "TalentTV.lk@HD",
+    "logo": "https://talenttv.lk/logo-footer.png",
+    "country": "LK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://talenttv.lk/"
+  },
+  {
+    "name": "Verbum TV (1080p)",
+    "url": "https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8",
+    "tvg_id": "VerbumTV.lk@SD",
+    "logo": "https://i.imgur.com/YEKEaB4.png",
+    "country": "LK",
+    "languages": [
+      "Tamil"
+    ],
+    "website": "https://www.verbumtv.com/"
+  }
+]

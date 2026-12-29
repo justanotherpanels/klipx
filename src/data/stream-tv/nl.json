@@ -1,0 +1,1751 @@
+[
+  {
+    "name": "1Almere TV (720p)",
+    "url": "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8",
+    "tvg_id": "1AlmereTV.nl@SD",
+    "logo": "https://i.imgur.com/XfkbTrU.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.1almere.nl/"
+  },
+  {
+    "name": "1Twente TV (1080p)",
+    "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
+    "tvg_id": "1TwenteTV.nl@SD",
+    "logo": "https://i.imgur.com/ftiuNK3.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.1twente.nl/kijk"
+  },
+  {
+    "name": "360TuneBox (1080p)",
+    "url": "https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8",
+    "tvg_id": "360TuneBox.nl@SD",
+    "logo": "https://i.imgur.com/1Fyezng.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.360tunebox.com/"
+  },
+  {
+    "name": "A1 TV (1080p) [Not 24/7]",
+    "url": "https://stream.a1mediagroep.nl/hls/a1tv.m3u8",
+    "tvg_id": "A1TV.nl@SD",
+    "logo": "https://i.imgur.com/JZ1oTM2.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.a1mediagroep.nl/"
+  },
+  {
+    "name": "Altena TV (720p)",
+    "url": "https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8",
+    "tvg_id": "AltenaTV.nl@SD",
+    "logo": "https://i.imgur.com/0wblu0I.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Assen TV (720p)",
+    "url": "https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8&output=playlist.m3u8&protocol=https&service=webdav&type=live",
+    "tvg_id": "AssenTV.nl@SD",
+    "logo": "https://i.imgur.com/upik15D.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "AT5 (1080p)",
+    "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+    "tvg_id": "AT5.nl@SD",
+    "logo": "https://i.imgur.com/iAiSlEL.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.at5.nl/"
+  },
+  {
+    "name": "BE@TTV (1080p)",
+    "url": "https://tv.beatfm.nl/live.m3u8",
+    "tvg_id": "BEATTV.nl@SD",
+    "logo": "https://i.imgur.com/egK33Dj.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music",
+      "Entertainment"
+    ],
+    "website": "https://beatfm.nl/"
+  },
+  {
+    "name": "BNR Nieuwsradio (720p) [Geo-blocked]",
+    "url": "https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8",
+    "tvg_id": "BNRNieuwsradio.nl@SD",
+    "logo": "https://i.imgur.com/d0KLwkj.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "BTL TV (1080p)",
+    "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
+    "tvg_id": "BTLTV.nl@SD",
+    "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+    "country": "NL",
+    "languages": [
+      "Urdu",
+      "Panjabi",
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://btl-tv.com/"
+  },
+  {
+    "name": "BVN (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8",
+    "tvg_id": "BVN.nl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/BVN_logo.svg/960px-BVN_logo.svg.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.bvn.tv/"
+  },
+  {
+    "name": "Dance Television (1080p)",
+    "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8",
+    "tvg_id": "DanceTelevision.nl@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancetv.net/"
+  },
+  {
+    "name": "Dit is Helmond (480p)",
+    "url": "http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8",
+    "tvg_id": "DitisHelmond.nl@SD",
+    "logo": "https://i.imgur.com/fGAaBAs.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ditishelmond.nl/"
+  },
+  {
+    "name": "Dit is Helmond (480p)",
+    "url": "https://ms2.mx-cd.net/tv/228-1864150/Omroep_Helmond.smil/playlist.m3u8",
+    "tvg_id": "DitisHelmond.nl@SD",
+    "logo": "https://i.imgur.com/fGAaBAs.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ditishelmond.nl/"
+  },
+  {
+    "name": "DocuBox",
+    "url": "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8",
+    "tvg_id": "DocuBox.nl@SD",
+    "logo": "https://i.imgur.com/pX4U9OG.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.docuboxlive.com/"
+  },
+  {
+    "name": "DocuBox Russia",
+    "url": "http://194.213.121.1:4321/udp/228.0.0.226:1234",
+    "tvg_id": "DocuBox.nl@Russia",
+    "logo": "https://i.imgur.com/pX4U9OG.png",
+    "country": "NL",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.docuboxlive.com/"
+  },
+  {
+    "name": "FashionBox",
+    "url": "https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8",
+    "tvg_id": "FashionBox.nl@SD",
+    "logo": "https://i.imgur.com/Taqj4yi.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://www.fashionboxlive.com/"
+  },
+  {
+    "name": "Fast&FunBox",
+    "url": "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
+    "tvg_id": "FastFunBox.nl@SD",
+    "logo": "https://i.imgur.com/a9ZtP17.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://spiintl.com/channels/fastandfunbox"
+  },
+  {
+    "name": "FightBox (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
+    "tvg_id": "FightBox.nl@SD",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.fightbox.com"
+  },
+  {
+    "name": "FightBox HD",
+    "url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
+    "tvg_id": "FightBox.nl@HD",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.fightbox.com"
+  },
+  {
+    "name": "FightBox Rossiya",
+    "url": "http://194.213.121.1:4321/udp/228.0.0.229:1234",
+    "tvg_id": "FightBox.nl@Rossiya",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "country": "NL",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.fightbox.com"
+  },
+  {
+    "name": "FILMBOX+ Comedy Czechia",
+    "url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusComedy.pl@Czechia",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+    "country": "PL",
+    "languages": [
+      "cze"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Comedy Magyar (576p)",
+    "url": "http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusComedy.pl@Magyar",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+    "country": "PL",
+    "languages": [
+      "Hungarian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Emotion Adria (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8",
+    "tvg_id": "FILMBOXPlusEmotion.pl@Adria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Emotion Bulgaria",
+    "url": "http://213.91.179.28:8000/play/a04r",
+    "tvg_id": "FILMBOXPlusEmotion.pl@Bulgaria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+    "country": "PL",
+    "languages": [
+      "Bulgarian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Emotion Czechia",
+    "url": "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+    "country": "PL",
+    "languages": [
+      "cze"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Emotion Hungary (1080p)",
+    "url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusEmotion.pl@Hungary",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+    "country": "PL",
+    "languages": [
+      "Hungarian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Festival",
+    "url": "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusFestival.pl@SD",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Hits Adria (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8",
+    "tvg_id": "FILMBOXPlusHits.pl@Adria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Hits Czechia",
+    "url": "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusHits.pl@Czechia",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+    "country": "PL",
+    "languages": [
+      "cze"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "FILMBOX+"
+  },
+  {
+    "name": "FILMBOX+ Love & Crime",
+    "url": "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+    "country": "PL",
+    "languages": [
+      "cze"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ Love & Crime Adria (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8",
+    "tvg_id": "FILMBOXPlusLoveCrime.pl@Adria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+    "country": "PL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ Love & Crime Bulgaria",
+    "url": "http://213.91.179.28:8000/play/a066",
+    "tvg_id": "FILMBOXPlusLoveCrime.pl@Bulgaria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+    "country": "PL",
+    "languages": [
+      "Bulgarian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ One Bulgaria",
+    "url": "http://213.91.179.28:8000/play/a06i",
+    "tvg_id": "FILMBOXPlusOne.pl@Bulgaria",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+    "country": "PL",
+    "languages": [
+      "Bulgarian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FILMBOX+ One Czechia",
+    "url": "http://88.212.15.50/live/test_filmbox/playlist.m3u8",
+    "tvg_id": "FILMBOXPlusOne.pl@Czechia",
+    "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+    "country": "PL",
+    "languages": [
+      "cze"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "FunBox UHD (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/funbox.m3u8",
+    "tvg_id": "FunBoxUHD.nl@SD",
+    "logo": "https://i.imgur.com/9FJct9o.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Relax"
+    ],
+    "website": "http://www.funboxuhd.com/"
+  },
+  {
+    "name": "Gametoon (720p)",
+    "url": "https://webtvstream.bhtelecom.ba/gametoon.m3u8",
+    "tvg_id": "Gametoon.nl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.gametoon.com/"
+  },
+  {
+    "name": "Gigant FM (720p)",
+    "url": "https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8",
+    "tvg_id": "GigantFM.nl@SD",
+    "logo": "https://i.imgur.com/LwEHfjD.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.gigantfm.nl/contact"
+  },
+  {
+    "name": "Haarlem105 RTV (720p)",
+    "url": "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8",
+    "tvg_id": "Haarlem105TV.nl@SD",
+    "logo": "https://i.imgur.com/xyOVVZ0.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://haarlem105.nl/"
+  },
+  {
+    "name": "INFAST (1080p)",
+    "url": "https://amg00861-amg00861c11-rlaxx-uk-3950.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "INFAST.nl@SD",
+    "logo": "https://i.imgur.com/VwAMqA7.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Insight TV",
+    "website": "https://www.in.tv/channel/infast"
+  },
+  {
+    "name": "Jin TV",
+    "url": "https://live.jintv.org/medialive/jintv.m3u8",
+    "tvg_id": "JinTV.nl@SD",
+    "logo": "https://i.imgur.com/37ajg2j.png",
+    "country": "NL",
+    "languages": [
+      "Kurdish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://jintv.net/en/contact/"
+  },
+  {
+    "name": "KempenTV (480p)",
+    "url": "https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8",
+    "tvg_id": "KempenTV.nl@SD",
+    "logo": "https://i.imgur.com/ZiPL9ar.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kempentv.nl/"
+  },
+  {
+    "name": "KempenTV (480p)",
+    "url": "http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8",
+    "tvg_id": "KempenTV.nl@SD",
+    "logo": "https://i.imgur.com/ZiPL9ar.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.kempentv.nl/"
+  },
+  {
+    "name": "L1mburg TV (720p) [Not 24/7]",
+    "url": "https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8",
+    "tvg_id": "L1TV.nl@SD",
+    "logo": "https://i.imgur.com/SDD5KS5.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.l1.nl/"
+  },
+  {
+    "name": "Langstraat TV (720p)",
+    "url": "https://d1qpgfi3ivud4k.cloudfront.net/nlpo/clr-nlpo/langstraat/index.m3u8",
+    "tvg_id": "LangstraatTV.nl@SD",
+    "logo": "https://i.imgur.com/xchUfks.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.langstraatmedia.nl/langstraat-tv/"
+  },
+  {
+    "name": "Lansingerland TV (720p)",
+    "url": "https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8",
+    "tvg_id": "LansingerlandTV.nl@SD",
+    "logo": "https://i.imgur.com/1r7IZ7Q.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtvlansingerland.nl/tv/"
+  },
+  {
+    "name": "LEO Middelsé TV (480p)",
+    "url": "https://ms7.mx-cd.net/tv/238-2061506/Omroep_LEO_TV.smil/playlist.m3u8",
+    "tvg_id": "LEOMiddelseTV.nl@SD",
+    "logo": "https://i.imgur.com/wF3FFZv.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://leomiddelse.nl/live-tv-kijken/"
+  },
+  {
+    "name": "LON TV (720p)",
+    "url": "https://streamingserver02.omroepnuenen.nl/lon/lonweb/chunklist_w1463772894.m3u8",
+    "tvg_id": "LONTV.nl@SD",
+    "logo": "https://i.imgur.com/bH4XSGw.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Magic PowerRadio (288p) [Not 24/7]",
+    "url": "https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8",
+    "tvg_id": "MagicPowerRadio.nl@SD",
+    "logo": "https://i.imgur.com/sWcwIte.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.magic-powerradio.nl/video"
+  },
+  {
+    "name": "Merwe TV (720p)",
+    "url": "https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8",
+    "tvg_id": "MerweTV.nl@SD",
+    "logo": "https://i.imgur.com/JjB7U1q.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://merwertv.nl/"
+  },
+  {
+    "name": "NH Niews (1080p)",
+    "url": "https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+    "tvg_id": "NH.nl@SD",
+    "logo": "https://i.imgur.com/SPkK4md.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General",
+      "News"
+    ],
+    "website": "https://www.nhnieuws.nl/"
+  },
+  {
+    "name": "NOOS TV (720p)",
+    "url": "https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8",
+    "tvg_id": "NOOSTV.nl@SD",
+    "logo": "https://i.imgur.com/X8xLcpT.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://noos.tv/"
+  },
+  {
+    "name": "Omroep Brabant (1080p)",
+    "url": "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8",
+    "tvg_id": "OmroepBrabant.nl@SD",
+    "logo": "https://i.imgur.com/KLYsKKC.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepbrabant.nl/tv"
+  },
+  {
+    "name": "Omroep Brabant Radio (1080p)",
+    "url": "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8",
+    "tvg_id": "OmroepBrabantRadio.nl@SD",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepbrabant.nl/radio"
+  },
+  {
+    "name": "Omroep Dommelland (720p)",
+    "url": "https://de68fck4398ez.cloudfront.net/nlpo/clr-nlpo/omroepdommelland/index.m3u8",
+    "tvg_id": "OmroepDommelland.nl@SD",
+    "logo": "https://i.imgur.com/6Tkd9Pv.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepdommelland.nl/"
+  },
+  {
+    "name": "Omroep Flevoland (720p) [Not 24/7]",
+    "url": "https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8",
+    "tvg_id": "OmroepFlevoland.nl@SD",
+    "logo": "https://i.imgur.com/rF4MTYD.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepflevoland.nl/"
+  },
+  {
+    "name": "Omroep Gelderland HD (1080p)",
+    "url": "https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8",
+    "tvg_id": "OmroepGelderland.nl@HD",
+    "logo": "https://i.imgur.com/G08hKit.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gld.nl/"
+  },
+  {
+    "name": "Omroep Hoeksche Waard (480p)",
+    "url": "https://ms2.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8",
+    "tvg_id": "OmroepHoekscheWaard.nl@SD",
+    "logo": "https://i.imgur.com/pgMwNGV.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroephw.nl/"
+  },
+  {
+    "name": "Omroep Land van Cuijk (720p)",
+    "url": "https://d3go236bg358u.cloudfront.net/nlpo/clr-nlpo/omroeplandvancuijk/index.m3u8",
+    "tvg_id": "OmroepLandvanCuijk.nl@SD",
+    "logo": "https://i.imgur.com/Pt2gXJ1.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://omroeplvc.nl/"
+  },
+  {
+    "name": "Omroep Lingewaard (720p)",
+    "url": "https://highvolume02.streampartner.nl/omroeplingewaard_1/omroeplingewaard_1/playlist.m3u8",
+    "tvg_id": "OmroepLingewaard.nl@SD",
+    "logo": "https://i.imgur.com/FqyTFVN.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroeplingewaard.nl/"
+  },
+  {
+    "name": "Omroep Peelrand (720p)",
+    "url": "https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.smil/playlist.m3u8",
+    "tvg_id": "OmroepPeelrand.nl@SD",
+    "logo": "https://i.imgur.com/K4AhATP.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://omroeppeelrand.nl/"
+  },
+  {
+    "name": "Omroep Súdwest (720p)",
+    "url": "https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8",
+    "tvg_id": "OmroepSudwest.nl@SD",
+    "logo": "https://i.imgur.com/XtKLmQS.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://omroepsudwest.tv/"
+  },
+  {
+    "name": "Omroep Tilburg (480p) [Not 24/7]",
+    "url": "https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8",
+    "tvg_id": "OmroepTilburg.nl@SD",
+    "logo": "https://i.imgur.com/rhazkU7.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroeptilburg.nl/tv/"
+  },
+  {
+    "name": "Omroep Tilburg TV (480p)",
+    "url": "https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8",
+    "tvg_id": "OmroepTilburg.nl@SD",
+    "logo": "https://i.imgur.com/rhazkU7.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroeptilburg.nl/tv/"
+  },
+  {
+    "name": "Omroep Venlo (720p)",
+    "url": "https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8",
+    "tvg_id": "OmroepVenlo.nl@SD",
+    "logo": "https://i.imgur.com/zjDZdmM.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://omroepvenlo.nl/televisie-livestream"
+  },
+  {
+    "name": "Omroep Venray (720p)",
+    "url": "https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8",
+    "tvg_id": "OmroepVenray.nl@SD",
+    "logo": "https://i.imgur.com/uVqTbi2.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepvenray.nl/"
+  },
+  {
+    "name": "Omroep West (1080p) [Not 24/7]",
+    "url": "https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8",
+    "tvg_id": "OmroepWest.nl@HD",
+    "logo": "https://i.imgur.com/5IDb9fk.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.omroepwest.nl/"
+  },
+  {
+    "name": "Omroep Zeeland (1080p)",
+    "url": "https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8",
+    "tvg_id": "OmroepZeeland.nl@SD",
+    "logo": "https://i.imgur.com/3c3QUSn.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omroepzeeland.nl/televisie"
+  },
+  {
+    "name": "Omrop Fryslân (1080p) [Not 24/7]",
+    "url": "https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8",
+    "tvg_id": "OmropFryslan.nl@SD",
+    "logo": "https://i.imgur.com/khacDTU.png",
+    "country": "NL",
+    "languages": [
+      "Dutch",
+      "Western Frisian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omropfryslan.nl/fy/tv/oersjoch"
+  },
+  {
+    "name": "OOG TV (720p)",
+    "url": "https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8",
+    "tvg_id": "OOGTV.nl@SD",
+    "logo": "https://i.imgur.com/WzxY0PL.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.oogtv.nl/"
+  },
+  {
+    "name": "Open Rotterdam (480p) [Not 24/7]",
+    "url": "https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8",
+    "tvg_id": "OPENRotterdamTV.nl@SD",
+    "logo": "https://i.imgur.com/nWahRAb.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://openrotterdam.nl/livestream/"
+  },
+  {
+    "name": "ORTS (480p) [Not 24/7]",
+    "url": "https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8",
+    "tvg_id": "ORTSTV.nl@SD",
+    "logo": "https://i.imgur.com/RZM4Myo.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://orts.nl/"
+  },
+  {
+    "name": "Podium.TV (1080p) [Not 24/7]",
+    "url": "https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC1&output=playlist.m3u8&service=wowza&type=live",
+    "tvg_id": "PodiumTV.nl@SD",
+    "logo": "https://i.imgur.com/bAhMhuz.jpg",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Podium.TV 2 (1080p) [Not 24/7]",
+    "url": "https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC2&output=playlist.m3u8&service=wowza&type=live",
+    "tvg_id": "PodiumTV2.nl@SD",
+    "logo": "https://i.imgur.com/bAhMhuz.jpg",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Podium.TV 3 (1080p) [Not 24/7]",
+    "url": "https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC3&output=playlist.m3u8&service=wowza&type=live",
+    "tvg_id": "PodiumTV3.nl@SD",
+    "logo": "https://i.imgur.com/bAhMhuz.jpg",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Qmusic (720p)",
+    "url": "https://stream.qmusic.nl/qmusic/videohls.m3u8",
+    "tvg_id": "Qmusic.nl@SD",
+    "logo": "https://i.imgur.com/fMTuqDu.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://qmusic.nl"
+  },
+  {
+    "name": "Radio 10 (720p)",
+    "url": "https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8",
+    "tvg_id": "Radio10.nl@SD",
+    "logo": "https://i.imgur.com/2oGtj7r.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Radio 350 (360p) [Not 24/7]",
+    "url": "https://stream.radio350.nl/hls/radio350.m3u8",
+    "tvg_id": "Radio350.nl@SD",
+    "logo": "https://i.imgur.com/3nkzXup.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.radio350.nl/"
+  },
+  {
+    "name": "Radio 538 (270p)",
+    "url": "https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8",
+    "tvg_id": "Radio538.nl@SD",
+    "logo": "https://i.imgur.com/sd7BX9H.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Radio Aalsmeer TV (720p) [Not 24/7]",
+    "url": "https://radioaalsmeer.nl:4443/live/tv.m3u8",
+    "tvg_id": "RadioAalsmeerTV.nl@SD",
+    "logo": "https://i.imgur.com/SYzjLlI.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Radio JND (1080p)",
+    "url": "https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8",
+    "tvg_id": "RadioJND.nl@SD",
+    "logo": "https://i.imgur.com/nyVlZeL.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radiojnd.nl/"
+  },
+  {
+    "name": "RadioNL TV (1080p) [Not 24/7]",
+    "url": "https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8",
+    "tvg_id": "RadioNLTV.nl@SD",
+    "logo": "https://i.imgur.com/TVaMJYB.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.radionl.tv/"
+  },
+  {
+    "name": "RadioToppers (720p)",
+    "url": "https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8",
+    "tvg_id": "RadioToppers.nl@SD",
+    "logo": "https://i.imgur.com/9OMsUd7.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.radio-toppers.net/"
+  },
+  {
+    "name": "Regio90 TV (720p)",
+    "url": "https://ms2.mx-cd.net/dtv-02/260-2403096/Regio90TV.smil/playlist.m3u8",
+    "tvg_id": "Regio90TV.nl@SD",
+    "logo": "https://i.imgur.com/UGnm1jd.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RN7 TV (1080p)",
+    "url": "https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8",
+    "tvg_id": "RN7.nl@SD",
+    "logo": "https://i.imgur.com/dYBTrLc.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Rotterdam Podium TV (480p)",
+    "url": "http://ms10.mx-cd.net/tv/141-573565/Podium_Rotterdam.smil/playlist.m3u8"
+  },
+  {
+    "name": "RPL TV Woerden (720p)",
+    "url": "https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8",
+    "tvg_id": "RPLWoerden.nl@SD",
+    "logo": "https://i.imgur.com/UdYMXWQ.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rplwoerden.nl/"
+  },
+  {
+    "name": "RTV 1 (720p)",
+    "url": "https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8",
+    "tvg_id": "RTV1.nl@SD",
+    "logo": "https://i.imgur.com/lRCsPWT.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Drenthe (1080p)",
+    "url": "https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8",
+    "tvg_id": "RTVDrenthe.nl@SD",
+    "logo": "https://i.imgur.com/UBQCjnG.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.rtvdrenthe.nl/"
+  },
+  {
+    "name": "RTV Horizon (720p)",
+    "url": "https://tv.rtvhorizon.nl/hls/horizon/1_2/index.m3u8",
+    "tvg_id": "RTVHorizon.nl@SD",
+    "logo": "https://i.imgur.com/wnRsI8B.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV LOVE (720p)",
+    "url": "https://d2o8iss0ldenh4.cloudfront.net/nlpo/clr-nlpo/rtvlove/index.m3u8",
+    "tvg_id": "RTVLOVE.nl@SD",
+    "logo": "https://i.imgur.com/hucwX6v.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtvlove.nl/"
+  },
+  {
+    "name": "RTV Maastricht (720p) [Not 24/7]",
+    "url": "http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8",
+    "tvg_id": "RTVMaastricht.nl@SD",
+    "logo": "https://i.imgur.com/nYl8H2e.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Meppel (720p)",
+    "url": "https://d2eanln3bsfb0d.cloudfront.net/nlpo/clr-nlpo/rtvmeppel/index.m3u8",
+    "tvg_id": "RTVMeppel.nl@SD",
+    "logo": "https://i.imgur.com/RosyQkb.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rtvmeppel.nl/"
+  },
+  {
+    "name": "RTV Noord (720p) [Not 24/7]",
+    "url": "https://media.rtvnoord.nl/live/rtvnoord/tv/index.m3u8",
+    "tvg_id": "RTVNoord.nl@SD",
+    "logo": "https://i.imgur.com/l92Cb6H.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Noord Extra (1080p) [Not 24/7]",
+    "url": "https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8",
+    "tvg_id": "RTVNoordExtra.nl@SD",
+    "logo": "https://i.imgur.com/T0UvltB.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Oost (720p)",
+    "url": "https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8",
+    "tvg_id": "RTVOost.nl@SD",
+    "logo": "https://i.imgur.com/nTR6q9H.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.rtvoost.nl/"
+  },
+  {
+    "name": "RTV Purmerend (720p)",
+    "url": "https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8",
+    "tvg_id": "RTVPurmerend.nl@SD",
+    "logo": "https://i.imgur.com/dLKSpqz.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://rtvpurmerend.nl/"
+  },
+  {
+    "name": "RTV Rijnmond (1080p)",
+    "url": "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8",
+    "tvg_id": "RTVRijnmond.nl@SD",
+    "logo": "https://i.imgur.com/fJTs9xH.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.rijnmond.nl/"
+  },
+  {
+    "name": "RTV Rijnstreek TV (720p) [Not 24/7]",
+    "url": "https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8",
+    "tvg_id": "RTVRijnstreekTV.nl@SD",
+    "logo": "https://i.imgur.com/uM5sJJs.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Utrecht (1080p)",
+    "url": "https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8",
+    "tvg_id": "RTVUtrecht.nl@SD",
+    "logo": "https://i.imgur.com/nrvs30l.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Veluwezoom (720p)",
+    "url": "https://dt4pogjgi3q8s.cloudfront.net/nlpo/clr-nlpo/rtvveluwezoom/index.m3u8",
+    "tvg_id": "RTVVeluwezoomTV.nl@SD",
+    "logo": "https://i.imgur.com/KeHbJTM.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Westerwolde (432p)",
+    "url": "https://media.rtvwesterwolde.nl/hls/live/index.m3u8",
+    "tvg_id": "RTVWesterwolde.nl@SD",
+    "logo": "https://i.imgur.com/002YXP6.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "RTV Zulthe (720p)",
+    "url": "http://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.smil/playlist.m3u8",
+    "tvg_id": "RTVZulthe.nl@SD",
+    "logo": "https://i.imgur.com/Z3zUUsJ.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rtvzulthe.nl/"
+  },
+  {
+    "name": "Salto 1 (720p)",
+    "url": "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8",
+    "tvg_id": "Salto1.nl@SD",
+    "logo": "https://i.imgur.com/hyubvS5.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.salto.nl/"
+  },
+  {
+    "name": "Salto 2 (720p)",
+    "url": "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8",
+    "tvg_id": "Salto2.nl@SD",
+    "logo": "https://i.imgur.com/6H3ycdL.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.salto.nl/"
+  },
+  {
+    "name": "Salto MaLive (1080p)",
+    "url": "https://live.salto.nl/hls/malive_high.m3u8",
+    "tvg_id": "MaLive.nl@SD",
+    "logo": "https://i.imgur.com/0Vzg2OR.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://malive.nl/"
+  },
+  {
+    "name": "SBS6 Classics (1080p) [Geo-blocked]",
+    "url": "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8",
+    "tvg_id": "SBS6Classics.nl@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8d/SBS_6_logo_2013.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.kijk.nl/programmas/sbs6-classics-247"
+  },
+  {
+    "name": "Schie TV (576i)",
+    "url": "https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8",
+    "tvg_id": "SchieTV.nl@SD",
+    "logo": "https://i.imgur.com/kt4Aqvq.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Sleutelstad TV (720p)",
+    "url": "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8",
+    "tvg_id": "SleutelstadTV.nl@SD",
+    "logo": "https://i.imgur.com/ljVGMWV.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sleutelstad.nl/tv/"
+  },
+  {
+    "name": "SRC TV (720p)",
+    "url": "http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8",
+    "tvg_id": "SRCTV.nl@SD",
+    "logo": "https://i.imgur.com/VSSbjrM.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.src.fm/"
+  },
+  {
+    "name": "Streek TV (720p) [Not 24/7]",
+    "url": "http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8",
+    "tvg_id": "StreekTV.nl@SD",
+    "logo": "https://i.imgur.com/48lkh57.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Streekstad Alkmaar Centraal (1080p)",
+    "url": "https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8",
+    "tvg_id": "StreekstadCentral.nl@SD",
+    "logo": "https://i.imgur.com/9gM6rPb.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://streekstadcentraal.nl/"
+  },
+  {
+    "name": "Studio Rheden (1080p)",
+    "url": "https://stream.studiorhedenlive.nl/hlstv/stream.m3u8",
+    "tvg_id": "StudioRheden.nl@SD",
+    "logo": "https://i.imgur.com/swfxaac.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.studiorheden.nl/"
+  },
+  {
+    "name": "Studio040 TV (720p)",
+    "url": "https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8",
+    "tvg_id": "Studio040TV.nl@SD",
+    "logo": "https://i.imgur.com/NBludRL.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://studio040.nl/televisie/live"
+  },
+  {
+    "name": "TMF (1080p)",
+    "url": "https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8",
+    "tvg_id": "TMF.nl@HDFAST",
+    "logo": "https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Classic",
+      "Music"
+    ],
+    "network": "192TV"
+  },
+  {
+    "name": "TV Ellef (1080p)",
+    "url": "http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8",
+    "tvg_id": "TVEllef.nl@SD",
+    "logo": "https://i.imgur.com/FaCd2QY.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Tweede Kamer: Actualiteitenkanaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerActualiteitenkanaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/actualiteitenkanaal"
+  },
+  {
+    "name": "Tweede Kamer: Aletta Jacobszaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/alettajacobszaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerAlettaJacobszaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/aletta-jacobszaal"
+  },
+  {
+    "name": "Tweede Kamer: Enquetezaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/enquetezaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerEnquetezaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/enquetezaal"
+  },
+  {
+    "name": "Tweede Kamer: Groen van Prinstererzaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/groenvanprinstererzaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerGroenvanPrinstererzaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/groen-van-prinstererzaal"
+  },
+  {
+    "name": "Tweede Kamer: Klompezaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/klompezaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerKlompezaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/klompezaal"
+  },
+  {
+    "name": "Tweede Kamer: Max van der Stoelzaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/maxvanderstoelzaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerMaxvanderStoelzaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/max-van-der-stoelzaal"
+  },
+  {
+    "name": "Tweede Kamer: Plenaire zaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerPlenairezaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/plenaire-zaal"
+  },
+  {
+    "name": "Tweede Kamer: Suze Groenewegzaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/suzegroenewegzaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerSuzeGroenewegzaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/suze-groenewegzaal"
+  },
+  {
+    "name": "Tweede Kamer: Thorbeckezaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/thorbeckezaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerThorbeckezaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/thorbeckezaal"
+  },
+  {
+    "name": "Tweede Kamer: Troelstrazaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/troelstrazaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerTroelstrazaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/troelstrazaal"
+  },
+  {
+    "name": "Tweede Kamer: Wttewaall van Stoetwegenzaal (1080p) [Not 24/7]",
+    "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+    "tvg_id": "TweedeKamerWttewaallvanStoetwegenzaal.nl@SD",
+    "logo": "https://i.imgur.com/X9fezZ8.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.tweedekamer.nl/vergaderingen/livedebat/wttewaall-van-stoetwegenzaal"
+  },
+  {
+    "name": "UStad (1080p)",
+    "url": "https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/ustad/index.m3u8",
+    "tvg_id": "UStad.nl@SD",
+    "logo": "https://i.imgur.com/9F8ieEz.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.ustad.nl/"
+  },
+  {
+    "name": "UStad (1080p)",
+    "url": "http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8",
+    "tvg_id": "UStad.nl@SD",
+    "logo": "https://i.imgur.com/9F8ieEz.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "website": "https://www.ustad.nl/"
+  },
+  {
+    "name": "Vechtdal TV (480p)",
+    "url": "https://ms2.mx-cd.net/tv/81-334271/VechtdalTV.smil/playlist.m3u8",
+    "tvg_id": "VechtdalTV.nl@SD",
+    "logo": "https://i.imgur.com/MhcKEwr.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "WeertFM TV (720p)",
+    "url": "https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8",
+    "tvg_id": "WeertFMTV.nl@SD",
+    "logo": "https://i.imgur.com/8bt6xt2.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.weertfm.nl/"
+  },
+  {
+    "name": "WOS TV (1080p)",
+    "url": "https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
+    "tvg_id": "WOS.nl@SD",
+    "logo": "https://i.imgur.com/L7MUBIo.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "WOS TV (1080p)",
+    "url": "https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8",
+    "tvg_id": "WOS.nl@SD",
+    "logo": "https://i.imgur.com/L7MUBIo.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "WOS TV (1080p)",
+    "url": "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
+    "tvg_id": "WOS.nl@SD",
+    "logo": "https://i.imgur.com/L7MUBIo.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "ZO!34 (720p)",
+    "url": "https://video.uitzending.tv:19360/zo34/zo34.m3u8",
+    "tvg_id": "ZO34.nl@SD",
+    "logo": "https://i.imgur.com/yiihDg6.png",
+    "country": "NL",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Дождь (1080p) [Geo-blocked]",
+    "url": "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8",
+    "tvg_id": "TVRain.nl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png",
+    "country": "NL",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://tvrain.ru/"
+  }
+]

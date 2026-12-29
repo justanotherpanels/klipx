@@ -1,0 +1,207 @@
+[
+  {
+    "name": "2M (576p)",
+    "url": "http://185.9.2.18/chid_218/index.m3u8",
+    "tvg_id": "2M.ma@SD",
+    "logo": "https://i.imgur.com/PJYTfHi.png",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "2M",
+    "website": "https://2m.ma/"
+  },
+  {
+    "name": "2M Monde +1 (1080p)",
+    "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+    "tvg_id": "2MMonde.ma@Plus1",
+    "logo": "https://i.imgur.com/MvpntzA.png",
+    "country": "MA",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "2M",
+    "website": "https://2m.ma/"
+  },
+  {
+    "name": "2M Monde HD (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+    "tvg_id": "2MMonde.ma@HD",
+    "logo": "https://i.imgur.com/MvpntzA.png",
+    "country": "MA",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "2M",
+    "website": "https://2m.ma/"
+  },
+  {
+    "name": "Arryadia (720p)",
+    "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
+    "tvg_id": "Arryadia.ma@SD",
+    "logo": "https://i.imgur.com/XjzK3gZ.png",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://arryadia.snrt.ma/"
+  },
+  {
+    "name": "Chada TV (720p)",
+    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+    "tvg_id": "ChadaTV.ma@SD",
+    "logo": "https://i.imgur.com/inJyJBN.png",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://chadatv.com/"
+  },
+  {
+    "name": "Chada TV (720p)",
+    "url": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8",
+    "tvg_id": "ChadaTV.ma@SD",
+    "logo": "https://i.imgur.com/inJyJBN.png",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://chadatv.com/"
+  },
+  {
+    "name": "Medi 1 TV Arabic (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
+    "tvg_id": "Medi1TVArabic.ma@SD",
+    "logo": "https://i.imgur.com/3YsZPY6.jpeg",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "Medi 1 TV Arabic (1080p) (DVR) (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8",
+    "tvg_id": "Medi1TVArabic.ma@SD",
+    "logo": "https://i.imgur.com/3YsZPY6.jpeg",
+    "country": "MA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "Medi 1 TV Maghreb (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
+    "tvg_id": "Medi1TVMaghreb.ma@SD",
+    "logo": "https://i.imgur.com/F5OFQsp.jpeg",
+    "country": "MA",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "Medi 1 TV Maghreb (1080p) (DVR) (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8",
+    "tvg_id": "Medi1TVMaghreb.ma@SD",
+    "logo": "https://i.imgur.com/F5OFQsp.jpeg",
+    "country": "MA",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "Medi1TV Afrique (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
+    "tvg_id": "Medi1TVAfrique.ma@SD",
+    "logo": "https://i.imgur.com/a20DHnj.png",
+    "country": "MA",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "Medi1TV Afrique (1080p) (DVR) (1080p)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8",
+    "tvg_id": "Medi1TVAfrique.ma@SD",
+    "logo": "https://i.imgur.com/a20DHnj.png",
+    "country": "MA",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Medi1TV",
+    "website": "https://medi1tv.com/"
+  },
+  {
+    "name": "StoryChannel TV (720p)",
+    "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
+    "tvg_id": "StoryChannelTV.ma@SD",
+    "logo": "https://i.imgur.com/ZBV6xph.png",
+    "country": "MA",
+    "languages": [
+      "French",
+      "English",
+      "Kabyle",
+      "Arabic",
+      "Tachawit",
+      "Tachelhit",
+      "Tamasheq",
+      "Central Atlas Tamazight",
+      "Tarifit",
+      "Algerian Sign Language",
+      "Moroccan Sign Language"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://storychannel.tv/"
+  }
+]

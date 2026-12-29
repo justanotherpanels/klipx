@@ -1,0 +1,2065 @@
+[
+  {
+    "name": "48 Hours",
+    "url": "https://jmp2.uk/plu-6346935b94aa8c0007c5b7a2.m3u8",
+    "tvg_id": "48Hours.us@US",
+    "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "CBS News",
+    "website": "https://www.cbsnews.com/live/48-hours/"
+  },
+  {
+    "name": "7th Heaven",
+    "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8",
+    "tvg_id": "7thHeaven.se@SE",
+    "logo": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/seven-heaven-se/details"
+  },
+  {
+    "name": "Afterwork TV",
+    "url": "https://jmp2.uk/plu-68c01954f89c82a68b084a50.m3u8"
+  },
+  {
+    "name": "America's Next Top Model",
+    "url": "https://jmp2.uk/plu-6464cdcaee6a2f000822a7a8.m3u8"
+  },
+  {
+    "name": "Andromeda",
+    "url": "https://jmp2.uk/plu-617807a1a3a6160007f615e4.m3u8"
+  },
+  {
+    "name": "Antiques Road Trip",
+    "url": "https://jmp2.uk/plu-6364f6cd308d210007b5eee9.m3u8",
+    "tvg_id": "AntiquesRoadTrip.us@SD",
+    "logo": "https://i.imgur.com/kkm7VqV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/antiques-road-trip"
+  },
+  {
+    "name": "Are You The One?",
+    "url": "https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8",
+    "tvg_id": "AreYouTheOne.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/are-you-the-one-se/details"
+  },
+  {
+    "name": "Auction Hunters",
+    "url": "https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8",
+    "tvg_id": "AuctionHunters.se@SE",
+    "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/auction-hunters-se/details"
+  },
+  {
+    "name": "AWSN",
+    "url": "https://jmp2.uk/plu-660e7488aec9680008fabcf1.m3u8"
+  },
+  {
+    "name": "Beauty and the Beast",
+    "url": "https://jmp2.uk/plu-6512d6a0a1217e00092c1214.m3u8"
+  },
+  {
+    "name": "Beavis and Butt-Head",
+    "url": "https://jmp2.uk/plu-6486e8b48e3c0a0008e56914.m3u8",
+    "tvg_id": "BeavisandButtHead.se@SE",
+    "logo": "https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/beavis-and-butt-head-se/details"
+  },
+  {
+    "name": "Becker",
+    "url": "https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8",
+    "tvg_id": "Becker.se@SE",
+    "logo": "https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoSVG_1731073536316.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series",
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/becker-se/details"
+  },
+  {
+    "name": "Best of Magnus Midtbø",
+    "url": "https://jmp2.uk/plu-69d7a0dc805a68fcc92037b7.m3u8"
+  },
+  {
+    "name": "Best of MTV",
+    "url": "https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8",
+    "tvg_id": "BestofMTV.se@SE",
+    "logo": "https://images.pluto.tv/channels/632aff5e44111b00076ad9b1/colorLogoSVG_1767773210944.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-xmas-se/details"
+  },
+  {
+    "name": "Best of Paradise Hotel: Finalveckan",
+    "url": "https://jmp2.uk/plu-65e97d41f7f0af0008da2543.m3u8",
+    "tvg_id": "BestofParadiseHotelFinalveckan.se@SE",
+    "logo": "https://images.pluto.tv/channels/65e97d41f7f0af0008da2543/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/best-of-paradise-hotel-finalveckan-se/details"
+  },
+  {
+    "name": "Best of Paradise Hotel: Kyssar & kärlek",
+    "url": "https://jmp2.uk/plu-65b1077e0d9ab40008245b20.m3u8",
+    "tvg_id": "BestofParadiseHotelKyssarkarlek.se@SE",
+    "logo": "https://images.pluto.tv/channels/65b1077e0d9ab40008245b20/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/best-of-paradise-hotel-kyssar-and-karlek-se/details"
+  },
+  {
+    "name": "Best of Paradise Hotel: Pandoras Ask",
+    "url": "https://jmp2.uk/plu-65e97d760d456100082da660.m3u8",
+    "tvg_id": "BestofParadiseHotelPandorasAsk.se@SE",
+    "logo": "https://images.pluto.tv/channels/65e97d760d456100082da660/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/best-of-paradise-hotel-pandoras-ask-se/details"
+  },
+  {
+    "name": "Best of Paradise Hotel: Skolveckan",
+    "url": "https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8",
+    "tvg_id": "BestofParadiseHotelSkolveckan.se@SE",
+    "logo": "https://images.pluto.tv/channels/65e97cd118036500082ed0ce/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/best-of-paradise-hotel-skolveckan-se/details"
+  },
+  {
+    "name": "Best of The Drew Barrymore Show",
+    "url": "https://jmp2.uk/plu-630483153a21200007f1920f.m3u8"
+  },
+  {
+    "name": "BET",
+    "url": "https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8",
+    "tvg_id": "BET.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bet-se/details"
+  },
+  {
+    "name": "Bloomberg TV+",
+    "url": "https://jmp2.uk/plu-61de8fa251cca800076dde41.m3u8",
+    "tvg_id": "BloombergTV.us@Plus",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.bloomberg.com/live/us/btv"
+  },
+  {
+    "name": "Bondi Rescue (720p)",
+    "url": "https://jmp2.uk/plu-660d67eec8311c0008b8c3f7.m3u8"
+  },
+  {
+    "name": "Britain's Next Top Model",
+    "url": "https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8",
+    "tvg_id": "BritainsNextTopModel.se@SE",
+    "logo": "https://images.pluto.tv/channels/67a09ddc21af380008088dc3/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/britain-s-next-top-model-se/details"
+  },
+  {
+    "name": "Broad City",
+    "url": "https://jmp2.uk/plu-65cba7b1ec452d0008acbed8.m3u8",
+    "tvg_id": "BroadCity.se@SE",
+    "logo": "https://images.pluto.tv/channels/65cba73611ced700082123bc/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/broad-city-se/details"
+  },
+  {
+    "name": "Bull",
+    "url": "https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8",
+    "tvg_id": "Bull.se@SE",
+    "logo": "https://images.pluto.tv/channels/6964b982ca459f9b939da8e6/colorLogoSVG_1770900947317.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bull-ptv2/details"
+  },
+  {
+    "name": "Buying Blind Denmark",
+    "url": "https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8",
+    "tvg_id": "BuyingBlindDenmark.se@SE",
+    "logo": "https://images.pluto.tv/channels/63c6a7544faf1c0007b496d7/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Cooking",
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/buying-blind-denmark-se/details"
+  },
+  {
+    "name": "Car Chase (720p)",
+    "url": "https://jmp2.uk/plu-65a93be02fac9c00083cbac4.m3u8"
+  },
+  {
+    "name": "Caroline in the City",
+    "url": "https://jmp2.uk/plu-66a7ab4dcd0d3100084395b4.m3u8",
+    "tvg_id": "CarolineintheCity.se@SE",
+    "logo": "https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/caroline-in-the-city-se/details"
+  },
+  {
+    "name": "CBS News 24/7 (720p)",
+    "url": "https://jmp2.uk/plu-6231e9b7f6deff00074674f4.m3u8",
+    "tvg_id": "CBSNews247.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "CBS News and Stations",
+    "website": "https://www.cbsnews.com/"
+  },
+  {
+    "name": "Celeb Reality (720p)",
+    "url": "https://jmp2.uk/plu-65788727a620e30008fe4d88.m3u8"
+  },
+  {
+    "name": "Chappelle's Show",
+    "url": "https://jmp2.uk/plu-65e9783b0d456100082d9e05.m3u8",
+    "tvg_id": "ChappellesShow.se@SE",
+    "logo": "https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/chappelles-show-se/details"
+  },
+  {
+    "name": "Cheaters",
+    "url": "https://jmp2.uk/plu-651e67763fd33c0008f07170.m3u8"
+  },
+  {
+    "name": "Come Dine with Me (720p)",
+    "url": "https://jmp2.uk/plu-65d724a9d8adfa00086c8ae9.m3u8"
+  },
+  {
+    "name": "Comedy Central",
+    "url": "https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+    "tvg_id": "ComedyCentral.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/comedy-central-se/details"
+  },
+  {
+    "name": "COPS",
+    "url": "https://jmp2.uk/plu-6400be67219c4c00081755d3.m3u8",
+    "tvg_id": "Cops.us@SD",
+    "logo": "https://i.imgur.com/J3XO6V2.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/cops"
+  },
+  {
+    "name": "Crime 360 (720p)",
+    "url": "https://jmp2.uk/plu-6578875614fbe400086e319e.m3u8",
+    "tvg_id": "Crime360.us@SD",
+    "logo": "https://i.imgur.com/IjtaG1m.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/crime-360"
+  },
+  {
+    "name": "Crime Scene Solvers",
+    "url": "https://jmp2.uk/plu-64268f52b065d900085eb42b.m3u8"
+  },
+  {
+    "name": "Dallas Cowboys Cheerleaders",
+    "url": "https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8",
+    "tvg_id": "DallasCowboysCheerleaders.se@SE",
+    "logo": "https://images.pluto.tv/channels/64e87c6b28cec700088ceb55/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/dallas-cowboys-cheerleaders-se/details"
+  },
+  {
+    "name": "Dance Moms (720p)",
+    "url": "https://jmp2.uk/plu-65788670b9adc40008025500.m3u8"
+  },
+  {
+    "name": "Dating Naked UK",
+    "url": "https://jmp2.uk/plu-692edd6bdb8695f63e14f3b9.m3u8",
+    "tvg_id": "DatingNakedUK.se@SE",
+    "logo": "https://images.pluto.tv/channels/692edc78d52ea9e4858cf78f/colorLogoSVG_1768226003744.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/dating-naked-ptv2/details"
+  },
+  {
+    "name": "DFB Play TV (720p)",
+    "url": "https://jmp2.uk/plu-66461f433d173b000805eeeb.m3u8"
+  },
+  {
+    "name": "Diagnosis Murder",
+    "url": "https://jmp2.uk/plu-668bf9be0642e5000815102d.m3u8"
+  },
+  {
+    "name": "Doc Martin",
+    "url": "https://jmp2.uk/plu-62b1e5e77d15410007f798c6.m3u8"
+  },
+  {
+    "name": "Dog The Bounty Hunter (720p)",
+    "url": "https://jmp2.uk/plu-657886bfb9adc40008025554.m3u8",
+    "tvg_id": "DogtheBountyHunter.us@US",
+    "logo": "https://i.imgur.com/lMICupK.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/dog-the-bounty-hunter"
+  },
+  {
+    "name": "Dominance FC TV",
+    "url": "https://jmp2.uk/plu-67a23bb777796f00080edaec.m3u8"
+  },
+  {
+    "name": "Dr. Quinn Medicine Woman",
+    "url": "https://jmp2.uk/plu-68f0f7dea362b63a8df50bd4.m3u8"
+  },
+  {
+    "name": "Duck Dynasty (720p)",
+    "url": "https://jmp2.uk/plu-65788611a620e30008fe36ff.m3u8",
+    "tvg_id": "DuckDynasty.us@UK",
+    "logo": "https://i.imgur.com/vMcSlwm.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/duck-dynasty-gb"
+  },
+  {
+    "name": "Dynastin",
+    "url": "https://jmp2.uk/plu-68f0fb155d6fb43948165d32.m3u8"
+  },
+  {
+    "name": "Escape to the Country (720p)",
+    "url": "https://jmp2.uk/plu-66d714d815d2c60008cec6d2.m3u8"
+  },
+  {
+    "name": "Euronews English (720p)",
+    "url": "https://jmp2.uk/plu-61de90a47365340007f77c27.m3u8",
+    "tvg_id": "EuronewsEnglish.fr@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698907bac4421ebc533647/images/logo_20231218_175557_70.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Euronews",
+    "website": "https://www.euronews.com/"
+  },
+  {
+    "name": "Everybody Hates Chris",
+    "url": "https://jmp2.uk/plu-697b5be36dc3c71eb14d728a.m3u8",
+    "tvg_id": "EverybodyHatesChris.se@SE",
+    "logo": "https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/everybody-hates-chris-ptv1/details"
+  },
+  {
+    "name": "Ex On The Beach",
+    "url": "https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8",
+    "tvg_id": "MTVExOnTheBeach.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/ex-on-the-beach-se/details"
+  },
+  {
+    "name": "FailArmy",
+    "url": "https://jmp2.uk/plu-6178037c35922000072a2ff5.m3u8",
+    "tvg_id": "FailArmy.us@US",
+    "logo": "https://i.imgur.com/VIpQJxL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://www.failarmy.com/pages/streaming"
+  },
+  {
+    "name": "Family Ties",
+    "url": "https://jmp2.uk/plu-654a510d986ad20008a45874.m3u8"
+  },
+  {
+    "name": "Farscape",
+    "url": "https://jmp2.uk/plu-699c1c633d27d6da460bbcae.m3u8",
+    "tvg_id": "Farscape.us@SD",
+    "logo": "https://i.imgur.com/2WH4lSc.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/farscape"
+  },
+  {
+    "name": "FBI Files",
+    "url": "https://jmp2.uk/plu-61814b9a9704450007e52316.m3u8",
+    "tvg_id": "FBIFiles.us@UK",
+    "logo": "https://i.imgur.com/vzYDSLo.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-fbi-files-gb"
+  },
+  {
+    "name": "FIFA+",
+    "url": "https://jmp2.uk/plu-660bfcd07bcd860008796ae8.m3u8",
+    "tvg_id": "FIFAPlus.uk@English",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.plus.fifa.com/"
+  },
+  {
+    "name": "Flipper: The New Adventures",
+    "url": "https://jmp2.uk/plu-698dde7c8b5c1e0795b85739.m3u8"
+  },
+  {
+    "name": "Forensic Files",
+    "url": "https://jmp2.uk/plu-618124b2e53c8d00077b37f8.m3u8",
+    "tvg_id": "ForensicFiles.us@SD",
+    "logo": "https://i.imgur.com/V5vvuLK.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/forensic-files"
+  },
+  {
+    "name": "Frusna Vägar",
+    "url": "https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8",
+    "tvg_id": "FrusnaVagar.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/frusna-vagar-se-ptv1/details"
+  },
+  {
+    "name": "Geordie Shore",
+    "url": "https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8",
+    "tvg_id": "GeordieShore.se@SE",
+    "logo": "https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/geordie-shore-se/details"
+  },
+  {
+    "name": "Ghost Dimension",
+    "url": "https://jmp2.uk/plu-619e4726b9997a00072a4059.m3u8",
+    "tvg_id": "GhostDimension.us@UK",
+    "logo": "https://i.imgur.com/a0jOxez.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/ghost-dimension-gb"
+  },
+  {
+    "name": "Happy Days",
+    "url": "https://jmp2.uk/plu-654a52254d6d8f00084eacfc.m3u8"
+  },
+  {
+    "name": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8",
+    "tvg_id": "HellsKitchen.us@UK",
+    "logo": "https://i.imgur.com/P9eT0O9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/hells-kitchen-gb"
+  },
+  {
+    "name": "Highway to Heaven",
+    "url": "https://jmp2.uk/plu-68c015dc6523408b14f54dee.m3u8",
+    "tvg_id": "HighwaytoHeaven.us@UK",
+    "logo": "https://i.imgur.com/e6pvibn.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/highway-to-heaven-gb"
+  },
+  {
+    "name": "Horse & Country (720p)",
+    "url": "https://jmp2.uk/plu-671b4e8bc7626f00089b7194.m3u8"
+  },
+  {
+    "name": "Hot Ones",
+    "url": "https://jmp2.uk/plu-655caa815812e80008884322.m3u8"
+  },
+  {
+    "name": "House of Lies",
+    "url": "https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8",
+    "tvg_id": "HouseofLies.se@SE",
+    "logo": "https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoSVG_1769415649672.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/house-of-lies-ptv2/details"
+  },
+  {
+    "name": "Högspänning",
+    "url": "https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8",
+    "tvg_id": "Hogspanning.se@SE",
+    "logo": "https://images.pluto.tv/channels/6537abf42cf1310008441686/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/hogspanning-se/details"
+  },
+  {
+    "name": "I Survived (720p)",
+    "url": "https://jmp2.uk/plu-657887d9dfed030008ce8aa8.m3u8"
+  },
+  {
+    "name": "iCarly",
+    "url": "https://jmp2.uk/plu-61c185049e0bde0007820039.m3u8"
+  },
+  {
+    "name": "Ice Pilots",
+    "url": "https://jmp2.uk/plu-62cdaef300a4b3000739b1bf.m3u8",
+    "tvg_id": "IcePilots.us@Germany",
+    "logo": "https://i.imgur.com/F8GBYq3.png",
+    "country": "US",
+    "languages": [
+      "German"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/ice-pilots-gb"
+  },
+  {
+    "name": "Ice Road Truckers (720p)",
+    "url": "https://jmp2.uk/plu-62beb6c0371e6c000775930f.m3u8"
+  },
+  {
+    "name": "Inter 24/7 (720p)",
+    "url": "https://jmp2.uk/plu-691ed77b1308fa77bb2d5562.m3u8"
+  },
+  {
+    "name": "Iron Chef",
+    "url": "https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8",
+    "tvg_id": "IronChef.us@US",
+    "logo": "https://i.imgur.com/rk7fMNe.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/iron-chef-ptv2"
+  },
+  {
+    "name": "Jade Fever",
+    "url": "https://jmp2.uk/plu-660d6b3caec9680008f8debe.m3u8"
+  },
+  {
+    "name": "JAG",
+    "url": "https://jmp2.uk/plu-654a515f986ad20008a4593b.m3u8"
+  },
+  {
+    "name": "Jakt är Jakt",
+    "url": "https://jmp2.uk/plu-62e7babea3e6270007f5564a.m3u8"
+  },
+  {
+    "name": "Jersey Shore",
+    "url": "https://jmp2.uk/plu-64424c1be94c380008d0a98c.m3u8"
+  },
+  {
+    "name": "Jersey Shore Family Vacation",
+    "url": "https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8",
+    "tvg_id": "JerseyShoreFamilyVacation.se@SE",
+    "logo": "https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/jersey-shore-family-vacation-se/details"
+  },
+  {
+    "name": "Judge Judy",
+    "url": "https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8",
+    "tvg_id": "JudgeJudy.se@SE",
+    "logo": "https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/judge-judy-se/details"
+  },
+  {
+    "name": "Just for Laughs GAGS (720p)",
+    "url": "https://jmp2.uk/plu-61780ce4c215ad0007a66ab2.m3u8",
+    "tvg_id": "JustforLaughsGags.us@SD",
+    "logo": "https://i.imgur.com/HjVEVMJ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "Key & Peele",
+    "url": "https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8",
+    "tvg_id": "KeyPeele.se@SE",
+    "logo": "https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/key-and-peele-se/details"
+  },
+  {
+    "name": "Klovn",
+    "url": "https://jmp2.uk/plu-65a63ff00d9ab400080b101c.m3u8",
+    "tvg_id": "Klovn.se@SE",
+    "logo": "https://images.pluto.tv/channels/65a63ff00d9ab400080b101c/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/kvlon-se/details"
+  },
+  {
+    "name": "Love Boat",
+    "url": "https://jmp2.uk/plu-654a517ff91d250008ac2d4a.m3u8"
+  },
+  {
+    "name": "Lyxfällan",
+    "url": "https://jmp2.uk/plu-61c18f62f5acaf0007f83135.m3u8",
+    "tvg_id": "Lyxfallan.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c18f62f5acaf0007f83135/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/lyxfallan-se/details"
+  },
+  {
+    "name": "Lyxfällan Danmark",
+    "url": "https://jmp2.uk/plu-61c19165decece0007e9b2f3.m3u8",
+    "tvg_id": "LyxfallanDanmark.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c19165decece0007e9b2f3/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/lyxfallan-danmark-se/details"
+  },
+  {
+    "name": "Lyxfällan Norge",
+    "url": "https://jmp2.uk/plu-67f7d328efc5473b6b4ac5f4.m3u8",
+    "tvg_id": "LyxfallanNorge.se@SE",
+    "logo": "https://images.pluto.tv/channels/67f7d328efc5473b6b4ac5f4/colorLogoSVG_1745915911966.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/lyxfallan-norge-se/details"
+  },
+  {
+    "name": "MacGyver",
+    "url": "https://jmp2.uk/plu-63a19eceb3d0eb0007439c34.m3u8"
+  },
+  {
+    "name": "Man with a Plan",
+    "url": "https://jmp2.uk/plu-6825efbb9eed174f7ffbe5b0.m3u8",
+    "tvg_id": "ManwithaPlan.se@SE",
+    "logo": "https://images.pluto.tv/channels/678f88bb272ded16b1558c5e/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/man-with-a-plan-se/details"
+  },
+  {
+    "name": "Mannen som talar med hundar",
+    "url": "https://jmp2.uk/plu-6501ae4998020f00085040ed.m3u8"
+  },
+  {
+    "name": "Matlock",
+    "url": "https://jmp2.uk/plu-66290c12801af8000850c1a9.m3u8"
+  },
+  {
+    "name": "Medium",
+    "url": "https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8",
+    "tvg_id": "Medium.se@SE",
+    "logo": "https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoSVG_1760621997644.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/medium-se/details"
+  },
+  {
+    "name": "Melrose Place",
+    "url": "https://jmp2.uk/plu-62a0b070d4566c0007a0d1bd.m3u8"
+  },
+  {
+    "name": "Merry Christmas from Viafree",
+    "url": "https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8",
+    "tvg_id": "MerryChristmasfromViafree.se@SE",
+    "logo": "https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/merry-christmas-from-viafree-se/details"
+  },
+  {
+    "name": "Mission Impossible",
+    "url": "https://jmp2.uk/plu-639b4f14be012600070fe1be.m3u8"
+  },
+  {
+    "name": "Modern Marvels (720p)",
+    "url": "https://jmp2.uk/plu-6578878132c1b300089aa005.m3u8"
+  },
+  {
+    "name": "MODUS Super Series Darts (720p)",
+    "url": "https://jmp2.uk/plu-6716571bc7626f000890c518.m3u8"
+  },
+  {
+    "name": "Monster Jam (720p)",
+    "url": "https://jmp2.uk/plu-65c340983ba51e00083988e8.m3u8",
+    "tvg_id": "MonsterJam.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports",
+      "Outdoor"
+    ],
+    "website": "https://www.monsterjam.com/en-us/streaming/"
+  },
+  {
+    "name": "MTV Catfish (720p)",
+    "url": "https://jmp2.uk/plu-61780d4267bf4d00077ddd73.m3u8"
+  },
+  {
+    "name": "MTV Dating (720p)",
+    "url": "https://jmp2.uk/plu-685140f121f49d1b9d178249.m3u8"
+  },
+  {
+    "name": "MTV Reality (720p)",
+    "url": "https://jmp2.uk/plu-685139b0f7d8b74b62f41c96.m3u8"
+  },
+  {
+    "name": "MTV Ridiculousness (720p)",
+    "url": "https://jmp2.uk/plu-62cda0dfddc1040008fccacc.m3u8"
+  },
+  {
+    "name": "MTV Teen Mom (720p)",
+    "url": "https://jmp2.uk/plu-61c09342b3a6230007a45119.m3u8"
+  },
+  {
+    "name": "NonStop Kung Fu",
+    "url": "https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8",
+    "tvg_id": "NonStopKungFu.se@SE",
+    "logo": "https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoSVG_1732112044457.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nonstop-kung-fu-se/details"
+  },
+  {
+    "name": "Nosey",
+    "url": "https://jmp2.uk/plu-619e4833244e500007564d5a.m3u8",
+    "tvg_id": "Nosey.us@US",
+    "logo": "https://images.crunchbase.com/image/upload/ekrujg3jauqksps6clsq",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/nosey"
+  },
+  {
+    "name": "Numb3rs",
+    "url": "https://jmp2.uk/plu-63dbe8a1c111bc0008dec8b8.m3u8"
+  },
+  {
+    "name": "On the Case",
+    "url": "https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8",
+    "tvg_id": "OnTheCase.us@UK",
+    "logo": "https://i.imgur.com/TAmVjUL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/on-the-case-gb"
+  },
+  {
+    "name": "Paradise",
+    "url": "https://jmp2.uk/plu-6380c73f76e43f000721f73b.m3u8",
+    "tvg_id": "Paradise.se@SE",
+    "logo": "https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/paradise-se/details"
+  },
+  {
+    "name": "Paradise Hotel",
+    "url": "https://jmp2.uk/plu-61c18e1e0cd4cc00076bc4b3.m3u8",
+    "tvg_id": "ParadiseHotel.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/paradise-hotel-se/details"
+  },
+  {
+    "name": "PGA TOUR (720p)",
+    "url": "https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8",
+    "tvg_id": "PGATour.us@SD",
+    "logo": "https://i.imgur.com/J0TY9dG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pga-tour"
+  },
+  {
+    "name": "Pimp My Ride",
+    "url": "https://jmp2.uk/plu-61c09a3894aa450007814aea.m3u8"
+  },
+  {
+    "name": "Pluto TV Action",
+    "url": "https://jmp2.uk/plu-61c0b0688a80a4000703fbcb.m3u8"
+  },
+  {
+    "name": "Pluto TV Bud & Terence",
+    "url": "https://jmp2.uk/plu-65b917720d9ab4000833f323.m3u8",
+    "tvg_id": "PlutoTVBudTerence.se@SE",
+    "logo": "https://images.pluto.tv/channels/65b917d333ea860008598a05/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-bud-and-terence-fi/details"
+  },
+  {
+    "name": "Pluto TV Buskis",
+    "url": "https://jmp2.uk/plu-660d5f2a635c75000828855f.m3u8",
+    "tvg_id": "PlutoTVBuskis.se@SE",
+    "logo": "https://images.pluto.tv/channels/660d5f2a635c75000828855f/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-buskis-se/details"
+  },
+  {
+    "name": "Pluto TV Dokumentär",
+    "url": "https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8",
+    "tvg_id": "PlutoTVDokumentar.se@SE",
+    "logo": "https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-dokumentar-dk/details"
+  },
+  {
+    "name": "Pluto TV Film",
+    "url": "https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8",
+    "tvg_id": "PlutoTVFilm.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-film-dk/details"
+  },
+  {
+    "name": "Pluto TV Handboll Highlights",
+    "url": "https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8",
+    "tvg_id": "PlutoTVHandbollHighlights.se@SE",
+    "logo": "https://images.pluto.tv/channels/68dfa3e2cc3c6cd904052c41/colorLogoSVG_1761838923895.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-handboll-highlights-se/details"
+  },
+  {
+    "name": "Pluto TV Handboll Live",
+    "url": "https://jmp2.uk/plu-686faf533ffa5e0c912688e7.m3u8",
+    "tvg_id": "PlutoTVHandbollLive.se@SE",
+    "logo": "https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoSVG_1762169250744.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-handboll-live-se/details"
+  },
+  {
+    "name": "Pluto TV Harlequin",
+    "url": "https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8",
+    "tvg_id": "PlutoTVHarlequin.se@SE",
+    "logo": "https://images.pluto.tv/channels/68c01c2474f43c4c1f99a91c/colorLogoSVG_1770018515544.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-harlequin-fi/details"
+  },
+  {
+    "name": "Pluto TV Horror",
+    "url": "https://jmp2.uk/plu-63a19e1b9ab2df0007bef7a7.m3u8"
+  },
+  {
+    "name": "Pluto TV John Wayne",
+    "url": "https://jmp2.uk/plu-655caaaac0fc8800086f5d99.m3u8",
+    "tvg_id": "PlutoTVJohnWayne.se@SE",
+    "logo": "https://images.pluto.tv/channels/66290356cee0d9000864766e/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-john-wayne-fi/details"
+  },
+  {
+    "name": "Pluto TV Juniorklubben (720p)",
+    "url": "https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8",
+    "tvg_id": "PlutoTVJuniorklubben.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoSVG_1748329348298.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-juniorklubben-dk/details"
+  },
+  {
+    "name": "Pluto TV Komedi",
+    "url": "https://jmp2.uk/plu-61c0b36d18447e000717d686.m3u8",
+    "tvg_id": "PlutoTVKomedi.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c0b36d18447e000717d686/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-komedi-se/details"
+  },
+  {
+    "name": "Pluto TV Kultfilmer",
+    "url": "https://jmp2.uk/plu-63dbe8c8a9957100087798a3.m3u8",
+    "tvg_id": "PlutoTVKultfilmer.se@SE",
+    "logo": "https://images.pluto.tv/channels/63dbe80f60bc8f0008aa7c78/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-kultfilmer-no/details"
+  },
+  {
+    "name": "Pluto TV Motor",
+    "url": "https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8",
+    "tvg_id": "PlutoTVMotor.se@SE",
+    "logo": "https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoSVG_1761126158201.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Auto"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-motor-dk/details"
+  },
+  {
+    "name": "Pluto TV Paranormal",
+    "url": "https://jmp2.uk/plu-62b1e4189f5db20007ff03be.m3u8"
+  },
+  {
+    "name": "Pluto TV Romantik",
+    "url": "https://jmp2.uk/plu-63a19da6847a090007f230da.m3u8",
+    "tvg_id": "PlutoTVRomantik.se@SE",
+    "logo": "https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoSVG_1767773445743.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-under-misteltenen-dk/details"
+  },
+  {
+    "name": "Pluto TV Sci-Fi",
+    "url": "https://jmp2.uk/plu-61f9597e78607000074f6c2a.m3u8"
+  },
+  {
+    "name": "Pluto TV Snooker 900 (720p)",
+    "url": "https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8",
+    "tvg_id": "PlutoTVSnooker900.se@SE",
+    "logo": "https://images.pluto.tv/channels/68ac55bb3efb41cd979a65ec/colorLogoSVG_1760517437901.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-snooker-900/details"
+  },
+  {
+    "name": "Pluto TV Sport",
+    "url": "https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8",
+    "tvg_id": "PlutoTVSport.se@SE",
+    "logo": "https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoSVG_1746816937176.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-sport-dk/details"
+  },
+  {
+    "name": "Pluto TV Tecknade klassiker (720p)",
+    "url": "https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8",
+    "tvg_id": "PlutoTVTecknadeklassiker.se@SE",
+    "logo": "https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoSVG_1748955340770.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-tecknade-klassiker-se/details"
+  },
+  {
+    "name": "Pluto TV Tecknat (720p)",
+    "url": "https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8",
+    "tvg_id": "PlutoTVTecknat.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c0b6f028e94c000782684a/colorLogoSVG_1749627926077.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-tecknat-ptv1/details"
+  },
+  {
+    "name": "Pluto TV True Crime",
+    "url": "https://jmp2.uk/plu-61c0b438244e50000758083b.m3u8"
+  },
+  {
+    "name": "Pluto TV Ungdomsserier (720p)",
+    "url": "https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8",
+    "tvg_id": "PlutoTVUngdomsserier.se@SE",
+    "logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoSVG_1748270784283.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-ungdomsserier-dk/details"
+  },
+  {
+    "name": "Pluto TV Världskrigen",
+    "url": "https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8",
+    "tvg_id": "PlutoTVVarldskrigen.se@SE",
+    "logo": "https://images.pluto.tv/channels/677d3ad04bd63600082f7c54/colorLogoSVG_1759445391958.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-varldskrigen-se/details"
+  },
+  {
+    "name": "Pluto TV Wild West",
+    "url": "https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8",
+    "tvg_id": "PlutoTVWildWest.se@SE",
+    "logo": "https://images.pluto.tv/channels/68c017fcf89c82a68b08329b/colorLogoSVG_1761920437004.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-wild-west-fi/details"
+  },
+  {
+    "name": "Project Runway (720p)",
+    "url": "https://jmp2.uk/plu-62724c8465731f0007b6cd86.m3u8"
+  },
+  {
+    "name": "Rawhide",
+    "url": "https://jmp2.uk/plu-6964bb3640c8de392514a0c6.m3u8"
+  },
+  {
+    "name": "Realmadrid TV (720p)",
+    "url": "https://jmp2.uk/plu-660d7232635c75000828c95a.m3u8"
+  },
+  {
+    "name": "Renegade",
+    "url": "https://jmp2.uk/plu-699c1998d5b4d030870ff998.m3u8"
+  },
+  {
+    "name": "Reno 911",
+    "url": "https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8",
+    "tvg_id": "Reno911.se@SE",
+    "logo": "https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/reno-911-se/details"
+  },
+  {
+    "name": "Retake E-sport Live",
+    "url": "https://jmp2.uk/plu-69a164f76c0414a7ec68de54.m3u8"
+  },
+  {
+    "name": "Ridiculousness Nya avsnitt",
+    "url": "https://jmp2.uk/plu-68dfa1e7fae18f8db6218703.m3u8",
+    "tvg_id": "RidiculousnessNyaavsnitt.se@SE",
+    "logo": "https://images.pluto.tv/channels/68dfa1e7fae18f8db6218703/colorLogoSVG_1762543434712.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/ridiculousness-nya-avsnitt-se/details"
+  },
+  {
+    "name": "River Monsters (720p)",
+    "url": "https://jmp2.uk/plu-662a26cb5a402e00086b2801.m3u8"
+  },
+  {
+    "name": "Sabrina the Teenage Witch",
+    "url": "https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8",
+    "tvg_id": "SabrinatheTeenageWitch.se@SE",
+    "logo": "https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/sabrina-the-teenage-witch-se/details"
+  },
+  {
+    "name": "Scorpion",
+    "url": "https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8",
+    "tvg_id": "Scorpion.se@SE",
+    "logo": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/scorpion-se/details"
+  },
+  {
+    "name": "Skål",
+    "url": "https://jmp2.uk/plu-64188b8483f58900083bc954.m3u8"
+  },
+  {
+    "name": "Skönhetsfällan Danmark",
+    "url": "https://jmp2.uk/plu-643808dce0789d00084797f6.m3u8",
+    "tvg_id": "SkonhetsfallanDanmark.se@SE",
+    "logo": "https://images.pluto.tv/channels/643808dce0789d00084797f6/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/skonhetsfallan-danmark-se/details"
+  },
+  {
+    "name": "Smithsonian Channel Selects",
+    "url": "https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8"
+  },
+  {
+    "name": "Smurfarna",
+    "url": "https://jmp2.uk/plu-68adb11bf84960586ad4aae4.m3u8"
+  },
+  {
+    "name": "South Park",
+    "url": "https://jmp2.uk/plu-61c0b627e3ed94000793c18a.m3u8"
+  },
+  {
+    "name": "South Park Armageddon",
+    "url": "https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8",
+    "tvg_id": "SouthParkArmageddon.se@SE",
+    "logo": "https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-armageddon-se/details"
+  },
+  {
+    "name": "South Park Rockin' Out",
+    "url": "https://jmp2.uk/plu-664f13aff9992200084a3532.m3u8",
+    "tvg_id": "SouthParkRockinOut.se@SE",
+    "logo": "https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-rockin-out-se/details"
+  },
+  {
+    "name": "South Park: Butters Collection",
+    "url": "https://jmp2.uk/plu-65d881d566eec8000887f6bb.m3u8",
+    "tvg_id": "SouthParkButtersCollection.se@SE",
+    "logo": "https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-butters-collection-se/details"
+  },
+  {
+    "name": "South Park: Into the Stars",
+    "url": "https://jmp2.uk/plu-664f0eea0120f40008bf97d6.m3u8",
+    "tvg_id": "SouthParkIntotheStars.se@SE",
+    "logo": "https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-into-the-stars-se/details"
+  },
+  {
+    "name": "South Park: Kenny Collection",
+    "url": "https://jmp2.uk/plu-65d880cea25d5e0008315b0a.m3u8"
+  },
+  {
+    "name": "South Park: Kyle Collection",
+    "url": "https://jmp2.uk/plu-65d882394e01740008a36768.m3u8"
+  },
+  {
+    "name": "South Park: Stan Collection",
+    "url": "https://jmp2.uk/plu-65d881914e01740008a36603.m3u8"
+  },
+  {
+    "name": "Space Live (720p)",
+    "url": "https://jmp2.uk/plu-69b16e2b65c1df7564fc750b.m3u8",
+    "tvg_id": "SpaceLivepoweredbysen.uk@SD",
+    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800007C5_20251209T004625SQUARE.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Relax",
+      "Travel"
+    ],
+    "website": "https://www.sen.com/live"
+  },
+  {
+    "name": "Star Trek Movies",
+    "url": "https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8",
+    "tvg_id": "StarTrekMovies.se@SE",
+    "logo": "https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/star-trek-movies-se/details"
+  },
+  {
+    "name": "Star Trek: The Original Series",
+    "url": "https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8",
+    "tvg_id": "StarTrekTheOriginalSeries.se@SE",
+    "logo": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoSVG_1765465486347.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/star-trek-the-original-series-ptv2/details"
+  },
+  {
+    "name": "Stugfixarna Norge",
+    "url": "https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8",
+    "tvg_id": "StugfixarnaNorge.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c18ec6ac860c0007684981/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Cooking",
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/stugfixarna-norge-se/details"
+  },
+  {
+    "name": "SvampBob Fyrkant (720p)",
+    "url": "https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8",
+    "tvg_id": "SvampBobFyrkant.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/svampbob-fyrkant-se/details"
+  },
+  {
+    "name": "Svenska Hollywoodfruar",
+    "url": "https://jmp2.uk/plu-61c1921610d254000727eebd.m3u8",
+    "tvg_id": "SvenskaHollywoodfruar.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c1921610d254000727eebd/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/svenska-hollywoodfruar-se/details"
+  },
+  {
+    "name": "Svenska Truckers",
+    "url": "https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8",
+    "tvg_id": "SvenskaTruckers.se@SE",
+    "logo": "https://images.pluto.tv/channels/61f128f68a1dfc00086470af/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/svenska-truckers-se/details"
+  },
+  {
+    "name": "Tareq Taylor's Nordic Cookery",
+    "url": "https://jmp2.uk/plu-63c95491808b740007608a74.m3u8"
+  },
+  {
+    "name": "Taxi",
+    "url": "https://jmp2.uk/plu-66b22c9aa79dea0008cee4a9.m3u8"
+  },
+  {
+    "name": "Tennis Channel (720p)",
+    "url": "https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8",
+    "tvg_id": "TennisChannel.us@SD",
+    "logo": "https://i.imgur.com/tsljAnY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.tennischannel.app/"
+  },
+  {
+    "name": "The 4400",
+    "url": "https://jmp2.uk/plu-69afecd4686531d5faac86e2.m3u8"
+  },
+  {
+    "name": "The Daily Show",
+    "url": "https://jmp2.uk/plu-65c0978360eb870008bc9d5b.m3u8",
+    "tvg_id": "TheDailyShow.se@SE",
+    "logo": "https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/the-daily-show-se/details"
+  },
+  {
+    "name": "The Graham Norton Show (720p)",
+    "url": "https://jmp2.uk/plu-6915de3d74601d957afa4592.m3u8",
+    "tvg_id": "TheGrahamNortonShow.uk@SD",
+    "logo": "https://images.pluto.tv/channels/66e06576abec540008cc17a9/colorLogoPNG.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "The Hills",
+    "url": "https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8",
+    "tvg_id": "MTVTheHills.se@SE",
+    "logo": "https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/the-hills-se/details"
+  },
+  {
+    "name": "The L Word",
+    "url": "https://jmp2.uk/plu-693ae4ee25e9a6646b198fb0.m3u8",
+    "tvg_id": "TheLWord.se@SE",
+    "logo": "https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoSVG_1768226798170.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/the-l-word-ptv2/details"
+  },
+  {
+    "name": "The Millers",
+    "url": "https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8",
+    "tvg_id": "TheMillers.se@SE",
+    "logo": "https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoSVG_1776168453662.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/millers-ptv3/details"
+  },
+  {
+    "name": "The Nanny",
+    "url": "https://jmp2.uk/plu-6391df52d146a40007c265f3.m3u8",
+    "tvg_id": "TheNanny.us@UK",
+    "logo": "https://i.imgur.com/1caOriu.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/the-nanny-gb"
+  },
+  {
+    "name": "The Nanny & Mr Sheffield A Fine Romance",
+    "url": "https://jmp2.uk/plu-686d01ad94a028da3aaca6b3.m3u8"
+  },
+  {
+    "name": "The New Detectives",
+    "url": "https://jmp2.uk/plu-61814dd68a368d0007d78c53.m3u8"
+  },
+  {
+    "name": "The Twilight Zone",
+    "url": "https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8",
+    "tvg_id": "TheTwilightZone.se@SE",
+    "logo": "https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/the-twilight-zone-se/details"
+  },
+  {
+    "name": "The Wild Wild West",
+    "url": "https://jmp2.uk/plu-6964bcf9ae33e24d911d7e1c.m3u8"
+  },
+  {
+    "name": "Tosh.0",
+    "url": "https://jmp2.uk/plu-65e97856ec9fda0008cb453c.m3u8"
+  },
+  {
+    "name": "Totally Turtles (720p)",
+    "url": "https://jmp2.uk/plu-61c185e36faf920007f04b6e.m3u8"
+  },
+  {
+    "name": "True crime från Viaplay",
+    "url": "https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8",
+    "tvg_id": "TruecrimefranViaplay.se@SE",
+    "logo": "https://images.pluto.tv/channels/645cb7857cb4b1000859c57c/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/true-crime-fran-viaplay-se/details"
+  },
+  {
+    "name": "UFC (720p)",
+    "url": "https://jmp2.uk/plu-6792066f3de7c8cf941e7ce3.m3u8"
+  },
+  {
+    "name": "Unsolved Mysteries",
+    "url": "https://jmp2.uk/plu-6181498caf6afc0007de9e72.m3u8",
+    "tvg_id": "UnsolvedMysteries.us@US",
+    "logo": "https://i.imgur.com/De3khrX.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "FilmRise",
+    "website": "https://www.radialentertainment.com/unsolved-mysteries"
+  },
+  {
+    "name": "Walker Texas Ranger",
+    "url": "https://jmp2.uk/plu-62a0b114a1c8650007e93688.m3u8",
+    "tvg_id": "WalkerTexasRanger.us@France",
+    "logo": "https://i.imgur.com/0N7EhuD.png",
+    "country": "US",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/walker-texas-ranger-fr"
+  },
+  {
+    "name": "Wildfire",
+    "url": "https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8",
+    "tvg_id": "Wildfire.se@SE",
+    "logo": "https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoSVG.svg",
+    "country": "SE",
+    "languages": [
+      "English",
+      "Swedish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/wildfire-se/details"
+  },
+  {
+    "name": "World Poker Tour",
+    "url": "https://jmp2.uk/plu-617805a67267650007573ffd.m3u8",
+    "tvg_id": "WorldPokerTour.us@US",
+    "logo": "https://i.imgur.com/98kLMjj.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.worldpokertour.tv/watch/channel/live/live/hFz9XetVSqRy-pluto"
+  }
+]

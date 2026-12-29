@@ -1,0 +1,384 @@
+[
+  {
+    "name": "Trace Africa (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8",
+    "tvg_id": "TraceAfrica.fr@SD",
+    "logo": "https://i.imgur.com/kPUkoS7.png",
+    "country": "FR",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://trace.tv/trace-africa/"
+  },
+  {
+    "name": "Trace Ayiti (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8",
+    "tvg_id": "TraceAyiti.fr@SD",
+    "logo": "https://i.imgur.com/KkJ6fet.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-ayiti/"
+  },
+  {
+    "name": "Trace Brasil (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/BRAZIL_hd/index.m3u8",
+    "tvg_id": "TraceBrazuca.fr@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
+    "country": "FR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-brazuca/"
+  },
+  {
+    "name": "Trace Caribbean (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8",
+    "tvg_id": "TraceCaribbean.fr@SD",
+    "logo": "https://i.imgur.com/ZHD7Vxy.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-caribbean/"
+  },
+  {
+    "name": "Trace Christmas (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8",
+    "tvg_id": "TraceChristmas.fr@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Trace Gospel Africa Franco (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8",
+    "tvg_id": "TraceGospel.fr@SD",
+    "logo": "https://i.imgur.com/X0UmU3K.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music",
+      "Religious"
+    ],
+    "website": "http://tracegospel.tv/"
+  },
+  {
+    "name": "Trace Gospel Nigeria and East Africa (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8",
+    "tvg_id": "TraceGospel.fr@NigeriaandEastAfrica",
+    "logo": "https://i.imgur.com/X0UmU3K.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music",
+      "Religious"
+    ],
+    "website": "http://tracegospel.tv/"
+  },
+  {
+    "name": "Trace Gospel Southern Africa (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8",
+    "tvg_id": "TraceGospel.fr@SouthernAfrica",
+    "logo": "https://i.imgur.com/X0UmU3K.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music",
+      "Religious"
+    ],
+    "website": "http://tracegospel.tv/"
+  },
+  {
+    "name": "Trace Ivoire (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8",
+    "tvg_id": "TraceIvoire.fr@SD",
+    "logo": "https://i.imgur.com/W2l3rVx.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Trace Jama (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8",
+    "tvg_id": "TraceJama.fr@SD",
+    "logo": "https://i.imgur.com/pthX34m.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-jama/"
+  },
+  {
+    "name": "Trace Kitoko (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8",
+    "tvg_id": "TraceKitoko.fr@SD",
+    "logo": "https://i.imgur.com/q6vkMrU.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-kitoko/"
+  },
+  {
+    "name": "Trace Latina (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8",
+    "tvg_id": "TraceLatina.fr@SD",
+    "logo": "https://i.imgur.com/CUVAi4u.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/television/trace-latina"
+  },
+  {
+    "name": "Trace Mboa (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8",
+    "tvg_id": "TraceMboa.fr@SD",
+    "logo": "https://i.imgur.com/cYwkCj2.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/"
+  },
+  {
+    "name": "Trace Muzika (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8",
+    "tvg_id": "TraceMuzika.fr@SD",
+    "logo": "https://i.imgur.com/xsEGIXO.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.tv/traceprime/"
+  },
+  {
+    "name": "Trace Mziki (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8",
+    "tvg_id": "TraceMziki.fr@SD",
+    "logo": "https://i.imgur.com/l3X9Gg4.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.tv/trace-mziki/"
+  },
+  {
+    "name": "Trace Naija (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8",
+    "tvg_id": "TraceNaija.fr@SD",
+    "logo": "https://i.imgur.com/Rguekcp.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://trace.tv/trace-naija/"
+  },
+  {
+    "name": "Trace Ngoma (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8",
+    "tvg_id": "TraceNgoma.fr@SD",
+    "logo": "https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Trace Sport Stars (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8",
+    "tvg_id": "TraceSportStars.fr@HD",
+    "logo": "https://i.imgur.com/FabFP5A.png",
+    "country": "FR",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.trace.tv/fr/tv/sport"
+  },
+  {
+    "name": "Trace Teranga (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8",
+    "tvg_id": "TraceAfrikora.fr@SD",
+    "logo": "https://i.imgur.com/CQDdnhp.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-afrikora/"
+  },
+  {
+    "name": "Trace Toca (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8",
+    "tvg_id": "TraceToca.fr@SD",
+    "logo": "https://i.imgur.com/6SpWnBR.png",
+    "country": "FR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-toca/"
+  },
+  {
+    "name": "Trace UK (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8",
+    "tvg_id": "TraceUK.uk@HD",
+    "logo": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.plus/app"
+  },
+  {
+    "name": "Trace Urban Africa Franco (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
+    "tvg_id": "TraceUrban.fr@AfricaFranco",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "Trace Urban Caribbean and Indian Ocean (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8",
+    "tvg_id": "TraceUrban.fr@CaribbeanAndIndianOcean",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "Trace Urban France (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8",
+    "tvg_id": "TraceUrban.fr@HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "Trace Urban International (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8",
+    "tvg_id": "TraceUrban.fr@InternationalHD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "Trace Urban Southern Africa (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8",
+    "tvg_id": "TraceUrban.fr@SouthernAfrica",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669893cbac4421ebc53368b/images/logo_20231219_223537_68.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fr.trace.tv/trace-urban/"
+  },
+  {
+    "name": "Trace Vanilla Islands (1080p)",
+    "url": "https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8",
+    "tvg_id": "TraceVanillaIslands.fr@SD",
+    "logo": "https://i.imgur.com/ngF58fe.png",
+    "country": "FR",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://trace.company/activities/television/trace-vanillaislands/"
+  }
+]

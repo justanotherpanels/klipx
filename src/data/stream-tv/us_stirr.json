@@ -1,0 +1,391 @@
+[
+  {
+    "name": "ABC 10 Duluth MN (WDIO) (1080p)",
+    "url": "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "ABC.us@WDIODT",
+    "logo": "https://i.imgur.com/ZQ5uRhr.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "ABC 5 St. Paul MN (KSTP) (1080p)",
+    "url": "https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "ABC.us@KSTPTV",
+    "logo": "https://i.imgur.com/SkHxsJG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "ABC 6 Austin TX (KAAL) (1080p)",
+    "url": "https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "ABC.us@KAAL",
+    "logo": "https://i.imgur.com/SkHxsJG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC",
+    "website": "https://abc.com/"
+  },
+  {
+    "name": "American Stories (1080p)",
+    "url": "https://linear-1016.frequency.stream/dist/stirr/1016/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Beyond Paranormal (1080p)",
+    "url": "https://videoelephantlimited-beyondparanormal-1-us.ohlscdn.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Black Enterprise Streaming Network (1080p)",
+    "url": "https://videoelephant-limited-blackenterprisestreamingnetwork-1-us.ohlscdn.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Craftsy (1080p)",
+    "url": "https://linear-492.frequency.stream/dist/stirr/492/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Dark Matter TV (720p)",
+    "url": "https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8",
+    "tvg_id": "DarkMatterTV.us@SD",
+    "logo": "https://i.imgur.com/9K8T3ND.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.darkmattertv.com/"
+  },
+  {
+    "name": "DroneTV (1080p)",
+    "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
+    "tvg_id": "DroneTV.us@SD",
+    "logo": "https://i.ibb.co/S71C9RJC/dronetv.webp",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Relax",
+      "Travel"
+    ],
+    "website": "https://www.airvuz.com/dronetv"
+  },
+  {
+    "name": "Elevation Church (1080p)",
+    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8",
+    "tvg_id": "ElevationChurchNetwork.us@HD",
+    "logo": "https://i.imgur.com/VosP75g.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.elevationchurch.org/network"
+  },
+  {
+    "name": "Equus TV (1080p)",
+    "url": "https://d2gwqf8gdwq1zs.cloudfront.net/scheduler/scheduleMaster/426.m3u8"
+  },
+  {
+    "name": "Humor Mill TV (1080p)",
+    "url": "https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8",
+    "tvg_id": "HumorMill.us@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988f3bac4421ebc53362e/images/logo_20231219_214029_67.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "INTRAVEL (1080p)",
+    "url": "https://amg00861-amg00861c22-stirr-us-8773.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "INTRAVEL.nl@Philippines",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "network": "Insight TV",
+    "website": "https://www.in.tv/channel/intravel"
+  },
+  {
+    "name": "INTROUBLE (1080p)",
+    "url": "https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "InTrouble.nl@SD",
+    "logo": "https://i.imgur.com/a40chFI.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Auto",
+      "Sports",
+      "Outdoor"
+    ],
+    "network": "Insight TV",
+    "website": "https://www.in.tv/channel/introuble"
+  },
+  {
+    "name": "INWILD (1080p)",
+    "url": "https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "INWILD.nl@SD",
+    "logo": "https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Insight TV",
+    "website": "https://www.in.tv/channel/inwild"
+  },
+  {
+    "name": "INWONDER (1080p)",
+    "url": "https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "InWonder.nl@SD",
+    "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
+    "country": "NL",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Science"
+    ],
+    "network": "Insight TV",
+    "website": "https://in.tv/channel/inwonder"
+  },
+  {
+    "name": "Jewish Life Television (1080p)",
+    "url": "https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8",
+    "tvg_id": "JewishLifeTelevision.us@SD",
+    "logo": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture",
+      "Religious"
+    ],
+    "website": "http://www.jltv.tv"
+  },
+  {
+    "name": "Law & Crime (720p)",
+    "url": "https://cdn.lawandcrime.net/rewind/playlist.m3u8",
+    "tvg_id": "LawCrime.us@SD",
+    "logo": "https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://lawandcrime.com/"
+  },
+  {
+    "name": "MVMT of Culture (1080p)",
+    "url": "https://d2kwqe56yti97f.cloudfront.net/scheduler/scheduleMaster/490.m3u8"
+  },
+  {
+    "name": "My Money (1080p)",
+    "url": "https://d3bqd6nz14unwy.cloudfront.net/scheduler/scheduleMaster/468.m3u8"
+  },
+  {
+    "name": "NBC 10 Rochester NY (WHEC) (1080p)",
+    "url": "https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "NBC.us@WHECTV",
+    "logo": "https://i.imgur.com/divkttQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nbc.com/"
+  },
+  {
+    "name": "NBC 13 Albany NY (WNYT) (1080p)",
+    "url": "https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "NBC.us@WNYT",
+    "logo": "https://i.imgur.com/divkttQ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.nbc.com/"
+  },
+  {
+    "name": "NBC 4 Albuquerque NM (KOB) (1080p)",
+    "url": "https://amg01942-amg01942c1-stirr-us-10167.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "name": "NTD TV English (1080p)",
+    "url": "https://amg17596-ntdtv-amg17596c1-stirr-us-4738.playouts.now.amagi.tv/ntd.m3u8",
+    "tvg_id": "NTDTVEnglish.us@USA",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News",
+      "General"
+    ],
+    "website": "https://www.ntd.com/"
+  },
+  {
+    "name": "Omstars (1080p)",
+    "url": "https://d1too6m5v9oyet.cloudfront.net/scheduler/scheduleMaster/281.m3u8"
+  },
+  {
+    "name": "Our Vinyl (1080p)",
+    "url": "https://d29rvfbwwm1vce.cloudfront.net/scheduler/scheduleMaster/459.m3u8"
+  },
+  {
+    "name": "PursuitUP (1080p)",
+    "url": "https://linear-205.frequency.stream/dist/stirr/205/hls/master/playlist.m3u8",
+    "tvg_id": "PursuitUP.us@SD",
+    "logo": "https://i.imgur.com/5Vzwqts.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://pursuituptv.com/"
+  },
+  {
+    "name": "RightNow TV (720p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8",
+    "tvg_id": "RightNowTV.us@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e8bac4421ebc533626/images/logo_20231219_221555_29.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports",
+      "Entertainment"
+    ],
+    "website": "https://www.rightnowtelevision.com/watch-live/"
+  },
+  {
+    "name": "Salem News Channel (1080p)",
+    "url": "https://amg00732-amg00732c2-stirr-us-8938.playouts.now.amagi.tv/playlist.m3u8",
+    "tvg_id": "SalemNewsChannel.us@SD",
+    "logo": "https://salemnewschannel.com/img/logo3.svg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://salemnewschannel.com/"
+  },
+  {
+    "name": "Shooting Sports Life (1080p)",
+    "url": "https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Shop LC (1080p)",
+    "url": "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/master.m3u8",
+    "tvg_id": "ShopLC.us@SD",
+    "logo": "https://i.imgur.com/RXedBjt.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "https://www.shoplc.com/"
+  },
+  {
+    "name": "Speed Sport 1 (1080p)",
+    "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8"
+  },
+  {
+    "name": "Surfing+ (1080p)",
+    "url": "https://dr4jwhk0sty71.cloudfront.net/scheduler/scheduleMaster/444.m3u8"
+  },
+  {
+    "name": "The Grappling Network (1080p)",
+    "url": "https://d1vwakhda3vp6p.cloudfront.net/scheduler/scheduleMaster/236.m3u8"
+  },
+  {
+    "name": "Travel Escapes (1080p)",
+    "url": "https://videoelephantlimited-travelescapes-1-us.ohlscdn.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Valuetainment (1080p)",
+    "url": "https://videoelephant-limited-valuetainment-1-us.ohlscdn.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Wild Nature (1080p)",
+    "url": "https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8"
+  },
+  {
+    "name": "Wild TV (1080p)",
+    "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
+    "tvg_id": "WildTV.ca@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://wildtv.ca/"
+  },
+  {
+    "name": "Wine Watches & Whiskey (1080p)",
+    "url": "https://www-on-stirr.b-cdn.net/Wine-Watches-and-Whiskey/playlist.m3u8",
+    "tvg_id": "WineWatchesWhiskey.us@HD",
+    "logo": "https://i.imgur.com/MN89dfS.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.winewatcheswhiskey.com/"
+  },
+  {
+    "name": "Zoomer TV (1080p)",
+    "url": "https://d3p8ecnk6t4t73.cloudfront.net/scheduler/scheduleMaster/316.m3u8"
+  }
+]

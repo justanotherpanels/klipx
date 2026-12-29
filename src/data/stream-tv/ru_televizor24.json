@@ -1,0 +1,239 @@
+[
+  {
+    "name": "RT Documentary Russian (720p)",
+    "url": "https://streaming.thestream.cyou/live/554.m3u8",
+    "tvg_id": "RTDocumentary.ru@Russian",
+    "logo": "https://i.imgur.com/aeu5zIC.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://rtd.rt.com/"
+  },
+  {
+    "name": "Дом Кино (576p)",
+    "url": "https://streaming.thestream.cyou/live/44.m3u8",
+    "tvg_id": "Domkino.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://www.domkino.tv/"
+  },
+  {
+    "name": "За!ТВ (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/25.m3u8",
+    "tvg_id": "ZaTV.ru@SD",
+    "logo": "https://i.imgur.com/pVPTl8J.png",
+    "country": "RU",
+    "languages": [
+      "Russian",
+      "Ukrainian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://zatvmedia.netlify.app/zatv.html"
+  },
+  {
+    "name": "Звезда (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/748.m3u8",
+    "tvg_id": "Zvezda.ru@SD",
+    "logo": "https://i.imgur.com/4PAcpfM.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvzvezda.ru/"
+  },
+  {
+    "name": "Карусель (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/232.m3u8",
+    "tvg_id": "Carousel.ru@SD",
+    "logo": "https://i.imgur.com/4wmnx1W.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.karusel-tv.ru/"
+  },
+  {
+    "name": "Крым 24 (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/28.m3u8",
+    "tvg_id": "Crimea24.ru@SD",
+    "logo": "https://i.imgur.com/k4C0uvp.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://crimea24tv.ru/"
+  },
+  {
+    "name": "Луганск 24 (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/29.m3u8",
+    "tvg_id": "Lugansk24.ua@SD",
+    "logo": "https://i.imgur.com/AihoVc0.png",
+    "country": "UA",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.gtrklnr.com/"
+  },
+  {
+    "name": "МузТВ (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/618.m3u8",
+    "tvg_id": "MuzTV.ru@SD",
+    "logo": "https://i.imgur.com/BtqrHmz.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://muz-tv.ru/"
+  },
+  {
+    "name": "НТВ Мир (576p)",
+    "url": "https://streaming.thestream.cyou/live/213.m3u8",
+    "tvg_id": "NTVMir.ru@SD",
+    "logo": "https://i.imgur.com/pUcV46F.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://www.ntvmir.ntv.ru/"
+  },
+  {
+    "name": "Первый канал Европа (576p)",
+    "url": "https://streaming.thestream.cyou/live/210.m3u8",
+    "tvg_id": "ChannelOne.ru@Europe",
+    "logo": "https://i.imgur.com/RUSX0rX.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.1tv.ru/"
+  },
+  {
+    "name": "Первый Республиканский (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+    "tvg_id": "PervyyRespublikanskiy.ru@SD",
+    "logo": "https://i.imgur.com/ti4OMBv.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://republic-tv.ru/"
+  },
+  {
+    "name": "Победа (576p)",
+    "url": "https://streaming.thestream.cyou/live/43.m3u8",
+    "tvg_id": "Pobeda.ru@SD",
+    "logo": "https://i.imgur.com/4KiYSln.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://pobeda.tv/"
+  },
+  {
+    "name": "Россия 24 (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/30.m3u8",
+    "tvg_id": "Russia24.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "VGTRK",
+    "website": "http://vesti.ru/"
+  },
+  {
+    "name": "Россия-РТР (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/211.m3u8",
+    "tvg_id": "RTRPlaneta.ru@Asia",
+    "logo": "https://i.imgur.com/T42cuYx.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "VGTRK",
+    "website": "http://rtr-planeta.com/"
+  },
+  {
+    "name": "СТС (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/296.m3u8",
+    "tvg_id": "STS.ru@SD",
+    "logo": "https://i.imgur.com/ilUzAeb.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://ctc.ru/"
+  },
+  {
+    "name": "Таврия (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/24.m3u8",
+    "tvg_id": "Tavriya.ru@SD",
+    "logo": "https://i.imgur.com/gqung6i.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "ТНТ (576p)",
+    "url": "https://streaming.televizor-24-tochka.ru/live/38.m3u8",
+    "tvg_id": "TNT.ru@SD",
+    "logo": "https://i.imgur.com/T4A6rEI.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://tnt-online.ru/"
+  }
+]

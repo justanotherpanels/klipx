@@ -1,0 +1,462 @@
+[
+  {
+    "name": "Aghani Aghani TV (1080p)",
+    "url": "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8",
+    "tvg_id": "AghaniAghaniTV.lb@SD",
+    "logo": "https://i.imgur.com/o6HSfNg.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://aghaniaghani.com/"
+  },
+  {
+    "name": "Al Ittihad (552p) [Not 24/7]",
+    "url": "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8",
+    "tvg_id": "AlIttihadTV.lb@SD",
+    "logo": "https://i.imgur.com/QMUjPXx.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.alittihad.tv/"
+  },
+  {
+    "name": "Al Jadeed (1080p)",
+    "url": "http://185.9.2.18/chid_391/mono.m3u8",
+    "tvg_id": "AlJadeed.lb@SD",
+    "logo": "https://i.imgur.com/CfxR8o3.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.aljadeed.tv/"
+  },
+  {
+    "name": "Al Jadeed (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8",
+    "tvg_id": "AlJadeed.lb@SD",
+    "logo": "https://i.imgur.com/CfxR8o3.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.aljadeed.tv/"
+  },
+  {
+    "name": "Al Manar (576p) [Not 24/7]",
+    "url": "https://edge.fastpublish.me/live/index.m3u8",
+    "tvg_id": "AlManar.lb@SD",
+    "logo": "https://i.imgur.com/sOQLV7L.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.almanar.com.lb/"
+  },
+  {
+    "name": "Al Mayadeen (576p)",
+    "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+    "tvg_id": "AlMayadeenTV.lb@SD",
+    "logo": "https://i.imgur.com/GtQOKeW.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.almayadeen.net/"
+  },
+  {
+    "name": "Aliman TV (240p) [Not 24/7]",
+    "url": "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8",
+    "tvg_id": "AlImanTV.lb@SD",
+    "logo": "https://i.imgur.com/4WKQppG.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.alimantv.com.lb/"
+  },
+  {
+    "name": "ALWifak News TV (720p)",
+    "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
+    "tvg_id": "ALWifakNewsTV.lb@SD",
+    "logo": "https://i.imgur.com/1vqhmNz.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.alwifaknews.com/alwifaknewstv"
+  },
+  {
+    "name": "Charity TV (1080p)",
+    "url": "https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
+    "tvg_id": "CharityTV.lb@SD",
+    "logo": "https://i.imgur.com/U9z8WBY.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.charityradiotv.org/"
+  },
+  {
+    "name": "CharityTV (1080p) [Not 24/7]",
+    "url": "http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8",
+    "tvg_id": "CharityTV.lb@SD",
+    "logo": "https://i.imgur.com/U9z8WBY.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.charityradiotv.org/"
+  },
+  {
+    "name": "Future TV (1080p)",
+    "url": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8",
+    "tvg_id": "FutureTV.lb@SD",
+    "logo": "https://i.imgur.com/OaqEpwe.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Lana TV (576p)",
+    "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
+    "tvg_id": "LanaTV.lb@SD",
+    "logo": "https://i.imgur.com/xPoycVY.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ltv.com.lb/"
+  },
+  {
+    "name": "LBC (576p)",
+    "url": "http://185.9.2.18/chid_327/index.m3u8",
+    "tvg_id": "LBC.sa@SD",
+    "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+    "country": "SA",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rotana.net/en/channels?tz=-120/channels#/live/rotana-lbc"
+  },
+  {
+    "name": "LBC International (1080p)",
+    "url": "http://185.9.2.18/chid_521/index.m3u8",
+    "tvg_id": "LBCInternational.lb@SD",
+    "logo": "https://i.imgur.com/h26xtUv.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.lbcgroup.tv/"
+  },
+  {
+    "name": "mfm (1080p)",
+    "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8",
+    "tvg_id": "mfm.lb@HD",
+    "logo": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "MTV Lebanon (1080p)",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
+    "tvg_id": "MTVLebanon.lb@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MTV Lebanon",
+    "website": "http://www.mtv.com.lb/"
+  },
+  {
+    "name": "MTV Lebanon (540p)",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8",
+    "tvg_id": "MTVLebanon.lb@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "MTV Lebanon",
+    "website": "http://www.mtv.com.lb/"
+  },
+  {
+    "name": "Nour Al Koddas (406p) [Not 24/7]",
+    "url": "https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
+    "tvg_id": "NourAlKoddass.lb@SD",
+    "logo": "https://i.imgur.com/dF4Mvts.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://noursat.tv/"
+  },
+  {
+    "name": "Nour Al Sharq (576p)",
+    "url": "https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
+    "tvg_id": "NourAlSharq.lb@SD",
+    "logo": "https://i.imgur.com/EEy2dUr.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "Nour El Shabeb (720p)",
+    "url": "https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8",
+    "tvg_id": "NourElShabeb.lb@SD",
+    "logo": "https://i.imgur.com/cNr0vl1.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://noursat.tv/"
+  },
+  {
+    "name": "Nour Mariam (576p)",
+    "url": "https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8",
+    "tvg_id": "NourMariam.lb@SD",
+    "logo": "https://i.imgur.com/Ow5Lqh6.jpg",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ]
+  },
+  {
+    "name": "NourSAT (576p)",
+    "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+    "tvg_id": "Noursat.lb@SD",
+    "logo": "https://i.imgur.com/6Zs5rx4.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://noursat.tv/"
+  },
+  {
+    "name": "Noursat English (576p)",
+    "url": "https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
+    "tvg_id": "NoursatEnglish.lb@SD",
+    "logo": "https://i.imgur.com/RC5Kw82.png",
+    "country": "LB",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://noursat.tv/"
+  },
+  {
+    "name": "One TV (720p) [Not 24/7]",
+    "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
+    "tvg_id": "OneTV.lb@SD",
+    "logo": "https://i.imgur.com/O4DuR9G.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "MTV Lebanon",
+    "website": "https://www.mtv.com.lb/OneTV/Live"
+  },
+  {
+    "name": "OneFM (720p) [Not 24/7]",
+    "url": "https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8",
+    "tvg_id": "OneFM.lb@SD",
+    "logo": "https://i.ibb.co/Vp2G9wTz/onefmlb.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "MTV Lebanon",
+    "website": "https://www.mtv.com.lb/OneTV/Live"
+  },
+  {
+    "name": "OTV (1080p)",
+    "url": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
+    "tvg_id": "OTV.lb@SD",
+    "logo": "https://i.imgur.com/toxFMeY.png",
+    "country": "LB",
+    "languages": [
+      "Arabic",
+      "French",
+      "English",
+      "Armenian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.otv.com.lb/"
+  },
+  {
+    "name": "Palestine Al Yawm (720p)",
+    "url": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8",
+    "tvg_id": "PalestineAlYawm.lb@SD",
+    "logo": "https://i.imgur.com/n8dSgx4.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://paltodaytv.com/"
+  },
+  {
+    "name": "Red TV Lebanon (1080p)",
+    "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
+    "tvg_id": "RedTVLebanon.lb@HD",
+    "logo": "https://i.imgur.com/bWwY885.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://redtvlebanon.com"
+  },
+  {
+    "name": "Senses TV (1080p)",
+    "url": "http://31.14.41.69:8080/hls/sensesonline/index.m3u8",
+    "tvg_id": "SensesTV.lb@SD",
+    "logo": "https://i.imgur.com/hnTx8eK.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Taha TV (576p)",
+    "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8",
+    "tvg_id": "TahaTV.lb@SD",
+    "logo": "https://i.imgur.com/hdsrxvX.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.tahatv.com/"
+  },
+  {
+    "name": "Tele Liban (720p) [Not 24/7]",
+    "url": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8",
+    "tvg_id": "TeleLiban.lb@SD",
+    "logo": "https://i.imgur.com/5VPYxJi.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.teleliban.com.lb/"
+  },
+  {
+    "name": "UNews (1080p)",
+    "url": "https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8",
+    "tvg_id": "UNews.lb@SD",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://unews.com.lb/live"
+  },
+  {
+    "name": "Voice of Lebanon (1080p)",
+    "url": "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8",
+    "tvg_id": "VoiceofLebanon.lb@SD",
+    "logo": "https://i.imgur.com/f8WcqRY.png",
+    "country": "LB",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.vdl.me"
+  }
+]

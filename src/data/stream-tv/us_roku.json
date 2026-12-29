@@ -1,0 +1,321 @@
+[
+  {
+    "name": "Antiques Roadshow UK (1080p)",
+    "url": "https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "AntiquesRoadshowUK.us@SD",
+    "logo": "https://i.imgur.com/rKWLv48.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/antiques-roadshow-uk"
+  },
+  {
+    "name": "Baby Shark TV (1080p)",
+    "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "BabySharkTV.us@SD",
+    "logo": "https://i.imgur.com/SbBKr8L.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/baby-shark-tv"
+  },
+  {
+    "name": "BBC Doctor Who Classic (1080p)",
+    "url": "https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "DoctorWhoClassic.us@US",
+    "logo": "https://i.imgur.com/JIqJQQM.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/doctor-who-classic-de"
+  },
+  {
+    "name": "Cinevault 80s (540p) [Geo-blocked]",
+    "url": "https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "Cinevault80s.us@SD",
+    "logo": "https://i.imgur.com/xaCyyDd.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.cinevaulttv.com/"
+  },
+  {
+    "name": "Cinevault Classics (540p)",
+    "url": "https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Cinevault Murder and Mayhem (540p)",
+    "url": "https://gsn-cinevault-70s-2-us.roku.wurl.tv/playlist.m3u8"
+  },
+  {
+    "name": "Cinevault Westerns (540p) [Geo-blocked]",
+    "url": "https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "CinevaultWesterns.us@SD",
+    "logo": "https://i.imgur.com/K1W137J.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://www.cinevaulttv.com/"
+  },
+  {
+    "name": "Circle (1080p)",
+    "url": "https://circle-roku.amagi.tv/playlist.m3u8",
+    "tvg_id": "Circle.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Circle_Network_logo.svg/960px-Circle_Network_logo.svg.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.circleallaccess.com/"
+  },
+  {
+    "name": "Estrella News (1080p)",
+    "url": "https://estrellanews-roku.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaNews.us@SD",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://estrellatv.com/live/estrella-news/"
+  },
+  {
+    "name": "Estrella TV East (1080p)",
+    "url": "https://estrellatv-roku.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaTV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WMBC_logo.jpg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://estrellatv.com/"
+  },
+  {
+    "name": "Impossible Quiz Show (1080p)",
+    "url": "https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "ImpossibleQuizShow.us@SD",
+    "logo": "https://i.imgur.com/9EWffqx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/impossible-quiz-show"
+  },
+  {
+    "name": "Maverick Black Cinema (1080p)",
+    "url": "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "MaverickBlackCinema.us@SD",
+    "logo": "https://images.fubo.tv/station_logos/maverick_black_cinema_c.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.maverickentertainment.cc/"
+  },
+  {
+    "name": "Midsomer Murders (1080p)",
+    "url": "https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "MidsomerMurders.us@SD",
+    "logo": "https://i.imgur.com/VFqfyfY.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/midsomer-murders"
+  },
+  {
+    "name": "Moonbug Kids (1080p)",
+    "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
+    "tvg_id": "MoonbugKids.uk@SD",
+    "logo": "https://i.imgur.com/auecTS3.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.moonbug.com/channel"
+  },
+  {
+    "name": "MST3K (1080p)",
+    "url": "https://mst3k-roku.amagi.tv/playlist.m3u8",
+    "tvg_id": "MST3K.us@US",
+    "logo": "https://i.imgur.com/2LSdcga.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mst3k"
+  },
+  {
+    "name": "OAN Plus (1080p)",
+    "url": "https://oneamericanews-roku-us.amagi.tv/playlist.m3u8",
+    "tvg_id": "OANPlus.us@SD",
+    "logo": "https://www.oan.plus/wp-content/uploads/2022/12/vlcsnap-2022-12-13-13h43m12s054.jpg",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.oan.plus/"
+  },
+  {
+    "name": "Pac 12 Insider (1080p)",
+    "url": "https://pac12-roku-us.amagi.tv/playlist.m3u8",
+    "tvg_id": "Pac12Insider.us@SD",
+    "logo": "https://i.imgur.com/736QREy.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://pac-12.com/"
+  },
+  {
+    "name": "RCN Mas (1080p)",
+    "url": "https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "RCNMas.co@SD",
+    "logo": "https://i.imgur.com/MJzuRAN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcntotal.com/"
+  },
+  {
+    "name": "Runtime Espanol (720p)",
+    "url": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8",
+    "tvg_id": "RuntimeEspanol.us@SD",
+    "logo": "https://i.imgur.com/OMQq19N.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/runtime-espanol"
+  },
+  {
+    "name": "Spark TV (1080p)",
+    "url": "https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "SparkTV.uk@SD",
+    "logo": "https://i.imgur.com/svc98Kg.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.sparkchannel.tv/"
+  },
+  {
+    "name": "Super Simple Songs (1080p)",
+    "url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "SuperSimpleSongs.us@SD",
+    "logo": "https://i.imgur.com/3k4F7O9.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ]
+  },
+  {
+    "name": "Swerve Combat (1080p)",
+    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
+    "tvg_id": "SwerveCombat.us@SD",
+    "logo": "https://i.imgur.com/eFZh7aG.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.swerve.tv/"
+  },
+  {
+    "name": "This Old House (1080p)",
+    "url": "https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8",
+    "tvg_id": "ThisOldHouse.us@SD",
+    "logo": "https://i.imgur.com/nrVLyE6.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/this-old-house"
+  },
+  {
+    "name": "Yahoo! Finance (1080p)",
+    "url": "https://yahoo-roku-us.amagi.tv/playlist.m3u8",
+    "tvg_id": "YahooFinance.us@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yahoo-finance"
+  }
+]

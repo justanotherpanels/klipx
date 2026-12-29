@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Tele Tchad",
+    "url": "http://176.65.153.84:7013/play/a069/index.m3u8",
+    "tvg_id": "TeleTchad.td@SD",
+    "logo": "https://i.imgur.com/udSzfHD.png",
+    "country": "TD",
+    "languages": [
+      "French",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://onama.td/"
+  },
+  {
+    "name": "Tele Tchad (1080p)",
+    "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
+    "tvg_id": "TeleTchad.td@SD",
+    "logo": "https://i.imgur.com/udSzfHD.png",
+    "country": "TD",
+    "languages": [
+      "French",
+      "Arabic"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://onama.td/"
+  }
+]

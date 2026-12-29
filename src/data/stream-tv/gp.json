@@ -1,0 +1,59 @@
+[
+  {
+    "name": "ETV (1080p)",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8",
+    "tvg_id": "ETV.gp@SD",
+    "logo": "https://i.imgur.com/m5E2VP0.png",
+    "country": "GP",
+    "languages": [
+      "French",
+      "Guadeloupean Creole French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.etv.gp/"
+  },
+  {
+    "name": "Madras FM TV (1080p)",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8",
+    "tvg_id": "MadrasFMTV.gp@SD",
+    "logo": "https://i.imgur.com/spGg1CZ.png",
+    "country": "GP",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.madrasfm.tv/"
+  },
+  {
+    "name": "RHT Guadeloupe (720p)",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8",
+    "tvg_id": "RHTGuadeloupe.gp@SD",
+    "logo": "https://i.imgur.com/hQ0Q6nE.png",
+    "country": "GP",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.rhtguadeloupe.fr/"
+  },
+  {
+    "name": "TMA (1080p)",
+    "url": "http://hls.tmacaraibes.com/live/index.m3u8",
+    "tvg_id": "TMA.gp@SD",
+    "logo": "https://i.imgur.com/1iOAl2j.png",
+    "country": "GP",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.tmacaraibes.com/"
+  }
+]

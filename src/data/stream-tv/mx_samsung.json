@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Failarmy International (720p)",
+    "url": "https://failarmy-international-mx.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "FailArmy.us@US",
+    "logo": "https://i.imgur.com/VIpQJxL.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://www.failarmy.com/pages/streaming"
+  },
+  {
+    "name": "Just For Laughs Gags (720p)",
+    "url": "https://distributionsjustepourrire-justforlaughsgags-1-mx.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "JustforLaughsGags.us@SD",
+    "logo": "https://i.imgur.com/HjVEVMJ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "MyTime Movie Network Mexico (720p)",
+    "url": "https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8",
+    "tvg_id": "MyTimeMovieNetwork.mx@SD",
+    "logo": "https://i.imgur.com/pw4NZK1.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://mytimemovienetwork.com/"
+  },
+  {
+    "name": "People are Awesome (720p)",
+    "url": "https://jukin-peopleareawesome-2-mx.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "PeopleAreAwesome.us@SD",
+    "logo": "https://i.imgur.com/MsIx7Ax.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.peopleareawesome.com/pages/streaming"
+  },
+  {
+    "name": "The Pet Collective International (720p)",
+    "url": "https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "ThePetCollective.us@Mexico",
+    "logo": "https://i.imgur.com/yH7n2dF.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.thepetcollective.com/streaming/"
+  },
+  {
+    "name": "WeatherSpy (720p)",
+    "url": "https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "WeatherSpy.mx@SD",
+    "logo": "https://i.imgur.com/KIEKOt1.png",
+    "country": "MX",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Weather"
+    ],
+    "website": "https://www.weatherspy.tv/"
+  }
+]

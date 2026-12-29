@@ -4,6 +4,7 @@ import { cachedQuery } from '../../lib/catalog-cache';
 import { consumeRateLimitGuarded } from '../../lib/rate-limit';
 import { isTransientDbError } from '../../lib/overload';
 import { setPublicApiCache } from '../../lib/page-cache';
+import { getStreamTvJsonChannels } from '../../lib/stream-tv-json';
 import { logAppError } from '../../lib/security-log';
 
 interface SearchItem {
@@ -63,6 +64,16 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
         }),
       ]);
 
+      const qLower = q.toLowerCase();
+      const jsonChannels = getStreamTvJsonChannels()
+        .filter(
+          (ch) =>
+            ch.name.toLowerCase().includes(qLower) ||
+            ch.category_tv.name.toLowerCase().includes(qLower) ||
+            ch.country.name.toLowerCase().includes(qLower),
+        )
+        .slice(0, 6);
+
       return [
         ...dramas.map((drama) => ({
           title: drama.title,
@@ -77,6 +88,12 @@ export const GET: APIRoute = async ({ url, clientAddress }) => {
           href: film.type === 'Series' ? `/series/play?slug=${film.slug}` : `/movie/play?slug=${film.slug}`,
         })),
         ...channels.map((channel) => ({
+          title: channel.name,
+          kind: 'live' as const,
+          cover: channel.cover,
+          href: `/tv/play?slug=${channel.slug}`,
+        })),
+        ...jsonChannels.map((channel) => ({
           title: channel.name,
           kind: 'live' as const,
           cover: channel.cover,

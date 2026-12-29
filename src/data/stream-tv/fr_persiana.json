@@ -1,0 +1,249 @@
+[
+  {
+    "name": "4 Kurd",
+    "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "4Kurd.fr@SD",
+    "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
+    "country": "FR",
+    "languages": [
+      "Kurdish",
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://4kurd.persiana.live/"
+  },
+  {
+    "name": "Persiana Cinema",
+    "url": "https://cinehls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaCinema.fr@SD",
+    "logo": "https://i.imgur.com/hgIro9r.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Comedy",
+    "url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaComedy.fr@SD",
+    "logo": "https://i.imgur.com/DBZ3Pi5.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Docs",
+    "url": "https://scihls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaDocs.fr@HD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Family",
+    "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaFamily.fr@SD",
+    "logo": "https://i.imgur.com/lMZsuWi.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Fight",
+    "url": "https://fighthls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaFight.fr@HD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Folk",
+    "url": "https://sonhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaFolk.fr@HD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Iranian",
+    "url": "https://irhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaIranian.fr@SD",
+    "logo": "https://i.imgur.com/vqrrpBi.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Junior",
+    "url": "https://junhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaJunior.fr@SD",
+    "logo": "https://i.imgur.com/zeKHZYG.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Korea",
+    "url": "https://korhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaKorea.fr@SD",
+    "logo": "https://i.imgur.com/si2ZnIA.png",
+    "country": "FR",
+    "languages": [
+      "Persian",
+      "Korean"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Medical",
+    "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaMedical.fr@SD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Music",
+    "url": "https://musichls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "4Music.fr@SD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://4music.persiana.live/"
+  },
+  {
+    "name": "Persiana Nostalgia",
+    "url": "https://noshls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaNostalgia.fr@SD",
+    "logo": "https://i.imgur.com/SWO9CKA.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music",
+      "Classic"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Plus",
+    "url": "https://euhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaPlus.fr@SD",
+    "logo": "https://i.imgur.com/0xttibX.png",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Series",
+    "url": "https://onehls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaSeries.fr@HD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Travel",
+    "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaTravel.fr@SD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  },
+  {
+    "name": "Persiana Turkiye",
+    "url": "https://turkhls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaTurkiye.fr@SD",
+    "country": "FR",
+    "languages": [
+      "Persian",
+      "Turkish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.persianagroup.tv/live/persiana-turkiye"
+  },
+  {
+    "name": "Persiana Vibe",
+    "url": "https://raphls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "PersianaVibe.fr@HD",
+    "country": "FR",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.persianagroup.tv/"
+  }
+]

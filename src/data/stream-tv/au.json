@@ -1,0 +1,483 @@
+[
+  {
+    "name": "ABC Entertains (720p)",
+    "url": "https://c.mjh.nz/abc-me.m3u8",
+    "tvg_id": "ABCEntertains.au@Sydney",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "network": "ABC",
+    "website": "https://iview.abc.net.au/channel/abc2"
+  },
+  {
+    "name": "ABC Kids",
+    "url": "https://c.mjh.nz/abc-kids.m3u8",
+    "tvg_id": "ABCKids.au@Sydney",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "ABC",
+    "website": "http://iview.abc.net.au/"
+  },
+  {
+    "name": "ABC News (720p)",
+    "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+    "tvg_id": "ABCNews.au@Sydney",
+    "logo": "https://i.imgur.com/BrW7gk8.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "ABC",
+    "website": "https://www.abc.net.au/news/newschannel/"
+  },
+  {
+    "name": "ABC News (720p)",
+    "url": "https://c.mjh.nz/abc-news.m3u8",
+    "tvg_id": "ABCNews.au@Sydney",
+    "logo": "https://i.imgur.com/BrW7gk8.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "ABC",
+    "website": "https://www.abc.net.au/news/newschannel/"
+  },
+  {
+    "name": "ABC TV ACT (720p)",
+    "url": "https://c.mjh.nz/abc-act.m3u8",
+    "tvg_id": "ABCTV.au@ACT",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV NSW (720p)",
+    "url": "https://c.mjh.nz/abc-nsw.m3u8",
+    "tvg_id": "ABCTV.au@NSW",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV NT (720p)",
+    "url": "https://c.mjh.nz/abc-nt.m3u8",
+    "tvg_id": "ABCTV.au@NT",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV Plus (720p)",
+    "url": "https://c.mjh.nz/abc-tv-plus.m3u8",
+    "tvg_id": "ABCTVPlus.au@Sydney",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "ABC Television",
+    "website": "https://www.abc.net.au/tv"
+  },
+  {
+    "name": "ABC TV QLD (720p)",
+    "url": "https://c.mjh.nz/abc-qld.m3u8",
+    "tvg_id": "ABCTV.au@QLD",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV SA (720p)",
+    "url": "https://c.mjh.nz/abc-sa.m3u8",
+    "tvg_id": "ABCTV.au@SA",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV TAS (720p)",
+    "url": "https://c.mjh.nz/abc-tas.m3u8",
+    "tvg_id": "ABCTV.au@TAS",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV VIC (720p)",
+    "url": "https://c.mjh.nz/abc-vic.m3u8",
+    "tvg_id": "ABCTV.au@VIC",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "ABC TV WA (720p)",
+    "url": "https://c.mjh.nz/abc-wa.m3u8",
+    "tvg_id": "ABCTV.au@WA",
+    "logo": "https://i.imgur.com/DPVQSjM.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "ABC Television",
+    "website": "https://iview.abc.net.au/channel/abc1"
+  },
+  {
+    "name": "Bloomberg TV Australia (270p)",
+    "url": "https://bloomberg.com/media-manifest/streams/aus.m3u8",
+    "tvg_id": "BloombergTV.us@Australia",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.bloomberg.com/live/us/btv"
+  },
+  {
+    "name": "C31 Melbourne (240p)",
+    "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+    "tvg_id": "C31Melbourne.au@SD",
+    "logo": "https://i.imgur.com/Ge1EutY.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Channel 44 (480p)",
+    "url": "https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8",
+    "tvg_id": "Channel44.au@SD",
+    "logo": "https://i.imgur.com/P2wUGh9.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://c44.com.au/"
+  },
+  {
+    "name": "Cricket Gold (1080p)",
+    "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
+    "tvg_id": "CricketGold.au@SD",
+    "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.cricket.com.au/cricket-gold"
+  },
+  {
+    "name": "DG:Radio (1080p)",
+    "url": "https://mdn.dg.church/683c0cb036885-1/index.m3u8",
+    "tvg_id": "DGRadio.au@HD",
+    "logo": "https://cdn.dg.church/media/objects/tile-dgradio.jpg",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious",
+      "Music"
+    ],
+    "website": "https://dg.church/radio/"
+  },
+  {
+    "name": "DG:TV (1080p)",
+    "url": "https://mdn.dg.church/673ac57a073a4-1/index.m3u8",
+    "tvg_id": "DGTV.au@HD",
+    "logo": "https://dg.church/tile-dgtv.jpg",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://dg.church/guide"
+  },
+  {
+    "name": "Expo Channel (360p)",
+    "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8",
+    "tvg_id": "ExpoChannel.au@SD",
+    "logo": "https://i.imgur.com/2KzCShW.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Shop"
+    ],
+    "website": "http://www.expochannel.com.au/"
+  },
+  {
+    "name": "Fox Sports News (1080p)",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+    "tvg_id": "FoxSportsNews.au@SD",
+    "logo": "https://i.imgur.com/FhMQrJk.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports",
+      "News"
+    ],
+    "network": "Fox Sports International",
+    "website": "https://www.foxtel.com.au/tv-guide/channel/Fox-Sports-News/FSN/"
+  },
+  {
+    "name": "JonmoBhumi TV (720p)",
+    "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8",
+    "tvg_id": "JonmoBhumiTV.au@SD",
+    "logo": "https://i.imgur.com/2snahLk.png",
+    "country": "AU",
+    "languages": [
+      "Bengali"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.jonmobhumi.tv/"
+  },
+  {
+    "name": "News24 (1080p)",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8",
+    "tvg_id": "News24.au@SD",
+    "logo": "https://i.imgur.com/KagpoPN.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "News24 Online Livestream 1 (540p) [Not 24/7]",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
+    "tvg_id": "News24OnlineLivestream1.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "News24 Online Livestream 2 (540p) [Not 24/7]",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
+    "tvg_id": "News24OnlineLivestream2.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "News24 Online Livestream 3 (540p) [Not 24/7]",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
+    "tvg_id": "News24OnlineLivestream3.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "News24 Weather",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8",
+    "tvg_id": "News24Weather.au@SD",
+    "logo": "https://i.imgur.com/HkBec1e.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Weather"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "News24 World",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8",
+    "tvg_id": "News24World.au@SD",
+    "logo": "https://i.imgur.com/mzc1nJS.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.news24.com.au/"
+  },
+  {
+    "name": "Nick Jr Club [Geo-blocked]",
+    "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
+    "tvg_id": "NickJrClub.au@AU",
+    "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nick-jr-club-au/details"
+  },
+  {
+    "name": "NickToons 90s [Geo-blocked]",
+    "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8",
+    "tvg_id": "NickToons90s.au@AU",
+    "logo": "https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoSVG.svg",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nicktoons-90s/details"
+  },
+  {
+    "name": "NickToons [Geo-blocked]",
+    "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8",
+    "tvg_id": "NickToons.au@AU",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nicktoons-au/details"
+  },
+  {
+    "name": "Sky Racing 1 (720p)",
+    "url": "https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8",
+    "tvg_id": "SkyRacing1.au@SD",
+    "logo": "https://i.imgur.com/Hf0EiaW.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.skyracing.com.au/"
+  },
+  {
+    "name": "ticker News (1080p)",
+    "url": "https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8",
+    "tvg_id": "tickerNews.au@SD",
+    "logo": "https://i.imgur.com/z7M0QxV.png",
+    "country": "AU",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://tickernews.co/where-to-watch/"
+  }
+]

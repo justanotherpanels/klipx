@@ -1,0 +1,363 @@
+[
+  {
+    "name": "Belarus-1 (1080p)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8",
+    "tvg_id": "Belarus1.by@SD",
+    "logo": "https://i.imgur.com/sUD9t5j.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvr.by/"
+  },
+  {
+    "name": "Belarus-1 (720p)",
+    "url": "http://82.209.232.129:10102/0.ts",
+    "tvg_id": "Belarus1.by@SD",
+    "logo": "https://i.imgur.com/sUD9t5j.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvr.by/"
+  },
+  {
+    "name": "Belarus-1 HD (1080p)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
+    "tvg_id": "Belarus1.by@HD",
+    "logo": "https://i.imgur.com/sUD9t5j.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvr.by/"
+  },
+  {
+    "name": "Belarus-2 HD (1080p)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+    "tvg_id": "Belarus2.by@HD",
+    "logo": "https://i.imgur.com/BpEHpPS.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://belarus2.by/"
+  },
+  {
+    "name": "Belarus-24 (576p)",
+    "url": "http://ott-7.sevstar.net/belarus24/index.m3u8",
+    "tvg_id": "Belarus24.by@SD",
+    "logo": "https://i.imgur.com/BP7tY6F.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "English",
+      "Belarusian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://belarus24.by/"
+  },
+  {
+    "name": "Belarus-24 (576p) [Geo-blocked]",
+    "url": "https://streaming.thestream.cyou/live/7003.m3u8",
+    "tvg_id": "Belarus24.by@SD",
+    "logo": "https://i.imgur.com/BP7tY6F.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "English",
+      "Belarusian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://belarus24.by/"
+  },
+  {
+    "name": "Belarus-24 HD (1080p)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+    "tvg_id": "Belarus24.by@HD",
+    "logo": "https://i.imgur.com/BP7tY6F.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "English",
+      "Belarusian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://belarus24.by/"
+  },
+  {
+    "name": "Belarus-3 HD (1080p) [Not 24/7]",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+    "tvg_id": "Belarus3.by@HD",
+    "logo": "https://i.imgur.com/JkcDycn.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "http://www.3belarus.by/"
+  },
+  {
+    "name": "Belarus-4 Gomel (1080p)",
+    "url": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
+    "tvg_id": "Belarus4.by@Gomel",
+    "logo": "https://i.imgur.com/XNkQrMr.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvr.by/"
+  },
+  {
+    "name": "Belarus-5 (1080p) [Not 24/7]",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+    "tvg_id": "Belarus5.by@SD",
+    "logo": "https://i.imgur.com/NJsRFud.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tvr.by/"
+  },
+  {
+    "name": "Belarus-5 (576p) [Geo-blocked]",
+    "url": "https://streaming.thestream.cyou/live/7001.m3u8",
+    "tvg_id": "Belarus5.by@SD",
+    "logo": "https://i.imgur.com/NJsRFud.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tvr.by/"
+  },
+  {
+    "name": "Perviy Informationniy HD (1080p)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+    "tvg_id": "PerviyInformationniy.by@HD",
+    "logo": "https://i.imgur.com/eIiXRAI.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://news.by/"
+  },
+  {
+    "name": "Radio Mir (720p)",
+    "url": "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8",
+    "tvg_id": "RadioMir.by@SD",
+    "logo": "https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg",
+    "country": "BY",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiomir.by/"
+  },
+  {
+    "name": "Sport TV (1080p)",
+    "url": "http://media1.skifnet.by/sporttv/index.m3u8",
+    "tvg_id": "SportTV.by@SD",
+    "logo": "https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",
+    "country": "BY",
+    "languages": [
+      "Belarusian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.beltelecom.by/tv-channels/sport-tv"
+  },
+  {
+    "name": "STV (720p)",
+    "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8",
+    "tvg_id": "STV.by@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ctv.by/"
+  },
+  {
+    "name": "STV HD (720p)",
+    "url": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+    "tvg_id": "STV.by@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",
+    "country": "BY",
+    "languages": [
+      "Russian",
+      "Belarusian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ctv.by/"
+  },
+  {
+    "name": "Vitebsk (720p)",
+    "url": "https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8",
+    "tvg_id": "Vitebsk.by@SD",
+    "logo": "https://i.imgur.com/qr26qQn.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://vtv.by/"
+  },
+  {
+    "name": "VoyenTV (1080p)",
+    "url": "http://media1.skifnet.by/voentv/index.m3u8",
+    "tvg_id": "VoyenTV.by@SD",
+    "logo": "https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png",
+    "country": "BY",
+    "languages": [
+      "Belarusian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.voentv.mil.by/"
+  },
+  {
+    "name": "Беларусь 5 Интернет (1080p) [Not 24/7]",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
+    "tvg_id": "Belarus5.by@Internet",
+    "logo": "https://i.imgur.com/NJsRFud.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tvr.by/"
+  },
+  {
+    "name": "Первый Музыкальный Канал (576p)",
+    "url": "http://hz1.teleport.cc/HLS/SD.m3u8",
+    "tvg_id": "FirstMusicChannel.by@SD",
+    "logo": "https://i.imgur.com/YdyFJrl.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  },
+  {
+    "name": "Первый Музыкальный Канал HD (1080p)",
+    "url": "http://rtmp.one.by:1300",
+    "tvg_id": "FirstMusicChannel.by@SD",
+    "logo": "https://i.imgur.com/YdyFJrl.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  },
+  {
+    "name": "Первый Музыкальный Канал HD (720p)",
+    "url": "http://hz1.teleport.cc/HLS/HD.m3u8",
+    "tvg_id": "FirstMusicChannel.by@SD",
+    "logo": "https://i.imgur.com/YdyFJrl.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  },
+  {
+    "name": "Первый Музыкальный Канал Int (576p)",
+    "url": "http://rtmp.one.by:1200",
+    "tvg_id": "FirstMusicChannel.by@SD",
+    "logo": "https://i.imgur.com/YdyFJrl.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  },
+  {
+    "name": "Первый Музыкальный Канал Россия (576p)",
+    "url": "http://rtmp.one.by:2200",
+    "tvg_id": "FirstMusicChannelRussia.by@SD",
+    "logo": "https://i.imgur.com/rEo7nR1.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  },
+  {
+    "name": "Первый Музыкальный Канал Россия HD (1080p)",
+    "url": "http://rtmp.one.by:2300",
+    "tvg_id": "FirstMusicChannelRussia.by@SD",
+    "logo": "https://i.imgur.com/rEo7nR1.png",
+    "country": "BY",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://1mus.com/"
+  }
+]

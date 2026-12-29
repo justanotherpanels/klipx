@@ -1,5 +1,6 @@
 import { prisma } from './prisma';
 import { cachedQuery } from './catalog-cache';
+import { getStreamTvJsonChannels } from './stream-tv-json';
 
 const CATALOG_TTL_MS = 30_000;
 
@@ -148,12 +149,23 @@ export async function getHomeData(): Promise<HomeData> {
     ),
   ]);
 
+  const jsonChannels = getStreamTvJsonChannels()
+    .slice(0, 4)
+    .map(({ slug, name, cover, category_tv }) => ({
+      slug,
+      name,
+      cover,
+      category_tv,
+    }));
+
+  const mergedChannels = [...channels, ...jsonChannels].slice(0, 4);
+
   return {
     heroFilms: films,
     latestFilms: films.slice(0, 6),
     latestShorts,
-    channels,
-    featureChannel: channels[0] ?? null,
+    channels: mergedChannels,
+    featureChannel: mergedChannels[0] ?? null,
   };
 }
 
@@ -179,7 +191,27 @@ export async function getTvData(): Promise<TvData> {
     ),
   ]);
 
-  return { categories, channels };
+  const jsonChannels = getStreamTvJsonChannels();
+  const categorySet = new Set(categories.map((c) => c.name));
+  for (const ch of jsonChannels) {
+    if (ch.category_tv?.name) categorySet.add(ch.category_tv.name);
+  }
+  const mergedCategories = Array.from(categorySet)
+    .sort((a, b) => a.localeCompare(b))
+    .map((name) => ({ name }));
+
+  const mergedChannels = [
+    ...channels,
+    ...jsonChannels.map(({ slug, name, cover, category_tv, country }) => ({
+      slug,
+      name,
+      cover,
+      category_tv,
+      country,
+    })),
+  ];
+
+  return { categories: mergedCategories, channels: mergedChannels };
 }
 
 export async function getMovieData(): Promise<MovieCard[]> {

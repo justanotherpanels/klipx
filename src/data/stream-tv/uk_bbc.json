@@ -1,0 +1,141 @@
+[
+  {
+    "name": "BBC Arabic (540p)",
+    "url": "https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8",
+    "tvg_id": "BBCArabic.uk@SD",
+    "logo": "https://i.imgur.com/ScyTG6P.png",
+    "country": "UK",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/arabic"
+  },
+  {
+    "name": "BBC Arabic (720p)",
+    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8",
+    "tvg_id": "BBCArabic.uk@SD",
+    "logo": "https://i.imgur.com/ScyTG6P.png",
+    "country": "UK",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/arabic"
+  },
+  {
+    "name": "BBC Arabic (720p)",
+    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8",
+    "tvg_id": "BBCArabic.uk@SD",
+    "logo": "https://i.imgur.com/ScyTG6P.png",
+    "country": "UK",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/arabic"
+  },
+  {
+    "name": "BBC News (540p)",
+    "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_sd_abr_v2.m3u8",
+    "tvg_id": "BBCNews.uk@Africa",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.co.uk/tv/bbcnews"
+  },
+  {
+    "name": "BBC News (720p)",
+    "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8",
+    "tvg_id": "BBCNews.uk@Africa",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.co.uk/tv/bbcnews"
+  },
+  {
+    "name": "BBC News North America (1080p)",
+    "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
+    "tvg_id": "BBCNews.uk@NorthAmerica",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.co.uk/tv/bbcnews"
+  },
+  {
+    "name": "BBC News Pashto (720p)",
+    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8",
+    "tvg_id": "BBCNewsPashto.uk@HD",
+    "logo": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png",
+    "country": "UK",
+    "languages": [
+      "Pashto",
+      "Dari (Parsi)",
+      "Turkmen"
+    ],
+    "website": "https://www.bbc.com/pashto"
+  },
+  {
+    "name": "BBC Persian (540p)",
+    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
+    "tvg_id": "BBCPersian.uk@SD",
+    "logo": "https://i.imgur.com/4uTMnPb.png",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/persian"
+  },
+  {
+    "name": "BBC Persian (540p)",
+    "url": "https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
+    "tvg_id": "BBCPersian.uk@SD",
+    "logo": "https://i.imgur.com/4uTMnPb.png",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/persian"
+  },
+  {
+    "name": "BBC Persian (720p)",
+    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8",
+    "tvg_id": "BBCPersian.uk@SD",
+    "logo": "https://i.imgur.com/4uTMnPb.png",
+    "country": "UK",
+    "languages": [
+      "Persian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.bbc.com/persian"
+  }
+]

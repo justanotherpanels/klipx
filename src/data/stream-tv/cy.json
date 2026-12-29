@@ -1,0 +1,125 @@
+[
+  {
+    "name": "ANT1 Cyprus (1080p)",
+    "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8",
+    "tvg_id": "ANT1Cyprus.cy@SD",
+    "logo": "https://i.imgur.com/2KAObBt.png",
+    "country": "CY",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.ant1.com.cy/"
+  },
+  {
+    "name": "BRT 1 (1080p)",
+    "url": "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8",
+    "tvg_id": "BRT1.cy@SD",
+    "logo": "https://i.imgur.com/gOPAi2c.png",
+    "country": "CY",
+    "languages": [
+      "Turkish"
+    ],
+    "website": "https://brtk.net/"
+  },
+  {
+    "name": "Middle East TV (1080p)",
+    "url": "https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8",
+    "tvg_id": "MiddleEastTV.cy@SD",
+    "logo": "https://i.imgur.com/oKU5KeW.png",
+    "country": "CY",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://metv.org/"
+  },
+  {
+    "name": "Omega Channel (576i)",
+    "url": "https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8",
+    "tvg_id": "OmegaChannel.cy@SD",
+    "logo": "https://i.ibb.co/QrSzNn6/31087.png",
+    "country": "CY",
+    "languages": [
+      "Greek"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.omegatv.com.cy/"
+  },
+  {
+    "name": "RΙΚ Sat (CYBC S) (720p) [Not 24/7]",
+    "url": "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
+    "tvg_id": "RIKSat.cy@SD",
+    "logo": "https://i.imgur.com/BIKwFhD.png",
+    "country": "CY",
+    "languages": [
+      "Greek"
+    ],
+    "website": "http://cybc.com.cy/"
+  },
+  {
+    "name": "Sat 7 Arabic (240p)",
+    "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8",
+    "tvg_id": "Sat7Arabic.cy@SD",
+    "logo": "https://i.imgur.com/BzDjQeQ.png",
+    "country": "CY",
+    "languages": [
+      "Arabic"
+    ],
+    "website": "https://sat7.org/our-channels/channel-overview/sat-7-arabic"
+  },
+  {
+    "name": "Sat 7 Kids (1080p)",
+    "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
+    "tvg_id": "Sat7Kids.cy@SD",
+    "logo": "https://i.imgur.com/M0ik0i2.png",
+    "country": "CY",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Kids",
+      "Religious"
+    ],
+    "website": "http://sat7kids.com/"
+  },
+  {
+    "name": "Sat 7 Türk (720p)",
+    "url": "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8",
+    "tvg_id": "Sat7Turk.cy@SD",
+    "logo": "https://i.imgur.com/cKQIK4i.png",
+    "country": "CY",
+    "languages": [
+      "Turkish"
+    ],
+    "website": "https://www.sat7turk.com/"
+  },
+  {
+    "name": "Sigma TV (576p) [Not 24/7]",
+    "url": "https://sl2.sigmatv.com/hls/live.m3u8",
+    "tvg_id": "SigmaTV.cy@SD",
+    "logo": "https://i.imgur.com/DXKx102.png",
+    "country": "CY",
+    "languages": [
+      "Greek"
+    ],
+    "website": "https://www.sigmatv.com/"
+  },
+  {
+    "name": "ΡΙΚ Sat (720p) [Not 24/7]",
+    "url": "http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
+    "tvg_id": "RIKSat.cy@SD",
+    "logo": "https://i.imgur.com/BIKwFhD.png",
+    "country": "CY",
+    "languages": [
+      "Greek"
+    ],
+    "website": "http://cybc.com.cy/"
+  }
+]

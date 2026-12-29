@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Canal ALMA",
+    "url": "https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8",
+    "tvg_id": "CanalALMA.uy@SD",
+    "logo": "https://i.imgur.com/rB7iFUF.jpg",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canalalma.tv/"
+  },
+  {
+    "name": "Canal Mas (720p)",
+    "url": "https://canalmasuruguay.com/hls/master-abr.m3u8",
+    "tvg_id": "CanalMas.uy@SD",
+    "logo": "https://i.imgur.com/gs1L1mW.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://canalmasuruguay.com/"
+  },
+  {
+    "name": "Canal Mas (720p)",
+    "url": "https://canalmasuruguay.com/hls/720p/index.m3u8",
+    "tvg_id": "CanalMas.uy@SD",
+    "logo": "https://i.imgur.com/gs1L1mW.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://canalmasuruguay.com/"
+  },
+  {
+    "name": "Canal Once Plus (720p)",
+    "url": "https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8",
+    "tvg_id": "CanalOncePlus.uy@SD",
+    "logo": "https://i.imgur.com/TYiMGUD.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal11.uy/"
+  },
+  {
+    "name": "Desde El Sur TV",
+    "url": "https://stmv.gmpro.top/surtv/surtv/playlist.m3u8",
+    "tvg_id": "DesdeElSurTV.uy@SD",
+    "logo": "https://i.imgur.com/y3vNkEU.jpeg",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://surmultimedios.com/"
+  },
+  {
+    "name": "DSports Uruguay Premium (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+    "tvg_id": "DSportsUruguayPremium.uy@SD",
+    "logo": "https://i.imgur.com/d2ZVpVo.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.directvsports.com/"
+  },
+  {
+    "name": "La Elegida Television",
+    "url": "https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8",
+    "tvg_id": "LaElegidaTelevision.uy@SD",
+    "logo": "https://i.imgur.com/zdrbjDc.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://laelegidafm.com/"
+  },
+  {
+    "name": "Mision Vida TV (1080p)",
+    "url": "https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8",
+    "tvg_id": "MisionVidaTV.uy@SD",
+    "logo": "https://i.imgur.com/8JgBuTm.png",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.misionvida.org/mvtv/"
+  },
+  {
+    "name": "TV Universal Uruguay",
+    "url": "https://stream.universal.org.uy/hls/0/stream.m3u8",
+    "tvg_id": "TVUniversalUruguay.uy@SD",
+    "logo": "https://i.imgur.com/KD4aZ7W.jpeg",
+    "country": "UY",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://universal.org.uy/tvuniversal/"
+  }
+]

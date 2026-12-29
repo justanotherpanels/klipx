@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Неизвестная Россия (1080p)",
+    "url": "https://cdn.ntv.ru/unknown_russia/playlist.m3u8",
+    "tvg_id": "UnknownRussia.ru@SD",
+    "logo": "https://i.imgur.com/W7ste2f.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://www.ntv.ru/air/unknown_russia/"
+  },
+  {
+    "name": "НТВ +1 (576p)",
+    "url": "https://cdn.ntv.ru/ntv1/playlist.m3u8",
+    "tvg_id": "NTV.ru@Plus1",
+    "logo": "https://i.imgur.com/9r1BKzK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТВ +2 (576p)",
+    "url": "https://cdn.ntv.ru/ntv2/playlist.m3u8",
+    "tvg_id": "NTV.ru@Plus2",
+    "logo": "https://i.imgur.com/9r1BKzK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТВ +4 (576p)",
+    "url": "https://cdn.ntv.ru/ntv4/playlist.m3u8",
+    "tvg_id": "NTV.ru@Plus4",
+    "logo": "https://i.imgur.com/9r1BKzK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТВ +7 (576p)",
+    "url": "https://cdn.ntv.ru/ntv7/playlist.m3u8",
+    "tvg_id": "NTV.ru@Plus7",
+    "logo": "https://i.imgur.com/9r1BKzK.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТВ HD (1080p)",
+    "url": "https://cdn.ntv.ru/ntv0/playlist.m3u8",
+    "tvg_id": "NTV.ru@HD",
+    "logo": "https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "name": "НТВ Право (576p)",
+    "url": "https://cdn.ntv.ru/th_pravo/playlist.m3u8",
+    "tvg_id": "NTVLaw.ru@SD",
+    "logo": "https://i.imgur.com/3ChnWGg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://www.ntv.ru/air/ntvlaw/"
+  },
+  {
+    "name": "НТВ Сериал (576p)",
+    "url": "https://cdn.ntv.ru/th_serial/playlist.m3u8",
+    "tvg_id": "NTVSeries.ru@SD",
+    "logo": "https://i.imgur.com/QdVa8tl.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.ntv.ru/air/ntvseries/"
+  },
+  {
+    "name": "НТВ Стиль (576p)",
+    "url": "https://cdn.ntv.ru/th_style/playlist.m3u8",
+    "tvg_id": "NTVStyle.ru@SD",
+    "logo": "https://i.imgur.com/rX6K6qT.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://www.ntv.ru/air/ntvstyle/"
+  },
+  {
+    "name": "НТВ Хит (576p)",
+    "url": "https://cdn.ntv.ru/th_hit/playlist.m3u8",
+    "tvg_id": "NTVHit.ru@SD",
+    "logo": "https://i.imgur.com/FfKBvz5.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "website": "https://www.ntv.ru/air/ntvhit/"
+  }
+]

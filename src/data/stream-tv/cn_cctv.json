@@ -1,0 +1,195 @@
+[
+  {
+    "name": "CCTV+ 1 (600p) [Not 24/7]",
+    "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+    "tvg_id": "CCTVPlus1.cn@SD",
+    "logo": "https://i.imgur.com/U8d4Is6.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.cctvplus.com/"
+  },
+  {
+    "name": "CCTV+ 2 (600p) [Not 24/7]",
+    "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
+    "tvg_id": "CCTVPlus2.cn@SD",
+    "logo": "https://i.imgur.com/qSg862A.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.cctvplus.com/"
+  },
+  {
+    "name": "CCTV-Billiards (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+    "tvg_id": "CCTVBilliards.cn@HD",
+    "logo": "https://i.imgur.com/WK3keM9.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Culture of Quality (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
+    "tvg_id": "CCTVCultureofQuality.cn@SD",
+    "logo": "https://i.imgur.com/Paig8gG.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Golf & Tennis (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+    "tvg_id": "CCTVGolfTennis.cn@HD",
+    "logo": "https://i.imgur.com/iqJJTmH.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Health (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+    "tvg_id": "CCTVHealth.cn@HD",
+    "logo": "https://i.imgur.com/AzpRtCz.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Nostalgia Theater (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+    "tvg_id": "CCTVNostalgiaTheater.cn@HD",
+    "logo": "https://i.imgur.com/TVs9PBc.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Storm Football (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+    "tvg_id": "CCTVStormFootball.cn@HD",
+    "logo": "https://i.imgur.com/Fy6HkX0.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Storm Music (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+    "tvg_id": "CCTVStormMusic.cn@HD",
+    "logo": "https://i.imgur.com/IiiRmrf.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Storm Theater (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+    "tvg_id": "CCTVStormTheater.cn@HD",
+    "logo": "https://i.imgur.com/rEttkKm.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-The First Theater (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+    "tvg_id": "CCTVTheFirstTheater.cn@HD",
+    "logo": "https://i.imgur.com/eFxD3hq.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Weapon & Technology (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+    "tvg_id": "CCTVWeaponTechnology.cn@HD",
+    "logo": "https://i.imgur.com/QlF96eS.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-Women's Fashion (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+    "tvg_id": "CCTVWomensFashion.cn@SD",
+    "logo": "https://i.imgur.com/FVbP0aP.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "http://tv.cctv.com/"
+  },
+  {
+    "name": "CCTV-World Geography (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
+    "tvg_id": "CCTVWorldGeography.cn@SD",
+    "logo": "https://i.imgur.com/V2ncOXi.png",
+    "country": "CN",
+    "languages": [
+      "Chinese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "http://tv.cctv.com/"
+  }
+]

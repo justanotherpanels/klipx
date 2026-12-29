@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Bloomberg TV Asia (720p)",
+    "url": "https://bloomberg.com/media-manifest/streams/asia.m3u8",
+    "tvg_id": "BloombergTV.us@Asia",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.bloomberg.com/live/us/btv"
+  },
+  {
+    "name": "Bloomberg TV Asia Live Event (720p)",
+    "url": "https://bloomberg.com/media-manifest/streams/asia-event.m3u8",
+    "tvg_id": "BloombergTV.us@AsiaLiveEvent",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.bloomberg.com/live/us/btv"
+  },
+  {
+    "name": "ViuTV (1080i)",
+    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+    "tvg_id": "ViuTV.hk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
+    "country": "HK",
+    "languages": [
+      "Chinese",
+      "Yue Chinese"
+    ],
+    "website": "http://viu.tv/"
+  }
+]

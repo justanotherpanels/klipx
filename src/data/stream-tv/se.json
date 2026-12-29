@@ -1,0 +1,72 @@
+[
+  {
+    "name": "ATG Live (720p)",
+    "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8",
+    "tvg_id": "ATGLive.se@SD",
+    "logo": "https://i.imgur.com/bPWFXkL.png",
+    "country": "SE",
+    "languages": [
+      "Swedish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.atg.se/"
+  },
+  {
+    "name": "Di TV (1080p)",
+    "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8",
+    "tvg_id": "DiTV.se@SD",
+    "logo": "https://i.imgur.com/zApTDWn.png",
+    "country": "SE",
+    "languages": [
+      "Swedish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.di.se/ditv/"
+  },
+  {
+    "name": "Expressen TV (1080p)",
+    "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8",
+    "tvg_id": "ExpressenTV.se@SD",
+    "logo": "https://i.imgur.com/ai0BIci.png",
+    "country": "SE",
+    "languages": [
+      "Swedish"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Miracle TV (1080p)",
+    "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
+    "tvg_id": "MiracleChannel.se@SD",
+    "logo": "https://i.imgur.com/yrt7Rw9.png",
+    "country": "SE",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://miracleconnect.org/"
+  },
+  {
+    "name": "Mission Asia (1080p)",
+    "url": "https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8",
+    "tvg_id": "MissionAsia.au@SD",
+    "logo": "https://i.imgur.com/B5mKwF6.png",
+    "country": "AU",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://missionasia.org/"
+  }
+]

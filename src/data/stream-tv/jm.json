@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Bless TV (1080p)",
+    "url": "https://932y483pdjv8-hls-live.5centscdn.com/blesstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+    "tvg_id": "BlessTV.jm@SD",
+    "logo": "https://i.imgur.com/USshSMj.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://blesstvjm.org/"
+  },
+  {
+    "name": "Caribbean Gospel TV",
+    "url": "https://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19mdd76t18tpalu4k.m3u8",
+    "tvg_id": "CaribbeanGospelTV.jm@SD",
+    "logo": "https://i.imgur.com/lhgrqmA.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://caribbeangospel.tv/"
+  },
+  {
+    "name": "Fame95 FM (614p)",
+    "url": "https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8",
+    "tvg_id": "Fame95FM.jm@SD",
+    "logo": "https://i.imgur.com/n3PUxes.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.fame95fm.com/"
+  },
+  {
+    "name": "GNN TV (1080p)",
+    "url": "https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8",
+    "tvg_id": "GNNTV.jm@SD",
+    "logo": "https://i.imgur.com/itetPKw.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.gnmnsolutions.com/"
+  },
+  {
+    "name": "Jamaica Travel Channel (720p)",
+    "url": "https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8",
+    "tvg_id": "JamaicaTravelChannel.jm@SD",
+    "logo": "https://i.imgur.com/ewdPTh8.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://www.visitjamaica.com/travel-channel/"
+  },
+  {
+    "name": "MTM TV (720p)",
+    "url": "https://angel.btbn.tv:5443/mtmtv/streams/live.m3u8",
+    "tvg_id": "MercyandTruthMinistriesTelevision.jm@SD",
+    "logo": "https://i.imgur.com/krcVhrx.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mercyandtruth.tv/"
+  },
+  {
+    "name": "TVJ (720p) [Not 24/7]",
+    "url": "https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59.m3u8",
+    "tvg_id": "TVJ.jm@SD",
+    "logo": "https://i.imgur.com/R4PoC3L.png",
+    "country": "JM",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.televisionjamaica.com/"
+  }
+]

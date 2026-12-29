@@ -1,0 +1,289 @@
+[
+  {
+    "name": "Abai TV (720p)",
+    "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8",
+    "tvg_id": "AbaiTV.kz@SD",
+    "logo": "https://i.imgur.com/Nw2R7Dq.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://abaitv.kz/"
+  },
+  {
+    "name": "Balapan HD (1080p)",
+    "url": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
+    "tvg_id": "Balapan.kz@HD",
+    "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://balapan.tv/"
+  },
+  {
+    "name": "Balapan International (1080p)",
+    "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
+    "tvg_id": "BalapanInternational.kz@SD",
+    "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://balapan.tv/"
+  },
+  {
+    "name": "Jibek Joly HD (1080p)",
+    "url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
+    "tvg_id": "JibekJoly.kz@HD",
+    "logo": "https://i.imgur.com/SqyXtgK.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://jjtv.kz/en"
+  },
+  {
+    "name": "KTK HD (720p) [Not 24/7]",
+    "url": "http://89.218.30.37/ktklive/live.hq/playlist.m3u8",
+    "tvg_id": "KTK.kz@HD",
+    "logo": "https://i.imgur.com/BurrNTo.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.ktk.kz/"
+  },
+  {
+    "name": "Manas TV (1080p)",
+    "url": "http://212.42.111.152:8080/hls/manas.m3u8",
+    "tvg_id": "ManasTV.kg@SD",
+    "logo": "https://i.ibb.co/2Kvcj5Q/manas.jpg",
+    "country": "KG",
+    "languages": [
+      "Kirghiz",
+      "Turkish"
+    ],
+    "categories": [
+      "Education",
+      "Culture",
+      "Entertainment"
+    ],
+    "website": "http://mediamanas.kg/"
+  },
+  {
+    "name": "Novoe televidenie",
+    "url": "http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0",
+    "tvg_id": "Novoetelevidenie.kz@SD",
+    "logo": "https://i.imgur.com/mmKWrWs.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://novoetv.kz/smotret-onlajn/"
+  },
+  {
+    "name": "Novoe televidenie (720p)",
+    "url": "https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8",
+    "tvg_id": "Novoetelevidenie.kz@SD",
+    "logo": "https://i.imgur.com/mmKWrWs.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://novoetv.kz/smotret-onlajn/"
+  },
+  {
+    "name": "Qazaqstan",
+    "url": "http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0",
+    "tvg_id": "Qazaqstan.kz@SD",
+    "logo": "https://i.imgur.com/oI8g396.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://qazaqstan.tv/"
+  },
+  {
+    "name": "Qazaqstan (1080p)",
+    "url": "https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8",
+    "tvg_id": "Qazaqstan.kz@SD",
+    "logo": "https://i.imgur.com/oI8g396.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://qazaqstan.tv/"
+  },
+  {
+    "name": "Qazaqstan (576p)",
+    "url": "https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv",
+    "tvg_id": "Qazaqstan.kz@SD",
+    "logo": "https://i.imgur.com/oI8g396.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://qazaqstan.tv/"
+  },
+  {
+    "name": "Qazaqstan HD (1080p) [Not 24/7]",
+    "url": "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8",
+    "tvg_id": "Qazaqstan.kz@HD",
+    "logo": "https://i.imgur.com/oI8g396.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://qazaqstan.tv/"
+  },
+  {
+    "name": "QazSport (480p) [Geo-blocked]",
+    "url": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
+    "tvg_id": "QazSport.kz@SD",
+    "logo": "https://i.imgur.com/UDJ0P5Q.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://qazsporttv.kz/"
+  },
+  {
+    "name": "Rika TV (480p)",
+    "url": "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8",
+    "tvg_id": "RikaTV.kz@SD",
+    "logo": "https://i.imgur.com/KJHWZ3B.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.rikatv.kz"
+  },
+  {
+    "name": "Silk Way (1080p)",
+    "url": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
+    "tvg_id": "SilkWay.kz@SD",
+    "logo": "https://i.imgur.com/SJNDksF.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://silkwaytv.kz/en"
+  },
+  {
+    "name": "Silk Way Cinema (1080p) [Geo-blocked]",
+    "url": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
+    "tvg_id": "SilkWayCinema.kz@SD",
+    "logo": "https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://silkwaycinema.tv/"
+  },
+  {
+    "name": "TDK 42 (720p)",
+    "url": "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8",
+    "tvg_id": "TDK42.kz@SD",
+    "logo": "https://i.imgur.com/iVhdcS7.png",
+    "country": "KZ",
+    "languages": [
+      "Russian"
+    ],
+    "website": "http://www.tdk42.kz/"
+  },
+  {
+    "name": "Ulytau (720p)",
+    "url": "https://ulytau.tv/hls/master.m3u8",
+    "tvg_id": "Ulytau.kz@SD",
+    "logo": "https://i.imgur.com/jTL6TvC.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ulytau.tv/"
+  },
+  {
+    "name": "МТРК (576p) [Not 24/7]",
+    "url": "https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8",
+    "tvg_id": "MTRK.kz@SD",
+    "logo": "https://i.imgur.com/XMyRwDk.png",
+    "country": "KZ",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mtrk.kz/ru/"
+  },
+  {
+    "name": "Новое телевидение (576p) [Not 24/7]",
+    "url": "http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8",
+    "tvg_id": "Novoetelevidenie.kz@SD",
+    "logo": "https://i.imgur.com/mmKWrWs.png",
+    "country": "KZ",
+    "languages": [
+      "Kazakh"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://novoetv.kz/smotret-onlajn/"
+  }
+]

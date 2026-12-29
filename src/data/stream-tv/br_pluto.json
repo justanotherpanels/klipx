@@ -1,0 +1,1932 @@
+[
+  {
+    "name": "A Caçadora de Relíquias",
+    "url": "https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8"
+  },
+  {
+    "name": "A Feiticeira",
+    "url": "https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8"
+  },
+  {
+    "name": "Acumuladores Obsessivos",
+    "url": "https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8"
+  },
+  {
+    "name": "Adrenalina Pura TV",
+    "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
+    "tvg_id": "AdrenalinaPuraTV.us@Brazil",
+    "logo": "https://i.imgur.com/Pvid2iH.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/latam/live-tv/61b793ccf571b80007b7a610"
+  },
+  {
+    "name": "Assombrações",
+    "url": "https://jmp2.uk/plu-620d1512c7986a0007220213.m3u8"
+  },
+  {
+    "name": "Avatar: A lenda de Aang",
+    "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
+    "tvg_id": "AvatarAlendadeAang.us@BR",
+    "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/avatar-a-lenda-de-aang/details"
+  },
+  {
+    "name": "Baby Shark TV",
+    "url": "https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8",
+    "tvg_id": "BabySharkTV.us@SD",
+    "logo": "https://i.imgur.com/SbBKr8L.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/baby-shark-tv"
+  },
+  {
+    "name": "BET Pluto TV",
+    "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
+    "tvg_id": "BETPlutoTV.us@BR",
+    "logo": "https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/bet-pluto-tv-ptv1"
+  },
+  {
+    "name": "Beyblade",
+    "url": "https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8"
+  },
+  {
+    "name": "BM&C News (720p)",
+    "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
+    "tvg_id": "BMCNews.br@SD",
+    "logo": "https://i.imgur.com/pOUY2Uz.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://bmcnews.com.br/"
+  },
+  {
+    "name": "Bob Esponja Calça Quadrada (720p)",
+    "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8",
+    "tvg_id": "BobEsponjaCalcaQuadrada.us@BR",
+    "logo": "https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/bob-esponja-calca-quadrada/details"
+  },
+  {
+    "name": "Boruto: Naruto Next Generations",
+    "url": "https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8"
+  },
+  {
+    "name": "Caçadores de Óvnis",
+    "url": "https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8"
+  },
+  {
+    "name": "CBS News (720p)",
+    "url": "https://jmp2.uk/plu-62310f66d5888f0007534342.m3u8"
+  },
+  {
+    "name": "Charmed: Jovens Bruxas",
+    "url": "https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8"
+  },
+  {
+    "name": "Clube do Terror",
+    "url": "https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8"
+  },
+  {
+    "name": "Cocoricó",
+    "url": "https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8"
+  },
+  {
+    "name": "Comedy Central Pluto TV",
+    "url": "https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8",
+    "tvg_id": "ComedyCentralPlutoTV.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/comedy-central-pluto-tv-ptv1"
+  },
+  {
+    "name": "Comedy Central South Park",
+    "url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8",
+    "tvg_id": "ComedyCentralSouthPark.us@BR",
+    "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoSVG_1733160637079.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/south-park-ptv1"
+  },
+  {
+    "name": "CSI: Miami",
+    "url": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
+    "tvg_id": "CSIMiami.us@BR",
+    "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/csi-miami-ptv2/details"
+  },
+  {
+    "name": "Death Note",
+    "url": "https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8"
+  },
+  {
+    "name": "Detetives Médicos",
+    "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8",
+    "tvg_id": "DetetivesMedicos.us@BR",
+    "logo": "https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/detetives-medicos/details"
+  },
+  {
+    "name": "Diff’rent Strokes Arnold",
+    "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
+    "tvg_id": "DiffrentStrokesArnold.us@Brazil",
+    "logo": "https://i.imgur.com/jkmouY3.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/diffrent-strokes-ptv1"
+  },
+  {
+    "name": "Estado Paranormal",
+    "url": "https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8"
+  },
+  {
+    "name": "Euronews Portuguese (720p)",
+    "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
+    "tvg_id": "EuronewsPortuguese.fr@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/73b5e777-8a44-4def-8e33-be43f7f8177c/Logo_Euronews_stacked_white_on_portuguese_1500x1000rdxWHITE.png",
+    "country": "FR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Euronews",
+    "website": "https://pt.euronews.com/"
+  },
+  {
+    "name": "FailArmy",
+    "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
+    "tvg_id": "FailArmy.us@Brazil",
+    "logo": "https://i.imgur.com/VIpQJxL.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "website": "https://www.failarmy.com/pages/streaming"
+  },
+  {
+    "name": "FIFA+",
+    "url": "https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8",
+    "tvg_id": "FIFAPlus.uk@English",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.plus.fifa.com/"
+  },
+  {
+    "name": "Filmelier TV",
+    "url": "https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8"
+  },
+  {
+    "name": "Filmes Suspense",
+    "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
+    "tvg_id": "FilmesSuspense.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-filmes-suspense"
+  },
+  {
+    "name": "Homeful (720p)",
+    "url": "https://jmp2.uk/plu-67603668f433320008760af1.m3u8",
+    "tvg_id": "Homeful.ca@US",
+    "logo": "https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png",
+    "country": "CA",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.homefultv.com/"
+  },
+  {
+    "name": "Hunter x Hunter",
+    "url": "https://jmp2.uk/plu-65d9167818036500080e8780.m3u8"
+  },
+  {
+    "name": "Inspetor Bugiganga",
+    "url": "https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8"
+  },
+  {
+    "name": "Inuyasha",
+    "url": "https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8"
+  },
+  {
+    "name": "JoJo’s Bizarre Adventure",
+    "url": "https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8"
+  },
+  {
+    "name": "Jornada nas Estrelas A Nova Geração",
+    "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
+    "tvg_id": "JornadanasEstrelasANovaGeracao.us@BR",
+    "logo": "https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoSVG_1766066212478.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/jornada-nas-estrelas-a-nova-geracao/details"
+  },
+  {
+    "name": "Jornada nas Estrelas Deep Space Nine",
+    "url": "https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8",
+    "tvg_id": "JornadanasEstrelasDeepSpaceNine.us@BR",
+    "logo": "https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoSVG_1766066526851.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/jornada-nas-estrelas-deep-space-nine/details"
+  },
+  {
+    "name": "Jornada nas Estrelas Voyager",
+    "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
+    "tvg_id": "JornadanasEstrelasVoyager.us@BR",
+    "logo": "https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoSVG_1766150123044.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/jornada-nas-estrelas-voyager/details"
+  },
+  {
+    "name": "Jovem Pan NEWS (720p)",
+    "url": "https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8",
+    "tvg_id": "JovemPanNews.br@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://jovempan.com.br/"
+  },
+  {
+    "name": "Kenan & Kel",
+    "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
+    "tvg_id": "KenanKel.us@BR",
+    "logo": "https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/kenan-and-kel"
+  },
+  {
+    "name": "MacGyver",
+    "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
+    "tvg_id": "MacGyver.us@BR",
+    "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/macgyver-ptv3/details"
+  },
+  {
+    "name": "Mais MasterChef Brasil",
+    "url": "https://jmp2.uk/plu-681111be5e0764e297fb200e.m3u8"
+  },
+  {
+    "name": "MasterChef",
+    "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
+    "tvg_id": "MasterChef.us@Brazil",
+    "logo": "https://i.imgur.com/lOuySbz.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/masterchef-ptv1"
+  },
+  {
+    "name": "MasterChef Brasil Profissionais",
+    "url": "https://jmp2.uk/plu-681110afc188aa63faa147e0.m3u8"
+  },
+  {
+    "name": "Mistérios sem Solução",
+    "url": "https://jmp2.uk/plu-62b5c5a064163d0007b2efe6.m3u8"
+  },
+  {
+    "name": "Moranguinho",
+    "url": "https://jmp2.uk/plu-63eba189c111bc0008ff59c5.m3u8"
+  },
+  {
+    "name": "MTV Are you the One?",
+    "url": "https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8",
+    "tvg_id": "MTVAreyoutheOne.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-are-you-the-one-ptv1"
+  },
+  {
+    "name": "MTV Biggest Pop (1080p)",
+    "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
+    "tvg_id": "MTVBiggestPop.us@BR",
+    "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-biggest-pop"
+  },
+  {
+    "name": "MTV Catfish (720p)",
+    "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
+    "tvg_id": "MTVCatfish.us@BR",
+    "logo": "https://images.pluto.tv/channels/64f8a2a23a0d700008a6ed7b/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-catfish-ptv2/details"
+  },
+  {
+    "name": "MTV Com o Ex",
+    "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
+    "tvg_id": "MTVComoEx.us@BR",
+    "logo": "https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-com-o-ex"
+  },
+  {
+    "name": "MTV Dating",
+    "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
+    "tvg_id": "MTVDating.us@BR",
+    "logo": "https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-dating-gf-ptv1/details"
+  },
+  {
+    "name": "MTV Jovens e Mães (720p)",
+    "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8",
+    "tvg_id": "MTVJovenseMaes.us@BR",
+    "logo": "https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-jovens-maes/details"
+  },
+  {
+    "name": "MTV Pluto TV",
+    "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8",
+    "tvg_id": "MTVPlutoTV.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoSVG_1759263028928.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/mtv-pluto-tv"
+  },
+  {
+    "name": "MTV Reality (720p)",
+    "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
+    "tvg_id": "MTVReality.us@BR",
+    "logo": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-reality/details"
+  },
+  {
+    "name": "MTV Rocks",
+    "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8",
+    "tvg_id": "MTVRocks.us@BR",
+    "logo": "https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-rocks-ptv1/details"
+  },
+  {
+    "name": "MTV Rupaul's Drag Race",
+    "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
+    "tvg_id": "MTVDrag.us@BR",
+    "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-drag-ptv1/details"
+  },
+  {
+    "name": "MTV Shore",
+    "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8",
+    "tvg_id": "MTVShore.us@BR",
+    "logo": "https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/mtv-shore-ptv1/details"
+  },
+  {
+    "name": "Naruto",
+    "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
+    "tvg_id": "Naruto.us@Brazil",
+    "logo": "https://i.imgur.com/M8X3Kvc.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/naruto"
+  },
+  {
+    "name": "Naruto Shippuden",
+    "url": "https://jmp2.uk/plu-64c92f965580090008084968.m3u8",
+    "tvg_id": "NarutoShippuden.us@LatAm",
+    "logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV"
+  },
+  {
+    "name": "NatureTime BR (720p)",
+    "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
+    "tvg_id": "NatureTime.ca@BR",
+    "logo": "https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png",
+    "country": "CA",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://naturetimetv.com/"
+  },
+  {
+    "name": "NCIS",
+    "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
+    "tvg_id": "NCIS.us@BR",
+    "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/ncis-ptv1/details"
+  },
+  {
+    "name": "Nick Jr. Club (720p)",
+    "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
+    "tvg_id": "NickJrClub.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoSVG_1748351854967.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Nickelodeon",
+    "website": "https://pluto.tv/en/live-tv/nick-jr-club-1"
+  },
+  {
+    "name": "Nickelodeon Clássico (720p)",
+    "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
+    "tvg_id": "NickelodeonClassico.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nick-classico-ptv1/details"
+  },
+  {
+    "name": "Nickelodeon iCarly",
+    "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
+    "tvg_id": "iCarly.us@BR",
+    "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/icarly-tv/details"
+  },
+  {
+    "name": "Nickelodeon Teen (720p)",
+    "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
+    "tvg_id": "NickelodeonTeen.us@BR",
+    "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoSVG_1767888207915.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nick-teen-ptv1/details"
+  },
+  {
+    "name": "Nickelodeon Toons (720p)",
+    "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
+    "tvg_id": "NickelodeonToons.us@BR",
+    "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoSVG_1767888119852.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/nick-pluto-tv-ptv1/details"
+  },
+  {
+    "name": "Numbers",
+    "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8",
+    "tvg_id": "Numbers.us@BR",
+    "logo": "https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoSVG_1747430171562.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/numbers/details"
+  },
+  {
+    "name": "O Encantador de Cães",
+    "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8",
+    "tvg_id": "OEncantadordeCaes.us@Brazil",
+    "logo": "https://i.imgur.com/sQn6vvh.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/dog-whisperer-ptv1"
+  },
+  {
+    "name": "O Homem que veio do Céu",
+    "url": "https://jmp2.uk/plu-62052d3b4eeb740007fbe125.m3u8"
+  },
+  {
+    "name": "O Reino Infantil",
+    "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
+    "tvg_id": "OReinoInfantil.us@Brazil",
+    "logo": "https://i.imgur.com/qoVxc13.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/o-reino-infantil-ptv1"
+  },
+  {
+    "name": "Oggy e as Baratas Tontas",
+    "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8",
+    "tvg_id": "OggyeasBaratasTontas.us@BR",
+    "logo": "https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/oggy-e-as-baratas-tontas/details"
+  },
+  {
+    "name": "One Piece",
+    "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
+    "tvg_id": "OnePiece.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png",
+    "country": "US",
+    "languages": [
+      "jap"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/one-piece"
+  },
+  {
+    "name": "Os Arquivos do FBI",
+    "url": "https://jmp2.uk/plu-620d12a82e8ac50007c269c3.m3u8"
+  },
+  {
+    "name": "Os Padrinhos Mágicos",
+    "url": "https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8"
+  },
+  {
+    "name": "Os Smurfs",
+    "url": "https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8"
+  },
+  {
+    "name": "Pegadinhas Just for Laughs (720p)",
+    "url": "https://jmp2.uk/plu-67802a22a5d8215f99dcee30.m3u8"
+  },
+  {
+    "name": "PFL MMA (720p)",
+    "url": "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8",
+    "tvg_id": "PFLMMA.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://pflmma.com/fast-channels"
+  },
+  {
+    "name": "Pluto TV Aliens",
+    "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8",
+    "tvg_id": "PlutoTVAliens.us@BR",
+    "logo": "https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoSVG_1746817108882.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series",
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-aliens/details"
+  },
+  {
+    "name": "Pluto TV Animais",
+    "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8",
+    "tvg_id": "PlutoTVAnimais.us@BR",
+    "logo": "https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-animais/details"
+  },
+  {
+    "name": "Pluto TV Anime",
+    "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
+    "tvg_id": "PlutoTVAnime.us@BR",
+    "logo": "https://images.pluto.tv/channels/62a2e8d8a1c8650007e95bac/colorLogoPNG.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-anime-1/details"
+  },
+  {
+    "name": "Pluto TV Anime Ação",
+    "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8",
+    "tvg_id": "PlutoTVAnimeAcao.us@BR",
+    "logo": "https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-anime-acao"
+  },
+  {
+    "name": "Pluto TV Bang Bang",
+    "url": "https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8",
+    "tvg_id": "PlutoTVBangBang.us@BR",
+    "logo": "https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-bang-bang/details"
+  },
+  {
+    "name": "Pluto TV Canal UOL (720p)",
+    "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8",
+    "tvg_id": "PlutoTVCanalUOL.us@BR",
+    "logo": "https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-canal-uol/details"
+  },
+  {
+    "name": "Pluto TV Cine Clássicos",
+    "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
+    "tvg_id": "PlutoTVCineClassicos.us@BR",
+    "logo": "https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoSVG_1733440525820.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-cine-classicos"
+  },
+  {
+    "name": "Pluto TV Cine Comédia",
+    "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8",
+    "tvg_id": "PlutoTVCineComedia.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f513564e4622a0007c578c0/colorLogoSVG_1757954342637.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cine-comedia-1/details"
+  },
+  {
+    "name": "Pluto TV Cine Comédia Romântica",
+    "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
+    "tvg_id": "PlutoTVCineComediaRomantica.us@BR",
+    "logo": "https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cine-comedia-romantica/details"
+  },
+  {
+    "name": "Pluto TV Cine Crime",
+    "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
+    "tvg_id": "PlutoTVCineCrime.us@BR",
+    "logo": "https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cine-crime/details"
+  },
+  {
+    "name": "Pluto TV Cine Drama",
+    "url": "https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
+    "tvg_id": "PlutoTVCineDrama.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cine-drama-1/details"
+  },
+  {
+    "name": "Pluto TV Cine Família",
+    "url": "https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8",
+    "tvg_id": "PlutoTVCineFamilia.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-cine-familia-ptv1"
+  },
+  {
+    "name": "Pluto TV Cine Inspiração",
+    "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8",
+    "tvg_id": "PlutoTVCineInspiracao.us@BR",
+    "logo": "https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoSVG_1748874366917.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cine-inspiracao/details"
+  },
+  {
+    "name": "Pluto TV Cine Romance",
+    "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8",
+    "tvg_id": "PlutoTVCineRomance.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoSVG_1771344977802.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-cine-romance-ptv1"
+  },
+  {
+    "name": "Pluto TV Cine Sucessos",
+    "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8",
+    "tvg_id": "PlutoTVCineSucessos.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-cine-sucessos"
+  },
+  {
+    "name": "Pluto TV Cine Terror",
+    "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8",
+    "tvg_id": "CineTerror.us@BR",
+    "logo": "https://images.pluto.tv/channels/5d8d180092e97a5e107638d3/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/cine-terror"
+  },
+  {
+    "name": "Pluto TV Cozinha",
+    "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8",
+    "tvg_id": "PlutoTVCozinha.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-cozinha/details"
+  },
+  {
+    "name": "Pluto TV Desenhos Clássicos",
+    "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8",
+    "tvg_id": "PlutoTVDesenhosClassicos.us@BR",
+    "logo": "https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-desenhos-classicos/details"
+  },
+  {
+    "name": "Pluto TV Esportes",
+    "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
+    "tvg_id": "PlutoTVEsportes.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-esportes/details"
+  },
+  {
+    "name": "Pluto TV Ficção Científica",
+    "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
+    "tvg_id": "PlutoTVFiccaoCientifica.us@BR",
+    "logo": "https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/ficcao-cientifica"
+  },
+  {
+    "name": "Pluto TV Filmes Aventura",
+    "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8",
+    "tvg_id": "PlutoTVFilmesAventura.us@BR",
+    "logo": "https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-filmes-aventura/details"
+  },
+  {
+    "name": "Pluto TV Filmes Ação",
+    "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8",
+    "tvg_id": "PlutoTVFilmesAcao.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-filmes-acao"
+  },
+  {
+    "name": "Pluto TV Filmes de Luta",
+    "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8",
+    "tvg_id": "PlutoTVFilmesdeLuta.us@BR",
+    "logo": "https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoSVG_1746817909223.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-filmes-de-luta/details"
+  },
+  {
+    "name": "Pluto TV Filmes Nacionais",
+    "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8",
+    "tvg_id": "PlutoTVFilmesNacionais.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoSVG_1732044719932.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-filmes-nacionais"
+  },
+  {
+    "name": "Pluto TV História",
+    "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8",
+    "tvg_id": "PlutoTVHistoria.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoSVG_1754405659169.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-documentarios/details"
+  },
+  {
+    "name": "Pluto TV Investigação",
+    "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8",
+    "tvg_id": "PlutoTVInvestigacao.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f32cf37c9ff2b00082adbc8/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-investigacao-ptv1"
+  },
+  {
+    "name": "Pluto TV Junior",
+    "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
+    "tvg_id": "PlutoTVJunior.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-junior-1/details"
+  },
+  {
+    "name": "Pluto TV KFOOD",
+    "url": "https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8",
+    "tvg_id": "PlutoTVKFOOD.us@BR",
+    "logo": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Cooking",
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-kfood/details"
+  },
+  {
+    "name": "Pluto TV Kids",
+    "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
+    "tvg_id": "PlutoTVKids.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-kids-1/details"
+  },
+  {
+    "name": "Pluto TV Kids Club",
+    "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
+    "tvg_id": "PlutoTVKidsClub.us@BR",
+    "logo": "https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-kids-club/details"
+  },
+  {
+    "name": "Pluto TV Mistérios",
+    "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8",
+    "tvg_id": "PlutoTVMisterios.us@BR",
+    "logo": "https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-misterios-ptv1"
+  },
+  {
+    "name": "Pluto TV MTV Classic (720p)",
+    "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
+    "tvg_id": "MTVClassic.us@BR",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/MTV_Classic_US.svg/960px-MTV_Classic_US.svg.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://www.mtv.com/classic"
+  },
+  {
+    "name": "Pluto TV Natureza",
+    "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8",
+    "tvg_id": "PlutoTVNatureza.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-natureza"
+  },
+  {
+    "name": "Pluto TV Negócio Fechado",
+    "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8",
+    "tvg_id": "PlutoTVNegocioFechado.us@BR",
+    "logo": "https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/hardcore-pawn/details"
+  },
+  {
+    "name": "Pluto TV Netmovies",
+    "url": "https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
+    "tvg_id": "PlutoTVNetmovies.us@BR",
+    "logo": "https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-netmovies/details"
+  },
+  {
+    "name": "Pluto TV Novelas",
+    "url": "https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
+    "tvg_id": "PlutoTVNovelas.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-novelas-ptv1/details"
+  },
+  {
+    "name": "Pluto TV Paisagens por Stingray (720p)",
+    "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8",
+    "tvg_id": "PlutoTVPaisagensporStingray.us@BR",
+    "logo": "https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-paisagens-por-stingray"
+  },
+  {
+    "name": "Pluto TV Policial",
+    "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8",
+    "tvg_id": "PlutoTVPolicial.us@BR",
+    "logo": "https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-policial/details"
+  },
+  {
+    "name": "Pluto TV Record News (720p)",
+    "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8",
+    "tvg_id": "PlutoTVRecordNews.us@BR",
+    "logo": "https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-record-news/details"
+  },
+  {
+    "name": "Pluto TV Retrô",
+    "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8",
+    "tvg_id": "PlutoTVRetro.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f1212ad1728050007a523b8/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-retro-2"
+  },
+  {
+    "name": "Pluto TV Shows por Stingray (720p)",
+    "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8",
+    "tvg_id": "PlutoTVShowsporStingray.us@BR",
+    "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-shows-por-stingray"
+  },
+  {
+    "name": "Pluto TV Star Trek",
+    "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
+    "tvg_id": "StarTrek.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/colorLogoSVG_1753988613576.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/star-trek-1/details"
+  },
+  {
+    "name": "Pluto TV Séries Ação",
+    "url": "https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8",
+    "tvg_id": "PlutoTVSeriesAcao.us@BR",
+    "logo": "https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-acao/details"
+  },
+  {
+    "name": "Pluto TV Séries Comédia",
+    "url": "https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8",
+    "tvg_id": "PlutoTVSeriesComedia.us@BR",
+    "logo": "https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-comedia/details"
+  },
+  {
+    "name": "Pluto TV Séries Criminais",
+    "url": "https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8",
+    "tvg_id": "PlutoTVSeriesCriminais.us@BR",
+    "logo": "https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-criminais/details"
+  },
+  {
+    "name": "Pluto TV Séries Drama",
+    "url": "https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8",
+    "tvg_id": "PlutoTVSeriesDrama.us@BR",
+    "logo": "https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-drama-ptv1/details"
+  },
+  {
+    "name": "Pluto TV Séries Novelescas",
+    "url": "https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8",
+    "tvg_id": "PlutoTVSeriesNovelescas.us@BR",
+    "logo": "https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoSVG_1764878235665.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-novelescas/details"
+  },
+  {
+    "name": "Pluto TV Séries Sci-Fi",
+    "url": "https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8",
+    "tvg_id": "PlutoTVSeriesSciFi.us@BR",
+    "logo": "https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-series-sci-fi/details"
+  },
+  {
+    "name": "Pluto TV Terror Trash",
+    "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8",
+    "tvg_id": "PlutoTVTerrorTrash.us@BR",
+    "logo": "https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-terror-trash/details"
+  },
+  {
+    "name": "Pluto TV Turbo",
+    "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8",
+    "tvg_id": "PlutoTVTurbo.us@BR",
+    "logo": "https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Auto",
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-turbo/details"
+  },
+  {
+    "name": "Pluto TV Viagens",
+    "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8",
+    "tvg_id": "PlutoTVViagens.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoSVG_1769016717502.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/pluto-tv-viagens/details"
+  },
+  {
+    "name": "Pluto TV Vida Real",
+    "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8",
+    "tvg_id": "PlutoTVVidaReal.us@BR",
+    "logo": "https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoSVG_1732044921023.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-vida-real-ptv1"
+  },
+  {
+    "name": "Pokémon",
+    "url": "https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8"
+  },
+  {
+    "name": "Popeye",
+    "url": "https://jmp2.uk/plu-677d93f37bffa600080795e7.m3u8"
+  },
+  {
+    "name": "PORTATV",
+    "url": "https://jmp2.uk/plu-69440d0611f6c6384ab78306.m3u8"
+  },
+  {
+    "name": "Pronto-socorro: Histórias De Emergência",
+    "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8",
+    "tvg_id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
+    "logo": "https://i.imgur.com/0PkyJ3U.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/pronto-socorro-historias-de-emergencia"
+  },
+  {
+    "name": "RACER Brasil (720p)",
+    "url": "https://jmp2.uk/plu-65a6818c7bdc8d0008457b21.m3u8"
+  },
+  {
+    "name": "Red Bull TV BR (720p)",
+    "url": "https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8",
+    "tvg_id": "RedBullTV.at@BR",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Red_Bull_TV.png",
+    "country": "AT",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Sports",
+      "Outdoor"
+    ],
+    "website": "https://www.redbull.tv/"
+  },
+  {
+    "name": "Rookie Blue",
+    "url": "https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8"
+  },
+  {
+    "name": "Runtime",
+    "url": "https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8",
+    "tvg_id": "Runtime.us@SD",
+    "logo": "https://i.imgur.com/2USCMvP.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.runtime.tv/"
+  },
+  {
+    "name": "Salon Line",
+    "url": "https://jmp2.uk/plu-66a7d0e0cd0d310008448610.m3u8"
+  },
+  {
+    "name": "SFT Combat (720p)",
+    "url": "https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8"
+  },
+  {
+    "name": "Smithsonian Channel Pluto TV",
+    "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
+    "tvg_id": "SmithsonianChannelPlutoTV.us@BR",
+    "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/smithsonian-channel/details"
+  },
+  {
+    "name": "Sony One Shark Tank Brasil (720p)",
+    "url": "https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8"
+  },
+  {
+    "name": "South Park: Coleção Cartman",
+    "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
+    "tvg_id": "SouthParkColecaoCartman.us@BR",
+    "logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-colecao-cartman/details"
+  },
+  {
+    "name": "South Park: Coleção Kenny",
+    "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
+    "tvg_id": "SouthParkColecaoKenny.us@BR",
+    "logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-colecao-kenny/details"
+  },
+  {
+    "name": "South Park: Coleção Kyle",
+    "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
+    "tvg_id": "SouthParkColecaoKyle.us@BR",
+    "logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-colecao-kyle/details"
+  },
+  {
+    "name": "South Park: Coleção Stan",
+    "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
+    "tvg_id": "SouthParkColecaoStan.us@BR",
+    "logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoSVG.svg",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation",
+      "Comedy"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/live-tv/south-park-colecao-stan/details"
+  },
+  {
+    "name": "Super Onze",
+    "url": "https://jmp2.uk/plu-63988c2750108d00072e2686.m3u8"
+  },
+  {
+    "name": "Tastemade (720p)",
+    "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8",
+    "tvg_id": "TastemadeBrasil.us@Brazil",
+    "logo": "https://i.imgur.com/FPy4zF4.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/tastemade-ptv2"
+  },
+  {
+    "name": "Tastemade Casa (720p)",
+    "url": "https://jmp2.uk/plu-68b88821e542386ab0bf5bef.m3u8"
+  },
+  {
+    "name": "Tastemade Viagem (720p)",
+    "url": "https://jmp2.uk/plu-68b8875777201ec428d9eaa5.m3u8"
+  },
+  {
+    "name": "The Pet Collective (720p)",
+    "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8",
+    "tvg_id": "ThePetCollective.us@Brazil",
+    "logo": "https://i.imgur.com/yH7n2dF.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.thepetcollective.com/streaming/"
+  },
+  {
+    "name": "The Walking Dead by AMC (720p)",
+    "url": "https://jmp2.uk/plu-678aa104680721c77c506746.m3u8"
+  },
+  {
+    "name": "TikTok Radio Brasil (720p)",
+    "url": "https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8",
+    "tvg_id": "TikTokRadioBrasil.br@HD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://pluto.tv/live-tv/tiktok-radio-brasil"
+  },
+  {
+    "name": "Times Brasil | CNBC (720p)",
+    "url": "https://jmp2.uk/plu-679a973a97782f0008ff4bb6.m3u8"
+  },
+  {
+    "name": "Tokusato",
+    "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8",
+    "tvg_id": "Tokusato.us@Brazil",
+    "logo": "https://i.imgur.com/tWpjXtl.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/tokusato-ptv1"
+  },
+  {
+    "name": "Top Barça (720p)",
+    "url": "https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8",
+    "tvg_id": "TOPBarca.pl@SD",
+    "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",
+    "country": "PL",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Turma da Mônica (720p)",
+    "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
+    "tvg_id": "TurmadaMonica.us@Brazil",
+    "logo": "https://i.imgur.com/nrvPPrW.png",
+    "country": "US",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/turma-da-monica"
+  },
+  {
+    "name": "TV Cultura (720p)",
+    "url": "https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8",
+    "tvg_id": "TVCultura.br@SD",
+    "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+    "country": "BR",
+    "languages": [
+      "Portuguese"
+    ],
+    "website": "https://cultura.uol.com.br/"
+  },
+  {
+    "name": "UFC",
+    "url": "https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8"
+  },
+  {
+    "name": "World Poker Tour",
+    "url": "https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8",
+    "tvg_id": "WorldPokerTour.us@US",
+    "logo": "https://i.imgur.com/98kLMjj.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.worldpokertour.tv/watch/channel/live/live/hFz9XetVSqRy-pluto"
+  },
+  {
+    "name": "Yu-Gi-Oh",
+    "url": "https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8",
+    "tvg_id": "YuGiOh.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Animation"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yu-gi-oh-ptv1"
+  },
+  {
+    "name": "Z Nation",
+    "url": "https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8",
+    "tvg_id": "ZNation.us@SD",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/63687b98-1b80-4b25-80b4-4de7fd243311/ZNation_Channel_Logo_White.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "FilmRise",
+    "website": "https://filmrise.com/z-nation"
+  }
+]

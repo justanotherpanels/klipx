@@ -1,0 +1,13 @@
+[
+  {
+    "name": "TV Veseljak Golica HD",
+    "url": "https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8",
+    "tvg_id": "TVVeseljakGolicaHD.si@SD",
+    "logo": "https://i.imgur.com/49VrbSW.png",
+    "country": "SI",
+    "languages": [
+      "Slovenian"
+    ],
+    "website": "https://veseljak.svet24.si/"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "People are Awesome (720p)",
+    "url": "https://jukin-peopleareawesome-2-es.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "PeopleAreAwesome.us@SD",
+    "logo": "https://i.imgur.com/MsIx7Ax.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.peopleareawesome.com/pages/streaming"
+  },
+  {
+    "name": "The Pet Collective (720p)",
+    "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "ThePetCollective.us@Spain",
+    "logo": "https://i.imgur.com/yH7n2dF.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.thepetcollective.com/streaming/"
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Aurora Media Films (720p)",
+    "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
+    "tvg_id": "AuroraMediaFilms.gt@SD",
+    "logo": "https://i.imgur.com/DVC5w6H.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.playgt.net/auroramediafilms"
+  },
+  {
+    "name": "Canal 9 Barbe TV (720p) [Not 24/7]",
+    "url": "https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8",
+    "tvg_id": "BarbeTV.gt@SD",
+    "logo": "https://i.imgur.com/2Sekew2.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://barbetv.com/"
+  },
+  {
+    "name": "Nim TV (720p) [Not 24/7]",
+    "url": "https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8",
+    "tvg_id": "NimTV.gt@SD",
+    "logo": "https://i.imgur.com/mBNOSzl.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.playgt.net/nimtv"
+  },
+  {
+    "name": "SAS TV (720p)",
+    "url": "https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8",
+    "tvg_id": "SASTV.gt@SD",
+    "logo": "https://i.imgur.com/VShjB3o.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Sol TV (720p)",
+    "url": "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8",
+    "tvg_id": "SolTV.gt@SD",
+    "logo": "https://i.ibb.co/YXYv8sf/logo-soltv2.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV Florencia (720p)",
+    "url": "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8",
+    "tvg_id": "TVFlorencia.gt@SD",
+    "logo": "https://i.imgur.com/jsbwnRb.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TVS Retro (720p)",
+    "url": "https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8",
+    "tvg_id": "TVSRetro.gt@SD",
+    "logo": "https://i.imgur.com/jdnHci0.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://www.playgt.net/tvsretro"
+  },
+  {
+    "name": "Visión TV (720p)",
+    "url": "https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8",
+    "tvg_id": "VisionTV.gt@SD",
+    "logo": "https://i.imgur.com/S0JrfIl.png",
+    "country": "GT",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.visiontv.com.gt/"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "AccuWeather Now (1080p)",
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
+    "tvg_id": "AccuWeatherNOW.us@SD",
+    "logo": "https://i.imgur.com/M8wbVYK.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Weather"
+    ],
+    "website": "https://watch.plex.tv/live-tv/channel/accuweather-now-2"
+  },
+  {
+    "name": "AFV (720p)",
+    "url": "https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8",
+    "tvg_id": "AFV.us@SD",
+    "logo": "https://i.imgur.com/TOB9vmW.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "AMC Absolute Reality (1080p)",
+    "url": "https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8",
+    "tvg_id": "AbsoluteRealitybyWETV.us@SD",
+    "logo": "https://i.imgur.com/Gtwk8ic.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "We TV"
+  },
+  {
+    "name": "Choppertown (720p) [Not 24/7]",
+    "url": "https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8",
+    "tvg_id": "Choppertown.us@SD",
+    "logo": "https://i.imgur.com/U6cu5Ms.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Series",
+      "Auto"
+    ],
+    "website": "https://www.choppertown.com/"
+  },
+  {
+    "name": "Estrella News (1080p)",
+    "url": "https://estrellanews-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaNews.us@SD",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://estrellatv.com/live/estrella-news/"
+  },
+  {
+    "name": "Estrella TV East (1080p)",
+    "url": "https://estrellatv-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "EstrellaTV.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WMBC_logo.jpg",
+    "country": "US",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://estrellatv.com/"
+  },
+  {
+    "name": "Hi-YAH! (1080p)",
+    "url": "https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8",
+    "tvg_id": "HiYAH.us@SD",
+    "logo": "https://i.imgur.com/sOYAnTB.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.hiyahtv.com/help"
+  },
+  {
+    "name": "History Hit (1080p)",
+    "url": "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "HistoryHit.uk@SD",
+    "logo": "https://i.imgur.com/ulHoqlP.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "website": "https://www.historyhit.com/"
+  },
+  {
+    "name": "RCN Más (1080p)",
+    "url": "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8",
+    "tvg_id": "RCNMas.co@SD",
+    "logo": "https://i.imgur.com/MJzuRAN.png",
+    "country": "CO",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.rcntotal.com/"
+  },
+  {
+    "name": "SportsGrid (1080p)",
+    "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "SportsGrid.us@SD",
+    "logo": "https://i.imgur.com/ulGKX30.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://www.sportsgrid.com/live/"
+  },
+  {
+    "name": "USA Today (1080p)",
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8",
+    "tvg_id": "USATODAY.us@SD",
+    "logo": "https://i.imgur.com/37K0AZX.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.usatoday.com/"
+  },
+  {
+    "name": "Wonder (1080p)",
+    "url": "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "Wonder.uk@SD",
+    "logo": "https://i.imgur.com/LquGNbh.png",
+    "country": "UK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Science"
+    ],
+    "website": "https://www.littledotstudios.com/en-gb/channels"
+  },
+  {
+    "name": "Yahoo! Finance (1080p)",
+    "url": "https://yahoo-plex.amagi.tv/playlist.m3u8",
+    "tvg_id": "YahooFinance.us@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yahoo-finance"
+  },
+  {
+    "name": "Yahoo! Finance (1080p)",
+    "url": "https://yahoo-plex.amagi.tv/hls/amagi_hls_data_yahoofina-yahoofinance-plex/CDN/playlist.m3u8",
+    "tvg_id": "YahooFinance.us@SD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "network": "Pluto TV",
+    "website": "https://pluto.tv/en/live-tv/yahoo-finance"
+  }
+]

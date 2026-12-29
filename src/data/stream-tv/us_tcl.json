@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Unbeaten (1080p)",
+    "url": "https://unbeaten-tcl.amagi.tv/playlist.m3u8",
+    "tvg_id": "Unbeaten.us@SD",
+    "logo": "https://i.imgur.com/LmkNt3v.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "Young Hollywood (720p)",
+    "url": "https://younghollywood-tcl.amagi.tv/playlist.m3u8",
+    "tvg_id": "YoungHollywood.us@SD",
+    "logo": "https://i.imgur.com/X27MGHd.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  }
+]

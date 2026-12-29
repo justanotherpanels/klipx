@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Channel 13",
+    "url": "https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8",
+    "tvg_id": "Channel13.mv@SD",
+    "logo": "https://i.imgur.com/lR5jUSU.jpeg",
+    "country": "MV",
+    "languages": [
+      "Dhivehi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://theyranews.com/"
+  },
+  {
+    "name": "MMTV (1080p)",
+    "url": "https://sendlive.online/hls/mmtv.m3u8",
+    "tvg_id": "MMTV.mv@SD",
+    "logo": "https://i.imgur.com/21tpl5b.png",
+    "country": "MV",
+    "languages": [
+      "English",
+      "Dhivehi"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mmtv.mv/"
+  },
+  {
+    "name": "NTV",
+    "url": "https://sunplay-cdn.bitratelabs.com/live/local-channel/ntv-e3d4300b49c8c901e9339174215d7580/index.m3u8",
+    "tvg_id": "NTV.mv@SD",
+    "logo": "https://i.imgur.com/jnXpcwV.png",
+    "country": "MV",
+    "languages": [
+      "Dhivehi"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Raajje TV",
+    "url": "https://raajjetv.yarr-myn.workers.dev/RaajjeTv.m3u8",
+    "tvg_id": "RaajjeTV.mv@SD",
+    "logo": "https://i.imgur.com/QxdkiCZ.png",
+    "country": "MV",
+    "languages": [
+      "Dhivehi",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://raajje.mv/"
+  },
+  {
+    "name": "VTV",
+    "url": "https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8",
+    "tvg_id": "VTV.mv@SD",
+    "logo": "https://i.imgur.com/6bY9Umo.png",
+    "country": "MV",
+    "languages": [
+      "Dhivehi"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.vnews.mv/"
+  }
+]

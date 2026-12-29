@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Atlantic TV [Not 24/7]",
+    "url": "https://trinicricket.com/hls/0/stream.m3u8",
+    "tvg_id": "AtlanticTV.tt@SD",
+    "logo": "https://trinicricket.com/logo",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://trinicricket.com/"
+  },
+  {
+    "name": "Bizz TV (1080p)",
+    "url": "https://stream.bizzmedia.biz/bizz_tv/index.m3u8",
+    "tvg_id": "BizzTV.tt@SD",
+    "logo": "https://i.imgur.com/UxHaJNR.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://www.bizzmedia.biz/"
+  },
+  {
+    "name": "Riddim & Hope TV (720p)",
+    "url": "https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8",
+    "tvg_id": "RiddimHopeTV.tt@SD",
+    "logo": "https://i.imgur.com/c27k0Bd.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.riddimandhope.com/"
+  },
+  {
+    "name": "Sankhya TV (720p)",
+    "url": "https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8",
+    "tvg_id": "SankhyaTV.tt@SD",
+    "logo": "https://i.ibb.co/Dgv6PvM/STV-NEW-LOGO-WITH-WHITE-SHADOW.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.sankhyatv.com/"
+  },
+  {
+    "name": "Scorch TV (1080p)",
+    "url": "https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
+    "tvg_id": "ScorchTV.tt@SD",
+    "logo": "https://i.imgur.com/CNszwj1.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://scorchtv.com/"
+  },
+  {
+    "name": "Smash Radio TT (720p)",
+    "url": "https://nginx.smashradiott.com/hls/program/master.m3u8",
+    "tvg_id": "SmashRadioTT.tt@HD",
+    "logo": "https://webtv.smashradiott.com/__l5e/assets-v1/a6ab6eca-c330-4710-8e62-8dc07b29e91c/smash-logo.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music",
+      "Entertainment"
+    ],
+    "website": "https://www.smashradiott.com"
+  },
+  {
+    "name": "The Islamic Network (720p)",
+    "url": "https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8",
+    "tvg_id": "TheIslamicNetwork.tt@SD",
+    "logo": "https://i.imgur.com/EtQolw6.png",
+    "country": "TT",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://theislamicnetwork.org/"
+  }
+]

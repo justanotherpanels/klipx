@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Grjngo Western Movies (720p)",
+    "url": "https://amogonetworx-grjngo-3-lu.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "GrjngoWesternMovies.de@SD",
+    "logo": "https://i.imgur.com/wFqhK3p.png",
+    "country": "DE",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://www.grjngo.com/"
+  },
+  {
+    "name": "Just For Laughs Gags (720p)",
+    "url": "https://distributionsjustepourrire-justforlaughsgags-1-lu.samsung.wurl.tv/playlist.m3u8",
+    "tvg_id": "JustforLaughsGags.us@SD",
+    "logo": "https://i.imgur.com/HjVEVMJ.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  }
+]

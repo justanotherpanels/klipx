@@ -1,0 +1,73 @@
+[
+  {
+    "name": "FUSION TV (1080p)",
+    "url": "https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8",
+    "tvg_id": "FUSIONTV.mq@SD",
+    "logo": "https://i.imgur.com/WMrYEgH.png",
+    "country": "MQ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://fusiontv.fr/"
+  },
+  {
+    "name": "Identité Télé Caraïbes (548p)",
+    "url": "https://vdo2.pro-fhi.net:3769/stream/play.m3u8",
+    "tvg_id": "IdentiteTeleCaraibes.mq@SD",
+    "logo": "https://i.imgur.com/Atsf6Cd.png",
+    "country": "MQ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://identiteradio.com/tv/"
+  },
+  {
+    "name": "Tele Zoukla",
+    "url": "https://vdo.pro-fhi.net:3228/stream/play.m3u8",
+    "tvg_id": "TeleZoukla.mq@SD",
+    "logo": "https://i.imgur.com/lWYKgPC.png",
+    "country": "MQ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.telezoukla.com/"
+  },
+  {
+    "name": "TV Famille (720p)",
+    "url": "https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8",
+    "tvg_id": "TVFamille.mq@SD",
+    "logo": "https://i.imgur.com/Kbfihk5.png",
+    "country": "MQ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Family",
+      "Religious"
+    ],
+    "website": "https://tvfamille.org/"
+  },
+  {
+    "name": "Zitata TV",
+    "url": "https://live.zitata.tv/direct-hls/playlist.m3u8",
+    "tvg_id": "ZitataTV.mq@SD",
+    "logo": "https://i.imgur.com/KJmefse.png",
+    "country": "MQ",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://zitata.tv/"
+  }
+]

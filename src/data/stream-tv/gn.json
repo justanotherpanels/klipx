@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Afrik Info TV",
+    "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+    "tvg_id": "AfrikInfoTV.gn@SD",
+    "logo": "https://i.imgur.com/hz2LOD8.jpeg",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://afrikinfomedias.com/tv/"
+  },
+  {
+    "name": "Cavi TV (1080p)",
+    "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+    "tvg_id": "CaviTV.gn@SD",
+    "logo": "https://i.imgur.com/kwXzUwd.png",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://cavimedias.com/cavitv/#direct"
+  },
+  {
+    "name": "Espace TV (1080p)",
+    "url": "https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8",
+    "tvg_id": "EspaceTV.gn@SD",
+    "logo": "https://i.imgur.com/R5tbzFI.png",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.espacetvguinee.info/"
+  },
+  {
+    "name": "GMD TV (1080p)",
+    "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+    "tvg_id": "GMDTV.gn@SD",
+    "logo": "https://i.imgur.com/RpBi6GM.png",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://gmdtv.com/"
+  },
+  {
+    "name": "IBM Soul TV (1080p)",
+    "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+    "tvg_id": "IBMSoulTV.gn@SD",
+    "logo": "https://i.imgur.com/k8QBM5W.png",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://ibmsoultv.com/"
+  },
+  {
+    "name": "Kaback TV (1080p)",
+    "url": "https://broadlio.com/hls/tv/kaback-tv.m3u8",
+    "tvg_id": "KabackTV.gn@SD",
+    "logo": "https://i.imgur.com/oIe98p4.png",
+    "country": "GN",
+    "languages": [
+      "French"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://kabacktv.com/"
+  },
+  {
+    "name": "Kalac TV (1080p)",
+    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
+    "tvg_id": "KalacTV.gn@SD",
+    "logo": "https://i.imgur.com/FgKJiHZ.png",
+    "country": "GN",
+    "languages": [
+      "French",
+      "Susu",
+      "Fulah",
+      "Mandinka",
+      "Jahanka"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.espacetvguinee.info/"
+  }
+]

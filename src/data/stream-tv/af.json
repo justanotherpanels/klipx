@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Dunya Naw TV (576p)",
+    "url": "https://dunyanhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "DunyaNawTV.af@SD",
+    "logo": "https://i.ibb.co/nQkLgyn/dunya-naw-tv.png",
+    "country": "AF",
+    "languages": [
+      "Dari (Parsi)"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Eslah TV (720p)",
+    "url": "https://eslahtvhls.wns.live/hls/stream.m3u8",
+    "tvg_id": "EslahTV.af@SD",
+    "logo": "https://i.imgur.com/To7VnsA.png",
+    "country": "AF",
+    "languages": [
+      "Pashto"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.eslah.tv/"
+  },
+  {
+    "name": "Kayhan TV (720p)",
+    "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
+    "tvg_id": "KayhanTV.af@SD",
+    "logo": "https://i.imgur.com/2MDjU7x.png",
+    "country": "AF",
+    "languages": [
+      "Pashto"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "RTA (1080p)",
+    "url": "https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8",
+    "tvg_id": "RTA.af@SD",
+    "logo": "https://i.imgur.com/pJU2KPh.png",
+    "country": "AF",
+    "languages": [
+      "Dari (Parsi)"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://rta.af/"
+  },
+  {
+    "name": "RTA Education (1080p)",
+    "url": "https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8",
+    "tvg_id": "RTAEducation.af@SD",
+    "logo": "https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png",
+    "country": "AF",
+    "languages": [
+      "Pashto"
+    ],
+    "website": "https://rta.af/live/"
+  },
+  {
+    "name": "Tamadon TV (720p)",
+    "url": "https://hls.tamadon.live/hls/stream.m3u8",
+    "tvg_id": "TamadonTV.af@SD",
+    "logo": "https://i.imgur.com/edGyj5H.png",
+    "country": "AF",
+    "languages": [
+      "Dari (Parsi)"
+    ],
+    "website": "https://tamadon.af/"
+  }
+]

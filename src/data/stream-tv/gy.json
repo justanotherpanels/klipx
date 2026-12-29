@@ -1,0 +1,16 @@
+[
+  {
+    "name": "MTV Guyana (1080p) [Not 24/7]",
+    "url": "https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8",
+    "tvg_id": "MTVGuyana.gy@SD",
+    "logo": "https://i.imgur.com/Ky70brA.png",
+    "country": "GY",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mtvgy.com/live"
+  }
+]

@@ -1,0 +1,638 @@
+[
+  {
+    "name": "AsianBox (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8",
+    "tvg_id": "AsianBox.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/910.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://asianbox.mn/"
+  },
+  {
+    "name": "Auto TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/AutoTV/HLSv3-FTA/AutoTV.m3u8"
+  },
+  {
+    "name": "Bloomberg TV Mongolia HD (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8",
+    "tvg_id": "BloombergTVMongolia.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/44.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "http://bloombergtv.mn/"
+  },
+  {
+    "name": "Bloomberg TV Plus (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8",
+    "tvg_id": "BloombergTV.us@Plus",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+    "country": "US",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://www.bloomberg.com/live/us/btv"
+  },
+  {
+    "name": "C1 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8",
+    "tvg_id": "C1.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/11.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Central TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8",
+    "tvg_id": "CentralTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/7.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://centraltv.mn/"
+  },
+  {
+    "name": "Central TV (720p)",
+    "url": "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8",
+    "tvg_id": "CentralTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/7.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://centraltv.mn/"
+  },
+  {
+    "name": "Channel 11 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Channel11/HLSv3-FTA/Channel11.m3u8",
+    "tvg_id": "Channel11.mn@SD",
+    "logo": "https://i.imgur.com/GztOajC.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Cinema (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8",
+    "tvg_id": "Cinema.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/914.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "Cinema (720p)",
+    "url": "https://cdn1.skygo.mn/live/disk1/CinemaTV/HLS-FTA/CinemaTV.m3u8",
+    "tvg_id": "Cinema.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/914.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Movies"
+    ]
+  },
+  {
+    "name": "CNBC Mongolia (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8",
+    "tvg_id": "CNBCMongolia.mn@SD",
+    "logo": "https://i.imgur.com/Ak6JAkX.png",
+    "country": "MN",
+    "languages": [
+      "English",
+      "Mongolian"
+    ],
+    "categories": [
+      "News",
+      "Business"
+    ],
+    "website": "https://cnbc.mn/"
+  },
+  {
+    "name": "Dream TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8",
+    "tvg_id": "DreamTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/701.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Entertainment"
+    ]
+  },
+  {
+    "name": "Eagle News HD (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8",
+    "tvg_id": "EagleNews.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/13.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://eagle.mn/"
+  },
+  {
+    "name": "Education (1080p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8",
+    "tvg_id": "EdutainmentTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/8.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Education",
+      "Entertainment"
+    ],
+    "website": "https://edutv.mn/"
+  },
+  {
+    "name": "ETV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8",
+    "tvg_id": "ETV.mn@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.etv.mn/"
+  },
+  {
+    "name": "Gandan TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8",
+    "tvg_id": "GTV.mn@SD",
+    "logo": "https://i.imgur.com/z18PSIo.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ]
+  },
+  {
+    "name": "Global TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8",
+    "tvg_id": "GlobalTV.mn@SD",
+    "logo": "https://i.imgur.com/Es5FX4z.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ]
+  },
+  {
+    "name": "Lotus Macau HD 720p (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8",
+    "tvg_id": "LotusTV.mo@SD",
+    "logo": "https://i.imgur.com/7j8Lnog.png",
+    "country": "MO",
+    "languages": [
+      "Yue Chinese",
+      "Chinese",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.lotustv.cc/"
+  },
+  {
+    "name": "Malchin TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8",
+    "tvg_id": "MalchinTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/12.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.malchin.tv/"
+  },
+  {
+    "name": "MN25 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8",
+    "tvg_id": "TV25.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/5.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tv25.mn/"
+  },
+  {
+    "name": "MNB (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8",
+    "tvg_id": "MNB.mn@SD",
+    "logo": "https://i.imgur.com/RdRd0to.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "MNB Sport (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNBSport/HLSv3-FTA/MNBSport.m3u8",
+    "tvg_id": "MNBSport.mn@SD",
+    "logo": "https://i.imgur.com/z854PC3.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "MNB World (1080p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/HLSv3-FTA/MNB_World.m3u8",
+    "tvg_id": "MNBWorld.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+    "country": "MN",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mnb.mn/live/world"
+  },
+  {
+    "name": "MNB Гэр бүл (1080p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNB_Family/HLSv3-FTA/MNB_Family.m3u8"
+  },
+  {
+    "name": "MNB Монголын Мэдээ (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8",
+    "tvg_id": "MNBMongoliinMedee.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/21.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "website": "http://www.mnb.mn/"
+  },
+  {
+    "name": "MNC (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MNCTV/HLSv3-FTA/MNCTV.m3u8",
+    "tvg_id": "MongolianNewsChannel.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/25.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://www.mnctv.mn/"
+  },
+  {
+    "name": "MovieBox (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8",
+    "tvg_id": "MovieBox.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/909.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "https://moviebox.mn/"
+  },
+  {
+    "name": "Nei Monggol TV (960p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+    "tvg_id": "NeiMonggolTV.cn@SD",
+    "logo": "https://i.imgur.com/WeugJBE.png",
+    "country": "CN",
+    "languages": [
+      "Chinese",
+      "Mongolian"
+    ],
+    "website": "http://www.nmtv.cn/"
+  },
+  {
+    "name": "NTV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8",
+    "tvg_id": "NTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/10.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ntv.mn/"
+  },
+  {
+    "name": "ONTV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8",
+    "tvg_id": "ONTV.mn@SD",
+    "logo": "https://i.imgur.com/EzODUBO.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Parliament TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Parlament/HLSv3-FTA/Parlament.m3u8",
+    "tvg_id": "ParliamentTV.mn@SD",
+    "logo": "https://i.imgur.com/OD7YKuz.jpeg",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.parliament.mn/"
+  },
+  {
+    "name": "Popcorn (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Popcorn/HLSv3-FTA/Popcorn.m3u8"
+  },
+  {
+    "name": "SBN (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8",
+    "tvg_id": "SBN.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/14.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://sbn.mn/"
+  },
+  {
+    "name": "Star TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8",
+    "tvg_id": "StarTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/15.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.startv.mn/"
+  },
+  {
+    "name": "STS Love (576i)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8",
+    "tvg_id": "STSLove.ru@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Family"
+    ],
+    "website": "https://www.ctclove.ru/"
+  },
+  {
+    "name": "Suld TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8",
+    "tvg_id": "SuldTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/20.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ]
+  },
+  {
+    "name": "TenGer TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8",
+    "tvg_id": "TenGerTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/17.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TM TV (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8",
+    "tvg_id": "TMTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/19.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "TV5 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8",
+    "tvg_id": "TV5.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/6.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://tv5.mn/"
+  },
+  {
+    "name": "TV7 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/TV7/HLSv3-FTA/TV7.m3u8"
+  },
+  {
+    "name": "TV8 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8",
+    "tvg_id": "TV8.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/18.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tv8.mn/"
+  },
+  {
+    "name": "TV8 HD (720p)",
+    "url": "https://cdn1.skygo.mn/live/disk1/TV8HD/HLS-FTA/TV8HD.m3u8",
+    "tvg_id": "TV8.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/18.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tv8.mn/"
+  },
+  {
+    "name": "TV9 (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8",
+    "tvg_id": "TV9.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/9.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tv9.mn/"
+  },
+  {
+    "name": "UBS (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8",
+    "tvg_id": "UBS.mn@SD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c6/UBS_Logo_2022.jpg",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.ubs.mn/"
+  },
+  {
+    "name": "Время (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8",
+    "tvg_id": "Vremya.ru@SD",
+    "logo": "https://i.imgur.com/jZlj3ga.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://www.vremya.tv/"
+  },
+  {
+    "name": "Мир (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8",
+    "tvg_id": "Mir.ru@SD",
+    "logo": "https://i.imgur.com/AqWaJT8.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mirtv.ru/"
+  },
+  {
+    "name": "Победа 720p (576p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8",
+    "tvg_id": "Pobeda.ru@SD",
+    "logo": "https://i.imgur.com/4KiYSln.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "website": "https://pobeda.tv/"
+  },
+  {
+    "name": "Соён Гэгээрүүлэгч (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8",
+    "tvg_id": "SoyonGegeeruulegchTV.mn@SD",
+    "logo": "https://i.imgur.com/iBZVvtW.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Телекафе (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8",
+    "tvg_id": "Telecafe.ru@SD",
+    "logo": "https://i.imgur.com/1H3h1HL.png",
+    "country": "RU",
+    "languages": [
+      "Russian"
+    ],
+    "categories": [
+      "Cooking"
+    ],
+    "website": "https://www.telecafe.ru/"
+  },
+  {
+    "name": "Хөгжим (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8"
+  },
+  {
+    "name": "Өлзий ТВ (720p)",
+    "url": "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
+    "tvg_id": "UlziiTV.mn@SD",
+    "logo": "https://www.mongolsat.mn/assets/img/channel/28.png",
+    "country": "MN",
+    "languages": [
+      "Mongolian"
+    ],
+    "categories": [
+      "General"
+    ]
+  }
+]

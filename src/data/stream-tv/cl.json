@@ -1,0 +1,2635 @@
+[
+  {
+    "name": "13 Festival (1080p)",
+    "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
+    "tvg_id": "13Festival.cl@SD",
+    "logo": "https://i.imgur.com/Ymk6j5o.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "network": "13Go",
+    "website": "https://www.13go.cl/"
+  },
+  {
+    "name": "13 Humor (1080p)",
+    "url": "https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8",
+    "tvg_id": "13Humor.cl@SD",
+    "logo": "https://i.imgur.com/KvMuTzN.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Comedy"
+    ],
+    "network": "13Go",
+    "website": "https://www.13.cl/13humor"
+  },
+  {
+    "name": "13 Kids (1080p)",
+    "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+    "tvg_id": "13Kids.cl@SD",
+    "logo": "https://i.imgur.com/GbSyELe.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "13Go",
+    "website": "https://www.13.cl/13kids"
+  },
+  {
+    "name": "13 Realities (1080p)",
+    "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
+    "tvg_id": "13Realities.cl@SD",
+    "logo": "https://i.imgur.com/m0SuwMU.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "network": "13Go",
+    "website": "https://www.13go.cl/"
+  },
+  {
+    "name": "13 Teleseries (720p)",
+    "url": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
+    "tvg_id": "13T.cl@SD",
+    "logo": "https://i.imgur.com/csBNi2L.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Series"
+    ],
+    "network": "13Go",
+    "website": "https://www.13go.cl/"
+  },
+  {
+    "name": "13C (1080p)",
+    "url": "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
+    "tvg_id": "13C.cl@SD",
+    "logo": "https://i.imgur.com/Zfe2f5j.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "network": "13Go",
+    "website": "https://www.13.cl/c"
+  },
+  {
+    "name": "15.1 BPB (720p)",
+    "url": "https://v2.tustreaming.cl/enlacebpbtv/index.m3u8",
+    "tvg_id": "151BPB.cl@SD",
+    "logo": "https://i.imgur.com/hyxkJYV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.151.cl/"
+  },
+  {
+    "name": "24 Horas (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+    "tvg_id": "24Horas.cl@SD",
+    "logo": "https://i.imgur.com/CEE9zPe.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "TVN",
+    "website": "https://www.24horas.cl/"
+  },
+  {
+    "name": "ADA TV (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+    "tvg_id": "ADATV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1638_ADA_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://alasdeaguilalota.com/tv/"
+  },
+  {
+    "name": "ADA TV (720p)",
+    "url": "https://v4.tustreaming.cl/adatvchile/index.m3u8",
+    "tvg_id": "ADATV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1638_ADA_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://alasdeaguilalota.com/tv/"
+  },
+  {
+    "name": "ADN TV (720p)",
+    "url": "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8",
+    "tvg_id": "ADNTV.cl@SD",
+    "logo": "https://i.imgur.com/AVfTwNw.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.adnradio.cl/"
+  },
+  {
+    "name": "Agricultura TV (1080p)",
+    "url": "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8",
+    "tvg_id": "AgriculturaTV.cl@SD",
+    "logo": "https://i.imgur.com/sxrYc3Q.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Outdoor"
+    ],
+    "website": "https://www.radioagricultura.cl/agricultura-tv/"
+  },
+  {
+    "name": "Antofagasta TV (ATV) (1080p)",
+    "url": "https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8",
+    "tvg_id": "AntofagastaTV.cl@SD",
+    "logo": "https://i.imgur.com/XIQr0fs.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.antofagasta.tv/"
+  },
+  {
+    "name": "Atacama Noticias (720p) [Not 24/7]",
+    "url": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
+    "tvg_id": "AtacamaNoticias.cl@SD",
+    "logo": "https://i.imgur.com/Avx4Ecf.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.atacamanoticias.cl/"
+  },
+  {
+    "name": "Bio Bio TV (1080p)",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+    "tvg_id": "BioBioTV.cl@SD",
+    "logo": "https://i.imgur.com/lhglEUP.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.biobiochile.cl/biobiotv/"
+  },
+  {
+    "name": "Bio Bio TV (720p)",
+    "url": "https://jireh-7-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+    "tvg_id": "BioBioTV.cl@SD",
+    "logo": "https://i.imgur.com/lhglEUP.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.biobiochile.cl/biobiotv/"
+  },
+  {
+    "name": "Caldera Vision (720p)",
+    "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
+    "tvg_id": "CalderaVision.cl@SD",
+    "logo": "https://i.imgur.com/A3Jiffe.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.calderavision.cl/en-vivo/"
+  },
+  {
+    "name": "Campo Abierto TV (720p)",
+    "url": "https://v2.tustreaming.cl/catvlive/index.m3u8",
+    "tvg_id": "CampoAbiertoTV.cl@SD",
+    "logo": "https://i.imgur.com/KL6pgaL.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://campoabierto.cl/home/senal-en-vivo/"
+  },
+  {
+    "name": "Campus TV (Talca) (720p) [Not 24/7]",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8",
+    "tvg_id": "CampusTV.cl@SD",
+    "logo": "https://i.imgur.com/LvzLg33.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://campustv.utalca.cl/"
+  },
+  {
+    "name": "Canal 1 Nuble (1080p)",
+    "url": "https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8",
+    "tvg_id": "Canal1Nuble.cl@SD",
+    "logo": "https://i.imgur.com/PGSixH5.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canal1.cl/"
+  },
+  {
+    "name": "Canal 13 (1080p)",
+    "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
+    "tvg_id": "Canal13.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.13.cl/"
+  },
+  {
+    "name": "Canal 13 (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1yh/index.m3u8",
+    "tvg_id": "Canal13.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.13.cl/"
+  },
+  {
+    "name": "Canal 13 (720p)",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8",
+    "tvg_id": "Canal13.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.13.cl/"
+  },
+  {
+    "name": "Canal 30 Loncomilla (720p)",
+    "url": "https://v1.tustreaming.cl/canal30loncomilla/index.m3u8",
+    "tvg_id": "Canal30Loncomilla.cl@SD",
+    "logo": "https://i.imgur.com/dgUHqrQ.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal30.cl/"
+  },
+  {
+    "name": "Canal 5 Puerto Montt (720p)",
+    "url": "https://5ff3d9babae13.streamlock.net/aufymdjpjf/aufymdjpjf/playlist.m3u8",
+    "tvg_id": "Canal5PuertoMontt.cl@SD",
+    "logo": "https://i.imgur.com/pLobTRW.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://canal5.cl/wp/"
+  },
+  {
+    "name": "Canal 9 Bío Bío Televisión (1080p) [Not 24/7]",
+    "url": "https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8",
+    "tvg_id": "Canal9BioBioTelevision.cl@SD",
+    "logo": "https://i.imgur.com/J2G1WMs.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canal9.cl/"
+  },
+  {
+    "name": "Canal Chilote (720p)",
+    "url": "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8",
+    "tvg_id": "CanalChilote.cl@SD",
+    "logo": "https://i.imgur.com/mdYIKyt.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://www.canalchilote.cl/"
+  },
+  {
+    "name": "Canal ISB (Iglesia San Bernardo) (720p)",
+    "url": "https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8",
+    "tvg_id": "CanalISB.cl@SD",
+    "logo": "https://i.imgur.com/cQ4ggTw.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.canalisb.cl/"
+  },
+  {
+    "name": "Canal Latino 54 (360p)",
+    "url": "https://videostream.chileservidores.com:8081/latina/index.m3u8",
+    "tvg_id": "CanalLatino54.cl@SD",
+    "logo": "https://i.imgur.com/mKUQoX7.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://radio1latina.cl/"
+  },
+  {
+    "name": "Canal Local (720p)",
+    "url": "https://v2.tustreaming.cl/canallocalcl/index.m3u8",
+    "tvg_id": "CanalLocal.cl@SD",
+    "logo": "https://i.imgur.com/ReZXqWR.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.canallocal.cl/"
+  },
+  {
+    "name": "Canal Survision Alerce (720p)",
+    "url": "https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8",
+    "tvg_id": "CanalSurvisionAlerce.cl@SD",
+    "logo": "https://i.imgur.com/FknQYSp.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://tvsurvision.cl/"
+  },
+  {
+    "name": "Central TV (720p)",
+    "url": "https://freya.mivideo.pro/centraltv/video.m3u8",
+    "tvg_id": "CentralTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1706_Central_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Chile Channel (720p)",
+    "url": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
+    "tvg_id": "ChileChannel.cl@SD",
+    "logo": "https://i.imgur.com/F1it6fh.png",
+    "country": "CL",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "categories": [
+      "Travel",
+      "Entertainment"
+    ],
+    "website": "https://chilechanneltv.cl/"
+  },
+  {
+    "name": "ChileVision (1080p)",
+    "url": "http://15.204.246.24:8080/CHVHD/index.m3u8",
+    "tvg_id": "ChileVision.cl@SD",
+    "logo": "https://i.imgur.com/PRijvR0.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chilevision.cl/"
+  },
+  {
+    "name": "ChileVision (1080p)",
+    "url": "http://186.33.57.100:8000/play/a13e/index.m3u8",
+    "tvg_id": "ChileVision.cl@SD",
+    "logo": "https://i.imgur.com/PRijvR0.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chilevision.cl/"
+  },
+  {
+    "name": "ChileVision (1080p) [Geo-blocked]",
+    "url": "https://redirector.dps.live/hls/chv/playlist.m3u8",
+    "tvg_id": "ChileVision.cl@SD",
+    "logo": "https://i.imgur.com/PRijvR0.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.chilevision.cl/"
+  },
+  {
+    "name": "Chiloe Red 25 (720p)",
+    "url": "https://v2.tustreaming.cl/chiloered/index.m3u8",
+    "tvg_id": "ChiloeRed25.cl@SD",
+    "logo": "https://i.imgur.com/3tqrImm.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://chiloered25.cl/"
+  },
+  {
+    "name": "China Channel (720p)",
+    "url": "https://v2.tustreaming.cl/chinachannel/index.m3u8",
+    "tvg_id": "ChinaChannel.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1769_China_Channel.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Chocolate FM (720p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8",
+    "tvg_id": "ChocolateFM.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/382_ChocolateFM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Ciudadano Radio (1080p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8",
+    "tvg_id": "CiudadanoRadio.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://ciudadanoradio.cl/"
+  },
+  {
+    "name": "Club TV (720p)",
+    "url": "https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8",
+    "tvg_id": "ClubTV.cl@SD",
+    "logo": "https://i.imgur.com/6fmQLF8.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.clubtv.cl/"
+  },
+  {
+    "name": "Concepcion TV (720p)",
+    "url": "https://stream.blserver.cl/hls/ctv/index.m3u8",
+    "tvg_id": "ConcepcionTV.cl@SD",
+    "logo": "https://i.imgur.com/9k0yAxj.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.concepciontv.cl/"
+  },
+  {
+    "name": "Contivision (720p)",
+    "url": "https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8",
+    "tvg_id": "Contivision.cl@SD",
+    "logo": "https://i.imgur.com/Lz2OlKf.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://w.contivision.cl/cvn/"
+  },
+  {
+    "name": "Cooperativa (720p)",
+    "url": "https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8",
+    "tvg_id": "Cooperativa.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/422_Cooperativa.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Coyhaique TV (720p)",
+    "url": "https://v2.tustreaming.cl/coyhaiquetv/index.m3u8",
+    "tvg_id": "CoyhaiqueTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1768_Coyhaique_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.coyhaique-tv.cl/"
+  },
+  {
+    "name": "CRTV (720p)",
+    "url": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8",
+    "tvg_id": "CRTV.cl@SD",
+    "logo": "https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://crtvchile.cl/"
+  },
+  {
+    "name": "Dance FM (720p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8",
+    "tvg_id": "DanceFM.cl@SD",
+    "logo": "https://i2.paste.pics/ff3e1e1045a1968dcdbcda3824a94eb3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.dancefm.cl/live/"
+  },
+  {
+    "name": "DCH TV (1080p)",
+    "url": "https://v2.tustreaming.cl/dchtv/index.m3u8",
+    "tvg_id": "DCHTV.cl@SD",
+    "logo": "https://i.imgur.com/65Xk6oI.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.dch.tv/"
+  },
+  {
+    "name": "Décima TV (Ancud) (720p)",
+    "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
+    "tvg_id": "DecimaTV.cl@SD",
+    "logo": "https://i.imgur.com/eu8hDDc.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.decimatv.cl/"
+  },
+  {
+    "name": "El 3 de Conce (1080p)",
+    "url": "https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8",
+    "tvg_id": "El3deConce.cl@SD",
+    "logo": "https://i.imgur.com/KvsrWyE.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://el3deconce.cl/"
+  },
+  {
+    "name": "El Canal Feliz (720p)",
+    "url": "http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8",
+    "tvg_id": "ElCanalFeliz.cl@SD",
+    "logo": "https://i.imgur.com/UlmYraS.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "http://elcanalfeliz.cl"
+  },
+  {
+    "name": "El Centro TV (720p)",
+    "url": "https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8",
+    "tvg_id": "ElCentroTV.cl@SD",
+    "logo": "https://i.imgur.com/2KqGHvA.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.diarioelcentro.cl/centro-tv/"
+  },
+  {
+    "name": "El Pinguino TV (720p)",
+    "url": "https://redirector.dps.live/hls/pinguinotv/playlist.m3u8",
+    "tvg_id": "ElPinguinoTV.cl@SD",
+    "logo": "https://i.imgur.com/ikEs9b8.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://elpinguino.com/"
+  },
+  {
+    "name": "Emocion TV (720p)",
+    "url": "https://v1.tustreaming.cl/emociontv/index.m3u8",
+    "tvg_id": "EmocionTV.cl@SD",
+    "logo": "https://i.imgur.com/OJ3omla.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.emociontv.cl/"
+  },
+  {
+    "name": "En Linea Maule (720p)",
+    "url": "https://v2.tustreaming.cl/enlineamauletv/index.m3u8",
+    "tvg_id": "EnLineaMaule.cl@SD",
+    "logo": "https://enlineamaule.cl/wp-content/uploads/2025/08/En-linea-Maule841351465.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.enlineamaule.cl/"
+  },
+  {
+    "name": "Enfoque Digital TV (1080p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8",
+    "tvg_id": "EnfoqueDigitalTV.cl@SD",
+    "logo": "https://i.imgur.com/GaJzjt5.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://enfoquedigital.cl/"
+  },
+  {
+    "name": "EPA! TV (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8",
+    "tvg_id": "EPATV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1649_EPA__TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "EPA! TV (720p)",
+    "url": "https://v4.tustreaming.cl/edusauriotv/index.m3u8",
+    "tvg_id": "EPATV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1649_EPA__TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Estacion Limache TV (720p)",
+    "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
+    "tvg_id": "EstacionLimacheTV.cl@SD",
+    "logo": "https://i.imgur.com/YAADx7P.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://limachetv.com/"
+  },
+  {
+    "name": "Estacion TV (720p)",
+    "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+    "tvg_id": "EstacionTV.cl@SD",
+    "logo": "https://i.imgur.com/eICyrPP.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://estaciontv.cl/"
+  },
+  {
+    "name": "FM Plus TV (720p)",
+    "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
+    "tvg_id": "FMPlusTV.cl@SD",
+    "logo": "https://i.imgur.com/1UokOyN.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.fmplus.cl/"
+  },
+  {
+    "name": "Fortaleza TV (1080p)",
+    "url": "https://multimedia.fortalezatv.cl/video/video.m3u8",
+    "tvg_id": "FortalezaTV.cl@SD",
+    "logo": "https://i.imgur.com/BJpop5n.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.fortalezatv.cl/"
+  },
+  {
+    "name": "Frecuencia 7 TV (720p)",
+    "url": "https://v2.tustreaming.cl/frecuencia7/index.m3u8",
+    "tvg_id": "Frecuencia7TV.cl@SD",
+    "logo": "https://i.imgur.com/ZhwmWXD.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.frecuencia7tv.cl/"
+  },
+  {
+    "name": "FunBox (1080p)",
+    "url": "http://186.148.196.100:8000/play/a00d",
+    "tvg_id": "FunBox.cl@SD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.funboxchannel.com/"
+  },
+  {
+    "name": "Genial TV (720p)",
+    "url": "https://v1.tustreaming.cl/genialtv/index.m3u8",
+    "tvg_id": "GenialTV.cl@SD",
+    "logo": "https://i.imgur.com/uBC8e96.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radiogenial.cl/genial-tv/"
+  },
+  {
+    "name": "Girovisual (1080p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8",
+    "tvg_id": "Girovisual.cl@SD",
+    "logo": "https://i.imgur.com/BYBMuhf.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://girovisualtv.com/"
+  },
+  {
+    "name": "GVision (288p)",
+    "url": "https://videostream.chileservidores.com:8081/tome/index.m3u8",
+    "tvg_id": "GVision.cl@SD",
+    "logo": "https://i.imgur.com/jUPHG21.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.gvision.cl/"
+  },
+  {
+    "name": "Holvoet TV (Copiapó) (720p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8",
+    "tvg_id": "HolvoetTV.cl@SD",
+    "logo": "https://i.imgur.com/9JKRO3R.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://holvoet.cl/"
+  },
+  {
+    "name": "Islita TV (1080p)",
+    "url": "https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8",
+    "tvg_id": "IslitaTV.cl@SD",
+    "logo": "https://i.imgur.com/YGLbCeC.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://islitatv.cl/"
+  },
+  {
+    "name": "ITV Patagonia (720p)",
+    "url": "https://redirector.dps.live/hls/itv/playlist.m3u8",
+    "tvg_id": "ITVPatagonia.cl@SD",
+    "logo": "https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.itvpatagonia.com/"
+  },
+  {
+    "name": "ITV Patagonia (720p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8",
+    "tvg_id": "ITVPatagonia.cl@SD",
+    "logo": "https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.itvpatagonia.com/"
+  },
+  {
+    "name": "La Chilena TV",
+    "url": "https://vdochile.com:3134/stream/play.m3u8",
+    "tvg_id": "LaChilenaTV.cl@SD",
+    "logo": "https://i.imgur.com/GHJkxaB.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lachilena.tutv.cl/"
+  },
+  {
+    "name": "La Clave (720p)",
+    "url": "https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8",
+    "tvg_id": "LaClave.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1270_La_Clave.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "La Comarca TV (720p)",
+    "url": "https://v2.tustreaming.cl/lcomarcatv/index.m3u8",
+    "tvg_id": "LaComarcaTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "La Melinkana TV (720p)",
+    "url": "https://v1.tustreaming.cl/melinkana/index.m3u8",
+    "tvg_id": "LaMelinkanaTV.cl@SD",
+    "logo": "https://i.imgur.com/I0nzI1y.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.lamelinkanafm.cl/"
+  },
+  {
+    "name": "La Metro TV (1080p)",
+    "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8",
+    "tvg_id": "LaMetroTV.cl@SD",
+    "logo": "https://i.imgur.com/0aoI5Zd.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://lametrofm.cl/"
+  },
+  {
+    "name": "La Nuestra (1080p)",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8",
+    "tvg_id": "LaNuestra.cl@SD",
+    "logo": "https://i.imgur.com/WExojSG.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.lanuestra.cl/"
+  },
+  {
+    "name": "La Popular TV (720p)",
+    "url": "https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8",
+    "tvg_id": "LaPopularTV.cl@SD",
+    "logo": "https://i.imgur.com/AWdgMCC.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.populartv.cl/"
+  },
+  {
+    "name": "La Red (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2sz/index.m3u8",
+    "tvg_id": "LaRed.cl@SD",
+    "logo": "https://i.imgur.com/nJOVM6e.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.lared.cl/"
+  },
+  {
+    "name": "La Red (720p)",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8",
+    "tvg_id": "LaRed.cl@SD",
+    "logo": "https://i.imgur.com/nJOVM6e.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.lared.cl/"
+  },
+  {
+    "name": "LibelulaChile TV (720p)",
+    "url": "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8",
+    "tvg_id": "LibelulaChileTV.cl@HD",
+    "logo": "https://libelulachile.cl/logoTV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music",
+      "Entertainment"
+    ],
+    "website": "https://tv.libelulachile.cl"
+  },
+  {
+    "name": "Lila TV Pencahue (720p)",
+    "url": "https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8",
+    "tvg_id": "LilaTVPencahue.cl@SD",
+    "logo": "https://i.imgur.com/widaSu3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radiolila.cl/"
+  },
+  {
+    "name": "Maray TV (1080p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8",
+    "tvg_id": "MarayTV.cl@SD",
+    "logo": "https://i.imgur.com/YinMA8c.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.maray.cl/maraytv/"
+  },
+  {
+    "name": "Marga Marga TV (720p)",
+    "url": "https://v1.tustreaming.cl/margamargatv/index.m3u8",
+    "tvg_id": "MargaMargaTV.cl@SD",
+    "logo": "https://i.imgur.com/4cg51eE.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://margamargatv.cl/"
+  },
+  {
+    "name": "Mas Radio TV (1080p)",
+    "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
+    "tvg_id": "MasRadioTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://masradiotv.cl/"
+  },
+  {
+    "name": "Mega (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1h4/index.m3u8",
+    "tvg_id": "Mega.cl@SD",
+    "logo": "https://i.imgur.com/RlZfR84.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mega.cl/"
+  },
+  {
+    "name": "Mega (1080p)",
+    "url": "http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+    "tvg_id": "Mega.cl@SD",
+    "logo": "https://i.imgur.com/RlZfR84.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mega.cl/"
+  },
+  {
+    "name": "Mega (720p)",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8",
+    "tvg_id": "Mega.cl@SD",
+    "logo": "https://i.imgur.com/RlZfR84.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mega.cl/"
+  },
+  {
+    "name": "Mega 2 (1080p)",
+    "url": "http://15.204.246.24:8080/Mega2HD/index.m3u8",
+    "tvg_id": "Mega2.cl@SD",
+    "logo": "https://i.imgur.com/c1ME00r.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.mega.cl/temas/mega-2/"
+  },
+  {
+    "name": "Mega 2 (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2q5/index.m3u8",
+    "tvg_id": "Mega2.cl@SD",
+    "logo": "https://i.imgur.com/c1ME00r.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.mega.cl/temas/mega-2/"
+  },
+  {
+    "name": "Mi Radio TV (1080p)",
+    "url": "https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8",
+    "tvg_id": "MiRadioTV.cl@SD",
+    "logo": "https://i.imgur.com/XEpLWJw.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://miradiotv.cl/"
+  },
+  {
+    "name": "MTNA TV",
+    "url": "https://live.mtna.tv/hls/mtna/mtna.m3u8",
+    "tvg_id": "MTNATV.cl@SD",
+    "logo": "https://i.imgur.com/v7SA92F.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.mtna.tv/"
+  },
+  {
+    "name": "Mundos Lacustres TV (720p)",
+    "url": "https://video.ipstream.cl:3710/hybrid/play.m3u8",
+    "tvg_id": "MundosLacustresTV.cl@SD",
+    "logo": "https://i.imgur.com/5xKtvnD.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Nada Es Imposible TV",
+    "url": "https://vdochile.com:3194/live/mvqutymylive.m3u8",
+    "tvg_id": "NadaEsImposibleTV.cl@SD",
+    "logo": "https://i.imgur.com/cGNgvOD.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Entertainment"
+    ],
+    "website": "https://www.tvnei.cl/"
+  },
+  {
+    "name": "NCTV (1080p)",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8",
+    "tvg_id": "NCTV.cl@SD",
+    "logo": "https://i.imgur.com/oo5vDBv.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://nctv.cl/"
+  },
+  {
+    "name": "Nina TV (720p)",
+    "url": "https://tv1.ninatv.cl/hls/stream.m3u8",
+    "tvg_id": "NinaTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1552_Nina_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Nuevo Tiempo TV (1080p)",
+    "url": "http://190.181.61.93:8000/play/a00o/index.m3u8",
+    "tvg_id": "NuevoTiempoTV.cl@SD",
+    "logo": "https://i.imgur.com/eCPzibM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.nuevotiempo.cl/tv/"
+  },
+  {
+    "name": "Nuevo Tiempo TV (720p)",
+    "url": "https://streamtv.novotempo.com/CDN-TV-ES/smil:tvnuevotiempo.smil/playlist.m3u8",
+    "tvg_id": "NuevoTiempoTV.cl@SD",
+    "logo": "https://i.imgur.com/eCPzibM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.nuevotiempo.cl/tv/"
+  },
+  {
+    "name": "Odisea TV (720p)",
+    "url": "https://v2.tustreaming.cl/odiseatv/index.m3u8",
+    "tvg_id": "OdiseaTV.cl@SD",
+    "logo": "https://i.imgur.com/8SCnoiZ.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://radioodisea.cl/"
+  },
+  {
+    "name": "Oli TV (1080p)",
+    "url": "https://v4.tustreaming.cl/retroplaytv/index.m3u8",
+    "tvg_id": "OliTV.cl@SD",
+    "logo": "https://i.imgur.com/2emMRvf.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://olitv.cl/"
+  },
+  {
+    "name": "Osorno TV (1080p)",
+    "url": "https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8",
+    "tvg_id": "OsornoTV.cl@SD",
+    "logo": "https://i.imgur.com/0ELjva6.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.osornotv.cl/"
+  },
+  {
+    "name": "PalMundo FM (1080p)",
+    "url": "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8",
+    "tvg_id": "PalMundoFM.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1803_PalMundo_FM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "PalMundo FM (720p)",
+    "url": "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8",
+    "tvg_id": "PalMundoFM.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1803_PalMundo_FM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Patagonia Radio TV (720p)",
+    "url": "https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8",
+    "tvg_id": "PatagoniaRadioTV.cl@SD",
+    "logo": "https://i.imgur.com/oFuWBZO.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://patagoniaradio.cl/"
+  },
+  {
+    "name": "Pauta (1080p)",
+    "url": "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8",
+    "tvg_id": "Pauta.cl@SD",
+    "logo": "https://i.imgur.com/UAKLJAt.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.pauta.cl/"
+  },
+  {
+    "name": "Pichilemu TV (1080p)",
+    "url": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
+    "tvg_id": "PichilemuTV.cl@SD",
+    "logo": "https://i.imgur.com/eaJVCwM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://pichilemutv.org/"
+  },
+  {
+    "name": "Polar TV (1080p)",
+    "url": "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8",
+    "tvg_id": "PolarTV.cl@SD",
+    "logo": "https://i.imgur.com/4exfvPt.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.radiopolar.com/"
+  },
+  {
+    "name": "Primitivos TV (720p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/heqhvtgebg/heqhvtgebg/playlist.m3u8",
+    "tvg_id": "PrimitivosTV.cl@SD",
+    "logo": "https://i.imgur.com/w9WpbTN.jpeg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Pucon TV (1080p)",
+    "url": "https://redirector.dps.live/hls/pucontv/playlist.m3u8",
+    "tvg_id": "PuconTV.cl@SD",
+    "logo": "https://i.imgur.com/nO4cV3E.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.pucontv.com/"
+  },
+  {
+    "name": "Pucón TV (1080p) [Not 24/7]",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8",
+    "tvg_id": "PuconTV.cl@SD",
+    "logo": "https://i.imgur.com/nO4cV3E.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.pucontv.com/"
+  },
+  {
+    "name": "Puranoticia TV (720p)",
+    "url": "https://pnt.janusmedia.tv/hls/pnt.m3u8",
+    "tvg_id": "PuranoticiaTV.cl@SD",
+    "logo": "https://i.imgur.com/NklUi6Y.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://puranoticia.pnt.cl/"
+  },
+  {
+    "name": "Radio America TV (720p)",
+    "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
+    "tvg_id": "RadioAmericaTV.cl@SD",
+    "logo": "https://i.imgur.com/8DXWU8z.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.radioamerica.cl/"
+  },
+  {
+    "name": "Radio America TV (720p)",
+    "url": "https://v2.tustreaming.cl/radioamericatv/index.m3u8",
+    "tvg_id": "RadioAmericaTV.cl@SD",
+    "logo": "https://i.imgur.com/8DXWU8z.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.radioamerica.cl/"
+  },
+  {
+    "name": "Radio Ancoa TV (720p)",
+    "url": "https://v2.tustreaming.cl/radioancoatv/index.m3u8",
+    "tvg_id": "RadioAncoaTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/406_Radio_Ancoa_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.radioancoa.cl/"
+  },
+  {
+    "name": "Radio Armonia TV (720p)",
+    "url": "https://v2.tustreaming.cl/armoniamovil/index.m3u8",
+    "tvg_id": "RadioArmoniaTV.cl@SD",
+    "logo": "https://i.imgur.com/puWBnP3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.armonia.cl/"
+  },
+  {
+    "name": "Radio Bohemia TV (1080p)",
+    "url": "https://portalstream.cl:8080/bohemia1.m3u8",
+    "tvg_id": "RadioBohemiaTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Contemporanea Coihueco (720p)",
+    "url": "https://tv.arkeo.cl:19360/8046/8046.m3u8",
+    "tvg_id": "RadioContemporaneaCoihueco.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1493_Radio_Contemporanea_Coihueco.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Duna (720p)",
+    "url": "https://mdstrm.com/live-stream-playlist/67ed8a8d6db4af9a0188555c.m3u8",
+    "tvg_id": "RadioDuna.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/427_Radio_Duna.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Radio Edelweiss (720p)",
+    "url": "https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8",
+    "tvg_id": "RadioEdelweiss.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1313_Radio_Edelweiss.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Radio El Sembrador (720p)",
+    "url": "https://tv.arkeo.cl:1936/elsembrador/elsembrador/playlist.m3u8",
+    "tvg_id": "RadioElSembrador.cl@SD",
+    "logo": "https://i.imgur.com/gBpMAc3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://www.radioelsembrador.cl/"
+  },
+  {
+    "name": "Radio Fantasia TV (720p)",
+    "url": "https://v2.tustreaming.cl/fantasiatv/index.m3u8",
+    "tvg_id": "RadioFantasiaTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Frecuencia Uno (720p)",
+    "url": "https://v1.tustreaming.cl/frecuencia1tv/index.m3u8",
+    "tvg_id": "RadioFrecuenciaUno.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio La Serena TV (720p)",
+    "url": "https://5ff3d9babae13.streamlock.net/chrgkqgkyb/chrgkqgkyb/playlist.m3u8",
+    "tvg_id": "RadioLaSerenaTV.cl@SD",
+    "logo": "https://i.imgur.com/65ftM3v.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://radioserena.cl/"
+  },
+  {
+    "name": "Radio Panoramica (720p)",
+    "url": "https://v2.tustreaming.cl/alingeproducciones/index.m3u8",
+    "tvg_id": "RadioPanoramica.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1502_Radio_Panoramica.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Popular TV",
+    "url": "https://tv.arkeo.cl:19360/8052/8052.m3u8",
+    "tvg_id": "RadioPopularTV.cl@SD",
+    "logo": "https://i.imgur.com/71U0wTN.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://radiopopularcoihueco.cl/radio/"
+  },
+  {
+    "name": "Radio Pudahuel (720p)",
+    "url": "https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8",
+    "tvg_id": "RadioPudahuel.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/429_Pudahuel_FM.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Radio Suyai TV (1080p)",
+    "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
+    "tvg_id": "RadioSuyaiTV.cl@HD",
+    "logo": "https://stream-tools.zenomedia.com/content/stations/883465cc-a2ee-418a-972d-2c937707687d/image/?keep=w&lu=1775615385000&resize=350x350",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture",
+      "Music"
+    ],
+    "network": "Suyai TV",
+    "website": "https://radio.suyaitv.cl"
+  },
+  {
+    "name": "Radio Suyai TV (1080p)",
+    "url": "https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8",
+    "tvg_id": "RadioSuyaiTV.cl@HD",
+    "logo": "https://stream-tools.zenomedia.com/content/stations/883465cc-a2ee-418a-972d-2c937707687d/image/?keep=w&lu=1775615385000&resize=350x350",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture",
+      "Music"
+    ],
+    "network": "Suyai TV",
+    "website": "https://radio.suyaitv.cl"
+  },
+  {
+    "name": "Radio UNIACC (720p)",
+    "url": "https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8",
+    "tvg_id": "RadioUNIACC.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Universal (720p)",
+    "url": "https://videostream.chileservidores.com:8081/universal/index.m3u8",
+    "tvg_id": "RadioUniversal.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/390_Radio_Universal.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio USACH (720p)",
+    "url": "https://rusach2.janus.cl/playlist/stream.m3u8",
+    "tvg_id": "RadioUSACH.cl@SD",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/997/radio-udesantiago.75310738.jpg",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Vida Curico (720p)",
+    "url": "https://v2.tustreaming.cl/radiovidacurico/index.m3u8",
+    "tvg_id": "RadioVidaCurico.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/167_Radio_Vida_Curico.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "Radio Zona 90.3 (720p)",
+    "url": "https://live.tvcontrolcp.com:8081/radiozona/index.m3u8",
+    "tvg_id": "RadioZona903.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1629_Radio_Zona_90_3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Retromusica Television (720p)",
+    "url": "https://vdochile.com:3864/stream/play.m3u8",
+    "tvg_id": "RetromusicaTelevision.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "Ritoque TV (720p)",
+    "url": "https://v2.tustreaming.cl/unetev/index.m3u8",
+    "tvg_id": "RitoqueTV.cl@SD",
+    "logo": "https://i.imgur.com/nTVJcFA.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://ritoquefm.cl/ritoquetv/"
+  },
+  {
+    "name": "Ritoque TV (720p)",
+    "url": "https://streaming.purum.cl/ritoquetv/index.m3u8",
+    "tvg_id": "RitoqueTV.cl@SD",
+    "logo": "https://i.imgur.com/nTVJcFA.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://ritoquefm.cl/ritoquetv/"
+  },
+  {
+    "name": "Rocco TV (720p)",
+    "url": "https://5ff3d9babae13.streamlock.net/wympnqeqts/wympnqeqts/playlist.m3u8",
+    "tvg_id": "RoccoTV.cl@SD",
+    "logo": "https://i.imgur.com/QFzCKRa.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://roccotv.cl/"
+  },
+  {
+    "name": "RTC Television (1080p)",
+    "url": "https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8",
+    "tvg_id": "RTCTelevision.cl@SD",
+    "logo": "https://i.imgur.com/w91IBj7.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.rtctelevision.cl/"
+  },
+  {
+    "name": "RTV Nuble (1080p)",
+    "url": "https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8",
+    "tvg_id": "RTVNuble.cl@SD",
+    "logo": "https://i.imgur.com/BDKgDZG.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canalrtv.cl/"
+  },
+  {
+    "name": "Sabor TV (720p)",
+    "url": "https://v1.tustreaming.cl/sabortv/index.m3u8",
+    "tvg_id": "SaborTV.cl@SD",
+    "logo": "https://cdn.m3u.cl/logo/416_Sabor_TV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ]
+  },
+  {
+    "name": "San Nicolas TV (720p)",
+    "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8",
+    "tvg_id": "SanNicolasTV.cl@SD",
+    "logo": "https://i.imgur.com/z94YCpH.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://sannicolastv.cl/"
+  },
+  {
+    "name": "Santa María Televisión (720p) [Not 24/7]",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8",
+    "tvg_id": "SantaMariaTelevision.cl@SD",
+    "logo": "https://i.imgur.com/SnbGpoK.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://santamariatv.cl/"
+  },
+  {
+    "name": "Sensacion Costa (1080p)",
+    "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+    "tvg_id": "SensacionCosta.cl@SD",
+    "logo": "https://i.imgur.com/oYQoWAB.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://sensacioncosta.cl/"
+  },
+  {
+    "name": "Sextavision (1080p)",
+    "url": "https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8",
+    "tvg_id": "Sextavision.cl@SD",
+    "logo": "https://i.imgur.com/mwUZBU9.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://sextavision.cl/"
+  },
+  {
+    "name": "Solo TV",
+    "url": "https://sproxy.solotv.cl/hls/live/fhd.m3u8",
+    "tvg_id": "SoloTV.cl@HD",
+    "logo": "https://stream.making.cl/logo-solotv.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.solotv.cl"
+  },
+  {
+    "name": "SoloBáilalo (480p)",
+    "url": "https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8",
+    "tvg_id": "SoloBailalo.cl@SD",
+    "logo": "https://i.imgur.com/SImJE7c.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.solobailalo.cl/"
+  },
+  {
+    "name": "SoloBáilalo (480p)",
+    "url": "https://5ff3d9babae13.streamlock.net/8016/8016/playlist.m3u8",
+    "tvg_id": "SoloBailalo.cl@SD",
+    "logo": "https://i.imgur.com/SImJE7c.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.solobailalo.cl/"
+  },
+  {
+    "name": "Star Channel (720p)",
+    "url": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8",
+    "tvg_id": "StarChannel.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Movies",
+      "Series"
+    ],
+    "website": "https://www.star-latam.com/"
+  },
+  {
+    "name": "SUR TV (720p)",
+    "url": "https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8",
+    "tvg_id": "SURTV.cl@SD",
+    "logo": "https://i.imgur.com/wDCqoor.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.surtv.cl/"
+  },
+  {
+    "name": "Surena TV",
+    "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8",
+    "tvg_id": "SurenaTV.cl@SD",
+    "logo": "https://i.imgur.com/ZQRb3L3.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.radiodelsur.cl/"
+  },
+  {
+    "name": "Suyai TV (1080p)",
+    "url": "https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8",
+    "tvg_id": "SuyaiTV.cl@HD",
+    "logo": "https://suyaitv.cl/wp-content/uploads/2024/10/ico_Suyai_TV_512.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "network": "Suyai TV",
+    "website": "https://suyaitv.cl"
+  },
+  {
+    "name": "T-Vinet (480p)",
+    "url": "https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8",
+    "tvg_id": "TVinet.cl@SD",
+    "logo": "https://i.imgur.com/KisHIpA.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.tvinet.cl/"
+  },
+  {
+    "name": "T13 En Vivo (1080p)",
+    "url": "https://redirector.dps.live/hls/t13/playlist.m3u8",
+    "tvg_id": "T13EnVivo.cl@SD",
+    "logo": "https://i.imgur.com/PktzDCH.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.t13.cl/"
+  },
+  {
+    "name": "Teleangol (720p)",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3u8",
+    "tvg_id": "Teleangol.cl@SD",
+    "logo": "https://i.imgur.com/nhPFGs8.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.teleangol.cl/"
+  },
+  {
+    "name": "Teleangol Radio (720p)",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8",
+    "tvg_id": "TeleangolRadio.cl@SD",
+    "logo": "https://i.imgur.com/nhPFGs8.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.teleangolradio.cl/"
+  },
+  {
+    "name": "Televida (1080p)",
+    "url": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8",
+    "tvg_id": "Televida.cl@SD",
+    "logo": "https://i.imgur.com/bmNA8hq.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.televida.cl/"
+  },
+  {
+    "name": "Tendencias Prime (720p)",
+    "url": "https://v4.tustreaming.cl/tendenciastv/index.m3u8",
+    "tvg_id": "TendenciasPrime.cl@SD",
+    "logo": "https://i.imgur.com/nDWW4m7.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.tendenciastv.cl/"
+  },
+  {
+    "name": "Tevex (1080p)",
+    "url": "https://v2.tustreaming.cl/tevex/index.m3u8",
+    "tvg_id": "Tevex.cl@SD",
+    "logo": "https://i.imgur.com/FnInQRd.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://tevex.cl/"
+  },
+  {
+    "name": "Tevex (720p) [Not 24/7]",
+    "url": "https://v4.tustreaming.cl/tevexinter/index.m3u8",
+    "tvg_id": "Tevex.cl@SD",
+    "logo": "https://i.imgur.com/FnInQRd.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Business"
+    ],
+    "website": "https://tevex.cl/"
+  },
+  {
+    "name": "Thema Televisión (La Serena) (720p) [Not 24/7]",
+    "url": "https://unlimited6-cl.dps.live/thema/thema.smil/playlist.m3u8",
+    "tvg_id": "ThemaTelevision.cl@SD",
+    "logo": "https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.thematelevision.cl/"
+  },
+  {
+    "name": "Thema Televisión (La Serena) (720p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
+    "tvg_id": "ThemaTelevision.cl@SD",
+    "logo": "https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.thematelevision.cl/"
+  },
+  {
+    "name": "TNE (720p) [Not 24/7]",
+    "url": "https://v2.tustreaming.cl/tnetv/index.m3u8",
+    "tvg_id": "TNE.cl@SD",
+    "logo": "https://i.imgur.com/8QbvXva.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.tnetv.cl/"
+  },
+  {
+    "name": "TNT Sports Premium ArgentinaHD (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0q9",
+    "tvg_id": "TNTSportsPremium.cl@ArgentinaHD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "TNT Sports Premium HD (1080p)",
+    "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8",
+    "tvg_id": "TNTSportsPremium.cl@HD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  },
+  {
+    "name": "Turf Movil (720p)",
+    "url": "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=",
+    "tvg_id": "TurfMovil.cl@SD",
+    "logo": "https://i.imgur.com/TwIe4lK.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "website": "https://tvturf.cl/"
+  },
+  {
+    "name": "Turismo Travel TV",
+    "url": "https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8",
+    "tvg_id": "TurismoTravelTV.cl@SD",
+    "logo": "https://i.imgur.com/4ixl8Px.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "website": "https://turismotravel.tv/"
+  },
+  {
+    "name": "Turno (720p)",
+    "url": "https://redirector.dps.live/hls/turno/playlist.m3u8",
+    "tvg_id": "Turno.cl@SD",
+    "logo": "https://i.imgur.com/XuSeHBt.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.turno.live/"
+  },
+  {
+    "name": "TV Chile (1080p)",
+    "url": "https://streaming.onnethn.com/TV_CHILE/index.m3u8",
+    "tvg_id": "TVChile.cl@SD",
+    "logo": "https://i.imgur.com/oYFto0V.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvchile.cl/"
+  },
+  {
+    "name": "TV Quellón (1080p) [Not 24/7]",
+    "url": "https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8",
+    "tvg_id": "Canal2Quellon.cl@SD",
+    "logo": "https://i.imgur.com/MOwLCwT.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://canal2quellon.cl/"
+  },
+  {
+    "name": "TV Senado (360p)",
+    "url": "https://janus-tv-ply.senado.cl/playlist/playlist.m3u8",
+    "tvg_id": "TVSenado.cl@SD",
+    "logo": "https://i.imgur.com/CNUZ6ig.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.senado.cl/"
+  },
+  {
+    "name": "TV UCT (1080p)",
+    "url": "https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8",
+    "tvg_id": "TVUCT.cl@SD",
+    "logo": "https://i.imgur.com/tpI0WQH.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.tvuct.cl/"
+  },
+  {
+    "name": "TV Usach (720p)",
+    "url": "https://stv4.janus.cl/playlist/stream.m3u8",
+    "tvg_id": "TVUsach.cl@SD",
+    "logo": "https://i.imgur.com/KDC7IVl.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://www.santiagotelevision.cl/"
+  },
+  {
+    "name": "TV+ (1080p)",
+    "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
+    "tvg_id": "TVPlus.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvmas.tv/"
+  },
+  {
+    "name": "TV5 Linares (720p)",
+    "url": "https://v1.tustreaming.cl/tv5linares/index.m3u8",
+    "tvg_id": "TV5Linares.cl@SD",
+    "logo": "https://i.imgur.com/PNKlJBj.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.tv5.cl/"
+  },
+  {
+    "name": "TVN (1080p)",
+    "url": "http://15.204.246.24:8080/TVNHD/index.m3u8",
+    "tvg_id": "TVN.cl@SD",
+    "logo": "https://i.imgur.com/3FKZHL4.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvn.cl/"
+  },
+  {
+    "name": "TVN (1080p)",
+    "url": "http://138.121.15.230:9002/TVN/index.m3u8",
+    "tvg_id": "TVN.cl@SD",
+    "logo": "https://i.imgur.com/3FKZHL4.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvn.cl/"
+  },
+  {
+    "name": "TVN (1080p)",
+    "url": "http://186.33.57.100:8000/play/a10b/index.m3u8",
+    "tvg_id": "TVN.cl@SD",
+    "logo": "https://i.imgur.com/3FKZHL4.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvn.cl/"
+  },
+  {
+    "name": "TVN (1080p)",
+    "url": "https://iptv.bitred.cl/tvn/index.m3u8",
+    "tvg_id": "TVN.cl@SD",
+    "logo": "https://i.imgur.com/3FKZHL4.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.tvn.cl/"
+  },
+  {
+    "name": "TVN3 (1080p) [Geo-blocked]",
+    "url": "https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8",
+    "tvg_id": "TVN3.cl@SD",
+    "logo": "https://i.imgur.com/9LEiQPJ.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Classic"
+    ],
+    "website": "https://www.tvn.cl/tvn3"
+  },
+  {
+    "name": "TVO San Vicente (720p)",
+    "url": "https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8",
+    "tvg_id": "TVOSanVicente.cl@SD",
+    "logo": "https://i.imgur.com/PCVWtHd.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://www.tvosanvicente.cl/"
+  },
+  {
+    "name": "TVR (1080p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8",
+    "tvg_id": "TVR.cl@SD",
+    "logo": "https://i.postimg.cc/prDRDZw3/TVR-Logo.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.tvr.cl/"
+  },
+  {
+    "name": "TVU Concepción (1080p)",
+    "url": "https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8",
+    "tvg_id": "TVU.cl@SD",
+    "logo": "https://i.ibb.co/5vFMTxt/Logo-tvu.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://tvu.cl/"
+  },
+  {
+    "name": "U Los Lagos TV (1080p) [Not 24/7]",
+    "url": "http://tv.ulagos.cl/web/live.m3u8",
+    "tvg_id": "ULosLagosTV.cl@SD",
+    "logo": "https://i.imgur.com/HxUZseV.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "http://medios.ulagos.cl/"
+  },
+  {
+    "name": "UCV TV (720p)",
+    "url": "https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
+    "tvg_id": "UCVTV.cl@SD",
+    "logo": "https://i.postimg.cc/jjGpZf4T/UCV-Logo.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://ucvtv.cl/home.php"
+  },
+  {
+    "name": "Uniregion TV (1080p)",
+    "url": "https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8",
+    "tvg_id": "UniregionTV.cl@SD",
+    "logo": "https://i.imgur.com/VEO6aos.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://uniregion.cl/"
+  },
+  {
+    "name": "Universidad Autónoma Temuco (UATV) (1080p) [Not 24/7]",
+    "url": "https://unlimited6-cl.dps.live/uatv/uatv.smil/playlist.m3u8",
+    "tvg_id": "UATV.cl@SD",
+    "logo": "https://i.imgur.com/BdZGS66.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://uatv.cl/"
+  },
+  {
+    "name": "Universidad Autónoma Temuco (UATV) (1080p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
+    "tvg_id": "UATV.cl@SD",
+    "logo": "https://i.imgur.com/BdZGS66.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://uatv.cl/"
+  },
+  {
+    "name": "UTalca TV (1080p)",
+    "url": "https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8",
+    "tvg_id": "UTalcaTV.cl@SD",
+    "logo": "https://i.imgur.com/2AK61FQ.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Education"
+    ],
+    "website": "https://tv.utalca.cl/"
+  },
+  {
+    "name": "UTV (720p)",
+    "url": "https://v2.tustreaming.cl/utv/index.m3u8",
+    "tvg_id": "UTV.cl@SD",
+    "logo": "https://i.imgur.com/ZJNSpfZ.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.utv.cl/"
+  },
+  {
+    "name": "V Classic TV (1080p)",
+    "url": "http://186.148.196.100:8000/play/a02z",
+    "tvg_id": "VClassicTV.cl@SD",
+    "logo": "https://i.imgur.com/WIACJSy.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.radiocoquimbo.cl/"
+  },
+  {
+    "name": "Verso TV",
+    "url": "https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8",
+    "tvg_id": "VersoTV.cl@SD",
+    "logo": "https://i.imgur.com/zdv4IF8.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.verso.cl/television"
+  },
+  {
+    "name": "Via X (576p)",
+    "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
+    "tvg_id": "ViaX.cl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canalviax.com/"
+  },
+  {
+    "name": "Vision Plus TV (1080i)",
+    "url": "https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8",
+    "tvg_id": "VisionPlusTV.cl@SD",
+    "logo": "https://i.imgur.com/mpNcG5F.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.visionplustv.cl/"
+  },
+  {
+    "name": "VTV Valle de Aconcagua (720p) [Not 24/7]",
+    "url": "https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8",
+    "tvg_id": "VTVValledeAconcagua.cl@SD",
+    "logo": "https://i.imgur.com/0bFVvKj.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canalvtv.cl/"
+  },
+  {
+    "name": "VTV Valle de Aconcagua (720p) [Not 24/7]",
+    "url": "https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
+    "tvg_id": "VTVValledeAconcagua.cl@SD",
+    "logo": "https://i.imgur.com/0bFVvKj.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.canalvtv.cl/"
+  },
+  {
+    "name": "Wapp (720p)",
+    "url": "https://stream.wapptv.cl/video/index.m3u8",
+    "tvg_id": "Wapp.cl@SD",
+    "logo": "https://i.imgur.com/Bv1yJ1d.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "categories": [
+      "Lifestyle"
+    ],
+    "website": "https://www.wapptv.cl/"
+  },
+  {
+    "name": "Zona Latina (576p)",
+    "url": "http://45.170.130.224:8000/play/a00x/index.m3u8",
+    "tvg_id": "ZonaLatina.cl@SD",
+    "logo": "https://i.imgur.com/lMyZZtk.png",
+    "country": "CL",
+    "languages": [
+      "Spanish"
+    ],
+    "website": "https://www.zonalatinatv.com/"
+  }
+]

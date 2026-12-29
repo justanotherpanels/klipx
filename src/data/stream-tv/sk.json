@@ -1,0 +1,380 @@
+[
+  {
+    "name": ":24 (1080p)",
+    "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+    "tvg_id": "24.sk@SD",
+    "logo": "https://i.imgur.com/tTCuczU.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "RTVS",
+    "website": "http://www.rtvs.sk/televizia/tv"
+  },
+  {
+    "name": ":Šport (1080p)",
+    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
+    "tvg_id": "Sport.sk@SD",
+    "logo": "https://i.imgur.com/oAtcxNZ.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Sports"
+    ],
+    "network": "RTVS",
+    "website": "https://www.rtvs.sk/televizia/sport"
+  },
+  {
+    "name": "Antik Info TV (1080p)",
+    "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8",
+    "tvg_id": "AntikInfoTV.sk@HD",
+    "logo": "https://i.imgur.com/Q0qL60o.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "News"
+    ],
+    "network": "Antik"
+  },
+  {
+    "name": "ducktv (720p)",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13168",
+    "tvg_id": "ducktv.sk@SD",
+    "logo": "https://i.imgur.com/gRFQ35W.png",
+    "country": "SK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.ducktv.tv/"
+  },
+  {
+    "name": "ducktv (720p)",
+    "url": "https://jmp2.uk/stvp-ESBC4700001GR",
+    "tvg_id": "ducktv.sk@SD",
+    "logo": "https://i.imgur.com/gRFQ35W.png",
+    "country": "SK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.ducktv.tv/"
+  },
+  {
+    "name": "ducktv (720p)",
+    "url": "https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8",
+    "tvg_id": "ducktv.sk@SD",
+    "logo": "https://i.imgur.com/gRFQ35W.png",
+    "country": "SK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.ducktv.tv/"
+  },
+  {
+    "name": "ducktv HD",
+    "url": "https://dash3.antik.sk/live/duck_tv/index.m3u8",
+    "tvg_id": "ducktv.sk@HD",
+    "logo": "https://i.imgur.com/gRFQ35W.png",
+    "country": "SK",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.ducktv.tv/"
+  },
+  {
+    "name": "ducktv PLUS",
+    "url": "https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8",
+    "tvg_id": "ducktvPLUS.sk@SD",
+    "logo": "https://i.imgur.com/RFhxfOx.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "website": "https://www.ducktv.tv/"
+  },
+  {
+    "name": "Dvojka",
+    "url": "http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8",
+    "tvg_id": "Dvojka.sk@SD",
+    "logo": "https://i.imgur.com/ft10wQn.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Documentary"
+    ],
+    "network": "RTVS",
+    "website": "http://www.rtvs.sk/televizia/tv"
+  },
+  {
+    "name": "HAHA TV",
+    "url": "https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8",
+    "tvg_id": "HAHATV.sk@SD",
+    "logo": "https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Comedy"
+    ]
+  },
+  {
+    "name": "Jednotka",
+    "url": "http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8",
+    "tvg_id": "Jednotka.sk@SD",
+    "logo": "https://i.imgur.com/aqVki9i.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "network": "RTVS",
+    "website": "http://www.rtvs.sk/televizia/tv"
+  },
+  {
+    "name": "Kechnec TV",
+    "url": "http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8",
+    "tvg_id": "KechnecTV.sk@SD",
+    "logo": "https://web02.antik.sk/assets/img/channels/8633c8fea7eb3d31d85dc1098c07538f.svg",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ]
+  },
+  {
+    "name": "LifeTv (1080p)",
+    "url": "https://lifetv.mpks.sk/s.m3u8",
+    "tvg_id": "LifeTv.sk@SD",
+    "logo": "https://i.imgur.com/jO8kAY2.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.lifetv.sk/"
+  },
+  {
+    "name": "Markiza +1",
+    "url": "http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8",
+    "tvg_id": "MarkizaPlus1.sk@SD",
+    "logo": "https://web02.antik.sk/assets/img/channels/e910de4c6891e918d2c52d6149fc9589.svg",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ]
+  },
+  {
+    "name": "MTR (1080p)",
+    "url": "https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8",
+    "tvg_id": "MTR.sk@SD",
+    "logo": "https://www.mtr.sk/img/logo-mtr-0.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.mtr.sk/"
+  },
+  {
+    "name": "Prima Cool SK (1080p)",
+    "url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
+    "tvg_id": "PrimaCoolSK.sk@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/06/Prima_COOL_SK_logo.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ]
+  },
+  {
+    "name": "Prima Krimi SK",
+    "url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
+    "tvg_id": "PrimaKrimiSK.sk@HD",
+    "logo": "https://www.jojgroup.sk/wp-content/uploads/PRIMA-KRIMI-SK-2-scaled.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ]
+  },
+  {
+    "name": "Prima SK",
+    "url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
+    "tvg_id": "PrimaSK.sk@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/PRIMA_SK_logo_RGB.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ]
+  },
+  {
+    "name": "Televízia Močenok (720p)",
+    "url": "https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8",
+    "tvg_id": "TeleviziaMocenok.sk@SD",
+    "logo": "https://i.imgur.com/psb8GxZ.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://mocenok.sk/clanok/zive-vysielanie"
+  },
+  {
+    "name": "Televízia OSEM (360p)",
+    "url": "http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8",
+    "tvg_id": "TV8.sk@SD",
+    "logo": "https://i.imgur.com/Z7URrp1.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://tv8.sk/"
+  },
+  {
+    "name": "Turbo TV (1080p)",
+    "url": "https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8",
+    "tvg_id": "TurboTV.sk@SD",
+    "logo": "https://i.imgur.com/HI7bCHq.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "https://detskyfest.sk/turbotv/"
+  },
+  {
+    "name": "TV Central (540p)",
+    "url": "https://arenasportslovakia.ddns.net/hls/cetv2.m3u8",
+    "tvg_id": "TVCentral.sk@SD",
+    "logo": "https://i.imgur.com/LqGT8o9.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://cetv.sk/"
+  },
+  {
+    "name": "TV DK (486p) [Not 24/7]",
+    "url": "https://5ca49f2417d90.streamlock.net/live/dolnykubin1/playlist.m3u8",
+    "tvg_id": "TVDK.sk@SD",
+    "logo": "https://i.imgur.com/qTOnPXe.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "https://www.tvdk.sk/"
+  },
+  {
+    "name": "TV Liptov (1080p)",
+    "url": "http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8",
+    "tvg_id": "TVLiptov.sk@SD",
+    "logo": "https://i.imgur.com/CkvB3af.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://www.tvliptov.sk"
+  },
+  {
+    "name": "TV Lux (720p) [Geo-blocked]",
+    "url": "https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8",
+    "tvg_id": "TVLux.sk@SD",
+    "logo": "https://i.imgur.com/mAMyTkq.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "https://www.tvlux.sk/"
+  },
+  {
+    "name": "TV NRSR (720p) [Not 24/7]",
+    "url": "https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8",
+    "tvg_id": "TVNRSR.sk@SD",
+    "logo": "https://i.imgur.com/hsJsu3I.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://tv.nrsr.sk/"
+  },
+  {
+    "name": "TV Povazie (1080p)",
+    "url": "https://dash3.antik.sk/live/test_povazie/playlist.m3u8",
+    "tvg_id": "TVPovazie.sk@SD",
+    "logo": "https://i.imgur.com/JRD9YIY.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://www.tvpovazie.sk/"
+  },
+  {
+    "name": "TV Romana (720p)",
+    "url": "http://88.212.7.11/live/test_tv_romana_web_player/playlist.m3u8",
+    "tvg_id": "TVRomana.sk@SD",
+    "logo": "https://i.imgur.com/r7avFBX.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "https://romana.tv/"
+  },
+  {
+    "name": "TVT (486p)",
+    "url": "https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8",
+    "tvg_id": "TVT.sk@SD",
+    "logo": "https://i.imgur.com/QG0iZlG.png",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ],
+    "website": "http://www.tvt.sk/"
+  },
+  {
+    "name": "VIA TV",
+    "url": "http://88.212.15.50/live/via_tv/index.m3u8",
+    "tvg_id": "VIATV.sk@SD",
+    "logo": "https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg",
+    "country": "SK",
+    "languages": [
+      "Slovak"
+    ]
+  }
+]

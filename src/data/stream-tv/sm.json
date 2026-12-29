@@ -1,0 +1,26 @@
+[
+  {
+    "name": "San Marino RTV (720p)",
+    "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8",
+    "tvg_id": "SanMarinoRTV.sm@SD",
+    "logo": "https://i.imgur.com/ZJSWusT.png",
+    "country": "SM",
+    "languages": [
+      "Italian"
+    ],
+    "website": "https://www.sanmarinortv.sm/"
+  },
+  {
+    "name": "San Marino RTV Sport (720p)",
+    "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
+    "tvg_id": "SanMarinoRTVSport.sm@SD",
+    "logo": "https://i.imgur.com/PGm944g.png",
+    "country": "SM",
+    "languages": [
+      "Italian"
+    ],
+    "categories": [
+      "Sports"
+    ]
+  }
+]

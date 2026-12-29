@@ -1,0 +1,16 @@
+[
+  {
+    "name": "TV Cidade",
+    "url": "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8",
+    "tvg_id": "TVCidade.cv@SD",
+    "logo": "https://i.imgur.com/gmSu21X.jpg",
+    "country": "CV",
+    "languages": [
+      "Portuguese"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "https://www.cidadefm.cv/"
+  }
+]

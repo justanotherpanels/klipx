@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ZNS-TV (1080p)",
+    "url": "https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8",
+    "tvg_id": "ZNSTV.bs@SD",
+    "logo": "https://i.imgur.com/h6nC8fe.png",
+    "country": "BS",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://znsbahamas.com/zns-t-v/"
+  }
+]

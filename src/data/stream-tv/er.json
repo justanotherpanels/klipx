@@ -1,0 +1,19 @@
+[
+  {
+    "name": "ERi-TV 1 (576p)",
+    "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
+    "tvg_id": "ERiTV1.er@SD",
+    "logo": "https://i.imgur.com/bTR0Huw.png",
+    "country": "ER",
+    "languages": [
+      "Tigrinya",
+      "Tigre",
+      "Arabic",
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.dendenmedia.com/"
+  }
+]

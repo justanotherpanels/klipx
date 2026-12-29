@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Cula4 (576p) [Not 24/7]",
+    "url": "http://41.180.140.146:4200/bysid/2106",
+    "tvg_id": "Cula4.ie@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png",
+    "country": "IE",
+    "languages": [
+      "Irish"
+    ],
+    "categories": [
+      "Kids"
+    ],
+    "network": "TG4",
+    "website": "https://www.cula4.com/"
+  },
+  {
+    "name": "Dublin Community Television (1080p) [Not 24/7]",
+    "url": "https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8",
+    "tvg_id": "DublinCommunityTelevision.ie@SD",
+    "logo": "https://i.imgur.com/Jmvq8qA.png",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.dctv.ie/"
+  },
+  {
+    "name": "Oireachtas TV (720p)",
+    "url": "https://oirtv.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTV.ie@SD",
+    "logo": "https://i.imgur.com/aC4fsCI.png",
+    "country": "IE",
+    "languages": [
+      "Irish"
+    ],
+    "categories": [
+      "Legislative"
+    ],
+    "website": "https://www.oireachtas.ie/"
+  },
+  {
+    "name": "Oireachtas TV Committee Room 1 (720p) [Not 24/7]",
+    "url": "https://cr1.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVCommitteeRoom1.ie@SD",
+    "logo": "https://i.imgur.com/JLYqKC0.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "Oireachtas TV Committee Room 2 (720p) [Not 24/7]",
+    "url": "https://cr2.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVCommitteeRoom2.ie@SD",
+    "logo": "https://i.imgur.com/2Wxx2jK.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "Oireachtas TV Committee Room 3 (720p) [Not 24/7]",
+    "url": "https://cr3.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVCommitteeRoom3.ie@SD",
+    "logo": "https://i.imgur.com/EoAQeg5.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "Oireachtas TV Committee Room 4 (720p) [Not 24/7]",
+    "url": "https://cr4.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVCommitteeRoom4.ie@SD",
+    "logo": "https://i.imgur.com/U9U4rgs.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "Oireachtas TV Dail Eireann (720p) [Not 24/7]",
+    "url": "https://dail.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVDailEireann.ie@SD",
+    "logo": "https://i.imgur.com/mexKiS0.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "Oireachtas TV Seanad Eireann (720p) [Not 24/7]",
+    "url": "https://seanad.oireachtas.ie/hls.m3u8",
+    "tvg_id": "OireachtasTVSeanadEireann.ie@SD",
+    "logo": "https://i.imgur.com/c5TI2DT.jpg",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Legislative"
+    ]
+  },
+  {
+    "name": "RTEjr [Not 24/7]",
+    "url": "http://41.180.140.146:4200/bysid/2117",
+    "tvg_id": "RTEjr.ie@SD",
+    "logo": "https://i.imgur.com/E3jxqu9.png",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "website": "http://www.rte.ie/rtejr/"
+  },
+  {
+    "name": "Sky News",
+    "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
+    "tvg_id": "SkyNews.ie@SD",
+    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
+    "country": "IE",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "TG4 (1080p)",
+    "url": "https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8",
+    "tvg_id": "TG4.ie@SD",
+    "logo": "https://i.imgur.com/XiAKb4E.png",
+    "country": "IE",
+    "languages": [
+      "Irish",
+      "English"
+    ],
+    "website": "http://www.tg4.ie/"
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "name": "ACNN (480p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8",
+    "tvg_id": "ACNN.ng@SD",
+    "logo": "https://i.imgur.com/91JLpxr.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.acnntv.com/"
+  },
+  {
+    "name": "AMusic Channel (480p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8",
+    "tvg_id": "AMusicChannel.ng@SD",
+    "logo": "https://i.imgur.com/06zuf64.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Music"
+    ],
+    "website": "http://amusic.tv/"
+  },
+  {
+    "name": "Approval TV (720p)",
+    "url": "https://live.approvaltv.com/approvaltv/index.m3u8",
+    "tvg_id": "ApprovalTV.ng@HD",
+    "logo": "https://storage.approvaltv.com/2026/03/approvallogo.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General",
+      "Religious"
+    ],
+    "website": "https://approvaltv.com"
+  },
+  {
+    "name": "BCS StarCross TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8",
+    "tvg_id": "BCSStarCrossTV.ng@SD",
+    "logo": "https://i.imgur.com/VKv1Y6p.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "http://ooo-bcsonline.org/starcross-tv/"
+  },
+  {
+    "name": "Bride TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8",
+    "tvg_id": "BrideTV.ng@SD",
+    "logo": "https://i.imgur.com/snZMucg.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "https://bridetv.org/"
+  },
+  {
+    "name": "Chosen TV English (360p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8",
+    "tvg_id": "ChosenTVEnglish.ng@SD",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://www.tlccrm.org/"
+  },
+  {
+    "name": "Coza TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_019/Stream/playlist.m3u8",
+    "tvg_id": "CozaTV.ng@SD",
+    "logo": "https://i.imgur.com/QVBdpuF.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://coza.org.ng/"
+  },
+  {
+    "name": "Don de Dieu TV (1080p)",
+    "url": "https://live.aloreisdigilab.com/master.m3u8",
+    "tvg_id": "DondeDieuTV.ng@SD",
+    "logo": "https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://fan-club-cine.dondedieu.live/television"
+  },
+  {
+    "name": "Flame TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u8",
+    "tvg_id": "FlameTV.ng@SD",
+    "logo": "https://i.imgur.com/ORKcnzr.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "https://flametv.tv/"
+  },
+  {
+    "name": "Fortis TV",
+    "url": "https://stream.fortistv.com/hls/fortis-news/index.m3u8",
+    "tvg_id": "FortisTV.ng@SD",
+    "logo": "https://i.imgur.com/HoO9Urd.jpg",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://fortistv.com/"
+  },
+  {
+    "name": "Galaxy TV (1080p)",
+    "url": "https://www.galaxytvonline.com/hls/flip/master.m3u8",
+    "tvg_id": "GalaxyTV.ng@SD",
+    "logo": "https://i.imgur.com/BV0JuyX.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://www.galaxytvonline.com/"
+  },
+  {
+    "name": "Itage TV (480p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8",
+    "tvg_id": "ItageTV.ng@SD",
+    "logo": "https://i.imgur.com/FP1aUPw.jpg",
+    "country": "NG",
+    "languages": [
+      "Yoruba"
+    ],
+    "categories": [
+      "Movies"
+    ],
+    "website": "http://itagetv.com/"
+  },
+  {
+    "name": "LN247 (1080p)",
+    "url": "https://vcpout-lw-wdc-01-sp.ceflixcdn.com/ln247/stream6/playlist.m3u8",
+    "tvg_id": "LN247.ng@SD",
+    "logo": "https://i.imgur.com/s6PUehQ.jpg",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "https://ln247.news/"
+  },
+  {
+    "name": "LoveWorld Arabic (360p)",
+    "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+    "tvg_id": "LoveWorldArabic.ng@SD",
+    "logo": "https://i.imgur.com/KYMjRjK.png",
+    "country": "NG",
+    "languages": [
+      "Arabic"
+    ],
+    "categories": [
+      "Religious"
+    ],
+    "website": "http://loveworldarabic.tv/"
+  },
+  {
+    "name": "News Central (720p)",
+    "url": "https://wf.newscentral.ng:8443/hls/stream.m3u8",
+    "tvg_id": "NewsCentral.ng@SD",
+    "logo": "https://i.imgur.com/qvCgI8N.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ],
+    "website": "http://newscentral.africa/"
+  },
+  {
+    "name": "Nigbati (720p) [Not 24/7]",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+    "tvg_id": "Nigbati.ng@SD",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.nigbati.tv/"
+  },
+  {
+    "name": "Qausain TV (720p)",
+    "url": "https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8",
+    "tvg_id": "QausainTV.ng@SD",
+    "logo": "https://i.ibb.co/N70QyQ7/Qausain-TV-logo.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture"
+    ],
+    "website": "https://www.qausaintv.com/"
+  },
+  {
+    "name": "Rapid TV (480p)",
+    "url": "https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8",
+    "tvg_id": "RapidTV.ng@SD",
+    "logo": "https://i.imgur.com/FkMNcj1.jpeg",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://www.rapidtvnetwork.com/"
+  },
+  {
+    "name": "Rave TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
+    "tvg_id": "RaveTV.ng@SD",
+    "logo": "https://i.imgur.com/pXKQE0G.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "http://raveng.tv/"
+  },
+  {
+    "name": "Salvation TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8",
+    "tvg_id": "SalvationTV.ng@SD",
+    "logo": "https://i.imgur.com/Nb08dfK.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.salvationtv.tv/"
+  },
+  {
+    "name": "Silverbird News 24 (1080p)",
+    "url": "https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8",
+    "tvg_id": "SilverbirdNews24.ng@SD",
+    "logo": "https://i.imgur.com/9jcV9oG.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "News"
+    ]
+  },
+  {
+    "name": "Sunna TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_015/Stream/playlist.m3u8",
+    "tvg_id": "SunnaTV.ng@SD",
+    "logo": "https://i.imgur.com/K2Snk2T.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Superscreen TV (412p)",
+    "url": "https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8",
+    "tvg_id": "SuperscreenTV.ng@SD",
+    "logo": "https://i.imgur.com/uTNmSWE.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "Culture",
+      "Family"
+    ],
+    "website": "https://superscreen.tv/"
+  },
+  {
+    "name": "Synagogue TV (576p)",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u8",
+    "tvg_id": "SynagogueTV.ng@SD",
+    "logo": "https://i.imgur.com/MOaBr9M.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "https://synagoguetv.org/"
+  },
+  {
+    "name": "Tele Regency TV (576p)",
+    "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
+    "tvg_id": "TeleRegencyTV.ng@SD",
+    "logo": "https://teleregency.tv/logo-white.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://teleregency.tv/"
+  },
+  {
+    "name": "Waffi TV (1080p)",
+    "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8",
+    "tvg_id": "WaffiTV.ng@SD",
+    "logo": "https://i.imgur.com/3uEuzVH.jpeg",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "categories": [
+      "General"
+    ],
+    "website": "https://waffitv.com/"
+  },
+  {
+    "name": "Wazobia Max TV Nigeria (720p)",
+    "url": "https://wazobia.live:8333/channel/wmax.m3u8",
+    "tvg_id": "WazobiaMaxTVNigeria.ng@SD",
+    "logo": "https://i.imgur.com/IeioxBp.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.wazobiamax.ng/"
+  },
+  {
+    "name": "Wazobia Max TV Port Harcourt (720p)",
+    "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+    "tvg_id": "WazobiaMaxTVPortHarcourt.ng@SD",
+    "logo": "https://rndcdn.dstv.com/dstvcms/2016/10/20/WazobiaMaz_new4-4logo_001_xlrg.png",
+    "country": "NG",
+    "languages": [
+      "English"
+    ],
+    "website": "https://www.wazobiamax.ng/ph"
+  }
+]
