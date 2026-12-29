@@ -11,7 +11,6 @@
 export type * from './models/user.ts'
 export type * from './models/session.ts'
 export type * from './models/password_reset_token.ts'
-export type * from './models/mfa_recovery_code.ts'
 export type * from './models/short_drama_category.ts'
 export type * from './models/short_drama.ts'
 export type * from './models/short_drama_save.ts'

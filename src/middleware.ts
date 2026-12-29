@@ -359,10 +359,6 @@ export const onRequest = defineMiddleware(async (context, next) => {
         logSecurityEvent('admin.access.blocked', { requestId, route: pathname, actorId: user.id, status: 403, reason: 'member_role' });
         return applySecurityHeaders(forbiddenResponse(user, pathname + url.search, locale), secureRequest, requestId);
       }
-      if (!user.mfa_enabled) {
-        logSecurityEvent('admin.mfa.required', { requestId, route: pathname, actorId: user.id, status: 303, reason: 'not_enabled' });
-        return applySecurityHeaders(context.redirect('/user/security?required=1', 303), secureRequest, requestId);
-      }
     }
 
     // 4. Admin yang sudah login tidak perlu melihat halaman login/register lagi.

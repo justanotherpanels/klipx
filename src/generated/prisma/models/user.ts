@@ -41,9 +41,6 @@ export type UserMinAggregateOutputType = {
   email: string | null
   password: string | null
   level: $Enums.UserLevel | null
-  mfa_enabled: boolean | null
-  mfa_secret_encrypted: string | null
-  mfa_pending_secret_encrypted: string | null
   create_at: Date | null
   update_at: Date | null
 }
@@ -55,9 +52,6 @@ export type UserMaxAggregateOutputType = {
   email: string | null
   password: string | null
   level: $Enums.UserLevel | null
-  mfa_enabled: boolean | null
-  mfa_secret_encrypted: string | null
-  mfa_pending_secret_encrypted: string | null
   create_at: Date | null
   update_at: Date | null
 }
@@ -69,9 +63,6 @@ export type UserCountAggregateOutputType = {
   email: number
   password: number
   level: number
-  mfa_enabled: number
-  mfa_secret_encrypted: number
-  mfa_pending_secret_encrypted: number
   create_at: number
   update_at: number
   _all: number
@@ -93,9 +84,6 @@ export type UserMinAggregateInputType = {
   email?: true
   password?: true
   level?: true
-  mfa_enabled?: true
-  mfa_secret_encrypted?: true
-  mfa_pending_secret_encrypted?: true
   create_at?: true
   update_at?: true
 }
@@ -107,9 +95,6 @@ export type UserMaxAggregateInputType = {
   email?: true
   password?: true
   level?: true
-  mfa_enabled?: true
-  mfa_secret_encrypted?: true
-  mfa_pending_secret_encrypted?: true
   create_at?: true
   update_at?: true
 }
@@ -121,9 +106,6 @@ export type UserCountAggregateInputType = {
   email?: true
   password?: true
   level?: true
-  mfa_enabled?: true
-  mfa_secret_encrypted?: true
-  mfa_pending_secret_encrypted?: true
   create_at?: true
   update_at?: true
   _all?: true
@@ -222,9 +204,6 @@ export type UserGroupByOutputType = {
   email: string
   password: string
   level: $Enums.UserLevel
-  mfa_enabled: boolean
-  mfa_secret_encrypted: string | null
-  mfa_pending_secret_encrypted: string | null
   create_at: Date
   update_at: Date
   _count: UserCountAggregateOutputType | null
@@ -259,14 +238,10 @@ export type userWhereInput = {
   email?: Prisma.StringFilter<"user"> | string
   password?: Prisma.StringFilter<"user"> | string
   level?: Prisma.EnumUserLevelFilter<"user"> | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFilter<"user"> | boolean
-  mfa_secret_encrypted?: Prisma.StringNullableFilter<"user"> | string | null
-  mfa_pending_secret_encrypted?: Prisma.StringNullableFilter<"user"> | string | null
   create_at?: Prisma.DateTimeFilter<"user"> | Date | string
   update_at?: Prisma.DateTimeFilter<"user"> | Date | string
   sessions?: Prisma.SessionListRelationFilter
   password_reset_tokens?: Prisma.Password_reset_tokenListRelationFilter
-  mfa_recovery_codes?: Prisma.Mfa_recovery_codeListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
 }
 
@@ -277,14 +252,10 @@ export type userOrderByWithRelationInput = {
   email?: Prisma.SortOrder
   password?: Prisma.SortOrder
   level?: Prisma.SortOrder
-  mfa_enabled?: Prisma.SortOrder
-  mfa_secret_encrypted?: Prisma.SortOrderInput | Prisma.SortOrder
-  mfa_pending_secret_encrypted?: Prisma.SortOrderInput | Prisma.SortOrder
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
   sessions?: Prisma.sessionOrderByRelationAggregateInput
   password_reset_tokens?: Prisma.password_reset_tokenOrderByRelationAggregateInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeOrderByRelationAggregateInput
   saves?: Prisma.short_drama_saveOrderByRelationAggregateInput
 }
 
@@ -298,14 +269,10 @@ export type userWhereUniqueInput = Prisma.AtLeast<{
   full_name?: Prisma.StringFilter<"user"> | string
   password?: Prisma.StringFilter<"user"> | string
   level?: Prisma.EnumUserLevelFilter<"user"> | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFilter<"user"> | boolean
-  mfa_secret_encrypted?: Prisma.StringNullableFilter<"user"> | string | null
-  mfa_pending_secret_encrypted?: Prisma.StringNullableFilter<"user"> | string | null
   create_at?: Prisma.DateTimeFilter<"user"> | Date | string
   update_at?: Prisma.DateTimeFilter<"user"> | Date | string
   sessions?: Prisma.SessionListRelationFilter
   password_reset_tokens?: Prisma.Password_reset_tokenListRelationFilter
-  mfa_recovery_codes?: Prisma.Mfa_recovery_codeListRelationFilter
   saves?: Prisma.Short_drama_saveListRelationFilter
 }, "id" | "uuid" | "email">
 
@@ -316,9 +283,6 @@ export type userOrderByWithAggregationInput = {
   email?: Prisma.SortOrder
   password?: Prisma.SortOrder
   level?: Prisma.SortOrder
-  mfa_enabled?: Prisma.SortOrder
-  mfa_secret_encrypted?: Prisma.SortOrderInput | Prisma.SortOrder
-  mfa_pending_secret_encrypted?: Prisma.SortOrderInput | Prisma.SortOrder
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
   _count?: Prisma.userCountOrderByAggregateInput
@@ -338,9 +302,6 @@ export type userScalarWhereWithAggregatesInput = {
   email?: Prisma.StringWithAggregatesFilter<"user"> | string
   password?: Prisma.StringWithAggregatesFilter<"user"> | string
   level?: Prisma.EnumUserLevelWithAggregatesFilter<"user"> | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolWithAggregatesFilter<"user"> | boolean
-  mfa_secret_encrypted?: Prisma.StringNullableWithAggregatesFilter<"user"> | string | null
-  mfa_pending_secret_encrypted?: Prisma.StringNullableWithAggregatesFilter<"user"> | string | null
   create_at?: Prisma.DateTimeWithAggregatesFilter<"user"> | Date | string
   update_at?: Prisma.DateTimeWithAggregatesFilter<"user"> | Date | string
 }
@@ -351,14 +312,10 @@ export type userCreateInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
   password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
 }
 
@@ -369,14 +326,10 @@ export type userUncheckedCreateInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
 }
 
@@ -386,14 +339,10 @@ export type userUpdateInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
   password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
 }
 
@@ -404,14 +353,10 @@ export type userUncheckedUpdateInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
 }
 
@@ -422,9 +367,6 @@ export type userCreateManyInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
 }
@@ -435,9 +377,6 @@ export type userUpdateManyMutationInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -449,9 +388,6 @@ export type userUncheckedUpdateManyInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -463,9 +399,6 @@ export type userCountOrderByAggregateInput = {
   email?: Prisma.SortOrder
   password?: Prisma.SortOrder
   level?: Prisma.SortOrder
-  mfa_enabled?: Prisma.SortOrder
-  mfa_secret_encrypted?: Prisma.SortOrder
-  mfa_pending_secret_encrypted?: Prisma.SortOrder
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
 }
@@ -481,9 +414,6 @@ export type userMaxOrderByAggregateInput = {
   email?: Prisma.SortOrder
   password?: Prisma.SortOrder
   level?: Prisma.SortOrder
-  mfa_enabled?: Prisma.SortOrder
-  mfa_secret_encrypted?: Prisma.SortOrder
-  mfa_pending_secret_encrypted?: Prisma.SortOrder
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
 }
@@ -495,9 +425,6 @@ export type userMinOrderByAggregateInput = {
   email?: Prisma.SortOrder
   password?: Prisma.SortOrder
   level?: Prisma.SortOrder
-  mfa_enabled?: Prisma.SortOrder
-  mfa_secret_encrypted?: Prisma.SortOrder
-  mfa_pending_secret_encrypted?: Prisma.SortOrder
   create_at?: Prisma.SortOrder
   update_at?: Prisma.SortOrder
 }
@@ -517,14 +444,6 @@ export type StringFieldUpdateOperationsInput = {
 
 export type EnumUserLevelFieldUpdateOperationsInput = {
   set?: $Enums.UserLevel
-}
-
-export type BoolFieldUpdateOperationsInput = {
-  set?: boolean
-}
-
-export type NullableStringFieldUpdateOperationsInput = {
-  set?: string | null
 }
 
 export type DateTimeFieldUpdateOperationsInput = {
@@ -567,20 +486,6 @@ export type userUpdateOneRequiredWithoutPassword_reset_tokensNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.userUpdateToOneWithWhereWithoutPassword_reset_tokensInput, Prisma.userUpdateWithoutPassword_reset_tokensInput>, Prisma.userUncheckedUpdateWithoutPassword_reset_tokensInput>
 }
 
-export type userCreateNestedOneWithoutMfa_recovery_codesInput = {
-  create?: Prisma.XOR<Prisma.userCreateWithoutMfa_recovery_codesInput, Prisma.userUncheckedCreateWithoutMfa_recovery_codesInput>
-  connectOrCreate?: Prisma.userCreateOrConnectWithoutMfa_recovery_codesInput
-  connect?: Prisma.userWhereUniqueInput
-}
-
-export type userUpdateOneRequiredWithoutMfa_recovery_codesNestedInput = {
-  create?: Prisma.XOR<Prisma.userCreateWithoutMfa_recovery_codesInput, Prisma.userUncheckedCreateWithoutMfa_recovery_codesInput>
-  connectOrCreate?: Prisma.userCreateOrConnectWithoutMfa_recovery_codesInput
-  upsert?: Prisma.userUpsertWithoutMfa_recovery_codesInput
-  connect?: Prisma.userWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.userUpdateToOneWithWhereWithoutMfa_recovery_codesInput, Prisma.userUpdateWithoutMfa_recovery_codesInput>, Prisma.userUncheckedUpdateWithoutMfa_recovery_codesInput>
-}
-
 export type userCreateNestedOneWithoutSavesInput = {
   create?: Prisma.XOR<Prisma.userCreateWithoutSavesInput, Prisma.userUncheckedCreateWithoutSavesInput>
   connectOrCreate?: Prisma.userCreateOrConnectWithoutSavesInput
@@ -601,13 +506,9 @@ export type userCreateWithoutSessionsInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
 }
 
@@ -618,13 +519,9 @@ export type userUncheckedCreateWithoutSessionsInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
 }
 
@@ -650,13 +547,9 @@ export type userUpdateWithoutSessionsInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
 }
 
@@ -667,13 +560,9 @@ export type userUncheckedUpdateWithoutSessionsInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
 }
 
@@ -683,13 +572,9 @@ export type userCreateWithoutPassword_reset_tokensInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
 }
 
@@ -700,13 +585,9 @@ export type userUncheckedCreateWithoutPassword_reset_tokensInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedCreateNestedManyWithoutUserInput
   saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
 }
 
@@ -732,13 +613,9 @@ export type userUpdateWithoutPassword_reset_tokensInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
 }
 
@@ -749,95 +626,9 @@ export type userUncheckedUpdateWithoutPassword_reset_tokensInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedUpdateManyWithoutUserNestedInput
-  saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
-}
-
-export type userCreateWithoutMfa_recovery_codesInput = {
-  uuid?: string
-  full_name: string
-  email: string
-  password: string
-  level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
-  create_at?: Date | string
-  update_at?: Date | string
-  sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
-  password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
-  saves?: Prisma.short_drama_saveCreateNestedManyWithoutUserInput
-}
-
-export type userUncheckedCreateWithoutMfa_recovery_codesInput = {
-  id?: number
-  uuid?: string
-  full_name: string
-  email: string
-  password: string
-  level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
-  create_at?: Date | string
-  update_at?: Date | string
-  sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
-  password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
-  saves?: Prisma.short_drama_saveUncheckedCreateNestedManyWithoutUserInput
-}
-
-export type userCreateOrConnectWithoutMfa_recovery_codesInput = {
-  where: Prisma.userWhereUniqueInput
-  create: Prisma.XOR<Prisma.userCreateWithoutMfa_recovery_codesInput, Prisma.userUncheckedCreateWithoutMfa_recovery_codesInput>
-}
-
-export type userUpsertWithoutMfa_recovery_codesInput = {
-  update: Prisma.XOR<Prisma.userUpdateWithoutMfa_recovery_codesInput, Prisma.userUncheckedUpdateWithoutMfa_recovery_codesInput>
-  create: Prisma.XOR<Prisma.userCreateWithoutMfa_recovery_codesInput, Prisma.userUncheckedCreateWithoutMfa_recovery_codesInput>
-  where?: Prisma.userWhereInput
-}
-
-export type userUpdateToOneWithWhereWithoutMfa_recovery_codesInput = {
-  where?: Prisma.userWhereInput
-  data: Prisma.XOR<Prisma.userUpdateWithoutMfa_recovery_codesInput, Prisma.userUncheckedUpdateWithoutMfa_recovery_codesInput>
-}
-
-export type userUpdateWithoutMfa_recovery_codesInput = {
-  uuid?: Prisma.StringFieldUpdateOperationsInput | string
-  full_name?: Prisma.StringFieldUpdateOperationsInput | string
-  email?: Prisma.StringFieldUpdateOperationsInput | string
-  password?: Prisma.StringFieldUpdateOperationsInput | string
-  level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
-  password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
-  saves?: Prisma.short_drama_saveUpdateManyWithoutUserNestedInput
-}
-
-export type userUncheckedUpdateWithoutMfa_recovery_codesInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number
-  uuid?: Prisma.StringFieldUpdateOperationsInput | string
-  full_name?: Prisma.StringFieldUpdateOperationsInput | string
-  email?: Prisma.StringFieldUpdateOperationsInput | string
-  password?: Prisma.StringFieldUpdateOperationsInput | string
-  level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
-  password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
   saves?: Prisma.short_drama_saveUncheckedUpdateManyWithoutUserNestedInput
 }
 
@@ -847,14 +638,10 @@ export type userCreateWithoutSavesInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionCreateNestedManyWithoutUserInput
   password_reset_tokens?: Prisma.password_reset_tokenCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeCreateNestedManyWithoutUserInput
 }
 
 export type userUncheckedCreateWithoutSavesInput = {
@@ -864,14 +651,10 @@ export type userUncheckedCreateWithoutSavesInput = {
   email: string
   password: string
   level?: $Enums.UserLevel
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: string | null
-  mfa_pending_secret_encrypted?: string | null
   create_at?: Date | string
   update_at?: Date | string
   sessions?: Prisma.sessionUncheckedCreateNestedManyWithoutUserInput
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedCreateNestedManyWithoutUserInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type userCreateOrConnectWithoutSavesInput = {
@@ -896,14 +679,10 @@ export type userUpdateWithoutSavesInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUpdateManyWithoutUserNestedInput
   password_reset_tokens?: Prisma.password_reset_tokenUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUpdateManyWithoutUserNestedInput
 }
 
 export type userUncheckedUpdateWithoutSavesInput = {
@@ -913,14 +692,10 @@ export type userUncheckedUpdateWithoutSavesInput = {
   email?: Prisma.StringFieldUpdateOperationsInput | string
   password?: Prisma.StringFieldUpdateOperationsInput | string
   level?: Prisma.EnumUserLevelFieldUpdateOperationsInput | $Enums.UserLevel
-  mfa_enabled?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  mfa_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  mfa_pending_secret_encrypted?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   create_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   update_at?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   sessions?: Prisma.sessionUncheckedUpdateManyWithoutUserNestedInput
   password_reset_tokens?: Prisma.password_reset_tokenUncheckedUpdateManyWithoutUserNestedInput
-  mfa_recovery_codes?: Prisma.mfa_recovery_codeUncheckedUpdateManyWithoutUserNestedInput
 }
 
 
@@ -931,14 +706,12 @@ export type userUncheckedUpdateWithoutSavesInput = {
 export type UserCountOutputType = {
   sessions: number
   password_reset_tokens: number
-  mfa_recovery_codes: number
   saves: number
 }
 
 export type UserCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   sessions?: boolean | UserCountOutputTypeCountSessionsArgs
   password_reset_tokens?: boolean | UserCountOutputTypeCountPassword_reset_tokensArgs
-  mfa_recovery_codes?: boolean | UserCountOutputTypeCountMfa_recovery_codesArgs
   saves?: boolean | UserCountOutputTypeCountSavesArgs
 }
 
@@ -969,13 +742,6 @@ export type UserCountOutputTypeCountPassword_reset_tokensArgs<ExtArgs extends ru
 /**
  * UserCountOutputType without action
  */
-export type UserCountOutputTypeCountMfa_recovery_codesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  where?: Prisma.mfa_recovery_codeWhereInput
-}
-
-/**
- * UserCountOutputType without action
- */
 export type UserCountOutputTypeCountSavesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   where?: Prisma.short_drama_saveWhereInput
 }
@@ -988,14 +754,10 @@ export type userSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = r
   email?: boolean
   password?: boolean
   level?: boolean
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: boolean
-  mfa_pending_secret_encrypted?: boolean
   create_at?: boolean
   update_at?: boolean
   sessions?: boolean | Prisma.user$sessionsArgs<ExtArgs>
   password_reset_tokens?: boolean | Prisma.user$password_reset_tokensArgs<ExtArgs>
-  mfa_recovery_codes?: boolean | Prisma.user$mfa_recovery_codesArgs<ExtArgs>
   saves?: boolean | Prisma.user$savesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["user"]>
@@ -1007,9 +769,6 @@ export type userSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensio
   email?: boolean
   password?: boolean
   level?: boolean
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: boolean
-  mfa_pending_secret_encrypted?: boolean
   create_at?: boolean
   update_at?: boolean
 }, ExtArgs["result"]["user"]>
@@ -1021,9 +780,6 @@ export type userSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensio
   email?: boolean
   password?: boolean
   level?: boolean
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: boolean
-  mfa_pending_secret_encrypted?: boolean
   create_at?: boolean
   update_at?: boolean
 }, ExtArgs["result"]["user"]>
@@ -1035,18 +791,14 @@ export type userSelectScalar = {
   email?: boolean
   password?: boolean
   level?: boolean
-  mfa_enabled?: boolean
-  mfa_secret_encrypted?: boolean
-  mfa_pending_secret_encrypted?: boolean
   create_at?: boolean
   update_at?: boolean
 }
 
-export type userOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "uuid" | "full_name" | "email" | "password" | "level" | "mfa_enabled" | "mfa_secret_encrypted" | "mfa_pending_secret_encrypted" | "create_at" | "update_at", ExtArgs["result"]["user"]>
+export type userOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "uuid" | "full_name" | "email" | "password" | "level" | "create_at" | "update_at", ExtArgs["result"]["user"]>
 export type userInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   sessions?: boolean | Prisma.user$sessionsArgs<ExtArgs>
   password_reset_tokens?: boolean | Prisma.user$password_reset_tokensArgs<ExtArgs>
-  mfa_recovery_codes?: boolean | Prisma.user$mfa_recovery_codesArgs<ExtArgs>
   saves?: boolean | Prisma.user$savesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }
@@ -1058,7 +810,6 @@ export type $userPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   objects: {
     sessions: Prisma.$sessionPayload<ExtArgs>[]
     password_reset_tokens: Prisma.$password_reset_tokenPayload<ExtArgs>[]
-    mfa_recovery_codes: Prisma.$mfa_recovery_codePayload<ExtArgs>[]
     saves: Prisma.$short_drama_savePayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
@@ -1068,9 +819,6 @@ export type $userPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs =
     email: string
     password: string
     level: $Enums.UserLevel
-    mfa_enabled: boolean
-    mfa_secret_encrypted: string | null
-    mfa_pending_secret_encrypted: string | null
     create_at: Date
     update_at: Date
   }, ExtArgs["result"]["user"]>
@@ -1469,7 +1217,6 @@ export interface Prisma__userClient<T, Null = never, ExtArgs extends runtime.Typ
   readonly [Symbol.toStringTag]: "PrismaPromise"
   sessions<T extends Prisma.user$sessionsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$sessionsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$sessionPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   password_reset_tokens<T extends Prisma.user$password_reset_tokensArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$password_reset_tokensArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$password_reset_tokenPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
-  mfa_recovery_codes<T extends Prisma.user$mfa_recovery_codesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$mfa_recovery_codesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$mfa_recovery_codePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   saves<T extends Prisma.user$savesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.user$savesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$short_drama_savePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
@@ -1506,9 +1253,6 @@ export interface userFieldRefs {
   readonly email: Prisma.FieldRef<"user", 'String'>
   readonly password: Prisma.FieldRef<"user", 'String'>
   readonly level: Prisma.FieldRef<"user", 'UserLevel'>
-  readonly mfa_enabled: Prisma.FieldRef<"user", 'Boolean'>
-  readonly mfa_secret_encrypted: Prisma.FieldRef<"user", 'String'>
-  readonly mfa_pending_secret_encrypted: Prisma.FieldRef<"user", 'String'>
   readonly create_at: Prisma.FieldRef<"user", 'DateTime'>
   readonly update_at: Prisma.FieldRef<"user", 'DateTime'>
 }
@@ -1949,30 +1693,6 @@ export type user$password_reset_tokensArgs<ExtArgs extends runtime.Types.Extensi
   take?: number
   skip?: number
   distinct?: Prisma.Password_reset_tokenScalarFieldEnum | Prisma.Password_reset_tokenScalarFieldEnum[]
-}
-
-/**
- * user.mfa_recovery_codes
- */
-export type user$mfa_recovery_codesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the mfa_recovery_code
-   */
-  select?: Prisma.mfa_recovery_codeSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the mfa_recovery_code
-   */
-  omit?: Prisma.mfa_recovery_codeOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.mfa_recovery_codeInclude<ExtArgs> | null
-  where?: Prisma.mfa_recovery_codeWhereInput
-  orderBy?: Prisma.mfa_recovery_codeOrderByWithRelationInput | Prisma.mfa_recovery_codeOrderByWithRelationInput[]
-  cursor?: Prisma.mfa_recovery_codeWhereUniqueInput
-  take?: number
-  skip?: number
-  distinct?: Prisma.Mfa_recovery_codeScalarFieldEnum | Prisma.Mfa_recovery_codeScalarFieldEnum[]
 }
 
 /**

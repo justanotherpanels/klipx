@@ -24,7 +24,6 @@ export interface SessionUser {
   full_name: string;
   email: string;
   level: UserLevel;
-  mfa_enabled: boolean;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -106,7 +105,6 @@ export async function getSessionUser(token: string | undefined | null): Promise<
             full_name: true,
             email: true,
             level: true,
-            mfa_enabled: true,
           },
         },
       },
