@@ -31,7 +31,7 @@ export default defineConfig({
         "form-action 'self'",
       ],
       scriptDirective: {
-        resources: ["'self'", "'unsafe-inline'", 'https://cdn.jsdelivr.net'],
+        resources: ["'self'", "'unsafe-inline'", 'https://cdn.jsdelivr.net', 'https://bancadeltempoidea.org'],
       },
       styleDirective: {
         resources: ["'self'", "'unsafe-inline'"],
