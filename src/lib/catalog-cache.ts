@@ -84,6 +84,17 @@ export async function cachedQuery<T>(
 
   if (entry) {
     if (entry.expiresAt <= Date.now()) {
+      if (process.env.VERCEL) {
+        try {
+          const fresh = await loader();
+          storeValue(store, key, fresh, ttlMs);
+          return fresh;
+        } catch (error) {
+          store.retryAt.set(key, Date.now() + REFRESH_FAILURE_BACKOFF_MS);
+          logAppError('catalog-cache.refresh-failed', error);
+          return entry.value;
+        }
+      }
       scheduleRefresh(store, key, ttlMs, loader);
     }
     return entry.value;
