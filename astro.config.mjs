@@ -44,5 +44,8 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    server: {
+      allowedHosts: ['batting-pendant-showroom.ngrok-free.dev', '.ngrok-free.dev'],
+    },
   },
 });
