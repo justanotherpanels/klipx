@@ -252,3 +252,20 @@ model rate_limit_bucket {
 
   @@index([reset_at])
 }
+
+enum VideoType {
+  mp4
+  m3u8
+  mkv
+}
+
+model video {
+  id         Int       @id @default(autoincrement())
+  name       String
+  slug       String    @unique
+  cover      String?
+  type       VideoType @default(mp4)
+  url_stream String
+  create_at  DateTime  @default(now())
+  update_at  DateTime  @updatedAt
+}

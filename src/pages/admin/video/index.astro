@@ -1,0 +1,144 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+let errorMsg = '';
+let successMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  if (String(form.get('action') ?? '') === 'delete') {
+    const id = Number(form.get('id'));
+    if (id) {
+      try {
+        await prisma.video.delete({ where: { id } });
+        return Astro.redirect('/admin/video?msg=deleted');
+      } catch (err: any) {
+        errorMsg = err?.message ?? t('admin.d.dbError');
+      }
+    }
+  }
+}
+
+const msgParam = Astro.url.searchParams.get('msg');
+if (msgParam === 'created') successMsg = 'Video created successfully.';
+if (msgParam === 'updated') successMsg = 'Video updated successfully.';
+if (msgParam === 'deleted') successMsg = 'Video deleted successfully.';
+
+const videos = await prisma.video.findMany({
+  orderBy: { id: 'desc' },
+});
+---
+
+<AdminLayout
+  title="Video"
+  activeMenu="video"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <section data-datatable class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
+      <div class="flex flex-wrap items-center gap-2">
+        <input
+          type="search"
+          data-dt-search
+          placeholder="Search..."
+          aria-label="Search"
+          class="h-9 w-48 rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none sm:w-56"
+        />
+        <select
+          data-dt-per-page
+          aria-label="Per page"
+          class="h-9 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+        >
+          <option value="10" selected>10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
+      </div>
+      <a
+        href="/admin/video/create"
+        class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
+      >
+        + Add Video
+      </a>
+    </div>
+
+    {videos.length === 0 ? (
+      <p class="px-5 py-12 text-center text-sm text-zinc-400">No videos yet.</p>
+    ) : (
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-zinc-800/80 bg-zinc-950/40 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <tr>
+              <th class="px-5 py-3">Video</th>
+              <th class="px-5 py-3">Slug</th>
+              <th class="px-5 py-3">Type</th>
+              <th class="px-5 py-3">Stream URL</th>
+              <th class="px-5 py-3 text-right">{t('admin.d.actions')}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/60">
+            {videos.map((v) => (
+              <tr data-dt-row class="transition hover:bg-zinc-800/30">
+                <td class="px-5 py-3">
+                  <div class="flex items-center gap-3">
+                    {v.cover ? (
+                      <img src={v.cover} alt={v.name} class="h-10 w-10 rounded-lg object-cover bg-zinc-800" />
+                    ) : (
+                      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-800 text-xs font-bold text-zinc-400">
+                        VID
+                      </div>
+                    )}
+                    <span class="font-medium text-white">{v.name}</span>
+                  </div>
+                </td>
+                <td class="px-5 py-3 font-mono text-xs text-zinc-400">{v.slug}</td>
+                <td class="px-5 py-3">
+                  <span class="inline-flex rounded-md bg-violet-500/15 px-2 py-0.5 font-mono text-[11px] font-semibold uppercase text-violet-300">
+                    {v.type}
+                  </span>
+                </td>
+                <td class="max-w-xs truncate px-5 py-3 font-mono text-xs text-zinc-400">{v.url_stream}</td>
+                <td class="px-5 py-3 text-right">
+                  <div class="inline-flex items-center gap-2">
+                    <a
+                      href={`/admin/video/edit/${v.id}`}
+                      class="rounded-md border border-zinc-700 bg-zinc-800/70 px-2.5 py-1 text-xs font-medium text-zinc-200 hover:bg-zinc-700"
+                    >
+                      {t('common.edit')}
+                    </a>
+                    <form method="POST" onsubmit="return confirm('Delete this video?');">
+                      <input type="hidden" name="action" value="delete" />
+                      <input type="hidden" name="id" value={v.id} />
+                      <button
+                        type="submit"
+                        class="rounded-md border border-red-500/30 bg-red-500/10 px-2.5 py-1 text-xs font-medium text-red-300 hover:bg-red-500/20"
+                      >
+                        {t('common.delete')}
+                      </button>
+                    </form>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</AdminLayout>

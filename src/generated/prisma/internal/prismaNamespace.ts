@@ -414,7 +414,8 @@ export const ModelName = {
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
   imagekit_api: 'imagekit_api',
-  rate_limit_bucket: 'rate_limit_bucket'
+  rate_limit_bucket: 'rate_limit_bucket',
+  video: 'video'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -430,7 +431,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_category_link" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "imagekit_api" | "rate_limit_bucket"
+    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_category_link" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "imagekit_api" | "rate_limit_bucket" | "video"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1766,6 +1767,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    video: {
+      payload: Prisma.$videoPayload<ExtArgs>
+      fields: Prisma.videoFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.videoFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.videoFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        findFirst: {
+          args: Prisma.videoFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.videoFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        findMany: {
+          args: Prisma.videoFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>[]
+        }
+        create: {
+          args: Prisma.videoCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        createMany: {
+          args: Prisma.videoCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.videoCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>[]
+        }
+        delete: {
+          args: Prisma.videoDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        update: {
+          args: Prisma.videoUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        deleteMany: {
+          args: Prisma.videoDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.videoUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.videoUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>[]
+        }
+        upsert: {
+          args: Prisma.videoUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$videoPayload>
+        }
+        aggregate: {
+          args: Prisma.VideoAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateVideo>
+        }
+        groupBy: {
+          args: Prisma.videoGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VideoGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.videoCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VideoCountAggregateOutputType> | number
+        }
+      }
+    }
   }
 } & {
   other: {
@@ -2032,6 +2107,20 @@ export const Rate_limit_bucketScalarFieldEnum = {
 export type Rate_limit_bucketScalarFieldEnum = (typeof Rate_limit_bucketScalarFieldEnum)[keyof typeof Rate_limit_bucketScalarFieldEnum]
 
 
+export const VideoScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  cover: 'cover',
+  type: 'type',
+  url_stream: 'url_stream',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type VideoScalarFieldEnum = (typeof VideoScalarFieldEnum)[keyof typeof VideoScalarFieldEnum]
+
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc'
@@ -2143,6 +2232,20 @@ export type EnumFilmTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaM
  * Reference to a field of type 'FilmType[]'
  */
 export type ListEnumFilmTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'FilmType[]'>
+    
+
+
+/**
+ * Reference to a field of type 'VideoType'
+ */
+export type EnumVideoTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'VideoType'>
+    
+
+
+/**
+ * Reference to a field of type 'VideoType[]'
+ */
+export type ListEnumVideoTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'VideoType[]'>
     
 
 
@@ -2328,6 +2431,7 @@ export type GlobalOmitConfig = {
   cloudinary_config?: Prisma.cloudinary_configOmit
   imagekit_api?: Prisma.imagekit_apiOmit
   rate_limit_bucket?: Prisma.rate_limit_bucketOmit
+  video?: Prisma.videoOmit
 }
 
 /* Types for Logging */

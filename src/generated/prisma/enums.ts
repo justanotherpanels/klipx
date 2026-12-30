@@ -31,3 +31,12 @@ export const FilmType = {
 } as const
 
 export type FilmType = (typeof FilmType)[keyof typeof FilmType]
+
+
+export const VideoType = {
+  mp4: 'mp4',
+  m3u8: 'm3u8',
+  mkv: 'mkv'
+} as const
+
+export type VideoType = (typeof VideoType)[keyof typeof VideoType]

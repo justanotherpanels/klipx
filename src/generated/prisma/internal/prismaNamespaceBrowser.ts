@@ -68,7 +68,8 @@ export const ModelName = {
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
   imagekit_api: 'imagekit_api',
-  rate_limit_bucket: 'rate_limit_bucket'
+  rate_limit_bucket: 'rate_limit_bucket',
+  video: 'video'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -312,6 +313,20 @@ export const Rate_limit_bucketScalarFieldEnum = {
 } as const
 
 export type Rate_limit_bucketScalarFieldEnum = (typeof Rate_limit_bucketScalarFieldEnum)[keyof typeof Rate_limit_bucketScalarFieldEnum]
+
+
+export const VideoScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  cover: 'cover',
+  type: 'type',
+  url_stream: 'url_stream',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type VideoScalarFieldEnum = (typeof VideoScalarFieldEnum)[keyof typeof VideoScalarFieldEnum]
 
 
 export const SortOrder = {

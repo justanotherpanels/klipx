@@ -1,0 +1,107 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { prisma } from '../../lib/prisma';
+
+const slug = Astro.url.searchParams.get('slug')?.trim() ?? '';
+const idParam = Number(Astro.url.searchParams.get('id') ?? 0);
+
+const video = slug
+  ? await prisma.video.findUnique({ where: { slug } })
+  : idParam
+    ? await prisma.video.findUnique({ where: { id: idParam } })
+    : null;
+
+if (!video) {
+  return Astro.redirect('/video');
+}
+---
+
+<Layout title={`${video.name} — KlipX`}>
+  <main class="min-h-screen bg-black pb-10">
+    <header class="flex items-center justify-between border-b border-white/10 bg-surface-900/90 px-4 py-3 backdrop-blur-md">
+      <a
+        href="/video"
+        class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-white/10"
+      >
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+        Back
+      </a>
+      <span class="rounded-md bg-violet-500/20 px-2 py-0.5 font-mono text-[11px] font-semibold uppercase text-violet-300">
+        {video.type}
+      </span>
+    </header>
+
+    <div class="w-full bg-black">
+      <video
+        id="video-player"
+        controls
+        autoplay
+        playsinline
+        poster={video.cover ?? undefined}
+        data-url={video.url_stream}
+        data-type={video.type}
+        class="aspect-video w-full bg-black"
+      ></video>
+    </div>
+
+    <div class="px-4 pt-4">
+      <h1 class="text-base font-bold text-white">{video.name}</h1>
+      <p id="player-status" class="mt-1 text-xs text-zinc-400">Loading stream...</p>
+    </div>
+  </main>
+</Layout>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script>
+  const player = document.getElementById('video-player') as HTMLVideoElement | null;
+  const statusEl = document.getElementById('player-status');
+
+  if (player) {
+    const url = player.dataset.url || '';
+    const declaredType = (player.dataset.type || '').toLowerCase();
+
+    // Auto-detect format from URL or declared type
+    const lowerUrl = url.toLowerCase().split('?')[0];
+    const detectedType = lowerUrl.endsWith('.m3u8')
+      ? 'm3u8'
+      : lowerUrl.endsWith('.mkv')
+        ? 'mkv'
+        : lowerUrl.endsWith('.mp4')
+          ? 'mp4'
+          : declaredType || 'mp4';
+
+    if (detectedType === 'm3u8') {
+      const HlsLib = (window as any).Hls;
+      if (HlsLib && HlsLib.isSupported()) {
+        const hls = new HlsLib({ enableWorker: true });
+        hls.loadSource(url);
+        hls.attachMedia(player);
+        hls.on(HlsLib.Events.MANIFEST_PARSED, () => {
+          if (statusEl) statusEl.textContent = 'Playing HLS (m3u8) stream';
+          player.play().catch(() => {});
+        });
+        hls.on(HlsLib.Events.ERROR, (_evt: any, data: any) => {
+          if (data?.fatal && statusEl) {
+            statusEl.textContent = 'Stream error: unable to play m3u8.';
+          }
+        });
+      } else if (player.canPlayType('application/vnd.apple.mpegurl')) {
+        player.src = url;
+        if (statusEl) statusEl.textContent = 'Playing native HLS (m3u8) stream';
+        player.play().catch(() => {});
+      } else if (statusEl) {
+        statusEl.textContent = 'HLS is not supported in this browser.';
+      }
+    } else if (detectedType === 'mkv') {
+      player.src = url;
+      if (statusEl) statusEl.textContent = 'Playing MKV video';
+      player.play().catch(() => {});
+    } else {
+      player.src = url;
+      if (statusEl) statusEl.textContent = 'Playing MP4 video';
+      player.play().catch(() => {});
+    }
+  }
+</script>

@@ -107,3 +107,8 @@ export type imagekit_api = Prisma.imagekit_apiModel
  * 
  */
 export type rate_limit_bucket = Prisma.rate_limit_bucketModel
+/**
+ * Model video
+ * 
+ */
+export type video = Prisma.videoModel

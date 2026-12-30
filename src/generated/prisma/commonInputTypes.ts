@@ -188,6 +188,23 @@ export type EnumFilmTypeWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedEnumFilmTypeFilter<$PrismaModel>
 }
 
+export type EnumVideoTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.VideoType | Prisma.EnumVideoTypeFieldRefInput<$PrismaModel>
+  in?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  notIn?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel> | $Enums.VideoType
+}
+
+export type EnumVideoTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VideoType | Prisma.EnumVideoTypeFieldRefInput<$PrismaModel>
+  in?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  notIn?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumVideoTypeWithAggregatesFilter<$PrismaModel> | $Enums.VideoType
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel>
+}
+
 export type NestedIntFilter<$PrismaModel = never> = {
   equals?: number | Prisma.IntFieldRefInput<$PrismaModel>
   in?: number[] | Prisma.ListIntFieldRefInput<$PrismaModel>
@@ -373,6 +390,23 @@ export type NestedEnumFilmTypeWithAggregatesFilter<$PrismaModel = never> = {
   _count?: Prisma.NestedIntFilter<$PrismaModel>
   _min?: Prisma.NestedEnumFilmTypeFilter<$PrismaModel>
   _max?: Prisma.NestedEnumFilmTypeFilter<$PrismaModel>
+}
+
+export type NestedEnumVideoTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.VideoType | Prisma.EnumVideoTypeFieldRefInput<$PrismaModel>
+  in?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  notIn?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel> | $Enums.VideoType
+}
+
+export type NestedEnumVideoTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VideoType | Prisma.EnumVideoTypeFieldRefInput<$PrismaModel>
+  in?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  notIn?: $Enums.VideoType[] | Prisma.ListEnumVideoTypeFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumVideoTypeWithAggregatesFilter<$PrismaModel> | $Enums.VideoType
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVideoTypeFilter<$PrismaModel>
 }
 
 

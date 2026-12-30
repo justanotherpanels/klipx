@@ -1,0 +1,161 @@
+---
+import Layout from '../layouts/Layout.astro';
+import BottomNav from '../components/BottomNav.astro';
+import { prisma } from '../lib/prisma';
+
+const LIMIT = 20; // 2x10 grid per page
+
+const [initialVideos, totalCount] = await Promise.all([
+  prisma.video.findMany({
+    orderBy: { id: 'desc' },
+    take: LIMIT,
+    select: {
+      id: true,
+      name: true,
+      slug: true,
+      cover: true,
+      type: true,
+    },
+  }),
+  prisma.video.count(),
+]);
+
+const hasMore = initialVideos.length < totalCount;
+---
+
+<Layout title="Video — KlipX">
+  <main class="px-4 pb-24 pt-3">
+    <div class="mb-3 flex items-center justify-between">
+      <div>
+        <h1 class="text-lg font-bold tracking-tight text-white">Video</h1>
+        <p class="text-[11px] text-zinc-500">Tap any video to play directly</p>
+      </div>
+      <span class="rounded-full border border-white/10 bg-surface-800 px-2.5 py-1 text-[11px] font-medium text-zinc-300">
+        {totalCount} videos
+      </span>
+    </div>
+
+    {initialVideos.length === 0 ? (
+      <div class="flex flex-col items-center justify-center rounded-2xl border border-white/[0.07] bg-surface-800/60 py-16 text-center">
+        <p class="text-sm font-medium text-zinc-300">No videos available yet</p>
+        <p class="mt-1 text-xs text-zinc-500">Add videos from the admin panel.</p>
+      </div>
+    ) : (
+      <div id="video-grid" class="grid grid-cols-2 gap-3">
+        {initialVideos.map((v) => (
+          <a
+            href={`/video/play?slug=${encodeURIComponent(v.slug)}`}
+            class="pressable group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-surface-800/70 transition hover:border-white/20"
+          >
+            <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-900">
+              {v.cover ? (
+                <img
+                  src={v.cover}
+                  alt={v.name}
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              ) : (
+                <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-violet-900/40 to-zinc-900 text-xs font-bold text-zinc-400">
+                  VIDEO
+                </div>
+              )}
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
+              <span class="absolute right-2 top-2 rounded-md bg-black/65 px-1.5 py-0.5 font-mono text-[10px] font-semibold uppercase text-violet-300 backdrop-blur-sm">
+                {v.type}
+              </span>
+              <div class="absolute inset-0 flex items-center justify-center opacity-0 transition group-hover:opacity-100">
+                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-violet-600/90 text-white shadow-lg">
+                  <svg class="h-5 w-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 p-2.5">
+                <p class="line-clamp-2 text-xs font-semibold leading-snug text-white">
+                  {v.name}
+                </p>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    )}
+
+    <div
+      id="video-sentinel"
+      data-page="1"
+      data-has-more={hasMore ? 'true' : 'false'}
+      class="mt-4 flex justify-center py-4"
+    >
+      {hasMore && (
+        <span id="video-loader" class="text-xs text-zinc-500">Loading more videos...</span>
+      )}
+    </div>
+  </main>
+
+  <BottomNav />
+</Layout>
+
+<script>
+  const grid = document.getElementById('video-grid');
+  const sentinel = document.getElementById('video-sentinel');
+  const loader = document.getElementById('video-loader');
+
+  if (grid && sentinel && sentinel.dataset.hasMore === 'true') {
+    let loading = false;
+    let page = Number(sentinel.dataset.page || 1);
+    let hasMore = true;
+
+    const escapeHtml = (str: string) =>
+      str.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] || c));
+
+    const observer = new IntersectionObserver(
+      async (entries) => {
+        if (!entries[0]?.isIntersecting || loading || !hasMore) return;
+        loading = true;
+        page += 1;
+
+        try {
+          const res = await fetch(`/api/videos?page=${page}&limit=20`);
+          if (!res.ok) throw new Error('Failed to load');
+          const data = await res.json();
+
+          for (const v of data.items || []) {
+            const a = document.createElement('a');
+            a.href = `/video/play?slug=${encodeURIComponent(v.slug)}`;
+            a.className = 'pressable group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-surface-800/70 transition hover:border-white/20';
+            const coverHtml = v.cover
+              ? `<img src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.name)}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />`
+              : `<div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-violet-900/40 to-zinc-900 text-xs font-bold text-zinc-400">VIDEO</div>`;
+
+            a.innerHTML = `
+              <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-900">
+                ${coverHtml}
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                <span class="absolute right-2 top-2 rounded-md bg-black/65 px-1.5 py-0.5 font-mono text-[10px] font-semibold uppercase text-violet-300 backdrop-blur-sm">${escapeHtml(v.type)}</span>
+                <div class="absolute inset-x-0 bottom-0 p-2.5">
+                  <p class="line-clamp-2 text-xs font-semibold leading-snug text-white">${escapeHtml(v.name)}</p>
+                </div>
+              </div>
+            `;
+            grid.appendChild(a);
+          }
+
+          hasMore = Boolean(data.hasMore);
+          if (!hasMore) {
+            observer.disconnect();
+            if (loader) loader.remove();
+          }
+        } catch {
+          page -= 1;
+        } finally {
+          loading = false;
+        }
+      },
+      { rootMargin: '200px' }
+    );
+
+    observer.observe(sentinel);
+  }
+</script>
