@@ -103,12 +103,20 @@ const episodes = await prisma.short_drama_episode.findMany({
           <option value="100">100</option>
         </select>
       </div>
-      <a
-        href={`/admin/episode/create?drama=${dramaUuid}`}
-        class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
-      >
-        {t('admin.b.addEpisode')}
-      </a>
+      <div class="flex items-center gap-2">
+        <a
+          href={`/admin/episode/bulk?drama=${dramaUuid}`}
+          class="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 bg-zinc-800/80 px-3.5 py-2 text-xs font-medium text-zinc-200 transition hover:bg-zinc-700"
+        >
+          Bulk Add / Edit
+        </a>
+        <a
+          href={`/admin/episode/create?drama=${dramaUuid}`}
+          class="inline-flex items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 py-2 text-xs font-medium text-white shadow-sm transition hover:bg-violet-500"
+        >
+          {t('admin.b.addEpisode')}
+        </a>
+      </div>
     </div>
 
     {episodes.length === 0 ? (

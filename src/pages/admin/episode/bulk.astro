@@ -1,0 +1,258 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale, useTranslator } from '../../../i18n/server';
+
+const locale = getLocale(Astro);
+const t = useTranslator(locale);
+
+function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+const dramaUuid = Astro.url.searchParams.get('drama') ?? '';
+if (!dramaUuid) {
+  return Astro.redirect('/admin/drama');
+}
+
+const drama = await prisma.short_drama.findUnique({
+  where: { uuid: dramaUuid },
+  select: { uuid: true, title: true },
+});
+
+if (!drama) {
+  return Astro.redirect('/admin/drama');
+}
+
+let errorMsg = '';
+let successMsg = '';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const mode = String(form.get('mode') ?? '');
+
+  if (mode === 'bulk_add') {
+    const startEp = Math.max(1, Number(form.get('start_episode') ?? 1) || 1);
+    const defaultType = String(form.get('default_type') ?? 'auto');
+    const rawLines = String(form.get('urls') ?? '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+
+    if (rawLines.length === 0) {
+      errorMsg = 'Please enter at least one video URL.';
+    } else {
+      try {
+        const data = rawLines.map((line, idx) => {
+          const epNum = startEp + idx;
+          const url = line;
+          const type: 'mp4' | 'm3u8' =
+            defaultType === 'mp4' || defaultType === 'm3u8'
+              ? defaultType
+              : url.toLowerCase().includes('.m3u8')
+                ? 'm3u8'
+                : 'mp4';
+          const slug = `${dramaUuid.slice(0, 8)}-ep-${epNum}`;
+          return {
+            uuid_short_drama: dramaUuid,
+            episode: epNum,
+            slug,
+            url,
+            type,
+          };
+        });
+
+        await prisma.short_drama_episode.createMany({ data });
+        return Astro.redirect(`/admin/episode?drama=${dramaUuid}&msg=created`);
+      } catch (err: any) {
+        errorMsg = err?.message ?? t('admin.b.dbError');
+      }
+    }
+  } else if (mode === 'bulk_edit') {
+    const ids = form.getAll('id').map((v) => Number(v));
+    const episodesNums = form.getAll('episode').map((v) => Number(v));
+    const types = form.getAll('type').map((v) => (String(v) === 'm3u8' ? 'm3u8' : 'mp4') as 'mp4' | 'm3u8');
+    const slugs = form.getAll('slug').map((v) => slugify(String(v)));
+    const urls = form.getAll('url').map((v) => String(v).trim());
+
+    try {
+      await prisma.$transaction(
+        ids.map((id, i) =>
+          prisma.short_drama_episode.update({
+            where: { id },
+            data: {
+              episode: episodesNums[i] || 1,
+              type: types[i] || 'mp4',
+              slug: slugs[i] || `${dramaUuid.slice(0, 8)}-ep-${episodesNums[i] || 1}`,
+              url: urls[i] || '',
+            },
+          })
+        )
+      );
+      successMsg = `Updated ${ids.length} episodes.`;
+    } catch (err: any) {
+      errorMsg = err?.message ?? t('admin.b.dbError');
+    }
+  }
+}
+
+const episodes = await prisma.short_drama_episode.findMany({
+  where: { uuid_short_drama: dramaUuid },
+  orderBy: { episode: 'asc' },
+});
+
+const nextEpisode = (episodes[episodes.length - 1]?.episode ?? 0) + 1;
+---
+
+<AdminLayout
+  title="Bulk Add / Edit Episodes"
+  subtitle={t('admin.b.dramaLabelWithTitle', { title: drama.title })}
+  activeMenu="drama"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <div class="mb-4">
+    <a
+      href={`/admin/episode?drama=${dramaUuid}`}
+      class="inline-flex h-9 items-center rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white"
+    >
+      ← Back to Episodes
+    </a>
+  </div>
+
+  <div class="grid gap-6 lg:grid-cols-2">
+    <!-- Bulk Add -->
+    <section class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <h2 class="mb-1 text-sm font-semibold text-white">Bulk Add Episodes</h2>
+      <p class="mb-4 text-xs text-zinc-400">Paste one video URL per line. Episode numbers auto-increment from the starting number.</p>
+
+      <form method="POST" class="space-y-4">
+        <input type="hidden" name="mode" value="bulk_add" />
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="mb-1.5 block text-xs font-medium text-zinc-300">Starting Episode</label>
+            <input
+              type="number"
+              name="start_episode"
+              min="1"
+              required
+              value={nextEpisode}
+              class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"
+            />
+          </div>
+          <div>
+            <label class="mb-1.5 block text-xs font-medium text-zinc-300">Video Type</label>
+            <select
+              name="default_type"
+              class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white focus:border-violet-500 focus:outline-none"
+            >
+              <option value="auto">Auto Detect (.m3u8 / .mp4)</option>
+              <option value="mp4">mp4</option>
+              <option value="m3u8">m3u8</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-300">Video URLs (1 per line)</label>
+          <textarea
+            name="urls"
+            rows="10"
+            required
+            placeholder="https://example.com/ep1.mp4&#10;https://example.com/ep2.mp4&#10;https://example.com/ep3.m3u8"
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 font-mono text-xs text-white placeholder-zinc-600 focus:border-violet-500 focus:outline-none"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="rounded-lg bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-500"
+        >
+          Save Bulk Episodes
+        </button>
+      </form>
+    </section>
+
+    <!-- Bulk Edit -->
+    <section class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-5">
+      <h2 class="mb-1 text-sm font-semibold text-white">Bulk Edit Episodes ({episodes.length})</h2>
+      <p class="mb-4 text-xs text-zinc-400">Edit multiple episodes at once and save all changes.</p>
+
+      {episodes.length === 0 ? (
+        <p class="py-8 text-center text-xs text-zinc-500">No episodes to edit yet.</p>
+      ) : (
+        <form method="POST" class="space-y-4">
+          <input type="hidden" name="mode" value="bulk_edit" />
+          <div class="max-h-[420px] space-y-2.5 overflow-y-auto pr-1">
+            {episodes.map((ep) => (
+              <div class="grid grid-cols-12 items-center gap-2 rounded-lg border border-zinc-800/80 bg-zinc-950/60 p-2.5">
+                <input type="hidden" name="id" value={ep.id} />
+                <div class="col-span-2">
+                  <input
+                    type="number"
+                    name="episode"
+                    min="1"
+                    required
+                    value={ep.episode}
+                    aria-label="Episode number"
+                    class="w-full rounded border border-zinc-800 bg-zinc-900 px-2 py-1.5 text-xs text-white tabular-nums focus:border-violet-500 focus:outline-none"
+                  />
+                </div>
+                <div class="col-span-2">
+                  <select
+                    name="type"
+                    aria-label="Type"
+                    class="w-full rounded border border-zinc-800 bg-zinc-900 px-1.5 py-1.5 text-xs text-white focus:border-violet-500 focus:outline-none"
+                  >
+                    <option value="mp4" selected={ep.type === 'mp4'}>mp4</option>
+                    <option value="m3u8" selected={ep.type === 'm3u8'}>m3u8</option>
+                  </select>
+                </div>
+                <div class="col-span-3">
+                  <input
+                    type="text"
+                    name="slug"
+                    required
+                    value={ep.slug}
+                    aria-label="Slug"
+                    class="w-full rounded border border-zinc-800 bg-zinc-900 px-2 py-1.5 font-mono text-xs text-zinc-300 focus:border-violet-500 focus:outline-none"
+                  />
+                </div>
+                <div class="col-span-5">
+                  <input
+                    type="url"
+                    name="url"
+                    required
+                    value={ep.url}
+                    aria-label="URL"
+                    class="w-full rounded border border-zinc-800 bg-zinc-900 px-2 py-1.5 font-mono text-xs text-zinc-300 focus:border-violet-500 focus:outline-none"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <button
+            type="submit"
+            class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-500"
+          >
+            Update All Episodes
+          </button>
+        </form>
+      )}
+    </section>
+  </div>
+</AdminLayout>

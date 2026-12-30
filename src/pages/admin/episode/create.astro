@@ -19,14 +19,23 @@ if (!dramaUuid) {
   return Astro.redirect('/admin/drama');
 }
 
-const drama = await prisma.short_drama.findUnique({
-  where: { uuid: dramaUuid },
-  select: { uuid: true, title: true },
-});
+const [drama, lastEpisode] = await Promise.all([
+  prisma.short_drama.findUnique({
+    where: { uuid: dramaUuid },
+    select: { uuid: true, title: true },
+  }),
+  prisma.short_drama_episode.findFirst({
+    where: { uuid_short_drama: dramaUuid },
+    orderBy: { episode: 'desc' },
+    select: { episode: true },
+  }),
+]);
 
 if (!drama) {
   return Astro.redirect('/admin/drama');
 }
+
+const nextEpisode = (lastEpisode?.episode ?? 0) + 1;
 
 let errorMsg = '';
 
@@ -88,7 +97,7 @@ if (Astro.request.method === 'POST') {
             name="episode"
             min="1"
             required
-            value="1"
+            value={nextEpisode}
             class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white tabular-nums transition focus:border-violet-500 focus:outline-none focus:ring-1 focus:ring-violet-500/40"
           />
         </div>
