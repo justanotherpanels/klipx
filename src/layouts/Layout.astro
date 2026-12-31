@@ -6,6 +6,7 @@ import '../styles/global.css';
 import { LOCALE_META, type Locale } from '../i18n/config';
 import { getClientPayload, useTranslator } from '../i18n/server';
 import { getSiteUrl, toAbsoluteUrl } from '../lib/seo';
+import LoadingOverlay from '../components/LoadingOverlay.astro';
 
 interface Props {
   title?: string;
@@ -128,6 +129,7 @@ const shareImage = toAbsoluteUrl(image, getSiteUrl());
       </div>
     )}
     <slot />
+    <LoadingOverlay label={t('common.loading')} />
     <Analytics />
     <SpeedInsights />
     {transitions && (

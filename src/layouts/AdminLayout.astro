@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/inter';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import LoadingOverlay from '../components/LoadingOverlay.astro';
 import { LOCALE_META, type Locale } from '../i18n/config';
 import { getClientPayload, useTranslator } from '../i18n/server';
 
@@ -17,6 +18,7 @@ interface Props {
     | 'film-genre'
     | 'film-movie'
     | 'film-series'
+    | 'video'
     | 'tv'
     | 'tv-category'
     | 'country'
@@ -433,6 +435,7 @@ const navItems = [
         <span id="admin-toast-message"></span>
       </div>
     </div>
+    <LoadingOverlay label={t('common.loading')} tone="violet" />
     <script>
       import '../scripts/admin-datatable';
     </script>

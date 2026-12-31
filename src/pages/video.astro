@@ -87,9 +87,15 @@ const hasMore = initialVideos.length < totalCount;
       data-page="1"
       data-has-more={hasMore ? 'true' : 'false'}
       class="mt-4 flex justify-center py-4"
+      role="status"
+      aria-live="polite"
+      aria-busy="false"
     >
       {hasMore && (
-        <span id="video-loader" class="text-xs text-zinc-500">Loading more videos...</span>
+        <span id="video-loader" class="inline-flex items-center gap-2 text-xs text-zinc-500">
+          <span data-video-loader-spinner class="klipx-inline-spinner hidden text-violet-400" aria-hidden="true"></span>
+          <span>Loading more videos...</span>
+        </span>
       )}
     </div>
   </main>
@@ -101,6 +107,7 @@ const hasMore = initialVideos.length < totalCount;
   const grid = document.getElementById('video-grid');
   const sentinel = document.getElementById('video-sentinel');
   const loader = document.getElementById('video-loader');
+  const loaderSpinner = document.querySelector<HTMLElement>('[data-video-loader-spinner]');
 
   if (grid && sentinel && sentinel.dataset.hasMore === 'true') {
     let loading = false;
@@ -115,6 +122,8 @@ const hasMore = initialVideos.length < totalCount;
         if (!entries[0]?.isIntersecting || loading || !hasMore) return;
         loading = true;
         page += 1;
+        sentinel.setAttribute('aria-busy', 'true');
+        loaderSpinner?.classList.remove('hidden');
 
         try {
           const res = await fetch(`/api/videos?page=${page}&limit=20`);
@@ -151,6 +160,8 @@ const hasMore = initialVideos.length < totalCount;
           page -= 1;
         } finally {
           loading = false;
+          sentinel.setAttribute('aria-busy', 'false');
+          loaderSpinner?.classList.add('hidden');
         }
       },
       { rootMargin: '200px' }

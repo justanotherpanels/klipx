@@ -19,8 +19,11 @@ function initSearchOverlay(): void {
 
   const tt = (key: string, vars?: Record<string, string | number>) =>
     window.__klipxT ? window.__klipxT(key, vars) : key;
+  const escapeText = (value: string) => value.replace(/</g, '&lt;');
   const msg = (key: string, vars: Record<string, string | number> | undefined, cls: string) =>
-    `<p class="py-10 text-center text-xs ${cls}">${String(tt(key, vars)).replace(/</g, '&lt;')}</p>`;
+    `<p class="py-10 text-center text-xs ${cls}">${escapeText(String(tt(key, vars)))}</p>`;
+  const loadingMsg = (key: string) =>
+    `<div class="flex items-center justify-center gap-2.5 py-10 text-xs text-zinc-400" role="status" aria-live="polite"><span class="klipx-inline-spinner text-violet-400" aria-hidden="true"></span><span>${escapeText(String(tt(key)))}</span></div>`;
 
   let timer: number | null = null;
   let focusTimer: number | null = null;
@@ -66,10 +69,12 @@ function initSearchOverlay(): void {
       requestController?.abort();
       const q = input.value.trim();
       if (!q) {
+        resultsEl.setAttribute('aria-busy', 'false');
         resultsEl.innerHTML = msg('search.hint', undefined, 'text-zinc-500');
         return;
       }
-      resultsEl.innerHTML = msg('search.searching', undefined, 'text-zinc-400');
+      resultsEl.setAttribute('aria-busy', 'true');
+      resultsEl.innerHTML = loadingMsg('search.searching');
       timer = window.setTimeout(async () => {
         const fetchController = new AbortController();
         requestController = fetchController;
@@ -79,6 +84,7 @@ function initSearchOverlay(): void {
           });
           const data = await res.json();
           if (fetchController.signal.aborted) return;
+          resultsEl.setAttribute('aria-busy', 'false');
           if (!data.results || data.results.length === 0) {
             resultsEl.innerHTML = msg('search.empty', undefined, 'text-zinc-500');
             return;
@@ -127,6 +133,7 @@ function initSearchOverlay(): void {
           });
         } catch {
           if (fetchController.signal.aborted) return;
+          resultsEl.setAttribute('aria-busy', 'false');
           resultsEl.innerHTML = msg('search.error', undefined, 'text-red-400');
         }
       }, 250);

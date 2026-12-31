@@ -110,8 +110,22 @@ const tabs = [
         data-page="1"
         data-has-more={hasMore ? '1' : '0'}
         class="py-6 text-center text-xs text-zinc-500"
+        role="status"
+        aria-live="polite"
+        aria-busy="false"
       >
-        {hasMore ? t('short.loadingMore') : ''}
+        {hasMore ? (
+          <span class="inline-flex items-center justify-center gap-2">
+            <span
+              data-short-sentinel-spinner
+              class="klipx-inline-spinner hidden text-violet-400"
+              aria-hidden="true"
+            ></span>
+            <span>{t('short.loadingMore')}</span>
+          </span>
+        ) : (
+          ''
+        )}
       </div>
     </>
   )}

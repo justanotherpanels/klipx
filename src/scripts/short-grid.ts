@@ -62,6 +62,7 @@ function createDramaCard(
 function initShortGrid(): void {
   const grid = document.getElementById('short-grid');
   const sentinel = document.getElementById('short-sentinel');
+  const sentinelSpinner = document.querySelector<HTMLElement>('[data-short-sentinel-spinner]');
   if (!grid || !sentinel || grid === currentGrid) return;
 
   currentObserver?.disconnect();
@@ -79,6 +80,8 @@ function initShortGrid(): void {
   const loadMore = async () => {
     if (loading || !hasMore) return;
     loading = true;
+    sentinel.setAttribute('aria-busy', 'true');
+    sentinelSpinner?.classList.remove('hidden');
     requestController?.abort();
     const controller = new AbortController();
     requestController = controller;
@@ -105,6 +108,8 @@ function initShortGrid(): void {
       if (!controller.signal.aborted) sentinel.textContent = '';
     } finally {
       loading = false;
+      sentinel.setAttribute('aria-busy', 'false');
+      sentinelSpinner?.classList.add('hidden');
     }
   };
 

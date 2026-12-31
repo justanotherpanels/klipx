@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import LoadingOverlay from '../components/LoadingOverlay.astro';
 import { LOCALE_META, type Locale } from '../i18n/config';
 import { getClientPayload, useTranslator } from '../i18n/server';
 
@@ -153,5 +154,6 @@ const payload = getClientPayload(locale);
 
       window.addEventListener('pageshow', resetSubmitButtons);
     </script>
+    <LoadingOverlay label={t('common.loading')} />
   </body>
 </html>
