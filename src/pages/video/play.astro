@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import HlsLoader from '../../components/HlsLoader.astro';
 import { prisma } from '../../lib/prisma';
 
 const slug = Astro.url.searchParams.get('slug')?.trim() ?? '';
@@ -14,9 +15,14 @@ const video = slug
 if (!video) {
   return Astro.redirect('/video');
 }
+
+const streamUrl = video.url_stream ?? '';
+const streamType = (video.type ?? '').toLowerCase();
+const isHls =
+  streamType === 'm3u8' || /\.m3u8(?:$|[?#])/i.test(streamUrl);
 ---
 
-<Layout title={`${video.name} — KlipX`}>
+<Layout title={`${video.name} — KlipX`} description={video.name} image={video.cover} type="video.other">
   <main class="min-h-screen bg-black pb-10">
     <header class="flex items-center justify-between border-b border-white/10 bg-surface-900/90 px-4 py-3 backdrop-blur-md">
       <a
@@ -39,9 +45,11 @@ if (!video) {
         controls
         autoplay
         playsinline
+        preload="auto"
         poster={video.cover ?? undefined}
-        data-url={video.url_stream}
-        data-type={video.type}
+        src={!isHls ? streamUrl : undefined}
+        data-url={streamUrl}
+        data-type={streamType}
         class="aspect-video w-full bg-black"
       ></video>
     </div>
@@ -51,19 +59,22 @@ if (!video) {
       <p id="player-status" class="mt-1 text-xs text-zinc-400">Loading stream...</p>
     </div>
   </main>
+  <HlsLoader />
 </Layout>
 
-<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script>
   const player = document.getElementById('video-player') as HTMLVideoElement | null;
   const statusEl = document.getElementById('player-status');
+  const loadHls = (window as any).__klipxLoadHls as
+    | undefined
+    | (() => Promise<any>);
 
   if (player) {
     const url = player.dataset.url || '';
     const declaredType = (player.dataset.type || '').toLowerCase();
-
-    // Auto-detect format from URL or declared type
     const lowerUrl = url.toLowerCase().split('?')[0];
+    // Format is detected from the URL first, then from the stored type.
+
     const detectedType = lowerUrl.endsWith('.m3u8')
       ? 'm3u8'
       : lowerUrl.endsWith('.mkv')
@@ -73,8 +84,7 @@ if (!video) {
           : declaredType || 'mp4';
 
     if (detectedType === 'm3u8') {
-      const HlsLib = (window as any).Hls;
-      if (HlsLib && HlsLib.isSupported()) {
+      const setupHls = (HlsLib: any) => {
         const hls = new HlsLib({ enableWorker: true });
         hls.loadSource(url);
         hls.attachMedia(player);
@@ -87,19 +97,36 @@ if (!video) {
             statusEl.textContent = 'Stream error: unable to play m3u8.';
           }
         });
+      };
+
+      const HlsLib = (window as any).Hls;
+      if (HlsLib && HlsLib.isSupported()) {
+        setupHls(HlsLib);
       } else if (player.canPlayType('application/vnd.apple.mpegurl')) {
-        player.src = url;
+        if (!player.getAttribute('src')) player.src = url;
         if (statusEl) statusEl.textContent = 'Playing native HLS (m3u8) stream';
         player.play().catch(() => {});
+      } else if (loadHls) {
+        loadHls()
+          .then((Lib) => {
+            if (Lib && Lib.isSupported()) {
+              setupHls(Lib);
+            } else if (statusEl) {
+              statusEl.textContent = 'HLS is not supported in this browser.';
+            }
+          })
+          .catch(() => {
+            if (statusEl) statusEl.textContent = 'Stream error: unable to load HLS player.';
+          });
       } else if (statusEl) {
         statusEl.textContent = 'HLS is not supported in this browser.';
       }
     } else if (detectedType === 'mkv') {
-      player.src = url;
+      if (!player.getAttribute('src')) player.src = url;
       if (statusEl) statusEl.textContent = 'Playing MKV video';
       player.play().catch(() => {});
     } else {
-      player.src = url;
+      if (!player.getAttribute('src')) player.src = url;
       if (statusEl) statusEl.textContent = 'Playing MP4 video';
       player.play().catch(() => {});
     }

@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import AdPlacements from '../../components/AdPlacements.astro';
 import AdModal from '../../components/AdModal.astro';
+import HlsLoader from '../../components/HlsLoader.astro';
 import { prisma } from '../../lib/prisma';
 import { cachedQuery } from '../../lib/catalog-cache';
 import { getLocale, useTranslator } from '../../i18n/server';
@@ -38,6 +39,10 @@ const film = await cachedQuery(`series:play:${slug || 'first'}`, 30_000, () =>
 const episodes = film?.series_streams ?? [];
 const activeEp =
   (epParam ? episodes.find((e) => e.episode === epParam) : episodes[0]) ?? episodes[0] ?? null;
+const activeEpUrl = activeEp?.stream_url ?? '';
+const activeEpIsHls = Boolean(
+  activeEp && (activeEp.type === 'm3u8' || /\.m3u8(?:$|[?#])/i.test(activeEpUrl)),
+);
 
 const genreLabel = film
   ? film.genres.length > 0
@@ -46,7 +51,13 @@ const genreLabel = film
   : '';
 ---
 
-<Layout transitions={false} title={film ? `${film.name} — ${t('media.series')}` : t('media.series')}>
+<Layout
+  transitions={false}
+  title={film ? `${film.name} — ${t('media.series')}` : t('media.series')}
+  description={film?.desc?.trim() || undefined}
+  image={film?.cover}
+  type="video.other"
+>
   <div class="relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <a
@@ -78,7 +89,9 @@ const genreLabel = film
             id="main-video"
             class="aspect-video w-full bg-black object-contain"
             playsinline
+            preload="auto"
             poster={film.cover ?? undefined}
+            src={activeEp && !activeEpIsHls ? activeEp.stream_url : undefined}
             data-url={activeEp?.stream_url ?? ''}
             data-type={activeEp?.type ?? 'mp4'}
           ></video>
@@ -195,7 +208,7 @@ const genreLabel = film
   </div>
 
   <AdModal />
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <HlsLoader />
   <script is:inline>
     (function () {
       const video = document.getElementById('main-video');
@@ -208,20 +221,58 @@ const genreLabel = film
       const btnFs = document.getElementById('btn-fullscreen');
       if (!video) return;
 
-      const url = video.dataset.url;
-      const type = video.dataset.type;
+      const url = video.dataset.url || '';
+      const type = (video.dataset.type || '').toLowerCase();
+      const isHls = type === 'm3u8' || /\.m3u8(?:$|[?#])/i.test(url);
+      let pendingPlay = false;
+      let hls = null;
+
+      function startPlayback() {
+        const promise = video.play();
+        if (promise && typeof promise.catch === 'function') promise.catch(function () {});
+      }
+
+      video.addEventListener('canplay', function () {
+        if (!pendingPlay) return;
+        pendingPlay = false;
+        startPlayback();
+      });
 
       if (url) {
-        if (type === 'm3u8' && window.Hls && window.Hls.isSupported()) {
-          const hls = new window.Hls({ enableWorker: true });
-          hls.loadSource(url);
-          hls.attachMedia(video);
+        if (!isHls) {
+          if (video.getAttribute('src') !== url) video.src = url;
+        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+          if (video.getAttribute('src') !== url) video.src = url;
         } else {
-          video.src = url;
+          window.__klipxLoadHls()
+            .then(function (Hls) {
+              if (Hls && Hls.isSupported()) {
+                hls = new Hls({ enableWorker: true });
+                hls.loadSource(url);
+                hls.attachMedia(video);
+                hls.on(Hls.Events.MANIFEST_PARSED, function () {
+                  if (pendingPlay) {
+                    pendingPlay = false;
+                    startPlayback();
+                  }
+                });
+              } else if (video.getAttribute('src') !== url) {
+                video.src = url;
+              }
+            })
+            .catch(function () {
+              if (video.getAttribute('src') !== url) video.src = url;
+            });
         }
       }
 
-      btnPlay?.addEventListener('click', () => video.play().catch(() => {}));
+      btnPlay?.addEventListener('click', () => {
+        if (video.readyState >= 2 || (!isHls && video.getAttribute('src') === url)) {
+          startPlayback();
+        } else {
+          pendingPlay = true;
+        }
+      });
       btnStop?.addEventListener('click', () => {
         video.pause();
         video.currentTime = 0;

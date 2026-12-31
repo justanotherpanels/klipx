@@ -24,6 +24,7 @@
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "astro": "^7.5.3",
+    "hls.js": "^1.5.17",
     "pg": "^8.23.1",
     "redis": "^6.4.0",
     "tailwindcss": "^4.3.5"

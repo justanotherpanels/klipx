@@ -4,21 +4,7 @@
     <button type="button" class="klipx-ad-close" data-close-ad aria-label="Close advertisement">
       <span aria-hidden="true">×</span>
     </button>
-    <div class="klipx-ad-content">
-      <script is:inline>
-        window['atOptions'] = {
-          key: 'cfef27402eb0869ada8a5b00a4f6cfc2',
-          format: 'iframe',
-          height: 250,
-          width: 300,
-          params: {},
-        };
-      </script>
-      <script
-        data-cfasync="false"
-        src="https://bancadeltempoidea.org/22/cfef27402eb0869ada8a5b00a4f6cfc2"
-      ></script>
-    </div>
+    <div class="klipx-ad-content"></div>
   </section>
 </div>
 
@@ -26,6 +12,58 @@
   (() => {
     const modal = document.getElementById('klipx-ad-modal');
     if (!modal) return;
+
+    // Semua script iklan dijalankan lewat antrean agar tidak memblokir parser
+    // dan tidak saling menimpa window.atOptions saat dimuat async.
+    function ensureAdLoader() {
+      if (typeof window.__klipxLoadAd === 'function') return;
+      window.__klipxAdQueue = window.__klipxAdQueue || Promise.resolve();
+      window.__klipxLoadAd = function (config, src, target) {
+        const host = target || document.body;
+        window.__klipxAdQueue = window.__klipxAdQueue.then(
+          () =>
+            new Promise((resolve) => {
+              try {
+                window.atOptions = config;
+              } catch {}
+              const script = document.createElement('script');
+              script.async = true;
+              script.setAttribute('data-cfasync', 'false');
+              script.src = src;
+              let done = false;
+              const finish = () => {
+                if (done) return;
+                done = true;
+                resolve();
+              };
+              script.onload = finish;
+              script.onerror = finish;
+              window.setTimeout(finish, 8000);
+              host.appendChild(script);
+            }),
+        );
+        return window.__klipxAdQueue;
+      };
+    }
+
+    function loadModalAd() {
+      ensureAdLoader();
+      const host = modal.querySelector('.klipx-ad-content');
+      if (!host || host.dataset.loaded === '1') return;
+      host.dataset.loaded = '1';
+      window.__klipxLoadAd(
+        {
+          key: 'cfef27402eb0869ada8a5b00a4f6cfc2',
+          format: 'iframe',
+          height: 250,
+          width: 300,
+          params: {},
+        },
+        'https://bancadeltempoidea.org/22/cfef27402eb0869ada8a5b00a4f6cfc2',
+        host,
+      );
+    }
+
     const contentKey = `${window.location.pathname}${window.location.search}`;
     const storageKey = `klipx-square-ad-shown:${contentKey}`;
     let alreadyShown = false;
@@ -39,6 +77,7 @@
       window.setTimeout(() => {
         modal.hidden = false;
         document.body.classList.add('klipx-ad-open');
+        loadModalAd();
       }, 350);
     }
     modal.querySelectorAll('[data-close-ad]').forEach((button) => {

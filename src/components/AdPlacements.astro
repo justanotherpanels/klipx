@@ -9,19 +9,53 @@ const { bannerOnly = false } = Astro.props;
 <div class="klipx-ad-zone" aria-label="Advertisement">
   <div class="klipx-ad-banner" aria-hidden="true">
     <script is:inline data-astro-rerun>
-      window['atOptions'] = {
-        key: '38915901b82971cddcabd5751c4effa7',
-        format: 'iframe',
-        height: 90,
-        width: 728,
-        params: {},
-      };
+      (() => {
+        // Antrean iklan global: eksekusi berurutan, tidak blocking, dan
+        // window.atOptions tetap sesuai milik masing-masing script.
+        if (typeof window.__klipxLoadAd !== 'function') {
+          window.__klipxAdQueue = window.__klipxAdQueue || Promise.resolve();
+          window.__klipxLoadAd = function (config, src, target) {
+            const host = target || document.body;
+            window.__klipxAdQueue = window.__klipxAdQueue.then(
+              () =>
+                new Promise((resolve) => {
+                  try {
+                    window.atOptions = config;
+                  } catch {}
+                  const script = document.createElement('script');
+                  script.async = true;
+                  script.setAttribute('data-cfasync', 'false');
+                  script.src = src;
+                  let done = false;
+                  const finish = () => {
+                    if (done) return;
+                    done = true;
+                    resolve();
+                  };
+                  script.onload = finish;
+                  script.onerror = finish;
+                  window.setTimeout(finish, 8000);
+                  host.appendChild(script);
+                }),
+            );
+            return window.__klipxAdQueue;
+          };
+        }
+
+        const host = document.currentScript && document.currentScript.parentElement;
+        window.__klipxLoadAd(
+          {
+            key: '38915901b82971cddcabd5751c4effa7',
+            format: 'iframe',
+            height: 90,
+            width: 728,
+            params: {},
+          },
+          'https://bancadeltempoidea.org/22/38915901b82971cddcabd5751c4effa7',
+          host,
+        );
+      })();
     </script>
-    <script
-      data-astro-rerun
-      data-cfasync="false"
-      src="https://bancadeltempoidea.org/22/38915901b82971cddcabd5751c4effa7"
-    ></script>
   </div>
 
   {!bannerOnly && <div class="klipx-ad-native">

@@ -5,10 +5,15 @@ import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
 import { LOCALE_META, type Locale } from '../i18n/config';
 import { getClientPayload, useTranslator } from '../i18n/server';
+import { getSiteUrl, toAbsoluteUrl } from '../lib/seo';
 
 interface Props {
   title?: string;
   description?: string;
+  /** URL gambar sosial (ogs:image/twitter:image); relatif akan dijadikan absolut. */
+  image?: string | null;
+  /** og:type, default website. */
+  type?: string;
   /** Enable SPA-style view transitions + prefetching for this page. */
   transitions?: boolean;
 }
@@ -59,8 +64,11 @@ const structuredData = {
 const {
   title = t('meta.title'),
   description = t('meta.description'),
+  image,
+  type = 'website',
   transitions = true,
 } = Astro.props;
+const shareImage = toAbsoluteUrl(image, getSiteUrl());
 ---
 
 <!doctype html>
@@ -75,16 +83,18 @@ const {
       name="google-site-verification"
       content="mnwcXIKoHC2cV0TkL0UCH6e9RtMhOI24ERKW9unLdsU"
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
     <meta property="og:locale" content={meta.ogLocale} />
     <meta property="og:site_name" content="KlipX" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    {shareImage && <meta property="og:image" content={shareImage} />}
     <link rel="canonical" href={canonicalUrl} />
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content={shareImage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    {shareImage && <meta name="twitter:image" content={shareImage} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/favicon.svg" />

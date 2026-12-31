@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import AdPlacements from '../../components/AdPlacements.astro';
 import AdModal from '../../components/AdModal.astro';
+import HlsLoader from '../../components/HlsLoader.astro';
 import { prisma } from '../../lib/prisma';
 import { cachedQuery } from '../../lib/catalog-cache';
 import { getStreamTvJsonChannels } from '../../lib/stream-tv-json';
@@ -71,9 +72,19 @@ const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first
 
   return { channel, similarChannels };
 });
+
+const pageDescription = channel
+  ? [channel.name, channel.category_tv?.name, channel.country?.name].filter(Boolean).join(' • ')
+  : undefined;
 ---
 
-<Layout transitions={false} title={channel ? `${channel.name} — ${t('common.liveTv')}` : t('common.liveTv')}>
+<Layout
+  transitions={false}
+  title={channel ? `${channel.name} — ${t('common.liveTv')}` : t('common.liveTv')}
+  description={pageDescription}
+  image={channel?.cover}
+  type="video.other"
+>
   <div class="relative mx-auto flex min-h-dvh w-full max-w-[440px] flex-col bg-surface-900 pb-8 shadow-2xl md:border-x md:border-white/[0.06]">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <a
@@ -150,7 +161,7 @@ const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first
         <div class="rounded-xl border border-white/10 bg-white/5 p-3.5">
           <h1 class="text-base font-bold text-white">{channel.name}</h1>
           <p class="mt-1 text-xs text-zinc-400">
-            {channel.category_tv.name} • {channel.country.name}
+            {channel.category_tv?.name} • {channel.country?.name}
           </p>
         </div>
 
@@ -192,7 +203,7 @@ const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first
   </div>
 
   <AdModal />
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <HlsLoader />
   <script is:inline>
     (function () {
       const video = document.getElementById('tv-video');
@@ -202,26 +213,52 @@ const { channel, similarChannels } = await cachedQuery(`tv:play:${slug || 'first
       const btnFs = document.getElementById('btn-fullscreen');
       if (!video) return;
 
-      const url = video.dataset.url;
+      const url = video.dataset.url || '';
       let hls = null;
+      let loading = false;
+
+      function attachHls(Hls) {
+        if (hls) hls.destroy();
+        hls = new Hls({ enableWorker: true });
+        hls.loadSource(url);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, function () {
+          video.play().catch(function () {});
+        });
+      }
 
       function loadStream() {
-        if (!url) return;
-        if (window.Hls && window.Hls.isSupported()) {
-          if (hls) hls.destroy();
-          hls = new window.Hls({ enableWorker: true });
-          hls.loadSource(url);
-          hls.attachMedia(video);
-          hls.on(window.Hls.Events.MANIFEST_PARSED, () => {
-            video.play().catch(() => {});
-          });
-        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+        if (!url || loading || hls || video.getAttribute('src')) return;
+        if (video.canPlayType('application/vnd.apple.mpegurl')) {
           video.src = url;
-          video.play().catch(() => {});
-        } else {
-          video.src = url;
-          video.play().catch(() => {});
+          video.play().catch(function () {});
+          return;
         }
+        if (window.Hls && window.Hls.isSupported()) {
+          attachHls(window.Hls);
+          return;
+        }
+        if (typeof window.__klipxLoadHls !== 'function') {
+          video.src = url;
+          video.play().catch(function () {});
+          return;
+        }
+        loading = true;
+        window.__klipxLoadHls()
+          .then(function (Hls) {
+            loading = false;
+            if (Hls && Hls.isSupported()) {
+              attachHls(Hls);
+            } else {
+              video.src = url;
+              video.play().catch(function () {});
+            }
+          })
+          .catch(function () {
+            loading = false;
+            video.src = url;
+            video.play().catch(function () {});
+          });
       }
 
       loadStream();

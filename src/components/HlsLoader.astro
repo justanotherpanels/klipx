@@ -1,0 +1,33 @@
+---
+import hlsScriptUrl from 'hls.js/dist/hls.min.js?url';
+---
+
+<script is:inline define:vars={{ hlsScriptUrl }}>
+  (function () {
+    var loading = null;
+    window.__klipxLoadHls = function () {
+      if (window.Hls) return Promise.resolve(window.Hls);
+      if (!loading) {
+        loading = new Promise(function (resolve, reject) {
+          var script = document.createElement('script');
+          script.src = hlsScriptUrl;
+          script.async = true;
+          script.onload = function () {
+            if (window.Hls) {
+              resolve(window.Hls);
+            } else {
+              loading = null;
+              reject(new Error('HLS unavailable'));
+            }
+          };
+          script.onerror = function () {
+            loading = null;
+            reject(new Error('HLS failed to load'));
+          };
+          document.head.appendChild(script);
+        });
+      }
+      return loading;
+    };
+  })();
+</script>
