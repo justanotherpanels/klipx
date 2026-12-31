@@ -315,9 +315,10 @@ export const onRequest = defineMiddleware(async (context, next) => {
     locals.user = user;
 
     // 2. Proteksi CSRF: setiap request non-GET harus berasal dari host yang sama.
-    //    Dicek terhadap header Host / X-Forwarded-Host (bukan url.host) agar tetap benar
-    //    saat aplikasi diakses lewat domain, reverse proxy, atau IP lokal.
-    if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
+    //    Endpoint eksternal /api/drama menggunakan autentikasi API Key (bukan session cookie),
+    //    sehingga tidak bergantung pada browser Origin / Sec-Fetch-Site.
+    const isApiKeyRoute = pathname === '/api/drama' || pathname.startsWith('/api/drama/');
+    if (!isApiKeyRoute && !['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
       const forwardedHost = request.headers.get('x-forwarded-host')?.split(',')[0]?.trim().toLowerCase();
       const requestHost = forwardedHost || request.headers.get('host')?.trim().toLowerCase() || url.host.toLowerCase();
 

@@ -1,0 +1,858 @@
+---
+import AdminLayout from '../../../layouts/AdminLayout.astro';
+import { prisma } from '../../../lib/prisma';
+import { getLocale } from '../../../i18n/server';
+import { generateDramaApiKey, hashDramaApiKey } from '../../../lib/drama-api-auth';
+
+const locale = getLocale(Astro);
+let errorMsg = '';
+let successMsg = '';
+
+const msgParam = Astro.url.searchParams.get('msg');
+if (msgParam === 'created') successMsg = 'API key baru berhasil dibuat.';
+if (msgParam === 'rotated') successMsg = 'API key berhasil di-regenerate.';
+if (msgParam === 'toggled') successMsg = 'Status API key berhasil diperbarui.';
+if (msgParam === 'deleted') successMsg = 'API key berhasil dihapus.';
+
+if (Astro.request.method === 'POST') {
+  const form = await Astro.request.formData();
+  const action = String(form.get('action') ?? '');
+
+  try {
+    if (action === 'create') {
+      const name = String(form.get('name') ?? '').trim() || 'Default API Key';
+      const rawKey = generateDramaApiKey();
+      await prisma.drama_api_key.create({
+        data: {
+          name,
+          api_key_enc: rawKey,
+          key_hash: hashDramaApiKey(rawKey),
+          is_active: true,
+        },
+      });
+      return Astro.redirect('/admin/doc-drama?msg=created');
+    }
+
+    if (action === 'rotate') {
+      const id = Number(form.get('id'));
+      if (id) {
+        const rawKey = generateDramaApiKey();
+        await prisma.drama_api_key.update({
+          where: { id },
+          data: {
+            api_key_enc: rawKey,
+            key_hash: hashDramaApiKey(rawKey),
+          },
+        });
+        return Astro.redirect('/admin/doc-drama?msg=rotated');
+      }
+    }
+
+    if (action === 'toggle') {
+      const id = Number(form.get('id'));
+      if (id) {
+        const current = await prisma.drama_api_key.findUnique({
+          where: { id },
+          select: { is_active: true },
+        });
+        if (current) {
+          await prisma.drama_api_key.update({
+            where: { id },
+            data: { is_active: !current.is_active },
+          });
+          return Astro.redirect('/admin/doc-drama?msg=toggled');
+        }
+      }
+    }
+
+    if (action === 'delete') {
+      const id = Number(form.get('id'));
+      if (id) {
+        await prisma.drama_api_key.delete({ where: { id } });
+        return Astro.redirect('/admin/doc-drama?msg=deleted');
+      }
+    }
+  } catch (err: any) {
+    errorMsg = err?.message ?? 'Gagal memproses konfigurasi API key.';
+  }
+}
+
+const [rawKeys, existingCategories] = await Promise.all([
+  prisma.drama_api_key.findMany({
+    orderBy: { id: 'desc' },
+  }),
+  prisma.short_drama_category.findMany({
+    orderBy: { name: 'asc' },
+    select: {
+      id: true,
+      uuid: true,
+      name: true,
+      slug: true,
+      is_menu: true,
+      _count: { select: { dramas: true, category_links: true } },
+    },
+  }),
+]);
+
+const dateFmt = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' });
+
+const apiKeys = rawKeys.map((k) => ({
+  id: k.id,
+  name: k.name,
+  plainKey: k.api_key_enc,
+  is_active: k.is_active,
+  last_used: k.last_used_at ? dateFmt.format(k.last_used_at) : 'Belum pernah',
+  created: dateFmt.format(k.create_at),
+}));
+
+const activeKeySample = apiKeys.find((k) => k.is_active && k.plainKey)?.plainKey || 'kx_drama_your_api_key_here';
+const baseUrl = Astro.url.origin;
+
+const curlListCategories = `curl -X GET "${baseUrl}/api/drama/category" \\
+  -H "x-api-key: ${activeKeySample}"`;
+
+const sampleListCategoriesResponse = JSON.stringify(
+  {
+    success: true,
+    total: existingCategories.length || 1,
+    data:
+      existingCategories.length > 0
+        ? existingCategories.slice(0, 2).map((c) => ({
+            id: c.id,
+            uuid: c.uuid,
+            name: c.name,
+            slug: c.slug,
+            is_menu: c.is_menu,
+            drama_count: Math.max(c._count.dramas, c._count.category_links),
+          }))
+        : [
+            {
+              id: 1,
+              uuid: '9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d',
+              name: 'CEO & Romance',
+              slug: 'ceo-romance',
+              is_menu: 1,
+              drama_count: 5,
+            },
+          ],
+  },
+  null,
+  2,
+);
+
+const curlCreateCategory = `curl -X POST "${baseUrl}/api/drama/category" \\
+  -H "Content-Type: application/json" \\
+  -H "x-api-key: ${activeKeySample}" \\
+  -d '{
+    "name": "CEO & Romance",
+    "slug": "ceo-romance",
+    "is_menu": 1
+  }'`;
+
+const curlCreateDrama = `curl -X POST "${baseUrl}/api/drama/" \\
+  -H "Content-Type: application/json" \\
+  -H "x-api-key: ${activeKeySample}" \\
+  -d '{
+    "title": "Revenge of the Billionaire Heiress",
+    "seo_title": "Revenge of the Billionaire Heiress - Short Drama",
+    "desc": "After being betrayed, she returns stronger to reclaim everything.",
+    "cover_url": "https://example.com/covers/heiress.jpg",
+    "category_slugs": ["ceo-romance"],
+    "total_view": 0
+  }'`;
+
+const curlCreateEpisode = `curl -X POST "${baseUrl}/api/drama/episode" \\
+  -H "Content-Type: application/json" \\
+  -H "x-api-key: ${activeKeySample}" \\
+  -d '{
+    "uuid_short_drama": "PASTE_UUID_DRAMA_DI_SINI",
+    "episode": 1,
+    "type": "mp4",
+    "url": "https://example.com/videos/ep-1.mp4"
+  }'`;
+
+const curlUnifiedAction = `curl -X POST "${baseUrl}/api/drama/" \\
+  -H "Content-Type: application/json" \\
+  -H "x-api-key: ${activeKeySample}" \\
+  -d '{
+    "action": "episode",
+    "uuid_short_drama": "PASTE_UUID_DRAMA_DI_SINI",
+    "url": "https://example.com/videos/ep-2.mp4",
+    "type": "mp4"
+  }'`;
+---
+
+<AdminLayout
+  title="Drama API & Documentation"
+  subtitle="Kelola API Key dan panduan integrasi REST API untuk membuat Category, Drama, dan Episode"
+  activeMenu="doc-drama"
+>
+  {errorMsg && (
+    <div class="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+      {errorMsg}
+    </div>
+  )}
+  {successMsg && (
+    <div class="mb-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+      {successMsg}
+    </div>
+  )}
+
+  <!-- 1. API KEY SETUP -->
+  <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800/80 px-5 py-4">
+      <div>
+        <h2 class="text-sm font-semibold text-white">Setup API Key</h2>
+        <p class="mt-0.5 text-xs text-zinc-400">
+          Gunakan API key ini pada header <code class="rounded bg-zinc-800 px-1.5 py-0.5 text-violet-300">x-api-key</code> atau <code class="rounded bg-zinc-800 px-1.5 py-0.5 text-violet-300">Authorization: Bearer &lt;API_KEY&gt;</code>.
+        </p>
+      </div>
+
+      <form method="POST" class="flex flex-wrap items-center gap-2">
+        <input type="hidden" name="action" value="create" />
+        <input
+          type="text"
+          name="name"
+          placeholder="Label key (mis. Bot Uploader)"
+          class="h-9 w-52 rounded-lg border border-zinc-800 bg-zinc-950 px-3 text-xs text-white placeholder-zinc-500 focus:border-violet-500 focus:outline-none"
+        />
+        <button
+          type="submit"
+          class="inline-flex h-9 items-center gap-1.5 rounded-lg bg-violet-600 px-3.5 text-xs font-medium text-white transition hover:bg-violet-500"
+        >
+          + Generate API Key
+        </button>
+      </form>
+    </div>
+
+    {apiKeys.length === 0 ? (
+      <div class="px-5 py-10 text-center">
+        <p class="text-sm text-zinc-400">Belum ada API key. Klik <strong>+ Generate API Key</strong> di atas untuk membuat kunci akses pertama.</p>
+      </div>
+    ) : (
+      <div class="divide-y divide-zinc-800/60">
+        {apiKeys.map((k) => (
+          <div class="flex flex-col gap-3 px-5 py-4 lg:flex-row lg:items-center lg:justify-between">
+            <div class="min-w-0 flex-1 space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-sm font-semibold text-white">{k.name}</span>
+                <span
+                  class={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                    k.is_active
+                      ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
+                      : 'border-zinc-700 bg-zinc-800 text-zinc-400'
+                  }`}
+                >
+                  <span class={`h-1.5 w-1.5 rounded-full ${k.is_active ? 'bg-emerald-400' : 'bg-zinc-500'}`}></span>
+                  {k.is_active ? 'Active' : 'Disabled'}
+                </span>
+                <span class="text-xs text-zinc-500">Dibuat: {k.created} · Terakhir dipakai: {k.last_used}</span>
+              </div>
+
+              <div class="flex max-w-xl items-center gap-2">
+                <input
+                  type="password"
+                  readonly
+                  data-key-input
+                  value={k.plainKey}
+                  class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-1.5 font-mono text-xs text-zinc-200 focus:outline-none"
+                />
+                <button
+                  type="button"
+                  data-toggle-key
+                  class="shrink-0 rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white"
+                >
+                  Show
+                </button>
+                <button
+                  type="button"
+                  data-copy-text={k.plainKey}
+                  class="shrink-0 rounded-lg border border-violet-500/30 bg-violet-500/10 px-2.5 py-1.5 text-xs font-medium text-violet-300 transition hover:bg-violet-500/20"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <form method="POST">
+                <input type="hidden" name="action" value="toggle" />
+                <input type="hidden" name="id" value={k.id} />
+                <button
+                  type="submit"
+                  class="rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white"
+                >
+                  {k.is_active ? 'Nonaktifkan' : 'Aktifkan'}
+                </button>
+              </form>
+
+              <form method="POST" onsubmit="return confirm('Regenerate API key ini? Key lama tidak akan berlaku lagi.');">
+                <input type="hidden" name="action" value="rotate" />
+                <input type="hidden" name="id" value={k.id} />
+                <button
+                  type="submit"
+                  class="rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-xs font-medium text-amber-300 transition hover:bg-amber-500/20"
+                >
+                  Regenerate
+                </button>
+              </form>
+
+              <form method="POST" onsubmit="return confirm('Hapus API key ini permanen?');">
+                <input type="hidden" name="action" value="delete" />
+                <input type="hidden" name="id" value={k.id} />
+                <button
+                  type="submit"
+                  class="rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-1.5 text-xs font-medium text-red-300 transition hover:bg-red-500/20"
+                >
+                  Hapus
+                </button>
+              </form>
+            </div>
+          </div>
+        ))}
+      </div>
+    )}
+  </section>
+
+  <!-- 2. QUICK OVERVIEW & ENDPOINTS -->
+  <section class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+      <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Base Endpoint</span>
+      <p class="mt-1.5 break-all font-mono text-xs text-violet-300">{baseUrl}/api/drama/</p>
+      <p class="mt-1 text-xs text-zinc-400">Format: <code class="text-zinc-300">application/json</code></p>
+    </div>
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+      <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Authentication Header</span>
+      <p class="mt-1.5 font-mono text-xs text-emerald-300">x-api-key: &lt;API_KEY&gt;</p>
+      <p class="mt-1 text-xs text-zinc-400">Atau <code class="text-zinc-300">Authorization: Bearer &lt;API_KEY&gt;</code></p>
+    </div>
+    <div class="rounded-xl border border-zinc-800/80 bg-zinc-900/50 p-4">
+      <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Available Routes</span>
+      <ul class="mt-1.5 space-y-0.5 font-mono text-xs text-zinc-300">
+        <li>GET &nbsp;/api/drama/category</li>
+        <li>POST /api/drama/category</li>
+        <li>GET &nbsp;/api/drama/</li>
+        <li>POST /api/drama/</li>
+        <li>GET &nbsp;/api/drama/episode?drama=&lt;uuid&gt;</li>
+        <li>POST /api/drama/episode</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2B. EXISTING CATEGORIES REFERENCE -->
+  <section class="mt-6 overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 px-5 py-4">
+      <div>
+        <h2 class="text-sm font-semibold text-white">Daftar Category yang Ada ({existingCategories.length})</h2>
+        <p class="mt-0.5 text-xs text-zinc-400">
+          Gunakan <code class="text-violet-300">uuid</code> pada <code class="text-zinc-300">category_uuids</code> atau <code class="text-violet-300">slug</code> pada <code class="text-zinc-300">category_slugs</code> saat membuat drama via API.
+        </p>
+      </div>
+      <a
+        href="/admin/category-drama"
+        class="rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white"
+      >
+        Kelola Category
+      </a>
+    </div>
+
+    {existingCategories.length === 0 ? (
+      <p class="px-5 py-8 text-center text-xs text-zinc-400">Belum ada kategori di database.</p>
+    ) : (
+      <div class="max-h-72 overflow-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="sticky top-0 border-b border-zinc-800 bg-zinc-950 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <tr>
+              <th class="px-5 py-2.5">Name</th>
+              <th class="px-5 py-2.5">Slug</th>
+              <th class="px-5 py-2.5">UUID</th>
+              <th class="px-5 py-2.5">Menu</th>
+              <th class="px-5 py-2.5 text-right">Drama</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/60 text-zinc-300">
+            {existingCategories.map((cat) => (
+              <tr class="hover:bg-zinc-800/30">
+                <td class="px-5 py-2.5 font-medium text-white">{cat.name}</td>
+                <td class="px-5 py-2.5">
+                  <div class="inline-flex items-center gap-1.5">
+                    <code class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-zinc-200">{cat.slug}</code>
+                    <button
+                      type="button"
+                      data-copy-text={cat.slug}
+                      class="rounded border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[10px] text-zinc-400 hover:text-white"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </td>
+                <td class="px-5 py-2.5">
+                  <div class="inline-flex items-center gap-1.5">
+                    <code class="font-mono text-[11px] text-violet-300">{cat.uuid}</code>
+                    <button
+                      type="button"
+                      data-copy-text={cat.uuid}
+                      class="rounded border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[10px] text-zinc-400 hover:text-white"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </td>
+                <td class="px-5 py-2.5">
+                  <span
+                    class={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                      cat.is_menu === 1 ? 'bg-emerald-500/10 text-emerald-300' : 'bg-zinc-800 text-zinc-400'
+                    }`}
+                  >
+                    {cat.is_menu === 1 ? 'Yes' : 'No'}
+                  </span>
+                </td>
+                <td class="px-5 py-2.5 text-right tabular-nums text-zinc-400">
+                  {Math.max(cat._count.dramas, cat._count.category_links)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+
+  <!-- 3. DETAILED ENDPOINT DOCUMENTATION -->
+  <div class="mt-6 space-y-6">
+    <!-- A0. LIST CATEGORIES -->
+    <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 px-5 py-4">
+        <div class="flex items-center gap-2.5">
+          <span class="rounded-md bg-sky-500/15 px-2 py-0.5 font-mono text-xs font-bold text-sky-300">GET</span>
+          <code class="font-mono text-sm font-semibold text-white">/api/drama/category</code>
+        </div>
+        <span class="text-xs text-zinc-400">Mengambil daftar seluruh kategori drama yang ada</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 p-5 lg:grid-cols-2">
+        <div>
+          <h3 class="mb-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">Query Parameters (Opsional)</h3>
+          <div class="overflow-x-auto rounded-lg border border-zinc-800">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b border-zinc-800 bg-zinc-950/60 text-zinc-400">
+                <tr>
+                  <th class="px-3 py-2">Query</th>
+                  <th class="px-3 py-2">Tipe</th>
+                  <th class="px-3 py-2">Keterangan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/60 text-zinc-300">
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">q</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2">Filter pencarian berdasarkan <code>name</code> atau <code>slug</code></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">is_menu</td>
+                  <td class="px-3 py-2">0 | 1</td>
+                  <td class="px-3 py-2">Filter hanya kategori yang tampil di menu Short</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2.5 text-xs text-zinc-500">
+            Alternatif single-URL: <code>GET /api/drama/?action=category</code>
+          </p>
+
+          <div class="mt-4">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Contoh Request (cURL)</h3>
+              <button type="button" data-copy-text={curlListCategories} class="rounded border border-zinc-700 bg-zinc-800 px-2 py-0.5 text-[11px] text-zinc-300 hover:text-white">
+                Copy
+              </button>
+            </div>
+            <pre class="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs leading-relaxed text-zinc-200">{curlListCategories}</pre>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">Contoh Response (200 OK)</h3>
+          <pre class="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs leading-relaxed text-emerald-200/90">{sampleListCategoriesResponse}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- A. CREATE CATEGORY -->
+    <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 px-5 py-4">
+        <div class="flex items-center gap-2.5">
+          <span class="rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-xs font-bold text-emerald-300">POST</span>
+          <code class="font-mono text-sm font-semibold text-white">/api/drama/category</code>
+        </div>
+        <span class="text-xs text-zinc-400">Membuat kategori drama baru (GET tersedia untuk list kategori)</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 p-5 lg:grid-cols-2">
+        <div>
+          <h3 class="mb-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">Body Parameters (JSON)</h3>
+          <div class="overflow-x-auto rounded-lg border border-zinc-800">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b border-zinc-800 bg-zinc-950/60 text-zinc-400">
+                <tr>
+                  <th class="px-3 py-2">Field</th>
+                  <th class="px-3 py-2">Tipe</th>
+                  <th class="px-3 py-2">Wajib</th>
+                  <th class="px-3 py-2">Keterangan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/60 text-zinc-300">
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">name</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-emerald-400">Ya</td>
+                  <td class="px-3 py-2">Nama kategori (mis. <code>Romance</code>)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">slug</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Otomatis di-generate dari <code>name</code> jika kosong</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">is_menu</td>
+                  <td class="px-3 py-2">0 | 1 | bool</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Tampilkan di tab menu Short (default <code>0</code>)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2.5 text-xs text-zinc-500">
+            Alternatif single-URL: kirim ke <code>POST /api/drama/</code> dengan menambahkan <code>"action": "category"</code> pada JSON body.
+          </p>
+        </div>
+
+        <div>
+          <div class="mb-2 flex items-center justify-between">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Contoh Request (cURL)</h3>
+            <button type="button" data-copy-text={curlCreateCategory} class="rounded border border-zinc-700 bg-zinc-800 px-2 py-0.5 text-[11px] text-zinc-300 hover:text-white">
+              Copy
+            </button>
+          </div>
+          <pre class="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs leading-relaxed text-zinc-200">{curlCreateCategory}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. CREATE DRAMA -->
+    <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 px-5 py-4">
+        <div class="flex items-center gap-2.5">
+          <span class="rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-xs font-bold text-emerald-300">POST</span>
+          <code class="font-mono text-sm font-semibold text-white">/api/drama/</code>
+        </div>
+        <span class="text-xs text-zinc-400">Membuat drama baru + multi-category (GET tersedia untuk list drama)</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 p-5 lg:grid-cols-2">
+        <div>
+          <h3 class="mb-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">Body Parameters (JSON)</h3>
+          <div class="overflow-x-auto rounded-lg border border-zinc-800">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b border-zinc-800 bg-zinc-950/60 text-zinc-400">
+                <tr>
+                  <th class="px-3 py-2">Field</th>
+                  <th class="px-3 py-2">Tipe</th>
+                  <th class="px-3 py-2">Wajib</th>
+                  <th class="px-3 py-2">Keterangan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/60 text-zinc-300">
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">title</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-emerald-400">Ya</td>
+                  <td class="px-3 py-2">Judul drama</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">category_uuids</td>
+                  <td class="px-3 py-2">string[]</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Array UUID kategori (mendukung multi-category)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">category_slugs</td>
+                  <td class="px-3 py-2">string[]</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Array slug kategori (otomatis dicocokkan ke UUID)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">cover_url</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">URL gambar poster / cover drama</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">desc</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Sinopsis / deskripsi cerita</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">seo_title / seo_desc</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Default mengikuti <code>title</code> &amp; <code>desc</code></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">total_view</td>
+                  <td class="px-3 py-2">number</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Jumlah view awal (default <code>0</code>)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2.5 text-xs text-zinc-500">
+            Response mengembalikan <code>data.uuid</code> yang digunakan untuk menambahkan episode.
+          </p>
+        </div>
+
+        <div>
+          <div class="mb-2 flex items-center justify-between">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Contoh Request (cURL)</h3>
+            <button type="button" data-copy-text={curlCreateDrama} class="rounded border border-zinc-700 bg-zinc-800 px-2 py-0.5 text-[11px] text-zinc-300 hover:text-white">
+              Copy
+            </button>
+          </div>
+          <pre class="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs leading-relaxed text-zinc-200">{curlCreateDrama}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. CREATE EPISODE -->
+    <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 px-5 py-4">
+        <div class="flex items-center gap-2.5">
+          <span class="rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-xs font-bold text-emerald-300">POST</span>
+          <code class="font-mono text-sm font-semibold text-white">/api/drama/episode</code>
+        </div>
+        <span class="text-xs text-zinc-400">Menambahkan episode baru ke drama (GET ?drama=&lt;uuid&gt; untuk list episode)</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 p-5 lg:grid-cols-2">
+        <div>
+          <h3 class="mb-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">Body Parameters (JSON)</h3>
+          <div class="overflow-x-auto rounded-lg border border-zinc-800">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b border-zinc-800 bg-zinc-950/60 text-zinc-400">
+                <tr>
+                  <th class="px-3 py-2">Field</th>
+                  <th class="px-3 py-2">Tipe</th>
+                  <th class="px-3 py-2">Wajib</th>
+                  <th class="px-3 py-2">Keterangan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/60 text-zinc-300">
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">uuid_short_drama</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-emerald-400">Ya</td>
+                  <td class="px-3 py-2">UUID drama tujuan</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">url</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-emerald-400">Ya</td>
+                  <td class="px-3 py-2">URL file video (MP4 atau HLS M3U8)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">episode</td>
+                  <td class="px-3 py-2">number</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Nomor urut episode (otomatis <code>last + 1</code> jika dikosongkan)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">type</td>
+                  <td class="px-3 py-2">"mp4" | "m3u8"</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Format stream (default <code>"mp4"</code>)</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono text-violet-300">slug</td>
+                  <td class="px-3 py-2">string</td>
+                  <td class="px-3 py-2 text-zinc-500">Opsional</td>
+                  <td class="px-3 py-2">Otomatis dibuat unik jika dikosongkan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2.5 text-xs text-zinc-500">
+            Juga bisa dipanggil melalui satu URL utama <code>POST /api/drama/</code> dengan menyertakan <code>"action": "episode"</code>:
+          </p>
+          <pre class="mt-2 overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3 font-mono text-[11px] leading-relaxed text-zinc-300">{curlUnifiedAction}</pre>
+        </div>
+
+        <div>
+          <div class="mb-2 flex items-center justify-between">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Contoh Request (cURL)</h3>
+            <button type="button" data-copy-text={curlCreateEpisode} class="rounded border border-zinc-700 bg-zinc-800 px-2 py-0.5 text-[11px] text-zinc-300 hover:text-white">
+              Copy
+            </button>
+          </div>
+          <pre class="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs leading-relaxed text-zinc-200">{curlCreateEpisode}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE API TESTER -->
+    <section class="overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50">
+      <div class="border-b border-zinc-800/80 px-5 py-4">
+        <h2 class="text-sm font-semibold text-white">Interactive API Tester</h2>
+        <p class="mt-0.5 text-xs text-zinc-400">Uji koneksi API Key dan endpoint langsung dari browser.</p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 p-5 lg:grid-cols-2">
+        <div class="space-y-3">
+          <div class="grid grid-cols-3 gap-2">
+            <div>
+              <label class="mb-1 block text-xs font-medium text-zinc-300">Method</label>
+              <select id="tester-method" class="h-9 w-full rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 text-xs text-white focus:border-violet-500 focus:outline-none">
+                <option value="POST">POST</option>
+                <option value="GET">GET</option>
+              </select>
+            </div>
+            <div class="col-span-2">
+              <label class="mb-1 block text-xs font-medium text-zinc-300">Endpoint</label>
+              <select id="tester-endpoint" class="h-9 w-full rounded-lg border border-zinc-800 bg-zinc-950 px-2.5 font-mono text-xs text-white focus:border-violet-500 focus:outline-none">
+                <option value="/api/drama/category">/api/drama/category</option>
+                <option value="/api/drama/" selected>/api/drama/</option>
+                <option value="/api/drama/episode">/api/drama/episode</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="mb-1 block text-xs font-medium text-zinc-300">API Key (x-api-key)</label>
+            <input
+              id="tester-key"
+              type="text"
+              value={apiKeys.find((k) => k.is_active && k.plainKey)?.plainKey ?? ''}
+              placeholder="Tempel API key aktif..."
+              class="h-9 w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3 font-mono text-xs text-white focus:border-violet-500 focus:outline-none"
+            />
+          </div>
+
+          <div id="tester-body-wrap">
+            <label class="mb-1 block text-xs font-medium text-zinc-300">JSON Body</label>
+            <textarea
+              id="tester-body"
+              rows="7"
+              spellcheck="false"
+              class="w-full rounded-lg border border-zinc-800 bg-zinc-950 p-3 font-mono text-xs text-zinc-200 focus:border-violet-500 focus:outline-none"
+            >{`{\n  "title": "Test Drama via API",\n  "desc": "Created from API tester"\n}`}</textarea>
+          </div>
+
+          <button
+            type="button"
+            id="tester-send"
+            class="inline-flex h-9 items-center justify-center rounded-lg bg-violet-600 px-4 text-xs font-medium text-white transition hover:bg-violet-500"
+          >
+            Send Request
+          </button>
+        </div>
+
+        <div class="flex flex-col">
+          <div class="mb-1 flex items-center justify-between">
+            <span class="text-xs font-medium text-zinc-300">Response</span>
+            <span id="tester-status" class="font-mono text-xs text-zinc-500">Ready</span>
+          </div>
+          <pre
+            id="tester-output"
+            class="min-h-[240px] flex-1 overflow-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3.5 font-mono text-xs text-zinc-300"
+          >// Hasil response JSON akan tampil di sini...</pre>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (() => {
+      document.querySelectorAll('[data-toggle-key]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = btn.parentElement?.querySelector('[data-key-input]');
+          if (!input) return;
+          const hidden = input.type === 'password';
+          input.type = hidden ? 'text' : 'password';
+          btn.textContent = hidden ? 'Hide' : 'Show';
+        });
+      });
+
+      document.querySelectorAll('[data-copy-text]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const text = btn.getAttribute('data-copy-text') || '';
+          if (!text) return;
+          try {
+            await navigator.clipboard.writeText(text);
+            const prev = btn.textContent;
+            btn.textContent = 'Copied!';
+            setTimeout(() => {
+              btn.textContent = prev;
+            }, 1400);
+          } catch {}
+        });
+      });
+
+      const methodEl = document.getElementById('tester-method');
+      const endpointEl = document.getElementById('tester-endpoint');
+      const keyEl = document.getElementById('tester-key');
+      const bodyWrap = document.getElementById('tester-body-wrap');
+      const bodyEl = document.getElementById('tester-body');
+      const sendBtn = document.getElementById('tester-send');
+      const statusEl = document.getElementById('tester-status');
+      const outputEl = document.getElementById('tester-output');
+
+      const sampleBodies = {
+        '/api/drama/category': '{\n  "name": "Action & Thriller",\n  "is_menu": 0\n}',
+        '/api/drama/': '{\n  "title": "Test Drama via API",\n  "desc": "Created from API tester"\n}',
+        '/api/drama/episode': '{\n  "uuid_short_drama": "PASTE_UUID_DRAMA",\n  "episode": 1,\n  "type": "mp4",\n  "url": "https://example.com/video.mp4"\n}',
+      };
+
+      methodEl?.addEventListener('change', () => {
+        if (bodyWrap) bodyWrap.style.display = methodEl.value === 'GET' ? 'none' : 'block';
+      });
+
+      endpointEl?.addEventListener('change', () => {
+        if (bodyEl && sampleBodies[endpointEl.value]) {
+          bodyEl.value = sampleBodies[endpointEl.value];
+        }
+      });
+
+      sendBtn?.addEventListener('click', async () => {
+        if (!methodEl || !endpointEl || !keyEl || !outputEl || !statusEl) return;
+        const method = methodEl.value;
+        const endpoint = endpointEl.value;
+        statusEl.textContent = 'Sending...';
+        sendBtn.disabled = true;
+
+        try {
+          const headers = { 'x-api-key': keyEl.value.trim() };
+          const init = { method, headers };
+          if (method !== 'GET' && bodyEl) {
+            headers['Content-Type'] = 'application/json';
+            init.body = bodyEl.value;
+          }
+          const res = await fetch(endpoint, init);
+          const text = await res.text();
+          statusEl.textContent = `HTTP ${res.status}`;
+          try {
+            outputEl.textContent = JSON.stringify(JSON.parse(text), null, 2);
+          } catch {
+            outputEl.textContent = text;
+          }
+        } catch (err) {
+          statusEl.textContent = 'Error';
+          outputEl.textContent = String(err);
+        } finally {
+          sendBtn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</AdminLayout>

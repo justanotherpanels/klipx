@@ -1,7 +1,6 @@
 ---
 import AdminLayout from '../../../layouts/AdminLayout.astro';
 import { prisma } from '../../../lib/prisma';
-import { decryptSecret, encryptSecret } from '../../../lib/secrets';
 
 let errorMsg = '';
 let successMsg = Astro.url.searchParams.get('saved') === '1' ? 'ImageKit configuration saved.' : '';
@@ -14,7 +13,7 @@ if (Astro.request.method === 'POST') {
 
   try {
     const existing = await prisma.imagekit_api.findFirst({ orderBy: { id: 'asc' } });
-    const secretKey = secretKeyInput || (existing ? decryptSecret(existing.secret_key) : '');
+    const secretKey = secretKeyInput || (existing?.secret_key ?? '');
 
     if (!url || !publicKey || !secretKey) {
       errorMsg = 'URL, public key, and secret key are required.';
@@ -25,7 +24,7 @@ if (Astro.request.method === 'POST') {
           data: {
             url,
             public_key: publicKey,
-            secret_key: encryptSecret(secretKey),
+            secret_key: secretKey,
           },
         });
       } else {
@@ -33,7 +32,7 @@ if (Astro.request.method === 'POST') {
           data: {
             url,
             public_key: publicKey,
-            secret_key: encryptSecret(secretKey),
+            secret_key: secretKey,
           },
         });
       }
@@ -47,14 +46,7 @@ if (Astro.request.method === 'POST') {
 const config = await prisma.imagekit_api.findFirst({ orderBy: { id: 'asc' } });
 const configured = Boolean(config);
 
-let savedSecret = '';
-if (config) {
-  try {
-    savedSecret = decryptSecret(config.secret_key);
-  } catch {
-    savedSecret = '';
-  }
-}
+const savedSecret = config?.secret_key ?? '';
 ---
 
 <AdminLayout title="ImageKit" activeMenu="imagekit">

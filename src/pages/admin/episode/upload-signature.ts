@@ -1,7 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import type { APIRoute } from 'astro';
 import { prisma } from '../../../lib/prisma';
-import { decryptSecret } from '../../../lib/secrets';
 import { buildCloudinaryUploadSignature } from '../../../lib/cloudinary-signature';
 import { logAppError } from '../../../lib/security-log';
 
@@ -22,7 +21,7 @@ export const POST: APIRoute = async () => {
       return json({ error: 'Cloudinary is not configured.' }, 503);
     }
 
-    const apiSecret = decryptSecret(config.api_secret);
+    const apiSecret = config.api_secret.trim();
     if (!apiSecret) {
       return json({ error: 'Cloudinary is not configured.' }, 503);
     }

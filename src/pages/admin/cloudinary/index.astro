@@ -2,7 +2,6 @@
 import AdminLayout from '../../../layouts/AdminLayout.astro';
 import { prisma } from '../../../lib/prisma';
 import { getLocale, useTranslator } from '../../../i18n/server';
-import { decryptSecret, encryptSecret } from '../../../lib/secrets';
 
 const locale = getLocale(Astro);
 const t = useTranslator(locale);
@@ -17,18 +16,18 @@ if (Astro.request.method === 'POST') {
 
   try {
     const existing = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' } });
-    const secret = apiSecret || (existing ? decryptSecret(existing.api_secret) : '');
+    const secret = apiSecret || (existing?.api_secret ?? '');
     if (!cloudName || !apiKey || !secret) {
       errorMsg = 'Cloud name, API key, and API secret are required.';
     } else {
       if (existing) {
         await prisma.cloudinary_config.update({
           where: { id: existing.id },
-          data: { cloud_name: cloudName, api_key: apiKey, api_secret: encryptSecret(secret) },
+          data: { cloud_name: cloudName, api_key: apiKey, api_secret: secret },
         });
       } else {
         await prisma.cloudinary_config.create({
-          data: { cloud_name: cloudName, api_key: apiKey, api_secret: encryptSecret(secret) },
+          data: { cloud_name: cloudName, api_key: apiKey, api_secret: secret },
         });
       }
       return Astro.redirect('/admin/cloudinary?saved=1');
@@ -40,14 +39,7 @@ if (Astro.request.method === 'POST') {
 
 const config = await prisma.cloudinary_config.findFirst({ orderBy: { id: 'asc' } });
 const configured = Boolean(config);
-let savedSecret = '';
-if (config) {
-  try {
-    savedSecret = decryptSecret(config.api_secret);
-  } catch {
-    savedSecret = '';
-  }
-}
+const savedSecret = config?.api_secret ?? '';
 ---
 
 <AdminLayout title={t('admin.nav.cloudinary')} activeMenu="cloudinary">

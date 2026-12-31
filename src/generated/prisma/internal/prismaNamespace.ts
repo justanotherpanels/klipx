@@ -414,6 +414,7 @@ export const ModelName = {
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
   imagekit_api: 'imagekit_api',
+  drama_api_key: 'drama_api_key',
   rate_limit_bucket: 'rate_limit_bucket',
   video: 'video'
 } as const
@@ -431,7 +432,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_category_link" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "imagekit_api" | "rate_limit_bucket" | "video"
+    modelProps: "user" | "session" | "password_reset_token" | "short_drama_category" | "short_drama" | "short_drama_category_link" | "short_drama_save" | "short_drama_episode" | "genre" | "country" | "film" | "movie_stream" | "series_stream" | "category_tv" | "live_tv" | "cloudinary_config" | "imagekit_api" | "drama_api_key" | "rate_limit_bucket" | "video"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1693,6 +1694,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    drama_api_key: {
+      payload: Prisma.$drama_api_keyPayload<ExtArgs>
+      fields: Prisma.drama_api_keyFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.drama_api_keyFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.drama_api_keyFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        findFirst: {
+          args: Prisma.drama_api_keyFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.drama_api_keyFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        findMany: {
+          args: Prisma.drama_api_keyFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>[]
+        }
+        create: {
+          args: Prisma.drama_api_keyCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        createMany: {
+          args: Prisma.drama_api_keyCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.drama_api_keyCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>[]
+        }
+        delete: {
+          args: Prisma.drama_api_keyDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        update: {
+          args: Prisma.drama_api_keyUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        deleteMany: {
+          args: Prisma.drama_api_keyDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.drama_api_keyUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.drama_api_keyUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>[]
+        }
+        upsert: {
+          args: Prisma.drama_api_keyUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$drama_api_keyPayload>
+        }
+        aggregate: {
+          args: Prisma.Drama_api_keyAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateDrama_api_key>
+        }
+        groupBy: {
+          args: Prisma.drama_api_keyGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Drama_api_keyGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.drama_api_keyCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.Drama_api_keyCountAggregateOutputType> | number
+        }
+      }
+    }
     rate_limit_bucket: {
       payload: Prisma.$rate_limit_bucketPayload<ExtArgs>
       fields: Prisma.rate_limit_bucketFieldRefs
@@ -2098,6 +2173,20 @@ export const Imagekit_apiScalarFieldEnum = {
 export type Imagekit_apiScalarFieldEnum = (typeof Imagekit_apiScalarFieldEnum)[keyof typeof Imagekit_apiScalarFieldEnum]
 
 
+export const Drama_api_keyScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  api_key_enc: 'api_key_enc',
+  key_hash: 'key_hash',
+  is_active: 'is_active',
+  last_used_at: 'last_used_at',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type Drama_api_keyScalarFieldEnum = (typeof Drama_api_keyScalarFieldEnum)[keyof typeof Drama_api_keyScalarFieldEnum]
+
+
 export const Rate_limit_bucketScalarFieldEnum = {
   key: 'key',
   count: 'count',
@@ -2232,6 +2321,13 @@ export type EnumFilmTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaM
  * Reference to a field of type 'FilmType[]'
  */
 export type ListEnumFilmTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'FilmType[]'>
+    
+
+
+/**
+ * Reference to a field of type 'Boolean'
+ */
+export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
     
 
 
@@ -2430,6 +2526,7 @@ export type GlobalOmitConfig = {
   live_tv?: Prisma.live_tvOmit
   cloudinary_config?: Prisma.cloudinary_configOmit
   imagekit_api?: Prisma.imagekit_apiOmit
+  drama_api_key?: Prisma.drama_api_keyOmit
   rate_limit_bucket?: Prisma.rate_limit_bucketOmit
   video?: Prisma.videoOmit
 }

@@ -127,6 +127,11 @@ export type cloudinary_config = Prisma.cloudinary_configModel
  */
 export type imagekit_api = Prisma.imagekit_apiModel
 /**
+ * Model drama_api_key
+ * 
+ */
+export type drama_api_key = Prisma.drama_api_keyModel
+/**
  * Model rate_limit_bucket
  * 
  */

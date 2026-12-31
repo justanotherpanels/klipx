@@ -245,6 +245,17 @@ model imagekit_api {
   update_at  DateTime @updatedAt
 }
 
+model drama_api_key {
+  id           Int       @id @default(autoincrement())
+  name         String    @default("Default API Key")
+  api_key_enc  String
+  key_hash     String    @unique
+  is_active    Boolean   @default(true)
+  last_used_at DateTime?
+  create_at    DateTime  @default(now())
+  update_at    DateTime  @updatedAt
+}
+
 model rate_limit_bucket {
   key       String   @id
   count     Int      @default(0)

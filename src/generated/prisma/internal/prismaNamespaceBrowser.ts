@@ -68,6 +68,7 @@ export const ModelName = {
   live_tv: 'live_tv',
   cloudinary_config: 'cloudinary_config',
   imagekit_api: 'imagekit_api',
+  drama_api_key: 'drama_api_key',
   rate_limit_bucket: 'rate_limit_bucket',
   video: 'video'
 } as const
@@ -304,6 +305,20 @@ export const Imagekit_apiScalarFieldEnum = {
 } as const
 
 export type Imagekit_apiScalarFieldEnum = (typeof Imagekit_apiScalarFieldEnum)[keyof typeof Imagekit_apiScalarFieldEnum]
+
+
+export const Drama_api_keyScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  api_key_enc: 'api_key_enc',
+  key_hash: 'key_hash',
+  is_active: 'is_active',
+  last_used_at: 'last_used_at',
+  create_at: 'create_at',
+  update_at: 'update_at'
+} as const
+
+export type Drama_api_keyScalarFieldEnum = (typeof Drama_api_keyScalarFieldEnum)[keyof typeof Drama_api_keyScalarFieldEnum]
 
 
 export const Rate_limit_bucketScalarFieldEnum = {

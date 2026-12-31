@@ -11,6 +11,7 @@ interface Props {
     | 'dashboard'
     | 'category-drama'
     | 'drama'
+    | 'doc-drama'
     | 'episode'
     | 'film'
     | 'film-genre'
@@ -28,7 +29,7 @@ const locale = (Astro.locals.locale ?? 'en') as Locale;
 const meta = LOCALE_META[locale];
 const t = useTranslator(locale);
 const payload = getClientPayload(locale);
-const isDramaActive = activeMenu === 'drama' || activeMenu === 'category-drama';
+const isDramaActive = activeMenu === 'drama' || activeMenu === 'category-drama' || activeMenu === 'doc-drama';
 const isFilmActive = activeMenu.startsWith('film');
 const isTvActive = activeMenu.startsWith('tv');
 
@@ -184,6 +185,15 @@ const navItems = [
                         ]}
                       >
                         {t('admin.nav.categoryDrama')}
+                      </a>
+                      <a
+                        href="/admin/doc-drama"
+                        class:list={[
+                          'block rounded-lg px-3 py-1.5 text-xs font-medium transition-colors',
+                          activeMenu === 'doc-drama' ? 'bg-zinc-800/70 text-white' : 'text-zinc-400 hover:text-white',
+                        ]}
+                      >
+                        API & Docs
                       </a>
                     </div>
                   </details>
